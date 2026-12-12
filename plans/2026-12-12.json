@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-12",
+  "formats": [
+    "A",
+    "B",
+    "C"
+  ],
+  "competitor_top5": [
+    {
+      "title": "Bro Was NOT Expecting This… 😂#nvidia #shorts",
+      "channel": "VisionX Lab",
+      "views": 7100043,
+      "age_days": 3,
+      "length_s": 37
+    },
+    {
+      "title": "Is nuclear the only way to save AI? ☢️",
+      "channel": "LarkyMotion",
+      "views": 2153746,
+      "age_days": 5,
+      "length_s": 73
+    },
+    {
+      "title": "Are AI powered toys safe for kids?",
+      "channel": "The AI Race",
+      "views": 1570606,
+      "age_days": 6,
+      "length_s": 171
+    },
+    {
+      "title": "What Happens When AI Plays Minecraft for a Month?",
+      "channel": "Fact Casso",
+      "views": 620300,
+      "age_days": 4,
+      "length_s": 63
+    },
+    {
+      "title": "Pre-AI RAM Prices",
+      "channel": "UFD Tech",
+      "views": 342071,
+      "age_days": 7,
+      "length_s": 39
+    }
+  ],
+  "competitor_patterns": "Winners: big-stakes/safety questions ('Is X the only way...', 'Are AI toys safe for kids?', 'Why Gemini is terrifying'), reaction/twist hooks on big brands (NVIDIA), and AI-vs-AI challenge setups. Short 37-75s. TGH TECH's emoji-heavy tool clips stay under 10K.",
+  "packages": [
+    {
+      "slot": 1,
+      "format": "A",
+      "topic_slug": "ai-code-passes-tests-still-unsafe",
+      "hooks": [
+        "What happens when AI code passes every test, and still isn't safe?",
+        "1 in 17 AI-written GPU programs passed their tests and were still unsafe.",
+        "Your AI coder's green tests might be lying to you."
+      ],
+      "hook": "What happens when AI code passes every test, and still isn't safe?",
+      "cover_text": "AI CODE PASSED. STILL UNSAFE?",
+      "cover_accents": [
+        "PASSED",
+        "UNSAFE?"
+      ],
+      "title": "AI Code Passed Its Tests. Why Was 1 in 17 Still Unsafe?",
+      "beats": [
+        "What happens when AI code passes every test, and still isn't safe?",
+        "NVIDIA researchers had eight AI models write GPU code, the tiny programs doing AI's heavy math.",
+        "2,876 of those programs passed the tests.",
+        "About one in seventeen still hid a memory or threading bug.",
+        "Many even gave the right answer, so checks waved them through.",
+        "About half only broke on inputs the tests never tried.",
+        "Asking the AI to review its own code caught just a third of real bugs.",
+        "Adding \"be safe\" to the prompt? No measurable effect.",
+        "What worked: a second AI hunting for inputs that break the code.",
+        "My take: a green test now means \"works on what you tried\", not \"safe\".",
+        "If AI writes your code, test the weird inputs too.",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Cover: giant ? + green check vs red bug, tag AI NEWS",
+        "B1 giant ? with pass badge",
+        "B2 8 model chips -> GPU block",
+        "B3 big counter 2,876 + PASS check",
+        "B4 grid of 17 blocks, 1 red",
+        "B5 output = correct check but bug hidden",
+        "B6 test coverage zone vs untested zone with bug",
+        "B7 self-review meter 1/3",
+        "B8 prompt card 'be safe' -> flat line",
+        "B9 second AI magnifier finding break input",
+        "B10 stakes diagram: works on tested != safe",
+        "B11 checklist weird inputs",
+        "B12 follow card"
+      ],
+      "caption": "AI code passed its tests, but NVIDIA researchers found 1 in 17 was still unsafe.\nNVIDIA checked GPU code (CUDA kernels) written by eight AI models, and many unsafe ones even gave the right answer.\nWhy AI self-review and \"be safe\" prompts didn't fix it, what did, and my take on AI coding safety.\nDo you trust AI-written code without extra testing? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels\n\n#AICoding #AINews #Shorts",
+      "tags": [
+        "AI code",
+        "AI coding",
+        "NVIDIA",
+        "nvidea",
+        "CUDA",
+        "CUDA kernels",
+        "GPU",
+        "AI generated code",
+        "AI safety",
+        "software testing",
+        "memory safety",
+        "LLM coding",
+        "AI news",
+        "AI bugs"
+      ],
+      "original_angle": "Reframes the study as a consumer-grade lesson: green tests only prove 'works on what you tried'; opinion on how to use AI code safely.",
+      "competitor_insight": "Safety/danger stakes questions (LarkyMotion 'Why Gemini is terrifying', 'Is nuclear the only way to save AI?') pull 0.2-2M views; we use the stakes-question hook on a fresh, uncovered study.",
+      "fact_check": "All claims from Help Net Security report of NVIDIA study: 8 models; 2,876 accepted kernels; 5.9% (170, ~1 in 17) confirmed memory/thread-safety violations; 76 of 170 gave correct output; 86 of 170 only on untested inputs (~half); self-review caught ~1/3 of real bugs; three prompt rewrites incl. explicit safety instruction had no detectable effect; LLM auditor hunting breaking inputs cut unsafe kernels 17->2 of 157. PASS.",
+      "sources": [
+        "https://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels"
+      ],
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "format": "B",
+      "topic_slug": "flux-3-1-video-vs-seedance-2-5",
+      "hooks": [
+        "FLUX 3.1 Video just beat Seedance 2.5, but only in one kind of test.",
+        "Which AI video model wins when you give it reference images?",
+        "The new #1 AI video model is only #5 at plain text prompts."
+      ],
+      "hook": "The new number one AI video model is only number five at plain text prompts.",
+      "cover_text": "NEW #1 AI VIDEO? NOT QUITE",
+      "cover_accents": [
+        "#1",
+        "NOT QUITE"
+      ],
+      "title": "FLUX 3.1 Video vs Seedance 2.5: Who Wins? (Arena Scores)",
+      "beats": [
+        "The new number one AI video model is only number five at plain text prompts.",
+        "Black Forest Labs just launched FLUX 3.1 Video.",
+        "On Design Arena's multimodal-to-video board, where you feed it images and clips, it scored 1400.",
+        "Seedance 2.5 scored 1342. Gemini Omni 1.2 Flash, 1182.",
+        "Multi-image to video: FLUX 1338, Seedance 1322, still a win but tight.",
+        "Now plain text to video: FLUX quality mode lands fifth.",
+        "Image to video: also fifth, six points behind Kling 4.0.",
+        "Arena scores come from people voting on side-by-side clips, not lab tests.",
+        "LMArena and Artificial Analysis had no results yet at launch.",
+        "Verdict: FLUX wins when you bring references.",
+        "For pure text prompts, it is not the leader.",
+        "My take: pick a video model by the job, not the headline rank.",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Split screen FLUX vs Seedance, score bars per board, verdict card"
+      ],
+      "caption": "FLUX 3.1 Video vs Seedance 2.5: the new AI video leader only wins one kind of test.\nDesign Arena scores for reference-to-video, multi-image, text-to-video and image-to-video, compared.\nWhich AI video generator to use for which job, plus my verdict.\nWould you pay for AI video with references? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://neurohive.io/en/news/flux-3-1-video-black-forest-labs/\nhttps://bfl.ai/blog/flux-3-1-video\n\n#AIVideo #AINews #Shorts",
+      "tags": [
+        "FLUX 3.1 Video",
+        "FLUX video",
+        "Black Forest Labs",
+        "Seedance 2.5",
+        "Kling 4.0",
+        "Gemini Omni",
+        "AI video generator",
+        "text to video",
+        "image to video",
+        "Design Arena",
+        "AI vs AI",
+        "flux ai",
+        "best AI video model"
+      ],
+      "original_angle": "Verdict-by-job: shows a #1 headline hides #5 placements; advice on picking models by task.",
+      "competitor_insight": "AI-vs-AI head-to-heads (TGH TECH Nano Banana 3 vs GPT-Image-2.6; ChatGPT vs Claude vs Gemini challenges) draw steady views; we use published arena scores only.",
+      "fact_check": "Scores from Neurohive report of Design Arena data (BFL charts), published Dec 9-10. Slot 2 MUST open bfl.ai/blog/flux-3-1-video and confirm scores/ranks before posting; Multi-image #1 rank is inferred so script avoids claiming rank there; 'beta' check.",
+      "sources": [
+        "https://neurohive.io/en/news/flux-3-1-video-black-forest-labs/",
+        "https://bfl.ai/blog/flux-3-1-video"
+      ],
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "format": "C",
+      "topic_slug": "research-needed",
+      "status": "research_needed",
+      "note": "Slot 1 ran out of time to verify a C topic. Slot 3: do focused research. Leads: Google Gemini app plugins (@mention bundles, Android Authority 3745300, launched ~Dec 10); Google SynthID Detector now checks C2PA Content Credentials (blog.google new-updates-to-synthid-detector, Dec 10) - only if access steps can be sourced; Midjourney V9 live previews (docs.midjourney.com).",
+      "sources": [
+        "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+        "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+      ]
+    }
+  ],
+  "backup": {
+    "slot": null,
+    "format": "E",
+    "topic_slug": "ai-replace-radiologists-myth",
+    "status": "planned_needs_verification",
+    "hook": "AI will replace radiologists? A new brain-scan study says the opposite.",
+    "title": "Will AI Replace Radiologists? New Study Says No",
+    "summary": "UCL-led study: 11 radiologists, 564 brain tumour MRI scans; 8 of 11 more accurate with AI help, review times fell about a third. Myth: AI replaces doctors. Fact: AI as assistant made most doctors faster and better (not all). Write full beats when used.",
+    "fact_check": "Must open Medical Xpress and the paper before use.",
+    "sources": [
+      "https://medicalxpress.com/news/2026-12-ai-radiologists.html"
+    ]
+  },
+  "doc_url": null
+}
