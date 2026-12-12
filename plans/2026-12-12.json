@@ -134,14 +134,14 @@
       "beats": [
         "The new number one AI video model is only number five at plain text prompts.",
         "Black Forest Labs just launched FLUX 3.1 Video.",
-        "On Design Arena's multimodal-to-video board, where you feed it images and clips, it scored 1400.",
-        "Seedance 2.5 scored 1342. Gemini Omni 1.2 Flash, 1182.",
-        "Multi-image to video: FLUX 1338, Seedance 1322, still a win but tight.",
-        "Now plain text to video: FLUX quality mode lands fifth.",
-        "Image to video: also fifth, six points behind Kling 4.0.",
-        "Arena scores come from people voting on side-by-side clips, not lab tests.",
-        "LMArena and Artificial Analysis had no results yet at launch.",
-        "Verdict: FLUX wins when you bring references.",
+        "On Design Arena's image-and-clip-to-video board, it scored 1400.",
+        "Seedance 2.5 scored 1342. Gemini Omni 1.2 Flash got 1182.",
+        "Multi-image to video: FLUX 1338, Seedance 1322. Still a win, but tight.",
+        "Now plain text to video: FLUX in quality mode lands fifth.",
+        "Image to video? Also fifth, six points behind leader Kling 4.0.",
+        "Those scores come from people voting on side-by-side clips.",
+        "LMArena and Artificial Analysis had no results for it yet.",
+        "Verdict: FLUX wins when you bring reference images.",
         "For pure text prompts, it is not the leader.",
         "My take: pick a video model by the job, not the headline rank.",
         "Follow for one AI story a day, explained."
@@ -149,7 +149,7 @@
       "visual_plan": [
         "Split screen FLUX vs Seedance, score bars per board, verdict card"
       ],
-      "caption": "FLUX 3.1 Video vs Seedance 2.5: the new AI video leader only wins one kind of test.\nDesign Arena scores for reference-to-video, multi-image, text-to-video and image-to-video, compared.\nWhich AI video generator to use for which job, plus my verdict.\nWould you pay for AI video with references? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://neurohive.io/en/news/flux-3-1-video-black-forest-labs/\nhttps://bfl.ai/blog/flux-3-1-video\n\n#AIVideo #AINews #Shorts",
+      "caption": "FLUX 3.1 Video vs Seedance 2.5: the new AI video leader only wins with references.\nDesign Arena scores for reference-to-video, multi-image, text-to-video and image-to-video, compared.\nWhich AI video generator to use for which job, plus my verdict.\nWould you pay for AI video made from your own reference images? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://neurohive.io/en/news/flux-3-1-video-black-forest-labs/\nhttps://bfl.ai/blog/flux-3-1-video\n\n#AIVideo #AINews #Shorts",
       "tags": [
         "FLUX 3.1 Video",
         "FLUX video",
@@ -167,12 +167,12 @@
       ],
       "original_angle": "Verdict-by-job: shows a #1 headline hides #5 placements; advice on picking models by task.",
       "competitor_insight": "AI-vs-AI head-to-heads (TGH TECH Nano Banana 3 vs GPT-Image-2.6; ChatGPT vs Claude vs Gemini challenges) draw steady views; we use published arena scores only.",
-      "fact_check": "Scores from Neurohive report of Design Arena data (BFL charts), published Dec 9-10. Slot 2 MUST open bfl.ai/blog/flux-3-1-video and confirm scores/ranks before posting; Multi-image #1 rank is inferred so script avoids claiming rank there; 'beta' check.",
+      "fact_check": "Slot 2 re-opened bfl.ai blog (Design Arena Dec 9: #1 Multimodal-to-Video 1400, #1 Multi-Image-to-Video 1338, quality setting) and Neurohive (Seedance 2.5 1342/1322, Gemini Omni 1.2 Flash 1182; T2V #5 1363; I2V #5 1356, 6 pts behind leader Kling 4.0; no LMArena/Artificial Analysis results as of Dec 10). All claims match. PASS.",
       "sources": [
         "https://neurohive.io/en/news/flux-3-1-video-black-forest-labs/",
         "https://bfl.ai/blog/flux-3-1-video"
       ],
-      "status": "planned"
+      "status": "video_ready"
     },
     {
       "slot": 3,
