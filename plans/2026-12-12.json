@@ -178,13 +178,62 @@
     {
       "slot": 3,
       "format": "C",
-      "topic_slug": "research-needed",
-      "status": "research_needed",
-      "note": "Slot 1 ran out of time to verify a C topic. Slot 3: do focused research. Leads: Google Gemini app plugins (@mention bundles, Android Authority 3745300, launched ~Dec 10); Google SynthID Detector now checks C2PA Content Credentials (blog.google new-updates-to-synthid-detector, Dec 10) - only if access steps can be sourced; Midjourney V9 live previews (docs.midjourney.com).",
+      "topic_slug": "gemini-plugins-how-to",
+      "hooks": [
+        "Gemini just got plugins, and one of them can plan a whole trip.",
+        "You can now @ a plugin inside Gemini. Here's how in 4 steps.",
+        "Google just bundled apps and skills into Gemini plugins. Try this one first."
+      ],
+      "hook": "Gemini just got plugins, and one of them can plan a whole trip.",
+      "cover_text": "GEMINI GOT PLUGINS",
+      "cover_accents": [
+        "GEMINI",
+        "PLUGINS"
+      ],
+      "title": "Gemini Just Got Plugins: Use Them in 4 Steps",
+      "beats": [
+        "Gemini just got plugins, and one of them can plan a whole trip.",
+        "Google launched them on December tenth.",
+        "A plugin bundles skills and connected apps around one job.",
+        "Three so far: productivity, travel, and business.",
+        "Here's how, in four steps.",
+        "One: open Gemini with a personal Google account. You must be eighteen or older.",
+        "Two: turn on a plugin. They stay off until you enable them.",
+        "Three: during install, connect the apps it recommends.",
+        "Four: in any chat, type at, plus the plugin's name, then ask.",
+        "Productivity gives a morning brief of meetings, tasks and missed emails.",
+        "Travel searches flights and hotels and builds day-by-day itineraries.",
+        "Google's announcement lists no price.",
+        "My take: start with travel. That's where connected apps save the most clicks.",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": "Cover poster; calendar Dec 10; skills+apps=plugin diagram; 3 plugin cards; 4 numbered circles; step panels (account 18+, toggles, connect apps, chat @ input); morning brief card; itinerary card; price ? card; my-take travel card; follow button.",
+      "caption": "Gemini just got plugins, and one of them can plan a whole trip.\nLearn how to use Gemini plugins in 4 steps: who can get them, how to turn one on, and how to call it with an @ mention.\nPlus which Google Gemini plugin I'd try first, and why connected apps matter more than another chatbot feature.\nWould you let Gemini plan your next trip? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html\nhttps://www.androidauthority.com/gemini-app-plugins-launch-3745300/\nhttps://www.digitbin.com/gemini-plugins-productivity-travel-business/\n#Gemini #AINews #Shorts",
+      "tags": [
+        "Gemini plugins",
+        "Google Gemini",
+        "Gemini app",
+        "Gemini plugin",
+        "Gemini travel plugin",
+        "Gemini productivity",
+        "how to use Gemini",
+        "Gemeni",
+        "Google AI",
+        "AI tools",
+        "AI assistant",
+        "new AI tool",
+        "AI news",
+        "Gemini connected apps"
+      ],
+      "original_angle": "Practical 4-step how-to plus opinion on which plugin to start with (travel, because connected apps save the most clicks); not a news read.",
+      "competitor_insight": "Top shorts this week win with a single curiosity question/twist in the first second; hook opens with the concrete payoff (plan a whole trip).",
+      "fact_check": "Launch Dec 10, 2026; bundles of Connected Apps and skills; 3 plugins (productivity, travel & booking, business); available to Workspace, Workspace Individual and personal accounts 18+; must be enabled by user; recommended apps connected during install; called via @ mention (type @ and its name: digitbin); productivity = morning brief of meetings, tasks, missed emails; travel = flight/hotel search, day-by-day itineraries; no price attached in Google's post (digitbin). All from opened sources; no where-in-app UI claims made.",
       "sources": [
+        "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
         "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
-        "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
-      ]
+        "https://www.digitbin.com/gemini-plugins-productivity-travel-business/"
+      ],
+      "status": "rendered"
     }
   ],
   "backup": {
