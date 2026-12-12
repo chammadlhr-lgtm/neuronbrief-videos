@@ -1,0 +1,19 @@
+{
+  "phase": "explore",
+  "rotation_start": "2026-12-12",
+  "explore_until": "2027-01-02",
+  "formats": ["A", "B", "C", "D", "E"],
+  "format_names": {
+    "A": "Stakes question",
+    "B": "AI vs AI (published tests only)",
+    "C": "Tool how-to",
+    "D": "Rivalry / money",
+    "E": "Myth vs fact"
+  },
+  "slot_formats": null,
+  "overrides": {},
+  "uploads_paused_until": null,
+  "monthly_upload_cap": 90,
+  "learnings": [],
+  "last_review": null
+}
