@@ -54,7 +54,7 @@
         "Your AI coder's green tests might be lying to you."
       ],
       "hook": "What happens when AI code passes every test, and still isn't safe?",
-      "cover_text": "AI CODE PASSED. STILL UNSAFE?",
+      "cover_text": "AI CODE PASSED… UNSAFE?",
       "cover_accents": [
         "PASSED",
         "UNSAFE?"
@@ -112,7 +112,7 @@
       "sources": [
         "https://helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels"
       ],
-      "status": "planned"
+      "status": "rendered"
     },
     {
       "slot": 2,
