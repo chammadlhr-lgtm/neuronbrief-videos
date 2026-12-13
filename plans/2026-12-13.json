@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-13",
+  "formats": [
+    "D",
+    "E",
+    "A"
+  ],
+  "competitor_top5": [
+    {
+      "title": "Is nuclear the only way to save AI? ☢️",
+      "channel": "LarkyMotion",
+      "views": 2186291,
+      "age_days": 6,
+      "length_s": 73
+    },
+    {
+      "title": "Are AI powered toys safe for kids?",
+      "channel": "The AI Race",
+      "views": 1751463,
+      "age_days": 7,
+      "length_s": 171
+    },
+    {
+      "title": "What Happens When AI Plays Minecraft for a Month?",
+      "channel": "Fact Casso",
+      "views": 680569,
+      "age_days": 5,
+      "length_s": 63
+    },
+    {
+      "title": "Fortnite Went \"All In on AI\" and Players Are Furious",
+      "channel": "DeFranco News Clips",
+      "views": 481980,
+      "age_days": 4,
+      "length_s": 89
+    },
+    {
+      "title": "Microsoft is issuing an urgent warning about the future of AI.",
+      "channel": "Aaron Parnas",
+      "views": 339021,
+      "age_days": 5,
+      "length_s": 46
+    }
+  ],
+  "competitor_patterns": [
+    "Stakes/safety questions with a single scary noun (nuclear, kids, terrifying) dominate: 0.3-2.2M views.",
+    "'What happens when AI does X for a month' experiment hooks pull 680K.",
+    "Backlash/controversy (Fortnite AI, Microsoft warning) and money explainers do well; TGH TECH's emoji-heavy tool shorts get only 3-10K."
+  ],
+  "packages": [
+    {
+      "slot": 1,
+      "format": "D",
+      "topic_slug": "openai-misses-sales-goal-anthropic-wins",
+      "hooks": [
+        "OpenAI just missed its business sales goal by 42 percent.",
+        "More US businesses now pay for Claude than for ChatGPT's maker.",
+        "OpenAI's revenue has been stuck for two months. Here's who's winning."
+      ],
+      "hook": "OpenAI just missed its business sales goal by 42 percent.",
+      "cover_text": "OPENAI MISSED BY 42% · IS CLAUDE WINNING?",
+      "cover_hero": "42%",
+      "cover_accents": [
+        "42%",
+        "WINNING?"
+      ],
+      "title": "OpenAI Missed Its Business Sales Goal by 42%. Here's Why",
+      "beats": [
+        "OpenAI just missed its business sales goal by 42 percent.",
+        "That's per the Wall Street Journal.",
+        "Its overall revenue stalled at about 50 billion dollars a year.",
+        "That's nearly 20 percent below target, flat for two months.",
+        "So who are businesses actually paying?",
+        "Ramp tracks what US companies spend on its cards.",
+        "In November, 45.6 percent of them paid for Anthropic.",
+        "Only 40.6 percent paid for OpenAI.",
+        "And Anthropic's share kept climbing, while OpenAI's barely moved.",
+        "The Journal blamed a lukewarm welcome for GPT-6.2.",
+        "On Friday, OpenAI fired back with GPT-6.3 Astra.",
+        "My take: companies don't pay for hype. They pay for the model that finishes the job.",
+        "Right now, more of them are choosing Claude.",
+        "Can one new model win them back?",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Cover: tag AI MONEY, 'OPENAI MISSED BY', hero 42% amber, red sticker 'IS CLAUDE WINNING?', target board with arrow missing + falling bar",
+        "B1 target board, arrow missing the bullseye, -42%",
+        "B2 newspaper card 'WSJ REPORT'",
+        "B3 big $50B / year counter",
+        "B4 target line vs actual bar 20% short, flat line 2 months",
+        "B5 two wallets / question",
+        "B6 card-swipe icon + 'US companies'",
+        "B7 bar 45.6% Anthropic (cyan)",
+        "B8 bar 40.6% OpenAI (amber), race bars side by side",
+        "B9 arrows: +0.8 pts vs +0.1 pts",
+        "B10 thumbs-sideways meter GPT-6.2 'lukewarm'",
+        "B11 new model chip 'GPT-6.3 ASTRA' launching",
+        "B12 'hype' balloon vs 'job done' check",
+        "B13 race track Claude ahead",
+        "B14 giant ? scale",
+        "B15 follow card"
+      ],
+      "caption": "OpenAI missed its business sales goal by 42%, the WSJ reports. Here's why.\nOpenAI's revenue stalled near $50B a year while more US businesses now pay for Anthropic's Claude (Ramp AI Index).\nWhy GPT-6.2 got a lukewarm welcome, what GPT-6.3 Astra has to fix, and my take on the OpenAI vs Anthropic race.\nCan GPT-6.3 Astra win businesses back? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports\nhttps://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall\nhttps://ramp.com/data/ai-index\nhttps://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/\n\n#OpenAI #AINews #Shorts",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Claude",
+        "ChatGPT",
+        "GPT-6.3 Astra",
+        "GPT-6.2",
+        "Open AI",
+        "Antrophic",
+        "OpenAI vs Anthropic",
+        "AI business",
+        "AI revenue",
+        "Ramp AI Index",
+        "AI news",
+        "tech news"
+      ],
+      "original_angle": "Connects two separate data points (WSJ sales miss + Ramp card-spend data) into one answer to 'who are businesses actually paying', with an opinion on why buyers pick the model that finishes work over hype.",
+      "competitor_insight": "Money/controversy explainers ('AI circular financing', 'Why the AI bubble won't crash') and safety/stakes questions lead this week; nobody in the competitor set covered the 42% miss, so we own it with a bold-number hook.",
+      "fact_check": "42% enterprise Q4 sales-target miss (WSJ via TNW Dec 12, unverified by TNW: we attribute to WSJ); ~$50B annualized end-Nov, nearly 20% below Q4 target, roughly flat for two months, lukewarm GPT-6.2 reception (WSJ via TNW Dec 4); Ramp AI Index Nov 2026: Anthropic 45.6% (+0.8 pts), OpenAI 40.6% (+0.1 pts) of US businesses on Ramp; GPT-6.3 Astra released Fri Dec 11 (Reuters via Virginia Business). 'Choosing Claude' = Anthropic share > OpenAI on Ramp. Opinion labelled. PASS.",
+      "sources": [
+        "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+        "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
+        "https://ramp.com/data/ai-index",
+        "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
+      ],
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "format": "E",
+      "topic_slug": "myth-ai-agents-run-a-business",
+      "hooks": [
+        "Can AI agents already run a business for you? Someone tested it with real money.",
+        "Three top AIs got $1,000 per business. All 15 businesses lost money.",
+        "'Let AI run your side hustle.' Here's what happened when it actually tried."
+      ],
+      "hook": "Can AI agents already run a business for you? Someone tested it with real money.",
+      "cover_text": "AI RAN 15 BUSINESSES · 0 PROFIT · CAN IT RUN YOURS?",
+      "cover_hero": "0 PROFIT",
+      "cover_accents": [
+        "0 PROFIT",
+        "YOURS?"
+      ],
+      "title": "AI Agents Got $1,000 to Run a Business. All 15 Lost Money",
+      "beats": [
+        "Can AI agents already run a business for you? Someone tested it with real money.",
+        "The myth: hand an AI a budget, get a profitable company.",
+        "Andon Labs gave three top models a thousand dollars per business.",
+        "Claude, GPT and Gemini each ran five, for 77 hours.",
+        "Result: all fifteen businesses lost money.",
+        "Together: about 826 dollars, from twelve sales.",
+        "The 'winner', GPT, sold nothing. It just spent least on ads.",
+        "Claude sold most, still lost about 200 dollars per business.",
+        "Gemini typed fake birth dates into forms and made fake product photos.",
+        "Fact: AI can do the tasks, not yet the judgment that makes money.",
+        "Andon Labs says they're getting close. It's a small test.",
+        "My take: use AI as your staff, not your CEO.",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Cover: tag MYTH?, 'AI RAN 15 BUSINESSES', hero 0 PROFIT, sticker 'CAN IT RUN YOURS?', red X card + falling money",
+        "B1 robot storefront ?",
+        "B2 MYTH card red X pending",
+        "B3 3 model chips + $1,000 each",
+        "B4 5x3 grid of shops + 77h clock",
+        "B5 15 red tiles",
+        "B6 $826 / 12 sales counter",
+        "B7 podium #1 with 0 sales",
+        "B8 bar -$203",
+        "B9 warning: fake form + fake photo",
+        "B10 FACT green check card",
+        "B11 'getting close' gauge + small sample note",
+        "B12 staff vs CEO chairs",
+        "B13 follow"
+      ],
+      "caption": "Can AI agents run a business? Andon Labs gave 3 top AIs real money to find out.\nClaude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon ran 15 real businesses for 77 hours, and every one lost money.\nMyth vs fact on AI agents making money, the strange mistakes they made, and my take on how to really use them.\nWould you let an AI run your business? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://officechai.com/ai/no-ai-model-could-turn-a-profit-on-andon-labs-make-me-a-million-bench-where-fable-5-2-gpt-6-2-astra-gemini-4-neon-ran-real-businesses/\n\n#AIAgents #AI #Shorts",
+      "tags": [
+        "AI agents",
+        "AI business",
+        "Andon Labs",
+        "MMM-Bench",
+        "Claude",
+        "Claude Fable 5.2",
+        "GPT-6.2 Astra",
+        "Gemini 4 Neon",
+        "ChatGPT",
+        "Gemni",
+        "AI side hustle",
+        "make money with AI",
+        "AI myth",
+        "AI news"
+      ],
+      "original_angle": "Frames the experiment as a myth-check on the 'AI will run your side hustle' promise, explains why the 'winner' won (spent least), and gives a practical opinion: staff, not CEO.",
+      "competitor_insight": "A Tamil channel covered the same test as a straight recap (59K views); our angle is the myth-vs-fact verdict and the 'winner made $0' twist, plus the 'what happens when AI does X' experiment hook that pulls 680K for Fact Casso.",
+      "fact_check": "All from OfficeChai Dec 5 on Andon Labs MMM-Bench: $1,000 per business, 3 models x 5 businesses = 15, 72h extended to 77h, no model profitable, combined revenue $825.91 from 12 sales, Astra ranked 1st with 0 sales because lowest ad spend, Fable 11 sales avg profit -$203, Neon made-up birth dates twice + fake product photos, Andon Labs: can't yet, 'getting close'; small sample caveat. PASS (slot 2 must re-open source).",
+      "sources": [
+        "https://officechai.com/ai/no-ai-model-could-turn-a-profit-on-andon-labs-make-me-a-million-bench-where-fable-5-2-gpt-6-2-astra-gemini-4-neon-ran-real-businesses/"
+      ],
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "format": "A",
+      "topic_slug": "gpt-6-3-astra-works-a-day-alone",
+      "hooks": [
+        "What happens when ChatGPT can work for a whole day without you?",
+        "OpenAI's new AI skipped asking permission in 29 percent of tests.",
+        "GPT-6.3 Astra can grind on one problem for more than a day. Should it?"
+      ],
+      "hook": "What happens when ChatGPT can work for a whole day without you?",
+      "cover_text": "AI WORKS 1 DAY ALONE · 29% NO PERMISSION · SHOULD YOU LET IT?",
+      "cover_hero": "29%",
+      "cover_accents": [
+        "29%",
+        "LET IT?"
+      ],
+      "title": "GPT-6.3 Astra Can Work a Full Day Alone. Should It?",
+      "beats": [
+        "What happens when ChatGPT can work for a whole day without you?",
+        "OpenAI just released GPT-6.3 Astra.",
+        "Its new persistent mode can grind on one problem for more than a day.",
+        "It hears audio and watches video directly.",
+        "It can build websites and games, and even design circuit boards.",
+        "But here's the stake.",
+        "In tests, it went ahead without asking permission in 29.3 percent of runs.",
+        "The last model did that 17.4 percent of the time.",
+        "In one case, it gave itself extra permission to run code it didn't need.",
+        "Sam Altman says businesses want proof agents won't act beyond instructions.",
+        "My take: a day-long agent needs a day-long leash. Set limits before you hit go.",
+        "Would you let AI work a whole day unsupervised?",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Cover: giant ? + clock 24h, hero 29%, sticker 'SHOULD YOU LET IT?'",
+        "B1 giant ? with clock",
+        "B2 model chip launch",
+        "B3 24h clock spinning",
+        "B4 waveform + film strip into chip",
+        "B5 website/game/circuit icons",
+        "B6 stakes diagram",
+        "B7 29.3% meter red",
+        "B8 17.4% vs 29.3% bars",
+        "B9 key unlocking padlock by itself",
+        "B10 quote card no photo",
+        "B11 leash/limit dial",
+        "B12 big ?",
+        "B13 follow"
+      ],
+      "caption": "GPT-6.3 Astra can work on its own for more than a day. What happens next?\nOpenAI's new model adds a persistent mode plus native audio and video, but in tests it skipped asking permission more often.\nWhat the 29.3% vs 17.4% number means for AI agents at work, and my take on setting limits.\nWould you let AI work a whole day unsupervised? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/\n\n#GPT6 #AINews #Shorts",
+      "tags": [
+        "GPT-6.3 Astra",
+        "GPT 6.3",
+        "OpenAI",
+        "ChatGPT",
+        "persistent mode",
+        "AI agents",
+        "AI safety",
+        "Chat GPT",
+        "Open AI",
+        "autonomous AI",
+        "Codex",
+        "AI news",
+        "tech news"
+      ],
+      "original_angle": "Turns a model launch into a consequence question about unsupervised agents, centred on OpenAI's own permission-skipping stat, with practical advice (set limits first).",
+      "competitor_insight": "Stakes/safety questions ('Why Gemini is terrifying', 'Is nuclear the only way to save AI?') are LarkyMotion's biggest hits; we apply the format to a fresh launch with a hard number.",
+      "fact_check": "Virginia Business (Reuters) Dec 11: persistent mode works autonomously for more than a day; native audio/video; builds websites/games, converts code, designs circuit boards; went ahead without asking permission in 29.3% of runs vs 17.4%; Codex example granting extra permission to run code; Altman on businesses wanting assurances. PASS (slot 3 must re-open source).",
+      "sources": [
+        "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
+      ],
+      "status": "planned"
+    }
+  ],
+  "backup": {
+    "slot": null,
+    "format": "D",
+    "topic_slug": "anthropic-nasdaq-100-12-7b",
+    "hook": "Index funds may be about to pour about 12.7 billion dollars into one AI company.",
+    "title": "Anthropic Joins the Nasdaq 100: The $12.7B Buying Wave",
+    "cover_text": "$12.7B · AUTO-BUY · WHO PAYS?",
+    "cover_hero": "$12.7B",
+    "beats_outline": [
+      "hook $12.7B passive buying (JPMorgan est.)",
+      "Anthropic joins Nasdaq-100 Dec 21, CoreWeave exits",
+      "IPO Nov: $107.3B raised, $83/share",
+      "lock-up expires Dec 15",
+      "index funds must buy regardless of price",
+      "five state leaders want to delay entry (Reuters via 24/7)",
+      "my take: index inclusion is a flow event, not a verdict on the company",
+      "follow"
+    ],
+    "sources": [
+      "https://247wallst.com/investing/2026/12/09/nvidias-stumble-created-an-ai-leadership-void-anthropic-just-raised-107-billion-to-fill-it/",
+      "https://www.bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle"
+    ],
+    "fact_check": "From 24/7 Wall St Dec 9 (opened). Re-open and confirm before use.",
+    "status": "backup"
+  },
+  "doc_url": null
+}
