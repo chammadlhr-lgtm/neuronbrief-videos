@@ -1,1 +1,21 @@
-{"date":"2026-12-12","slot":1,"youtube_url":"https://www.youtube.com/watch?v=QklKhYri1ds","video_path":"videos/2026-12-12-s1-ai-code-passes-tests-still-unsafe.mp4","caption":"Hi\n#AICoding #AINews #Shorts","platforms":["instagram","facebook"]}
+{
+  "date": "2026-12-12",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=QklKhYri1ds",
+  "video_path": "videos/2026-12-12-s1-ai-code-passes-tests-still-unsafe.mp4",
+  "caption": "Hi\n#AICoding #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-13T10:46:04Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-13T10:46:04Z"
+    }
+  }
+}
