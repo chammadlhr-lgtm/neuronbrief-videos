@@ -181,9 +181,22 @@ def scene_map(lat, lon, span, label, seed=3, extra=None):
     img = Image.blend(img, atm, 0.18)
     d = ImageDraw.Draw(img, "RGBA")
     d.rectangle([0, 0, BIG[0], 300], fill=(8, 10, 13, 200))
-    d.text((220, 175), label.upper(), font=font("title", 64), fill=WHITE)
     ns = "N" if lat >= 0 else "S"; ew = "E" if lon >= 0 else "W"
-    d.text((1500 - 0, 192), f"{abs(lat):.2f}° {ns}   {abs(lon):.2f}° {ew}", font=font("type", 38), fill=AMBER)
+    coords = f"{abs(lat):.2f}° {ns}   {abs(lon):.2f}° {ew}"
+    fc = font("type", 38)
+    cx = BIG[0] - 220 - d.textlength(coords, font=fc)   # right-aligned inside the safe area
+    maxw = cx - 60 - 220
+    size = 64
+    while size > 44 and d.textlength(label.upper(), font=font("title", size)) > maxw:
+        size -= 2
+    fl = font("title", size)
+    if d.textlength(label.upper(), font=fl) <= maxw:
+        d.text((220, 175 + (64 - size) * 0.6), label.upper(), font=fl, fill=WHITE)
+        d.text((cx, 192), coords, font=fc, fill=AMBER)
+    else:   # too long for one row next to the coordinates: coordinates go under the label
+        fl, lines = _fit_lines(d, label.upper(), "title", BIG[0] - 440, 1, 64, 40)
+        d.text((220, 160), lines[0], font=fl, fill=WHITE)
+        d.text((222, 160 + fl.size * 1.25), coords, font=fc, fill=AMBER)
     return brand_mark(img)
 
 
