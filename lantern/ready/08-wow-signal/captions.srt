@@ -1,0 +1,1603 @@
+1
+00:00:00,000 --> 00:00:04,176
+A few days after the fifteenth of August, 1977, an
+
+2
+00:00:04,176 --> 00:00:08,853
+astronomer named Jerry Ehman sat at his kitchen table in
+
+3
+00:00:08,853 --> 00:00:13,196
+Ohio, working through a stack of computer printouts.
+
+4
+00:00:13,646 --> 00:00:16,967
+They were long sheets of paper covered in rows of
+
+5
+00:00:16,967 --> 00:00:20,560
+numbers and letters, the record of what a large radio
+
+6
+00:00:20,560 --> 00:00:23,407
+telescope had heard as it scanned the sky.
+
+7
+00:00:24,407 --> 00:00:26,436
+It was slow, repetitive work.
+
+8
+00:00:26,886 --> 00:00:29,751
+Most of the numbers were ones, twos and
+
+9
+00:00:29,751 --> 00:00:33,057
+blank spaces: the quiet hiss of the universe.
+
+10
+00:00:34,057 --> 00:00:36,489
+Then he saw something that made him stop.
+
+11
+00:00:37,489 --> 00:00:41,373
+In one column, a sequence of characters jumped
+
+12
+00:00:41,373 --> 00:00:43,654
+out: six, E, Q, U, J, five.
+
+13
+00:00:44,104 --> 00:00:47,605
+In the code the telescope used, those characters
+
+14
+00:00:47,605 --> 00:00:50,742
+meant a signal that rose sharply, far above
+
+15
+00:00:50,742 --> 00:00:54,389
+the background noise, peaked, and then faded away.
+
+16
+00:00:54,839 --> 00:00:57,916
+It was exactly the shape you would expect from
+
+17
+00:00:57,916 --> 00:01:01,060
+a powerful signal coming from a single point in
+
+18
+00:01:01,060 --> 00:01:03,535
+space as the telescope swept past it.
+
+19
+00:01:04,535 --> 00:01:07,912
+Ehman picked up a red pen, circled the characters,
+
+20
+00:01:07,912 --> 00:01:10,478
+and wrote a single word in the margin.
+
+21
+00:01:11,478 --> 00:01:12,095
+Wow!
+
+22
+00:01:13,095 --> 00:01:15,683
+It became the most famous signal in the
+
+23
+00:01:15,683 --> 00:01:19,399
+history of the search for extraterrestrial intelligence.
+
+24
+00:01:19,849 --> 00:01:21,987
+It lasted seventy-two seconds.
+
+25
+00:01:22,437 --> 00:01:26,702
+It came from the direction of the constellation Sagittarius.
+
+26
+00:01:27,152 --> 00:01:30,811
+It was close to a frequency that many scientists
+
+27
+00:01:30,811 --> 00:01:34,241
+had predicted aliens might use to contact us.
+
+28
+00:01:35,241 --> 00:01:37,083
+And it has never been heard again.
+
+29
+00:01:38,083 --> 00:01:40,879
+Tonight, on The Lantern Files, we are going
+
+30
+00:01:40,879 --> 00:01:43,155
+to look closely at the Wow! signal.
+
+31
+00:01:43,605 --> 00:01:48,963
+What exactly was detected, why it excited scientists so much, why
+
+32
+00:01:48,963 --> 00:01:53,992
+it is so hard to explain, and the latest scientific research,
+
+33
+00:01:53,992 --> 00:01:58,855
+including a 2024 study that may have found a natural cause,
+
+34
+00:01:58,855 --> 00:02:03,636
+one stranger and more beautiful than many people expected.
+
+35
+00:02:10,436 --> 00:02:14,384
+The signal was detected by a radio telescope known
+
+36
+00:02:14,384 --> 00:02:17,621
+as the Big Ear, at Ohio State University.
+
+37
+00:02:18,071 --> 00:02:22,473
+It stood near the town of Delaware, Ohio, north of Columbus.
+
+38
+00:02:23,473 --> 00:02:25,457
+The Big Ear did not look like
+
+39
+00:02:25,457 --> 00:02:29,083
+the dish-shaped radio telescopes most people imagine.
+
+40
+00:02:29,533 --> 00:02:32,638
+It was a huge flat reflector and a curved
+
+41
+00:02:32,638 --> 00:02:36,727
+reflector, facing each other across a field covered in
+
+42
+00:02:36,727 --> 00:02:40,589
+aluminium, about the size of three football fields.
+
+43
+00:02:41,039 --> 00:02:44,352
+Radio waves from space bounced off the flat
+
+44
+00:02:44,352 --> 00:02:47,973
+reflector onto the curved one, and were focused
+
+45
+00:02:47,973 --> 00:02:51,517
+onto detectors, called feed horns, in between.
+
+46
+00:02:52,517 --> 00:02:55,535
+The telescope could not move in the way a dish can.
+
+47
+00:02:55,985 --> 00:02:59,639
+Instead, it pointed at a fixed strip of sky, and let
+
+48
+00:02:59,639 --> 00:03:03,715
+the rotation of the Earth carry the stars across its view.
+
+49
+00:03:04,165 --> 00:03:07,581
+As a result, any fixed point in the sky would pass
+
+50
+00:03:07,581 --> 00:03:12,158
+through the telescope's field of view in about seventy-two seconds.
+
+51
+00:03:13,158 --> 00:03:16,523
+And that is the key to understanding the Wow! signal.
+
+52
+00:03:16,973 --> 00:03:19,980
+A signal from a fixed point in space would
+
+53
+00:03:19,980 --> 00:03:24,490
+rise steadily over about thirty-six seconds, as the telescope's
+
+54
+00:03:24,490 --> 00:03:27,712
+view swept toward it, peak in the middle, and
+
+55
+00:03:27,712 --> 00:03:30,791
+then fall over the next thirty-six seconds.
+
+56
+00:03:31,241 --> 00:03:34,244
+That is exactly what the Wow! signal did.
+
+57
+00:03:35,244 --> 00:03:38,069
+From 1973, the Big Ear was used for
+
+58
+00:03:38,069 --> 00:03:41,700
+one of the first long-running projects in the
+
+59
+00:03:41,700 --> 00:03:46,542
+search for extraterrestrial intelligence, often called SETI.
+
+60
+00:03:46,992 --> 00:03:53,184
+Volunteers like Jerry Ehman examined its printouts, looking for anything unusual.
+
+61
+00:03:59,984 --> 00:04:02,580
+The idea of listening for alien radio
+
+62
+00:04:02,580 --> 00:04:05,386
+signals is younger than you might think.
+
+63
+00:04:06,386 --> 00:04:11,905
+In 1960, a young American astronomer named Frank Drake used an
+
+64
+00:04:11,905 --> 00:04:18,580
+eighty-five-foot radio telescope at Green Bank, in West Virginia, to listen
+
+65
+00:04:18,580 --> 00:04:23,832
+to two nearby Sun-like stars, Tau Ceti and Epsilon Eridani.
+
+66
+00:04:24,282 --> 00:04:26,998
+He called it Project Ozma, after the
+
+67
+00:04:26,998 --> 00:04:29,036
+princess of the land of Oz.
+
+68
+00:04:29,486 --> 00:04:33,348
+He listened for several weeks, tuned near the hydrogen line.
+
+69
+00:04:33,798 --> 00:04:35,648
+He heard nothing unusual.
+
+70
+00:04:36,648 --> 00:04:40,174
+But Project Ozma launched a new field of science.
+
+71
+00:04:40,624 --> 00:04:44,370
+A year later, Drake wrote down a famous formula, now
+
+72
+00:04:44,370 --> 00:04:48,980
+called the Drake equation, to estimate how many civilisations in
+
+73
+00:04:48,980 --> 00:04:52,437
+our galaxy might be able to communicate with us.
+
+74
+00:04:52,887 --> 00:04:57,412
+It multiplied together factors such as how many stars form,
+
+75
+00:04:57,412 --> 00:05:01,937
+how many have planets, how many planets could support life,
+
+76
+00:05:01,937 --> 00:05:07,842
+how many develop intelligence, and how long technological civilisations last.
+
+77
+00:05:08,842 --> 00:05:11,664
+Nobody knew the answers then, and we still
+
+78
+00:05:11,664 --> 00:05:13,747
+do not know most of them today.
+
+79
+00:05:14,197 --> 00:05:18,359
+But the equation turned a wild question into a scientific one.
+
+80
+00:05:18,809 --> 00:05:23,088
+And it inspired a generation of astronomers to start listening.
+
+81
+00:05:24,088 --> 00:05:29,279
+By the 1970s, several observatories, including the Big Ear
+
+82
+00:05:29,279 --> 00:05:34,113
+in Ohio, were scanning the sky for artificial signals.
+
+83
+00:05:34,563 --> 00:05:39,348
+The search was cheap, often run by volunteers, and frequently mocked.
+
+84
+00:05:39,798 --> 00:05:44,201
+But its supporters argued that the payoff, if anything was found,
+
+85
+00:05:44,201 --> 00:05:48,129
+would be one of the greatest discoveries in human history.
+
+86
+00:05:49,129 --> 00:05:53,598
+So when Jerry Ehman saw that sequence of characters on the
+
+87
+00:05:53,598 --> 00:05:57,683
+printout in 1977, he knew exactly what it might mean.
+
+88
+00:06:04,483 --> 00:06:07,740
+To understand why scientists were so excited,
+
+89
+00:06:07,740 --> 00:06:09,985
+we need to talk about hydrogen.
+
+90
+00:06:10,985 --> 00:06:14,444
+Hydrogen is the most common element in the universe.
+
+91
+00:06:14,894 --> 00:06:19,370
+Clouds of cold hydrogen gas fill the space between the stars.
+
+92
+00:06:19,820 --> 00:06:24,086
+And these clouds give off a faint natural radio signal at
+
+93
+00:06:24,086 --> 00:06:29,399
+a very specific frequency: about fourteen hundred and twenty megahertz.
+
+94
+00:06:29,849 --> 00:06:32,413
+Astronomers call this the hydrogen line.
+
+95
+00:06:33,413 --> 00:06:39,381
+In 1959, two physicists, Giuseppe Cocconi and Philip Morrison, published a
+
+96
+00:06:39,381 --> 00:06:45,430
+famous paper suggesting that if alien civilisations wanted to contact other
+
+97
+00:06:45,430 --> 00:06:50,349
+worlds, they might choose a frequency near the hydrogen line.
+
+98
+00:06:50,799 --> 00:06:55,192
+Any technological civilisation would know about hydrogen.
+
+99
+00:06:55,642 --> 00:07:00,049
+And the radio sky is relatively quiet around that frequency.
+
+100
+00:07:00,499 --> 00:07:02,465
+It would be a natural meeting point.
+
+101
+00:07:03,465 --> 00:07:07,308
+Partly because of this idea, many searches for alien
+
+102
+00:07:07,308 --> 00:07:11,298
+signals focused on frequencies near the hydrogen line.
+
+103
+00:07:11,748 --> 00:07:16,374
+That is where the Big Ear was listening in 1977.
+
+104
+00:07:17,374 --> 00:07:20,152
+The Wow! signal appeared very close to it.
+
+105
+00:07:26,952 --> 00:07:31,419
+The Wow! signal had several features that made it extraordinary.
+
+106
+00:07:32,419 --> 00:07:33,715
+First, it was strong.
+
+107
+00:07:34,165 --> 00:07:36,285
+At its peak, it was around thirty
+
+108
+00:07:36,285 --> 00:07:39,368
+times stronger than the normal background noise.
+
+109
+00:07:40,368 --> 00:07:41,773
+Second, it was narrow.
+
+110
+00:07:42,223 --> 00:07:47,377
+Natural radio sources in space, like stars and galaxies, usually
+
+111
+00:07:47,377 --> 00:07:51,888
+spread their energy across a broad range of frequencies.
+
+112
+00:07:52,338 --> 00:07:56,601
+The Wow! signal was concentrated in a very narrow band.
+
+113
+00:07:57,051 --> 00:08:01,278
+For many scientists, a narrowband signal like this was
+
+114
+00:08:01,278 --> 00:08:05,426
+the hallmark of technology, like a radio transmitter.
+
+115
+00:08:06,426 --> 00:08:09,318
+Third, it was close to the hydrogen line,
+
+116
+00:08:09,318 --> 00:08:13,198
+the frequency that SETI researchers had long considered
+
+117
+00:08:13,198 --> 00:08:15,738
+the most likely for an alien beacon.
+
+118
+00:08:16,738 --> 00:08:20,247
+And fourth, its shape matched what you would expect
+
+119
+00:08:20,247 --> 00:08:23,137
+from a source fixed among the stars, not a
+
+120
+00:08:23,137 --> 00:08:26,371
+satellite or an aircraft moving across the sky.
+
+121
+00:08:27,371 --> 00:08:30,593
+Put together, it looked almost exactly like what
+
+122
+00:08:30,593 --> 00:08:33,346
+SETI researchers had been hoping to find.
+
+123
+00:08:40,146 --> 00:08:43,763
+Let us decode those famous characters, because they
+
+124
+00:08:43,763 --> 00:08:46,528
+tell us exactly what the telescope saw.
+
+125
+00:08:47,528 --> 00:08:50,807
+The Big Ear's computer printed the strength of the
+
+126
+00:08:50,807 --> 00:08:54,086
+signal in each channel every twelve seconds or so.
+
+127
+00:08:54,536 --> 00:08:58,449
+To save space, it used a single character for each number.
+
+128
+00:08:58,899 --> 00:09:01,417
+Blank spaces and the digits one to
+
+129
+00:09:01,417 --> 00:09:04,083
+nine meant weak to moderate signals.
+
+130
+00:09:04,533 --> 00:09:08,874
+For stronger signals, it switched to letters: A meant ten, B
+
+131
+00:09:08,874 --> 00:09:12,131
+meant eleven, and so on, all the way up to Z.
+
+132
+00:09:13,131 --> 00:09:17,024
+Most of the printout was filled with ones, twos and blanks.
+
+133
+00:09:17,474 --> 00:09:19,465
+The background noise of space.
+
+134
+00:09:20,465 --> 00:09:24,366
+The Wow! signal read six, E, Q, U, J, five.
+
+135
+00:09:24,816 --> 00:09:28,613
+That means the signal strength went six, then fourteen,
+
+136
+00:09:28,613 --> 00:09:32,410
+then twenty-six, then thirty, then nineteen, then five.
+
+137
+00:09:32,860 --> 00:09:35,945
+In other words, it rose steeply, peaked at
+
+138
+00:09:35,945 --> 00:09:39,616
+around thirty times the background level, and then
+
+139
+00:09:39,616 --> 00:09:43,141
+fell away again, over about seventy-two seconds.
+
+140
+00:09:44,141 --> 00:09:48,244
+That smooth rise and fall is what made Ehman's heart jump.
+
+141
+00:09:48,694 --> 00:09:51,770
+A random burst of interference would usually
+
+142
+00:09:51,770 --> 00:09:54,846
+look ragged, or appear across many channels.
+
+143
+00:09:55,296 --> 00:09:58,768
+This signal sat in a single narrow channel, and its
+
+144
+00:09:58,768 --> 00:10:03,466
+shape followed almost perfectly the curve that the telescope's design
+
+145
+00:10:03,466 --> 00:10:07,142
+predicted for a point source passing through its view.
+
+146
+00:10:08,142 --> 00:10:10,853
+There is one more detail that has been
+
+147
+00:10:10,853 --> 00:10:14,419
+debated for decades: the signal's exact frequency.
+
+148
+00:10:14,869 --> 00:10:18,482
+Because of the way the Big Ear's channels were arranged,
+
+149
+00:10:18,482 --> 00:10:22,418
+there were two possible values recorded in different sources.
+
+150
+00:10:22,868 --> 00:10:26,536
+Later analysis of the original data by Ehman and
+
+151
+00:10:26,536 --> 00:10:30,509
+others settled on a frequency very close to fourteen
+
+152
+00:10:30,509 --> 00:10:34,712
+hundred and twenty megahertz, the hydrogen line itself.
+
+153
+00:10:41,512 --> 00:10:42,972
+But there was a problem.
+
+154
+00:10:43,422 --> 00:10:44,661
+A very big one.
+
+155
+00:10:45,661 --> 00:10:47,864
+The Big Ear had two feed horns,
+
+156
+00:10:47,864 --> 00:10:50,990
+pointing at slightly different areas of sky.
+
+157
+00:10:51,440 --> 00:10:54,433
+As the Earth turned, any fixed source in space
+
+158
+00:10:54,433 --> 00:10:57,880
+should have passed through the first horn's view, and
+
+159
+00:10:57,880 --> 00:11:00,352
+then, a few minutes later, the second.
+
+160
+00:11:01,352 --> 00:11:04,372
+The Wow! signal appeared in only one of them.
+
+161
+00:11:05,372 --> 00:11:07,121
+That meant one of two things.
+
+162
+00:11:07,571 --> 00:11:10,256
+Either the source switched on or off in the
+
+163
+00:11:10,256 --> 00:11:13,190
+few minutes between the two horns' views, or it
+
+164
+00:11:13,190 --> 00:11:15,064
+was not a fixed source at all.
+
+165
+00:11:15,514 --> 00:11:18,320
+And because of the way the data was recorded,
+
+166
+00:11:18,320 --> 00:11:21,001
+it was not even possible to say for certain
+
+167
+00:11:21,001 --> 00:11:23,495
+which of the two horns had picked it up.
+
+168
+00:11:23,945 --> 00:11:27,544
+That means there are two possible positions for the
+
+169
+00:11:27,544 --> 00:11:31,566
+source in the sky, both in the constellation Sagittarius.
+
+170
+00:11:32,566 --> 00:11:34,903
+There is another important limitation.
+
+171
+00:11:35,353 --> 00:11:39,678
+In 1977, the telescope recorded only the strength
+
+172
+00:11:39,678 --> 00:11:42,945
+of the signal, in one narrow channel.
+
+173
+00:11:43,395 --> 00:11:46,364
+It did not record the signal itself in a
+
+174
+00:11:46,364 --> 00:11:50,223
+way that could be analysed for patterns or messages.
+
+175
+00:11:50,673 --> 00:11:54,244
+So even if it was an alien transmission, there is
+
+176
+00:11:54,244 --> 00:11:57,305
+no way to know what, if anything, it said.
+
+177
+00:12:04,105 --> 00:12:07,186
+If the Wow! signal came from aliens, perhaps
+
+178
+00:12:07,186 --> 00:12:09,848
+it was a beacon, sweeping the sky like
+
+179
+00:12:09,848 --> 00:12:12,439
+a lighthouse, and it would come back.
+
+180
+00:12:12,889 --> 00:12:14,684
+So astronomers went looking.
+
+181
+00:12:15,684 --> 00:12:19,372
+Jerry Ehman and his colleagues pointed the Big Ear at
+
+182
+00:12:19,372 --> 00:12:23,409
+the same region dozens of times over the following months.
+
+183
+00:12:23,859 --> 00:12:24,624
+Nothing.
+
+184
+00:12:25,624 --> 00:12:28,721
+In later decades, a researcher named Robert
+
+185
+00:12:28,721 --> 00:12:31,098
+Gray devoted years to the search.
+
+186
+00:12:31,548 --> 00:12:34,846
+He used the Very Large Array in New Mexico,
+
+187
+00:12:34,846 --> 00:12:38,834
+one of the most sensitive radio telescope systems in
+
+188
+00:12:38,834 --> 00:12:42,898
+the world, and other telescopes in Australia, to look
+
+189
+00:12:42,898 --> 00:12:45,506
+at the region for hours at a time.
+
+190
+00:12:45,956 --> 00:12:46,721
+Nothing.
+
+191
+00:12:47,721 --> 00:12:51,503
+Other teams searched using new telescopes and better equipment.
+
+192
+00:12:51,953 --> 00:12:52,719
+Nothing.
+
+193
+00:12:53,719 --> 00:12:57,384
+The Wow! signal, whatever it was, had never returned.
+
+194
+00:13:04,184 --> 00:13:06,486
+Before we look at the explanations,
+
+195
+00:13:06,486 --> 00:13:08,460
+let us ask a simpler question.
+
+196
+00:13:08,910 --> 00:13:11,715
+If an alien civilisation were out there, how
+
+197
+00:13:11,715 --> 00:13:13,628
+hard would it be to hear them?
+
+198
+00:13:14,628 --> 00:13:17,351
+Radio signals spread out as they travel.
+
+199
+00:13:17,801 --> 00:13:20,578
+A signal that is strong near its source
+
+200
+00:13:20,578 --> 00:13:24,992
+becomes extraordinarily weak over the distances between stars.
+
+201
+00:13:25,442 --> 00:13:29,307
+The everyday radio and television signals that leak from
+
+202
+00:13:29,307 --> 00:13:32,895
+Earth would be almost impossible to detect from even
+
+203
+00:13:32,895 --> 00:13:35,932
+the nearest stars with telescopes like ours.
+
+204
+00:13:36,932 --> 00:13:40,433
+So, for us to detect an alien signal, it would
+
+205
+00:13:40,433 --> 00:13:45,305
+probably need to be deliberately powerful and focused: a beacon,
+
+206
+00:13:45,305 --> 00:13:49,340
+aimed in our direction, using huge amounts of energy.
+
+207
+00:13:49,790 --> 00:13:52,895
+The Wow! signal, if it came from far away
+
+208
+00:13:52,895 --> 00:13:57,287
+in Sagittarius, would have required a transmitter far more
+
+209
+00:13:57,287 --> 00:14:00,847
+powerful than anything humanity has ever built.
+
+210
+00:14:01,847 --> 00:14:03,581
+That is not impossible.
+
+211
+00:14:04,031 --> 00:14:07,478
+A civilisation more advanced than ours might use
+
+212
+00:14:07,478 --> 00:14:10,278
+power on a scale we can barely imagine.
+
+213
+00:14:10,728 --> 00:14:14,816
+Or it might send a narrow beam toward promising stars in
+
+214
+00:14:14,816 --> 00:14:18,612
+turn, so that each star receives only a brief pulse.
+
+215
+00:14:19,062 --> 00:14:22,698
+In that case, catching a signal once and never again is
+
+216
+00:14:22,698 --> 00:14:26,930
+exactly what you might expect, unless you happen to be listening
+
+217
+00:14:26,930 --> 00:14:30,367
+at the right moment when the beam comes round again.
+
+218
+00:14:31,367 --> 00:14:33,502
+There is also the question of time.
+
+219
+00:14:33,952 --> 00:14:37,817
+Our civilisation has been sending strong radio signals
+
+220
+00:14:37,817 --> 00:14:40,822
+into space for only about a hundred years.
+
+221
+00:14:41,272 --> 00:14:44,213
+If other civilisations go through a similar
+
+222
+00:14:44,213 --> 00:14:46,813
+radio-loud phase, perhaps it is short.
+
+223
+00:14:47,263 --> 00:14:52,251
+Two civilisations might simply miss each other, like ships passing in
+
+224
+00:14:52,251 --> 00:14:56,010
+the night, separated not just by space, but by time.
+
+225
+00:14:57,010 --> 00:14:59,825
+All of this means that a single signal,
+
+226
+00:14:59,825 --> 00:15:03,362
+never repeated, is both exciting and frustrating.
+
+227
+00:15:03,812 --> 00:15:06,609
+It could be the most important event in history.
+
+228
+00:15:07,059 --> 00:15:08,794
+Or it could be nothing at all.
+
+229
+00:15:15,594 --> 00:15:17,004
+So what could it have been?
+
+230
+00:15:17,454 --> 00:15:19,761
+Let us look at the main possibilities.
+
+231
+00:15:20,761 --> 00:15:23,422
+The first, of course, is that it really
+
+232
+00:15:23,422 --> 00:15:26,151
+was a signal from an alien civilisation.
+
+233
+00:15:26,601 --> 00:15:29,971
+It had many of the features scientists had predicted.
+
+234
+00:15:30,421 --> 00:15:34,090
+Perhaps it was a powerful beacon that swept past Earth once.
+
+235
+00:15:34,540 --> 00:15:37,789
+Perhaps it was a one-time transmission, or a
+
+236
+00:15:37,789 --> 00:15:41,185
+signal that is only rarely directed toward us.
+
+237
+00:15:42,185 --> 00:15:44,278
+The problem is that a single,
+
+238
+00:15:44,278 --> 00:15:47,526
+unrepeated observation is very weak evidence.
+
+239
+00:15:47,976 --> 00:15:51,879
+In science, an extraordinary claim needs to be confirmed.
+
+240
+00:15:52,329 --> 00:15:55,531
+And without a second detection, there is no way
+
+241
+00:15:55,531 --> 00:15:58,597
+to study the source or rule out other causes.
+
+242
+00:15:59,597 --> 00:16:02,386
+The second explanation is interference.
+
+243
+00:16:02,836 --> 00:16:08,161
+Some radio astronomers, including the SETI Institute's Seth Shostak, have
+
+244
+00:16:08,161 --> 00:16:12,100
+long suspected that the most likely cause was a signal
+
+245
+00:16:12,100 --> 00:16:16,258
+from Earth, perhaps reflected off a piece of space debris
+
+246
+00:16:16,258 --> 00:16:20,416
+or a satellite, which happened to fall at that frequency.
+
+247
+00:16:21,416 --> 00:16:24,080
+But this explanation also has problems.
+
+248
+00:16:24,530 --> 00:16:29,107
+The frequency near the hydrogen line is protected by international
+
+249
+00:16:29,107 --> 00:16:32,921
+agreement, and transmitters are not supposed to use it.
+
+250
+00:16:33,371 --> 00:16:35,834
+And the signal's shape matched a source
+
+251
+00:16:35,834 --> 00:16:38,297
+fixed in the sky, not something moving.
+
+252
+00:16:39,297 --> 00:16:44,873
+The third explanation came in 2016 and 2017, when a researcher
+
+253
+00:16:44,873 --> 00:16:50,630
+named Antonio Paris suggested that the signal came from a comet,
+
+254
+00:16:50,630 --> 00:16:55,937
+surrounded by a cloud of hydrogen gas, which happened to be
+
+255
+00:16:55,937 --> 00:17:00,164
+passing through that region of the sky in 1977.
+
+256
+00:17:01,164 --> 00:17:04,180
+The idea received a lot of media attention.
+
+257
+00:17:04,630 --> 00:17:06,914
+But many astronomers criticised it.
+
+258
+00:17:07,364 --> 00:17:11,946
+They pointed out that comets do not produce strong, narrow signals
+
+259
+00:17:11,946 --> 00:17:15,696
+at the hydrogen line of the kind the Big Ear detected,
+
+260
+00:17:15,696 --> 00:17:19,862
+and that the comets proposed were not in the right position.
+
+261
+00:17:20,312 --> 00:17:24,179
+Most scientists today do not accept the comet theory.
+
+262
+00:17:30,979 --> 00:17:35,479
+In 2022, an amateur astronomer named Alberto Caballero
+
+263
+00:17:35,479 --> 00:17:39,229
+searched catalogues of stars in the region of
+
+264
+00:17:39,229 --> 00:17:42,145
+the sky where the signal came from.
+
+265
+00:17:42,595 --> 00:17:45,524
+He was looking for stars similar to our Sun,
+
+266
+00:17:45,524 --> 00:17:49,584
+which might be good candidates for hosting habitable planets.
+
+267
+00:17:50,584 --> 00:17:58,064
+He found one: a star known by its catalogue number,
+
+268
+00:17:58,064 --> 00:18:08,330
+2MASS 19281982 minus 2640123, about eighteen hundred light years away.
+
+269
+00:18:08,780 --> 00:18:10,712
+It is very similar to our Sun.
+
+270
+00:18:11,712 --> 00:18:14,326
+That does not mean the star sent the signal.
+
+271
+00:18:14,776 --> 00:18:16,825
+There may be many other stars in
+
+272
+00:18:16,825 --> 00:18:19,193
+the area, too faint to be catalogued.
+
+273
+00:18:19,643 --> 00:18:23,421
+But it gave SETI researchers a specific target to study.
+
+274
+00:18:30,221 --> 00:18:35,224
+Then, in August 2024, a team led by the astrobiologist
+
+275
+00:18:35,224 --> 00:18:41,801
+Abel Méndez, of the Planetary Habitability Laboratory at the University
+
+276
+00:18:41,801 --> 00:18:46,341
+of Puerto Rico at Arecibo, published a new study.
+
+277
+00:18:46,791 --> 00:18:51,098
+And it proposed an explanation that nobody had considered before.
+
+278
+00:18:52,098 --> 00:18:57,601
+The team was searching old data from the Arecibo Observatory, the
+
+279
+00:18:57,601 --> 00:19:02,850
+giant radio telescope in Puerto Rico, which collapsed in 2020.
+
+280
+00:19:03,300 --> 00:19:07,591
+They were looking at observations of nearby
+
+281
+00:19:07,591 --> 00:19:10,985
+stars, made between 2017 and 2020.
+
+282
+00:19:11,985 --> 00:19:14,973
+In that data, they found something remarkable.
+
+283
+00:19:15,423 --> 00:19:19,582
+Narrow signals near the hydrogen line, very similar in
+
+284
+00:19:19,582 --> 00:19:22,816
+shape to the Wow! signal, but much weaker.
+
+285
+00:19:23,266 --> 00:19:26,465
+And they were coming from small, cold clouds
+
+286
+00:19:26,465 --> 00:19:28,937
+of hydrogen gas in our own galaxy.
+
+287
+00:19:29,937 --> 00:19:33,422
+These clouds, it turns out, can produce narrow
+
+288
+00:19:33,422 --> 00:19:36,832
+signals at the hydrogen line, not broad ones.
+
+289
+00:19:37,282 --> 00:19:40,896
+That challenges one of the main reasons scientists
+
+290
+00:19:40,896 --> 00:19:44,148
+thought the Wow! signal had to be artificial.
+
+291
+00:19:45,148 --> 00:19:48,558
+So what could make one of these clouds suddenly flare up
+
+292
+00:19:48,558 --> 00:19:52,028
+to a brightness strong enough to produce the Wow! signal?
+
+293
+00:19:58,828 --> 00:20:01,782
+The team's answer involved one of the most
+
+294
+00:20:01,782 --> 00:20:04,877
+extreme objects in the universe: a magnetar.
+
+295
+00:20:05,877 --> 00:20:09,787
+A magnetar is a type of neutron star, the collapsed
+
+296
+00:20:09,787 --> 00:20:14,157
+core of a dead star, only about twenty kilometres across,
+
+297
+00:20:14,157 --> 00:20:18,451
+but heavier than our Sun, with a magnetic field billions
+
+298
+00:20:18,451 --> 00:20:21,594
+of times stronger than anything on Earth.
+
+299
+00:20:22,044 --> 00:20:25,924
+Magnetars sometimes release enormous flares of energy.
+
+300
+00:20:26,924 --> 00:20:31,529
+The researchers proposed that, in 1977, a powerful
+
+301
+00:20:31,529 --> 00:20:35,304
+flare from a magnetar or a similar object
+
+302
+00:20:35,304 --> 00:20:39,541
+behind a cold hydrogen cloud struck the cloud.
+
+303
+00:20:39,991 --> 00:20:45,416
+The burst of radiation stimulated the hydrogen to release its energy
+
+304
+00:20:45,416 --> 00:20:50,521
+all at once, in a single direction, causing the cloud's hydrogen
+
+305
+00:20:50,521 --> 00:20:55,388
+line to brighten suddenly, like a laser, but for radio waves.
+
+306
+00:20:56,388 --> 00:21:01,111
+Scientists call this kind of natural, laser-like emission a maser.
+
+307
+00:21:01,561 --> 00:21:05,544
+The flare, the researchers suggested, might have lasted for
+
+308
+00:21:05,544 --> 00:21:08,717
+seconds or minutes, long enough for the Big Ear
+
+309
+00:21:08,717 --> 00:21:11,418
+to catch it once, but not long enough to
+
+310
+00:21:11,418 --> 00:21:14,658
+still be there when the second feed horn looked.
+
+311
+00:21:15,658 --> 00:21:18,241
+If they are right, the Wow! signal
+
+312
+00:21:18,241 --> 00:21:20,520
+was not a message from aliens.
+
+313
+00:21:20,970 --> 00:21:24,931
+But it would be something remarkable in its own right: the
+
+314
+00:21:24,931 --> 00:21:29,371
+first time anyone had recorded this kind of natural cosmic flash.
+
+315
+00:21:32,171 --> 00:21:35,567
+The 2024 study has been widely discussed,
+
+316
+00:21:35,567 --> 00:21:38,881
+and many researchers find it intriguing.
+
+317
+00:21:39,331 --> 00:21:41,262
+But it is not the final word.
+
+318
+00:21:42,262 --> 00:21:47,176
+The theory requires a rare combination of events: a cold hydrogen
+
+319
+00:21:47,176 --> 00:21:51,259
+cloud and a powerful flare source lined up just right.
+
+320
+00:21:51,709 --> 00:21:55,273
+No one has yet found the specific source responsible.
+
+321
+00:21:55,723 --> 00:21:59,910
+The original 1977 data cannot be studied in more
+
+322
+00:21:59,910 --> 00:22:05,493
+detail, because the telescope did not record enough information.
+
+323
+00:22:06,493 --> 00:22:09,710
+And some scientists still suspect interference
+
+324
+00:22:09,710 --> 00:22:12,437
+from Earth is the simplest explanation.
+
+325
+00:22:13,437 --> 00:22:16,953
+The authors themselves describe their idea as
+
+326
+00:22:16,953 --> 00:22:19,454
+a hypothesis that can be tested.
+
+327
+00:22:19,904 --> 00:22:24,208
+If they are right, future telescopes, watching the hydrogen
+
+328
+00:22:24,208 --> 00:22:28,221
+line carefully, might catch another flare like the Wow!
+
+329
+00:22:28,221 --> 00:22:31,869
+signal, from a cloud somewhere else in the galaxy.
+
+330
+00:22:32,319 --> 00:22:34,593
+That would be a powerful confirmation.
+
+331
+00:22:41,393 --> 00:22:44,390
+The search for signals like the
+
+332
+00:22:44,390 --> 00:22:48,161
+Wow! has changed enormously since 1977.
+
+333
+00:22:49,161 --> 00:22:53,854
+In 2015, the Breakthrough Listen project was launched, with a
+
+334
+00:22:53,854 --> 00:22:58,239
+commitment of one hundred million dollars over ten years.
+
+335
+00:22:58,689 --> 00:23:02,827
+It uses some of the world's largest radio telescopes to
+
+336
+00:23:02,827 --> 00:23:07,190
+survey nearby stars and the centre of our galaxy, scanning
+
+337
+00:23:07,190 --> 00:23:10,500
+billions of radio channels at the same time.
+
+338
+00:23:10,950 --> 00:23:16,370
+Where the Big Ear recorded fifty channels, modern instruments record billions.
+
+339
+00:23:17,370 --> 00:23:22,337
+Today, scientists also use machine learning to sift through huge amounts
+
+340
+00:23:22,337 --> 00:23:26,407
+of data, looking for signals that stand out from the noise.
+
+341
+00:23:26,857 --> 00:23:30,415
+And they have learned a great deal about the kinds
+
+342
+00:23:30,415 --> 00:23:34,685
+of false alarms that can fool them: signals from satellites,
+
+343
+00:23:34,685 --> 00:23:39,452
+aircraft, mobile phones, microwave ovens and even faulty equipment.
+
+344
+00:23:40,452 --> 00:23:46,269
+In 2020, news broke of a candidate signal, called BLC1, apparently
+
+345
+00:23:46,269 --> 00:23:53,057
+coming from the direction of Proxima Centauri, our nearest neighbouring star.
+
+346
+00:23:53,507 --> 00:23:55,658
+It caused excitement around the world.
+
+347
+00:23:56,108 --> 00:24:00,892
+But after careful analysis, the Breakthrough Listen team concluded it
+
+348
+00:24:00,892 --> 00:24:05,399
+was almost certainly interference from human technology on Earth.
+
+349
+00:24:06,399 --> 00:24:09,197
+That case is a reminder of why scientists
+
+350
+00:24:09,197 --> 00:24:11,655
+are so careful with the Wow! signal.
+
+351
+00:24:12,105 --> 00:24:17,164
+A single, unrepeated detection cannot rule out interference completely.
+
+352
+00:24:17,614 --> 00:24:22,254
+Modern searches are designed so that any promising signal can be
+
+353
+00:24:22,254 --> 00:24:27,836
+checked again quickly, with other telescopes, before anyone gets too excited.
+
+354
+00:24:28,836 --> 00:24:32,710
+And yet, despite all this progress, nothing as striking
+
+355
+00:24:32,710 --> 00:24:35,457
+as the Wow! signal has ever been found.
+
+356
+00:24:35,907 --> 00:24:40,413
+Forty years of better technology, bigger telescopes and smarter
+
+357
+00:24:40,413 --> 00:24:44,419
+software have not produced another moment quite like the
+
+358
+00:24:44,419 --> 00:24:47,352
+one Jerry Ehman had at his kitchen table.
+
+359
+00:24:54,152 --> 00:24:56,722
+The Big Ear itself no longer exists.
+
+360
+00:24:57,172 --> 00:25:01,356
+In the 1990s, the land it stood on was sold
+
+361
+00:25:01,356 --> 00:25:06,902
+to developers, and in 1998, the telescope was demolished.
+
+362
+00:25:07,352 --> 00:25:09,629
+The site became part of a golf course.
+
+363
+00:25:10,629 --> 00:25:13,913
+Jerry Ehman remained modest about his discovery
+
+364
+00:25:13,913 --> 00:25:15,801
+for the rest of his career.
+
+365
+00:25:16,251 --> 00:25:18,094
+He was careful not to claim
+
+366
+00:25:18,094 --> 00:25:20,005
+that it was an alien signal.
+
+367
+00:25:20,455 --> 00:25:23,945
+Over the years, he said that he hoped it was, but
+
+368
+00:25:23,945 --> 00:25:28,075
+that a single detection is not enough to draw conclusions.
+
+369
+00:25:29,075 --> 00:25:32,304
+The original printout, with its red circle and
+
+370
+00:25:32,304 --> 00:25:34,691
+the word Wow!, has become an icon.
+
+371
+00:25:35,141 --> 00:25:39,017
+It has appeared in books, documentaries and museums
+
+372
+00:25:39,017 --> 00:25:42,361
+around the world, and even inspired a reply.
+
+373
+00:25:42,811 --> 00:25:47,878
+In 2012, on the signal's thirty-fifth anniversary, the Arecibo
+
+374
+00:25:47,878 --> 00:25:53,436
+Observatory transmitted a response toward the region in Sagittarius,
+
+375
+00:25:53,436 --> 00:25:58,176
+carrying thousands of short messages from people on Earth.
+
+376
+00:26:00,976 --> 00:26:02,733
+So, what was the Wow! signal?
+
+377
+00:26:03,733 --> 00:26:05,669
+We still do not know for certain.
+
+378
+00:26:06,119 --> 00:26:08,930
+For more than four decades, it has been the
+
+379
+00:26:08,930 --> 00:26:12,984
+most famous candidate for a message from another civilisation.
+
+380
+00:26:13,434 --> 00:26:17,390
+Its strength, its narrow frequency, and its timing made it
+
+381
+00:26:17,390 --> 00:26:21,346
+look exactly like what scientists had been hoping to find.
+
+382
+00:26:22,346 --> 00:26:27,702
+Today, the most interesting scientific explanation is not aliens, but
+
+383
+00:26:27,702 --> 00:26:32,281
+something we did not know existed until recently: a natural
+
+384
+00:26:32,281 --> 00:26:36,473
+cosmic flash, produced when a burst of energy struck a
+
+385
+00:26:36,473 --> 00:26:39,345
+cold cloud of hydrogen in our galaxy.
+
+386
+00:26:40,345 --> 00:26:43,384
+And yet, the mystery is not completely closed.
+
+387
+00:26:43,834 --> 00:26:45,970
+The source has never been found,
+
+388
+00:26:45,970 --> 00:26:48,240
+and the signal has never returned.
+
+389
+00:26:48,690 --> 00:26:52,040
+Perhaps one day, as new telescopes listen to the
+
+390
+00:26:52,040 --> 00:26:54,972
+sky, we will hear something like it again.
+
+391
+00:26:55,422 --> 00:26:59,095
+And this time, we will be ready to record every detail.
+
+392
+00:27:00,095 --> 00:27:05,590
+Until then, the Wow! signal remains seventy-two seconds of mystery, and
+
+393
+00:27:05,590 --> 00:27:09,074
+one word, written in red ink, by a man at his
+
+394
+00:27:09,074 --> 00:27:13,795
+kitchen table, who saw something no one had ever seen before.
+
+395
+00:27:14,795 --> 00:27:17,195
+What do you think the Wow! signal was?
+
+396
+00:27:17,645 --> 00:27:21,301
+Aliens, interference, or a natural cosmic flash?
+
+397
+00:27:21,751 --> 00:27:23,116
+Tell me in the comments.
+
+398
+00:27:25,916 --> 00:27:30,320
+If you want the next case, subscribe and turn on notifications.
+
+399
+00:27:30,770 --> 00:27:33,749
+A new file opens on this channel every day.
+
+400
+00:27:34,199 --> 00:27:36,449
+Until then, keep a lantern burning.
+
+401
+00:27:36,899 --> 00:27:38,906
+This has been The Lantern Files.
