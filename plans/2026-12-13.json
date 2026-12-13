@@ -126,7 +126,9 @@
         "https://ramp.com/data/ai-index",
         "https://virginiabusiness.com/openai-launches-gpt-6-3-astra-persistent-mode/"
       ],
-      "status": "planned"
+      "status": "ready_not_posted",
+      "video_path": "videos/2026-12-13-s1-openai-misses-sales-goal-anthropic-wins.mp4",
+      "not_posted_reason": "Zapier YouTube upload_video returned 'This action has been throttled without retry.' on 3 attempts (12:47-12:58 ET); channel confirmed no upload happened. MP4 committed and ready."
     },
     {
       "slot": 2,
