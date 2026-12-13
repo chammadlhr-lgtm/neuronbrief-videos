@@ -20,8 +20,15 @@
   "overrides": {},
   "uploads_paused_until": "2099-12-31",
   "monthly_upload_cap": 90,
-  "learnings": [],
-  "last_review": null,
+  "learnings": [
+    "Tiny sample: only 4 videos are 48h+ old (A x2, C x1, legacy x1); channel has 282 views and 0 subscribers, so no format verdict yet.",
+    "Stakes questions (A) lead reach: 40 and 21 views vs 2 for the only judged tool how-to (C); A scores 60 vs C 40.",
+    "Pending but strong: A 'AI Code Passed Its Tests. Why Was 1 in 17 Still Unsafe?' hit 200 views in ~32h, 5x any other video; a hard number (1 in 17) plus a named lab (NVIDIA) in the hook.",
+    "Same-day Dec 12 launches: B (AI vs AI) got 8 views and C (how-to) 7 vs A's 200; early signal against B/C, recheck next week.",
+    "Retention is not the bottleneck: average view % 42-85% (Planet Nine 85% on 63s) while views stay under 50; work on hooks/cover to win the swipe.",
+    "Uploads paused by owner since Dec 13 (D, E untested; 0 videos); explore data will not grow until uploads resume."
+  ],
+  "last_review": "2026-12-14",
   "zapier_free_until": "2027-01-05T17:00:00Z",
   "monthly_task_budget": 95,
   "competitor_notes": []
