@@ -18,7 +18,7 @@
   },
   "slot_formats": null,
   "overrides": {},
-  "uploads_paused_until": null,
+  "uploads_paused_until": "2099-12-31",
   "monthly_upload_cap": 90,
   "learnings": [],
   "last_review": null,
