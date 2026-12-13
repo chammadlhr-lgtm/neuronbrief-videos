@@ -205,10 +205,13 @@ def scene_fact(big, caption, seed=4):
     d = ImageDraw.Draw(img)
     f, lines = _fit_lines(d, big, "title", 1650, 2, 260, 90)
     y = 330 if len(lines) == 1 else 250
+    bottom = y
     for ln in lines:
-        _center_text(d, y, ln, f, AMBER); y += f.size * 1.05
+        _center_text(d, y, ln, f, AMBER)
+        bottom = max(bottom, y + d.textbbox((0, 0), ln, font=f)[3])   # real glyph bottom incl. descenders
+        y += f.size * 1.05
     fs, sl = _fit_lines(d, caption, "serif", 1500, 3, 64)
-    y += 40
+    y = max(y, bottom) + 40
     for ln in sl:
         _center_text(d, y, ln, fs, WHITE); y += fs.size * 1.25
     return brand_mark(img)
