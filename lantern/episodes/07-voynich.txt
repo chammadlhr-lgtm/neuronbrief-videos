@@ -1,0 +1,263 @@
+TITLE: The Voynich Manuscript: The Book Nobody Can Read
+SUBTITLE: 600 years old. An unknown alphabet. Plants that do not exist. And no one has ever read a single sentence.
+THUMB: Nobody Can / Read This Book | Voynich Manuscript
+HOOK: Somewhere in Europe in the early 1400s, someone wrote an entire book in an alphabet no one has ever identified, filled with plants that do not seem to exist, star charts and strange bathing women. Codebreakers, linguists and computers have all failed to read it. This is the full story of the Voynich Manuscript, and the newest research from 2026.
+SPEED: 0.88
+CATEGORY: unbreakable code
+TAGS: voynich manuscript, unsolved mysteries, codes and ciphers, medieval history, mystery documentary
+SOURCES:
+Beinecke Rare Book and Manuscript Library, Yale University. MS 408 (the Voynich Manuscript), catalogue and digital facsimile.
+The Art Newspaper (January 2026). Can a new cipher help to explain the mysterious Voynich Manuscript? (on Michael Greshko's Naibbe cipher, Cryptologia).
+Archaeology Magazine (October 2026). Voynich manuscript was bound in the wrong order, new study finds (Digital Medievalist).
+University of Arizona (2009). Radiocarbon dating of the Voynich Manuscript.
+Lisa Fagin Davis (2020). How many glyphs and how many scribes? Manuscript Studies.
+---
+[title]
+
+In a vault at Yale University in the United States, there is a small book, about the size of a modern hardback. Its pages are made of animal skin. It is filled with handwriting and colourful drawings. It is around six hundred years old.
+
+And nobody on Earth can read it.
+
+[fact: About 240 pages | Written in an alphabet that matches no known language.]
+
+The writing is in an alphabet that matches no known language. The drawings show plants that botanists cannot identify, strange diagrams of stars and circles, and groups of small naked women bathing in pools connected by tubes. There are no clear names, no dates, and no clue to who wrote it, or why.
+
+It is called the Voynich Manuscript. Over the past hundred years, some of the world's greatest codebreakers have tried to crack it, including people who broke enemy codes in two world wars. Linguists have tried. Mathematicians have tried. In recent years, computers and artificial intelligence have tried. Every few months, someone announces that they have finally solved it. And every time, so far, the solution has fallen apart.
+
+Tonight, on The Lantern Files, we are going to open the most mysterious book in the world. We will follow its strange journey across six centuries, through the hands of emperors, alchemists and a rare book dealer. We will look at what scientists know for sure, the leading theories, and the newest research from 2026, including a study suggesting the pages may have been bound in the wrong order all along.
+
+[chapter: The Book Dealer]
+
+[fact: 1912 | Wilfrid Voynich buys the manuscript near Rome.]
+
+The book is named after the man who brought it to the world's attention: Wilfrid Voynich, a rare book dealer. He had an extraordinary life. Born in the Russian Empire, in what is now Lithuania, he had been involved in revolutionary politics, was imprisoned and exiled to Siberia, escaped, and made his way to London, where he became a successful dealer in old and rare books.
+
+[map: 41.8, 12.68, 8 | Villa Mondragone, near Rome]
+
+In 1912, Voynich bought a collection of manuscripts from a Jesuit college that was based at the Villa Mondragone, a grand country house near Rome. Among them was this small, strange book. He later said he knew immediately it was important.
+
+Voynich spent the rest of his life trying to understand it, and trying to sell it. He believed it had been written by the thirteenth-century English scholar Roger Bacon, which would have made it enormously valuable. He sent copies of pages to experts, hoping someone could decode it. Nobody could.
+
+After Voynich died, the book passed through other hands. Eventually, a dealer named Hans Kraus bought it, and in 1969, he donated it to the Beinecke Rare Book and Manuscript Library at Yale, where it remains today, catalogued as Manuscript 408.
+
+[chapter: A Letter From Prague]
+
+[doc: Letter found inside the manuscript | Written by Johannes Marcus Marci, Prague ; Sent to the scholar Athanasius Kircher in Rome ; Mentions Emperor Rudolf II ; Price paid: 600 ducats]
+
+Tucked inside the manuscript, Voynich found a letter. It had been written in the 1660s by a scholar in Prague named Johannes Marcus Marci, and was addressed to Athanasius Kircher, a famous Jesuit scholar in Rome, who claimed he could decode ancient languages.
+
+In the letter, Marci explained that he was sending Kircher the book, hoping he could read it. And he passed on a story. The book, he had heard, had once been bought by the Holy Roman Emperor, Rudolf the Second, for six hundred gold ducats, an enormous sum. And it was believed to be the work of Roger Bacon.
+
+[map: 50.09, 14.42, 10 | Prague, court of Emperor Rudolf II]
+
+Rudolf the Second was famous for his love of strange and wonderful objects. His court in Prague was full of astrologers, alchemists, artists and scientists. He collected rare books, exotic animals, art and curiosities from all over the world. A mysterious book in an unknown script would have been exactly the kind of thing he would buy.
+
+Researchers have traced other owners too. Before Marci, the book belonged to a Prague alchemist named Georg Baresch, who had spent years trying to read it, and wrote to Kircher for help. Kircher, it seems, could not read it either. The book then seems to have ended up in the Jesuit library in Rome, where it stayed, largely forgotten, until Voynich found it.
+
+[chapter: What Is Inside]
+
+[list: The sections of the book | Plants ; Astronomy and astrology ; Bathing women ; Cosmological circles ; Pharmacy ; Recipes |]
+
+Let us open the book and look inside.
+
+The manuscript has around two hundred and forty pages, some of them large sheets that fold out. Scholars usually divide it into several sections, based on the pictures.
+
+The first and largest section shows plants. Each page has a large drawing of a plant, with roots, leaves and flowers, surrounded by text. It looks like a medieval herbal, the kind of book that described medicinal plants. But most of these plants do not match any known species. Some look like combinations of different plants. Others look like nothing that grows on Earth.
+
+[atmos: The herbal pages]
+
+Next comes a section with diagrams of the sky: circles, suns, moons, stars, and what look like the signs of the zodiac, with small figures of women placed around them.
+
+Then comes perhaps the strangest section of all. Pages filled with small, naked women bathing in green or blue pools, which are connected by tubes or channels, a little like pipes or organs inside a body. Nobody knows what these drawings mean. Some think they show something to do with medicine, bathing and health. Others think they are symbolic.
+
+There is a large fold-out page showing a strange map of circles and structures, sometimes called the rosettes page. There is a section with drawings of jars and plant parts, which look like a pharmacy or a guide to preparing medicines. And at the end, there are pages of dense text with small stars in the margins, which may be recipes or instructions.
+
+[chapter: How a Medieval Book Was Made]
+
+[list: Making a manuscript | Prepare calfskin into vellum ; Fold sheets into gatherings called quires ; Rule lines and write the text ; Add drawings and colour ; Sew the quires together and bind |]
+
+Before we go further, it helps to understand how a book like this was made in the early fifteenth century, because it tells us something important about the people behind it.
+
+There was no printing press yet in Europe. Every book was written by hand. The pages of the Voynich Manuscript are made of vellum, which is calfskin that has been soaked, scraped, stretched and dried until it becomes a thin, smooth writing surface. Vellum was expensive. A book of more than two hundred pages would have needed the skins of many animals.
+
+[atmos: Vellum and ink]
+
+The sheets were folded and nested together into small bundles called quires. Scribes wrote the text using a quill pen and ink, often made from oak galls and iron salts. Artists then added drawings and colour, using paints made from minerals and plants.
+
+Finally, the quires were sewn together and bound into a book. And here is an important detail. The quires of the Voynich Manuscript have numbers written on them, apparently added in the fifteenth century. Studying those numbers, and the way the sheets are folded and sewn, is how researchers can work out whether pages have been moved, lost, or bound in the wrong order.
+
+All of this tells us something. The Voynich Manuscript was not a quick scribble or a cheap joke. It was a costly, carefully produced object. Someone invested a lot of money, time and skill to create it. Whoever they were, the book mattered to them.
+
+[chapter: The Writing]
+
+[doc: Voynichese | Around 20 to 30 distinct characters ; Written left to right ; Words separated by spaces ; No obvious corrections ; Around 36,000 words | Unidentified script]
+
+And then there is the writing. Scholars call it Voynichese.
+
+It is written from left to right, in a smooth, flowing hand. There are around twenty to thirty basic characters, depending on how you count them. The words are separated by spaces, and the text is arranged in paragraphs, labels and lines around the pictures. In total, the book contains tens of thousands of words.
+
+What is striking is how fluent it looks. There are almost no crossings out, no hesitations. Whoever wrote it seems to have written it smoothly and confidently, as if they were writing a language they knew well.
+
+[chapter: What Science Knows]
+
+So what do we actually know for certain? Thanks to modern science, more than you might expect.
+
+[fact: 1404 to 1438 | Radiocarbon dating of the manuscript's pages.]
+
+In 2009, scientists at the University of Arizona used radiocarbon dating on small samples of the manuscript's pages. The results showed that the animal skin used to make the pages was produced in the early fifteenth century, between about 1404 and 1438.
+
+That was a major discovery. It ruled out Roger Bacon, who died in the thirteenth century. And it also made it very unlikely that Voynich forged the book himself, as some had suspected.
+
+Studies of the ink found it was consistent with medieval inks, and the paints used for the drawings were typical of the period. Some of the clothing and hairstyles in the drawings, and a castle with swallowtail battlements on one fold-out page, have been linked by some researchers to northern Italy or central Europe in the fifteenth century.
+
+[list: What we know | Pages made 1404 to 1438 ; Ink and paint consistent with the period ; Probably written in Europe ; Written by several scribes |]
+
+In 2020, the manuscript expert Lisa Fagin Davis studied the handwriting in detail. She concluded that the book was written not by one person, but by several different scribes, perhaps five. That suggests it was a planned project, not the work of one eccentric individual.
+
+[chapter: The Statistics of a Language]
+
+[atmos: Patterns in the text]
+
+Here is where it gets really interesting. When researchers analyse the text statistically, it behaves in some ways like a real language.
+
+For example, in natural languages, a few words appear very often, and many words appear rarely, in a predictable pattern known as Zipf's law. Voynichese follows this pattern. Some words appear mostly in the plant section, others mostly in the astronomy section, as if they relate to the subject on the page, just like real words would.
+
+In the 1970s, an American codebreaker named Prescott Currier noticed something else. The text seems to come in two different styles, which he called Language A and Language B. They use slightly different word patterns, and match different handwriting. They might be two dialects, two writing systems, or two different scribes with different habits.
+
+[list: Strange features | Words repeat two or three times in a row ; Very predictable letter patterns ; Few long words ; Very little variety | 1]
+
+But Voynichese also has features that are very unlike most languages. Words are often repeated two or three times in a row. Letters appear in very rigid, predictable orders, more predictable than in most languages. Many words differ from each other by only one letter. And the overall variety of letter combinations is unusually low.
+
+These strange features have made many researchers wonder whether the text is a real language at all.
+
+[chapter: The Codebreakers]
+
+[fact: World War II | Some of the greatest codebreakers in history tried and failed to read it.]
+
+The Voynich Manuscript has defeated some of the most brilliant minds of the twentieth century.
+
+In 1921, a philosophy professor named William Newbold claimed he had decoded it, and that it proved Roger Bacon had invented the microscope and telescope centuries early. His method relied on tiny shapes he said he saw in the letters under a magnifying glass. Later scholars showed these shapes were simply cracks in the ink. His solution collapsed.
+
+The most serious attempt came from William Friedman, the American cryptologist who led the team that broke Japanese codes in the Second World War. After the war, Friedman organised a group of expert codebreakers to study the manuscript. They worked on it for years. They could not crack it.
+
+Friedman came to believe that the book might be written in an early artificial language, a kind of invented philosophical language where each word was built from parts representing categories of things. But he could never prove it.
+
+[chapter: The Theories]
+
+[list: The main theories | A cipher hiding a known language ; A rare natural language ; An invented language ; An elaborate hoax | 1]
+
+So what is the Voynich Manuscript? There are four main families of theories.
+
+The first is that it is a cipher, a secret code hiding a normal language like Latin, Italian or German. This was the most popular theory for a long time. But the text's statistical patterns do not match most common medieval ciphers, which usually replaced each letter with another symbol. A simple cipher like that would have been broken long ago.
+
+[list: The main theories | A cipher hiding a known language ; A rare natural language ; An invented language ; An elaborate hoax | 2]
+
+The second theory is that it is a real, natural language, written in a unique alphabet. Researchers have proposed dozens of candidates: early forms of Romance languages, Hebrew, Turkish, Arabic, Nahuatl from Mexico, and many others. Every few years, someone announces they have found the language and translated some pages. But each claim has failed to convince experts, usually because the translations are vague, inconsistent, or only work if you allow the method to change constantly.
+
+[list: The main theories | A cipher hiding a known language ; A rare natural language ; An invented language ; An elaborate hoax | 3]
+
+The third theory, the one Friedman favoured, is that it is an invented language, created by someone for a specific purpose. This could explain why it has language-like patterns, but does not match any known language.
+
+[list: The main theories | A cipher hiding a known language ; A rare natural language ; An invented language ; An elaborate hoax | 4]
+
+And the fourth theory is that it is meaningless. A hoax, created perhaps to fool a rich collector like Emperor Rudolf into paying a huge price. In 2004, a British computer scientist named Gordon Rugg showed that text with Voynich-like features could be produced using a simple tool from that era, a card with holes cut in it, moved over a table of syllables. Critics argue that this does not explain all of the manuscript's patterns, and that the amount of work involved would have been enormous for a hoax.
+
+[chapter: Who Could Have Written It?]
+
+[list: Proposed authors | Roger Bacon ; John Dee and Edward Kelley ; An Italian engineer or physician ; A community of healers or a convent |]
+
+If we do not know what the Voynich Manuscript says, can we at least guess who wrote it? Many people have tried.
+
+The oldest candidate is Roger Bacon, the English friar and scholar of the thirteenth century. The book's early owners believed he wrote it. But the radiocarbon dating rules him out, because the pages were made more than a century after his death.
+
+Another popular theory involves two famous Elizabethan characters: John Dee, the English mathematician and adviser to Queen Elizabeth, and his associate Edward Kelley, who claimed to speak with angels. Both visited the court of Rudolf the Second in Prague. Some have suggested that Kelley forged the manuscript and sold it to the emperor. But again, the dating of the vellum makes this difficult, unless someone used old, blank vellum a century later, which most experts think is unlikely.
+
+[atmos: Prague, 1580s]
+
+Other researchers have proposed fifteenth-century Italian engineers and physicians, who were known to use secret writing in their notebooks to protect their inventions and recipes. One example is the Venetian engineer Giovanni Fontana, whose book of machines from the early 1400s includes passages in a secret alphabet, and who has been suggested as a possible link. Others have suggested the book was made by a group of healers, or a community of women, linked to medicine, bathing and childbirth, which might explain the many female figures.
+
+None of these ideas has been proven. The truth is that, without being able to read the text, identifying the author is almost impossible. But the evidence of several scribes working together suggests a planned project, by an organised group, with resources, purpose and a shared secret.
+
+[chapter: The 2026 Research]
+
+The year 2026 has brought two important new studies. Neither claims to have read the book. But both may change how researchers approach it.
+
+[doc: Cryptologia, 2026 | The Naibbe cipher ; By Michael Greshko ; A hand-encoding method using dice and playing cards ; Produces text that mimics Voynichese]
+
+In January 2026, a researcher named Michael Greshko published a paper in the journal Cryptologia. He did not claim to have decoded the manuscript. Instead, he set out to answer a different question: could someone in fifteenth-century Europe, using only tools available at the time, have encoded a normal language like Latin into text that looks like Voynichese?
+
+He created a method he named the Naibbe cipher, after an early Italian card game. It encodes each letter of a plain text into a Voynich-like word, using dice rolls and playing cards to decide which version to use. The result, he said, was readable secret text whose words had internal structures, lengths and frequencies similar to parts of the Voynich Manuscript.
+
+Greshko was careful to say this does not prove the manuscript was written this way. But it shows that a genuine, meaningful cipher of the right era could produce the strange statistics that have convinced some people the book is meaningless.
+
+[fact: October 2026 | A new study argues the pages were bound in the wrong order.]
+
+Then, in October 2026, a study published in the journal Digital Medievalist made headlines with a different discovery. Its authors argued that the pages of the manuscript were bound together in the wrong order, as early as the fifteenth century, by someone who could not read the text.
+
+If they are right, the book as we see it today is scrambled. Sections that were meant to go together may have been separated, and pages that seem to follow one another may not. That could explain some of the confusing features of the book, and it means that future attempts to decode it may need to begin by putting the pages back in their original order.
+
+[chapter: The Lost Pages]
+
+[fact: Missing pages | The quire numbers show that some pages of the book have been lost.]
+
+There is another mystery within the mystery. The Voynich Manuscript is incomplete.
+
+By studying the quire numbers and the structure of the gatherings, scholars have worked out that some pages are missing. Perhaps around a dozen leaves, possibly more, have been lost at some point in the book's history. We do not know what was on them. They might have contained more drawings, more text, or even something that would have explained the rest of the book.
+
+[atmos: Missing leaves]
+
+There are also signs that the book was handled and changed over time. Some pages have faint notes in other hands and in ordinary alphabets, like a few words that look like German or Latin, and labels of months on the astronomical pages, written in a different style. These may have been added by later owners trying to make sense of it. Some researchers have tried to use these notes as clues to the book's origin. But they are few, faint and hard to interpret.
+
+Every so often, researchers wonder if somewhere in an archive, in Prague, Rome or elsewhere, there might be another document connected to the manuscript: a letter, an inventory, a second book in the same script. So far, nothing has been found. But many archives of the period have never been fully searched, and new discoveries about the book's history are still being made.
+
+[chapter: Artificial Intelligence and the Manuscript]
+
+[list: What computers can do | Count patterns in the text ; Compare them with hundreds of languages ; Test cipher methods automatically ; Find structure in the drawings |]
+
+In recent years, many people have hoped that artificial intelligence might finally crack the Voynich Manuscript. Computers can analyse the text in ways that would have been impossible for Friedman and his team.
+
+Researchers have used machine learning to compare the statistics of Voynichese with hundreds of languages. They have tested huge numbers of possible cipher methods automatically. They have looked for links between words on a page and the pictures they surround.
+
+In 2018, researchers in Canada used a computer program that suggested the text might be related to Hebrew, encoded with letters rearranged. The claim made headlines, but other experts were deeply unconvinced. The proposed translations did not make much sense, and the method was criticised for finding patterns that were not really there.
+
+[atmos: Patterns and noise]
+
+That experience shows a problem with artificial intelligence and the Voynich Manuscript. Powerful pattern-finding tools are very good at finding patterns, even in random noise. Without a way to check the result, such as a meaningful, readable passage that anyone can verify, a computer can produce a solution that looks impressive but is not real.
+
+Still, computers have helped in important ways. They have confirmed that the text has real structure. They have helped identify the different scribes. And they have allowed researchers to test theories, like Greshko's Naibbe cipher, against the real statistics of the book.
+
+[chapter: The Flood of Solutions]
+
+[atmos: Another solution]
+
+It is worth saying something about the many solutions that appear online. In 2026 alone, independent researchers have posted papers claiming the book is written in a form of Sinhala from Sri Lanka, in a Syriac pharmaceutical tradition, or in a code describing industrial engineering. Some of these are serious, careful attempts, and some authors have publicly corrected or withdrawn their own earlier claims.
+
+But so far, none of these solutions has been accepted by the wider community of scholars. A true solution would need to produce clear, consistent, meaningful text that anyone could check, using a method that does not keep changing to fit the result. That has not happened yet.
+
+[chapter: Why It Still Matters]
+
+Why do people care so much about one small book?
+
+Partly, it is the challenge. In an age when computers can translate dozens of languages instantly, the idea of a book that no one can read is irresistible.
+
+But there is something more. If the Voynich Manuscript is a real text, it might preserve knowledge about medicine, plants, astronomy or beliefs from fifteenth-century Europe, written by people whose names we will probably never know. If it is a hoax, it is one of the most elaborate and successful hoaxes in history, still fooling people six hundred years later. And if it is an invented language, it would be an extraordinary intellectual achievement, centuries ahead of its time.
+
+[quote: Often called the world's most mysterious manuscript. | The Art Newspaper, 2026]
+
+Today, anyone can look at every page of the Voynich Manuscript for free. Yale has scanned the entire book in high resolution and made it available online. People around the world study it every day, from professional scholars to students and amateurs.
+
+[chapter: The Verdict]
+
+So, what is the Voynich Manuscript?
+
+Here is what we know. It was made in the early fifteenth century, probably in Europe, by several scribes working together. It passed through the court of an emperor, the library of an alchemist, the hands of a Jesuit scholar, and a rare book dealer, before arriving at Yale. Its pages may have been bound in the wrong order centuries ago. And its text has patterns that look like language in some ways, and very unlike language in others.
+
+What we do not know is what it says, who wrote it, or why.
+
+Maybe it is a lost language. Maybe it is a clever medieval cipher, waiting for the right key. Maybe it is a beautiful fake. Or maybe the answer is something nobody has thought of yet.
+
+What do you think the Voynich Manuscript is? A real language, a code, or a hoax? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

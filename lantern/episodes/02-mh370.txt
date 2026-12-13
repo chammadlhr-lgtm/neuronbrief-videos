@@ -1,0 +1,296 @@
+TITLE: MH370: How Does a Boeing 777 Vanish Without a Trace?
+SUBTITLE: 239 people. One last radio call. Twelve years of searching.
+THUMB: 239 People / Vanished | MH370
+HOOK: On 8 March 2014, Malaysia Airlines Flight 370 disappeared with 239 people on board. More than a decade and the biggest search in aviation history later, the plane has still not been found. This is the full story: the last radio call, the satellite clues, the debris, the theories, and the 2026 search that came up empty.
+CATEGORY: aviation disappearance
+TAGS: mh370, malaysia airlines, aviation mystery, unsolved mysteries, missing plane
+SOURCES:
+Malaysia Air Accident Investigation Bureau, update on the Ocean Infinity search (March 2026), as reported by The Star and Australian Aviation.
+NPR / Associated Press (March 2026). 12 years on, renewed hunt for missing Malaysia Airlines flight comes up empty.
+AvWeb (2026). Renewed MH370 search concludes without findings.
+Malaysian ICAO Annex 13 Safety Investigation Team for MH370, Safety Investigation Report (July 2018).
+Australian Transport Safety Bureau, The Operational Search for MH370 (October 2017).
+---
+[title]
+
+At forty-two minutes past midnight on the eighth of March, 2014, a Boeing 777 lifted off from Kuala Lumpur International Airport in Malaysia. It was Malaysia Airlines Flight 370, bound for Beijing. On board were 227 passengers and 12 crew. The weather was clear. The aircraft was modern, well maintained, and one of the safest airliners ever built.
+
+Thirty-seven minutes later, the captain's calm voice said goodnight to Malaysian air traffic control. And then, Flight 370 simply disappeared.
+
+[fact: 239 | People on board Malaysia Airlines Flight 370.]
+
+No distress call. No mayday. No wreckage on the sea where it should have been. In the hours and days that followed, the world learned something deeply unsettling. Military radar had watched the plane turn around and fly back across Malaysia, in the opposite direction from Beijing. And then, for more than six hours, it had kept flying, silently, into one of the most remote oceans on Earth.
+
+Since then, there has been the largest and most expensive search in the history of aviation. Fragments of the aircraft have washed up on beaches thousands of kilometers away. And yet, more than a decade later, the main wreckage, the flight recorders, and the answer to the simplest question of all, what happened, have never been found.
+
+In early 2026, a private company sent robot submarines back to the bottom of the Indian Ocean for one more try. They found nothing.
+
+Tonight, on The Lantern Files, we are going to go through the story of MH370 carefully, minute by minute, using what investigators have actually established. Then we will look at every serious theory, and ask the question that still keeps families, engineers and investigators awake. How does an entire airliner vanish in the age of satellites?
+
+[chapter: A Routine Night Flight]
+
+[map: 2.745, 101.71, 30 | Kuala Lumpur International Airport | 39.9, 116.4, Beijing]
+
+Flight 370 was a regular overnight service. It was scheduled to land in Beijing at around six thirty in the morning local time. Most of the passengers were Chinese citizens. Others came from Malaysia, Indonesia, Australia, India, France, the United States and more than a dozen other countries. There were families, business travellers, a group of Chinese calligraphy artists returning from an exhibition, and twenty employees of a technology company.
+
+In the cockpit was Captain Zaharie Ahmad Shah, aged fifty-three, a senior pilot with more than eighteen thousand flying hours. Beside him sat First Officer Fariq Abdul Hamid, aged twenty-seven, who was nearing the end of his training on the 777.
+
+[doc: Flight details | Malaysia Airlines MH370 ; Boeing 777-200ER, registration 9M-MRO ; Departure: 00:42, Kuala Lumpur ; Destination: Beijing ; 227 passengers, 12 crew]
+
+The aircraft itself was a Boeing 777, registration nine M, M R O. It had flown for more than eleven years without any major problem. The 777 had one of the best safety records of any airliner in the world.
+
+The departure was normal. The climb was normal. The plane reached its cruising height of thirty-five thousand feet and headed northeast, out over the South China Sea toward Vietnam.
+
+[chapter: Good Night, Malaysian Three Seven Zero]
+
+[fact: 01:19 | The last words heard from Flight 370.]
+
+At nineteen minutes past one in the morning, as the aircraft approached the edge of Malaysian airspace, a controller in Kuala Lumpur told the crew to contact air traffic control in Ho Chi Minh City, in Vietnam. A voice from the cockpit replied with a simple, routine sign-off.
+
+Good night, Malaysian three seven zero.
+
+Investigators later concluded that the voice was most likely the captain's. It sounded completely calm.
+
+[map: 6.94, 103.58, 12 | Waypoint IGARI, between Malaysia and Vietnam]
+
+Just under two minutes later, at twenty-one minutes past one, the plane passed a navigation point called IGARI. And at that exact moment, the aircraft's transponder stopped working.
+
+A transponder is a device that answers radar signals with the plane's identity and altitude. It is what makes an airliner show up clearly on civilian air traffic control screens. When it goes silent, a plane becomes almost invisible to the controllers responsible for it.
+
+[doc: What disappeared at 01:21 | Transponder signal: lost ; Secondary radar identity: lost ; No distress call ; No radio contact ever again]
+
+The timing was striking. The flight had just been handed from one country's controllers to another's. Malaysian controllers thought it was now Vietnam's responsibility. Vietnamese controllers were waiting for it to call in. For several crucial minutes, nobody was actively watching Flight 370.
+
+The crew never called Vietnam. Vietnamese controllers eventually asked other aircraft in the area to try to reach the flight. One pilot said he heard mumbling and static, but nothing clear.
+
+It would take Malaysian authorities hours to realise how serious the situation was. The search and rescue process did not formally begin until more than four hours after the last contact.
+
+[chapter: The Turn Back]
+
+The first big surprise came from military radar. Unlike civilian radar, military primary radar does not need a transponder. It simply bounces radio waves off objects in the sky.
+
+[map: 5.0, 100.5, 14 | The turn back across Malaysia | 5.41, 100.33, Penang]
+
+When analysts later studied the military data, they found something extraordinary. Shortly after the transponder went silent, the aircraft had turned sharply to the left, back toward the southwest. It flew back across the Malaysian peninsula, passed near the island of Penang, and then headed northwest up the Strait of Malacca, toward the Andaman Sea.
+
+The turn was not a gentle drift. It was a sustained change of course. And the route afterwards followed a path between navigation waypoints, which suggested the aircraft was being flown deliberately, rather than drifting out of control.
+
+[fact: 02:22 | The last time military radar saw the aircraft, northwest of Penang.]
+
+At twenty-two minutes past two, military radar saw the plane for the last time, northwest of Penang, heading out over the Andaman Sea, beyond radar range.
+
+At that point, Flight 370 had been flying in silence for an hour. And for a while, it seemed this might be the last thing anyone would ever know about it.
+
+But it was not. Because there was one system still talking from that aircraft. A system that almost nobody had thought about.
+
+[chapter: The Satellite Handshakes]
+
+[doc: Inmarsat ground station logs | 02:25 Log-on request from aircraft ; 03:41 Hourly handshake ; 04:41 Hourly handshake ; 05:41 Hourly handshake ; 06:41 Hourly handshake ; 08:10 Hourly handshake ; 08:19 Final partial log-on]
+
+Flight 370 carried a satellite communications terminal, linked to a satellite operated by the British company Inmarsat, sitting high above the Indian Ocean. Even when no one was using it to send messages, the terminal and the ground station exchanged a short electronic signal about once an hour, a kind of automatic check that the connection was still alive. Engineers call these exchanges handshakes.
+
+The handshakes contained no location. No altitude. No message. Just a timestamp. And yet, they turned out to be the most important clues in the entire case.
+
+At two twenty-five in the morning, shortly after the plane left military radar, the terminal logged on to the satellite network again. Over the following hours, there were several more handshakes. The last full one came at ten minutes past eight. And then, at nineteen minutes past eight, there was one final, partial log-on request from the aircraft.
+
+[fact: 08:19 | The final signal, probably as the engines ran out of fuel.]
+
+Investigators believe that final signal was produced when the plane's main engines flamed out from fuel exhaustion, and a backup power system briefly restarted the satellite equipment.
+
+That means Flight 370 flew for around six hours after its last radio call, into a quiet morning, with nobody responding to anybody.
+
+[chapter: Arcs on the Ocean]
+
+How do you find a plane from a timestamp? Here is the clever part.
+
+Every handshake allowed engineers to measure how long the signal took to travel between the satellite and the aircraft. From that delay, they could work out the distance between them. And a fixed distance from a satellite traces a huge ring across the Earth's surface.
+
+[list: What the signals revealed | Time delay gives a distance from the satellite ; Each distance makes an arc on the Earth ; Frequency shift reveals north or south ; Last arc: the southern Indian Ocean |]
+
+So each handshake placed the plane somewhere on a long arc. The final arc, the seventh, stretched from Central Asia in the north all the way down into the far southern Indian Ocean.
+
+That still left two very different possibilities. Had the plane flown north, over land, toward Central Asia? Or south, over the open ocean?
+
+The answer came from a second measurement. A moving aircraft slightly shifts the frequency of the signals it sends, depending on its speed and direction relative to the satellite, a bit like the change in pitch of a passing siren. By modelling this shift, the Inmarsat engineers and international investigators concluded that the aircraft had almost certainly flown south.
+
+[map: -35.0, 93.0, 70 | The southern Indian Ocean | -31.95, 115.86, Perth]
+
+If they were right, Flight 370 had flown deep into the southern Indian Ocean, far west of Australia, and ended its journey in one of the most remote places on the planet. An area of high seas, constant storms, and water up to six kilometers deep.
+
+On the twenty-fourth of March, 2014, the Prime Minister of Malaysia announced that the flight had ended in the southern Indian Ocean. For the families, it was the moment hope turned to grief, and also, for many, to anger.
+
+[chapter: The Calls That Went Unanswered]
+
+[doc: Satellite telephone calls from the ground | 02:39 Call from Malaysia Airlines: not answered ; 07:13 Second call: not answered | No reply]
+
+There is one more detail from that night that many people find chilling.
+
+While the aircraft was flying south in silence, the satellite system was not only exchanging automatic handshakes. Twice, someone on the ground tried to call the cockpit using the plane's satellite telephone. The first call came at thirty-nine minutes past two in the morning, shortly after the aircraft left military radar. The second came at thirteen minutes past seven.
+
+Both times, the satellite network rang the aircraft. Both times, nobody answered.
+
+What those unanswered calls mean depends on what you believe happened on board. If the crew were unconscious, there was simply nobody able to pick up. If someone in the cockpit was flying the plane deliberately, they chose not to answer. Either way, the calls are a reminder that for those six hours, the plane was not lost in the way an old ship might be lost at sea. People on the ground knew it was somewhere. They were trying to reach it. And it would not reply.
+
+[atmos: Six hours of silence]
+
+There is also the question of the passengers. Many people have asked why no one on board made a phone call or sent a message, as passengers did during other emergencies. The answer may be technical. In 2014, most airliners did not provide mobile phone service, and at cruising height, over the open ocean, ordinary mobile phones could not reach any network. One investigator noted that the first officer's phone appears to have briefly connected to a mobile tower as the plane passed near Penang, but no call was made. After that, the plane was out of range of any land network for the rest of its flight.
+
+We do not know if the passengers were even aware that something was wrong. If the aircraft lost pressure, they may have lost consciousness quickly. If the turn back was made smoothly, in darkness, many of them may have been asleep.
+
+[chapter: The Biggest Search in History]
+
+[fact: 120,000 km² | Seafloor searched by the first official underwater search, led by Australia.]
+
+What followed was the most expensive search in aviation history. Aircraft and ships from many countries scanned the ocean surface for floating debris. Satellites photographed thousands of possible objects, which almost all turned out to be ordinary ocean rubbish or tricks of the light.
+
+There was a desperate race to detect the pings of the flight recorders' underwater locator beacons before their batteries ran out after about a month. Ships detected some promising signals, but none led to the plane.
+
+Then came the deep-sea search. Led by the Australian Transport Safety Bureau, specialised vessels towed sonar equipment just above the seabed, mapping the ocean floor in astonishing detail. They discovered underwater mountains, valleys and even old shipwrecks that had never been seen before.
+
+[doc: The official search, 2014 to 2017 | Area: around 120,000 square kilometres ; Depth: up to 6,000 metres ; Ships, aircraft and crews from many nations ; Result: aircraft not found | Suspended]
+
+But not Flight 370. In January 2017, after nearly three years, the official search was suspended. In its final report, the Australian bureau wrote that it was almost inconceivable, and certainly unacceptable, in the modern aviation era, for a large commercial aircraft to vanish without the world knowing for certain what had happened to it.
+
+In 2018, a US-based marine robotics company called Ocean Infinity searched another large area north of the original zone, using a fleet of autonomous underwater vehicles. It also found nothing.
+
+[chapter: Pieces on the Shore]
+
+[map: -21.1, 55.5, 50 | Réunion Island | -20.2, 57.5, Mauritius ; -18.9, 47.5, Madagascar ; -24.0, 35.0, Mozambique]
+
+And yet, the plane had not disappeared completely.
+
+In July 2015, workers cleaning a beach on Réunion, a French island in the Indian Ocean east of Madagascar, found a large piece of aircraft wing. It was a part called a flaperon, which helps control the plane's lift and roll. French investigators confirmed it came from Flight 370.
+
+[fact: July 2015 | A wing part found on Réunion Island is confirmed to be from MH370.]
+
+Over the following years, more pieces washed up on the coasts of Mozambique, South Africa, Mauritius, Madagascar and Tanzania. Many were found by an American lawyer and amateur investigator named Blaine Gibson, who dedicated years to searching beaches. Some fragments were confirmed as definitely from the aircraft, and many others were judged almost certainly or highly likely to be from it.
+
+These pieces proved, beyond doubt, that Flight 370 had ended in the Indian Ocean. Ocean scientists used computer models of currents to work backwards, estimating where the pieces could have started their long drift. Their work broadly supported a crash area near the seventh arc.
+
+But the debris also raised new questions. Some experts studied the condition of the flaperon and argued that it was probably not extended at impact, suggesting an uncontrolled, high-speed dive. Others argued that the evidence suggested a controlled ditching, where someone deliberately glided the plane onto the water. How the plane ended its flight matters enormously, because it changes where the main wreckage would lie.
+
+[chapter: The Official Report]
+
+[doc: Safety Investigation Report, July 2018 | The team is unable to determine the real cause. ; Changes in course were likely made manually. ; Unlawful interference by a third party cannot be excluded. | Inconclusive]
+
+In July 2018, a Malaysian-led international investigation team published its final report. It was more than four hundred pages long. And its central conclusion was that the team could not determine the real cause of the disappearance.
+
+The report found no evidence of mechanical failure that could explain what happened. It said the turn back across Malaysia was most likely made under manual control, not by the autopilot. And it said that unlawful interference by a third party could not be ruled out.
+
+Many families were deeply disappointed. Some said the report raised more questions than it answered.
+
+[chapter: The Theories]
+
+[list: The main theories | A deliberate act from the cockpit ; A fire or emergency, then a ghost flight ; A hijacking ; Shot down or covered up | 1]
+
+So what could have happened? Let us look at the main theories, and test them against the evidence.
+
+The first, and the one many aviation experts consider most likely, is a deliberate act by someone in the cockpit. The turn back, the silent transponder, the route around radar coverage and the long flight into the empty ocean all look, to many investigators, like the actions of someone who knew the aircraft and its systems very well.
+
+After the disappearance, investigators examined a home flight simulator owned by the captain. Reports said it contained data points for a route into the southern Indian Ocean. Supporters of this theory see it as a key clue. But others point out that it was a few saved points among many simulator sessions, and Malaysian police found no clear motive, no financial trouble and no evidence of planning in the captain's life. The official report found nothing unusual in either pilot's background. Many people who knew the captain have strongly defended him.
+
+[list: The main theories | A deliberate act from the cockpit ; A fire or emergency, then a ghost flight ; A hijacking ; Shot down or covered up | 2]
+
+The second theory is an onboard emergency. A fire, perhaps from cargo or electrical equipment, or a sudden loss of cabin pressure. In this scenario, the crew turned back toward the nearest airport, but were overcome by smoke or lack of oxygen, and the plane flew on with no one in control, a so-called ghost flight, until it ran out of fuel.
+
+This idea has a powerful emotional appeal, because it means nobody intended for this to happen. The problem is that the aircraft seems to have made several more turns after the first one. A plane on autopilot with an unconscious crew would usually fly straight, not change course several times.
+
+[list: The main theories | A deliberate act from the cockpit ; A fire or emergency, then a ghost flight ; A hijacking ; Shot down or covered up | 3]
+
+The third theory is a hijacking by one or more passengers. Two passengers were found to be travelling on stolen passports, which caused huge alarm at first. But investigators later concluded they were young Iranian men trying to migrate to Europe, with no link to terrorism. No group has ever credibly claimed responsibility.
+
+[list: The main theories | A deliberate act from the cockpit ; A fire or emergency, then a ghost flight ; A hijacking ; Shot down or covered up | 4]
+
+And then there are the more dramatic theories. That the plane was shot down by a military, or landed secretly somewhere, and the debris was planted. These theories tend to ignore the satellite data, the frequency analysis and the debris found on African beaches. There is no credible evidence to support them.
+
+[quote: If nothing else, the plane isn't where we looked. | Ocean Infinity's chief executive, March 2026]
+
+[chapter: The 2025 to 2026 Search]
+
+[fact: No find, no fee | Ocean Infinity would be paid only if the wreckage was found.]
+
+For years, families campaigned for a new search. Independent researchers kept refining their analysis of the satellite data, the debris drift, and even unusual radio data, hoping to narrow down the crash site.
+
+In March 2025, the Malaysian government signed a new agreement with Ocean Infinity to search a new area of about fifteen thousand square kilometres in the southern Indian Ocean. The deal was unusual. It was called no find, no fee. The company would be paid seventy million dollars, but only if it actually found the wreckage.
+
+[timeline: Mar 25, 2025 - Agreement signed, phase one begins ; Mar 28, 2025 - Phase one ends ; Dec 31, 2025 - Phase two begins ; Jan 23, 2026 - Phase two ends]
+
+The search took place in two phases, the first in late March 2025, and the second from the last day of 2025 to the twenty-third of January 2026. Bad weather and rough seas interrupted the work again and again. Autonomous underwater vehicles, launched from the support ship Armada 7806, scanned the seabed with sonar.
+
+[fact: 7,571 km² | Seabed covered in 28 search days. No wreckage found.]
+
+In March 2026, the Malaysian investigation bureau announced the result. Over twenty-eight operational days, the search had covered about seven thousand five hundred and seventy-one square kilometres of seabed. It had found no confirmed wreckage of the aircraft.
+
+Ocean Infinity's chief executive said the result still mattered, because it showed where the plane was not, and that would help those still studying the evidence. In total, the company had spent more than a hundred and fifty days at sea on MH370 since 2018 and mapped over a hundred and forty thousand square kilometres of seabed.
+
+The families' group, Voice 370, urged the Malaysian government to extend the contract and to consider similar deals with other deep-sea companies, pointing out that the government pays nothing unless the plane is found. They promised never to give up.
+
+[chapter: The Independent Investigators]
+
+[list: Who kept searching | Satellite and aviation engineers ; Ocean drift scientists ; Families and volunteers ; Radio data hunters |]
+
+When the official search ended, the investigation did not stop. It passed, in large part, to a worldwide community of independent experts.
+
+One group of engineers, mathematicians and pilots, often referred to as the Independent Group, spent years re-analysing the satellite data, the aircraft's performance and the debris. Their work helped shape the areas later searched by Ocean Infinity. Oceanographers built ever more detailed models of how debris would drift from different crash points, testing their predictions with replica flaperons released into the ocean.
+
+Some researchers have tried new and controversial techniques. One British aerospace engineer, Richard Godfrey, has argued that records from an amateur radio network called WSPR, which logs weak signals bouncing around the world, may show disturbances caused by the aircraft passing through the radio paths. He believes this could help reconstruct the flight. Other experts are sceptical, saying the method has not been proven to work for tracking aircraft. Still, ideas like this show how many people have refused to let the case go cold.
+
+[fact: 151 days at sea | Ocean Infinity's total time searching for MH370 since 2018.]
+
+The families themselves became investigators too. They organised beach searches, raised money, pressured governments and learned the language of satellite arcs and burst frequency offsets. Some became experts on deep-sea technology. Their message has been the same for more than a decade: the plane can be found, and it must be found.
+
+[chapter: Why Is It So Hard?]
+
+To people who have never thought about the deep ocean, it can seem impossible that a seventy-metre-long aircraft could simply hide. So why is it so hard?
+
+[list: Why the ocean hides MH370 | Depths of 4,000 to 6,000 metres ; Rugged underwater mountains and valleys ; Some of the worst weather on Earth ; A search zone defined by mathematics, not wreckage |]
+
+First, depth. The seabed in this region lies four to six kilometres below the surface. No light reaches it. Searching it means towing or flying sonar machines slowly, metre by metre, over a dark landscape of mountains, cliffs and canyons.
+
+Second, weather. The southern Indian Ocean sits in the path of the Roaring Forties, powerful winds that create enormous waves. For much of the year, searching is dangerous or impossible.
+
+And third, uncertainty. The search area is not marked by wreckage on the surface. It is calculated from a handful of timestamps, some frequency measurements, and models of ocean currents. Small changes in assumptions, like whether someone was flying the plane at the end, can move the most likely crash site by tens or even hundreds of kilometres.
+
+[atmos: The seventh arc]
+
+[chapter: The People Left Behind]
+
+Behind every theory, every chart and every search vessel, there are people. Two hundred and thirty-nine of them. Fathers, mothers, children, newlyweds, pilots, cabin crew, students, artists and engineers.
+
+For their families, MH370 is not a puzzle or an internet debate. It is a wound that has never been allowed to close. Many have said the hardest part is not knowing. Without the wreckage and the flight recorders, there can be no full explanation, no final answer, and for some, no real goodbye.
+
+[fact: 12 years | Families are still waiting for an answer.]
+
+Some relatives have travelled to beaches in Madagascar themselves, searching for debris. Others have spent years pushing governments to keep looking. Their persistence is a major reason the search did not end in 2017.
+
+[chapter: How MH370 Changed Flying]
+
+[list: New rules after MH370 | Aircraft report their position at least every 15 minutes ; Every minute in an emergency ; Underwater beacons that last 90 days ; Longer cockpit voice recordings |]
+
+Even without an answer, MH370 changed the rules of flying.
+
+After the disappearance, the International Civil Aviation Organization, the United Nations body that sets global aviation standards, introduced new requirements. Airliners flying over remote oceans must now report their position at least every fifteen minutes. In an emergency, new systems are designed to report it every minute, so that rescuers would know exactly where a plane went down.
+
+The underwater locator beacons on flight recorders must now keep transmitting for ninety days, instead of thirty, giving searchers far more time to hear their pings. Newer aircraft must carry cockpit voice recorders that keep twenty-five hours of conversation, rather than just two, so that investigators would hear what happened at the start of a long flight, not only the end.
+
+And many airlines have adopted satellite tracking systems that make it almost impossible for a modern airliner to simply drop off the map. In other words, the world was forced to admit that in 2014, it was still possible to lose a jumbo jet. And it made sure that it would be much harder to do so again.
+
+[chapter: The Verdict]
+
+So, what happened to Malaysia Airlines Flight 370?
+
+Here is what we know with reasonable confidence. The aircraft's transponder went silent at twenty-one minutes past one. It turned back across Malaysia, most likely under manual control. It flew for around six more hours, tracked only by automatic satellite handshakes. It ended its flight in the southern Indian Ocean, probably close to the seventh arc, after running out of fuel. And pieces of it have washed up thousands of kilometres away.
+
+What we do not know is why. And without the main wreckage and the flight recorders, it may be impossible to ever know for certain.
+
+[quote: It is almost inconceivable and certainly societally unacceptable in the modern aviation era for a large commercial aircraft to be missing. | Australian Transport Safety Bureau, 2017]
+
+The disappearance of MH370 changed aviation. Today, new rules require airliners to report their position far more often, and to carry flight recorders that are easier to find. In that sense, the passengers and crew of Flight 370 have made flying safer for everyone who has come after them.
+
+But the deepest question remains open, somewhere on the floor of the southern Indian Ocean.
+
+What do you believe happened on board Flight 370? Do you think it will ever be found? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

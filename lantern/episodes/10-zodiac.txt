@@ -1,0 +1,301 @@
+TITLE: The Zodiac Killer: The Ciphers, the Suspects and the Latest Claims
+SUBTITLE: Five murders. Taunting letters. Codes that took 51 years to crack, and one that still has not been.
+THUMB: The Code / Still Unsolved | The Zodiac Killer
+HOOK: Between 1968 and 1969, a killer who called himself the Zodiac attacked seven people in Northern California and taunted police with letters and ciphers. One cipher was cracked within days. Another took 51 years. Two remain unsolved, and in 2025 a new claim said one of them spells a name. This is the full story of the Zodiac case, told with care for the victims.
+SPEED: 0.88
+CATEGORY: serial killer true crime
+TAGS: zodiac killer, true crime, unsolved mysteries, ciphers, cold case
+SOURCES:
+FBI statements, as reported by NBC News and Oxygen: the Zodiac case remains open.
+A&E / History. Case File: Zodiac Killer (updated 2026).
+Los Angeles Times (December 2025) reporting on Alex Baber's claimed Z13 solution, as summarised by Newsweek, A&E and others.
+San Francisco Standard (September 2026). Michael Connelly, the Zodiac Killer and the Black Dahlia.
+FBI confirmation (December 2020) of the solution to the 340-character cipher by David Oranchak, Sam Blake and Jarl Van Eycke.
+---
+[title]
+
+In the late 1960s, a killer stalked the San Francisco Bay Area. He attacked young couples in quiet parking spots and on a lakeshore. He shot a taxi driver in one of the city's wealthiest neighbourhoods. And then he did something that turned a series of terrible crimes into one of the most famous unsolved cases in the world.
+
+He started writing letters.
+
+[fact: 7 victims | Five killed, two survived. The confirmed toll of the Zodiac Killer.]
+
+He sent them to newspapers and police, signed with a symbol: a circle with a cross through it. He called himself the Zodiac. He boasted, he threatened, he claimed many more victims than police could confirm. And he included codes, ciphers made of strange symbols, which he said would reveal his identity.
+
+One of those ciphers was cracked within days by a schoolteacher and his wife. Another defeated codebreakers for fifty-one years, until three amateur enthusiasts solved it in 2020. Two more have never been solved, although, in late 2025, an investigator announced that one of them spells a name.
+
+Investigators have named many suspects. None has ever been charged. The killer was never caught.
+
+Tonight, on The Lantern Files, we are going to tell the story of the Zodiac case carefully and respectfully. These were real people, and their families have lived with this for more than half a century. We will look at the crimes, the letters, the ciphers, the main suspects, and the most recent claims, and we will be clear about what has been proven, and what has not.
+
+[chapter: Lake Herman Road]
+
+[map: 38.07, -122.15, 6 | Lake Herman Road, Benicia, California | 37.77, -122.42, San Francisco]
+
+The first attack generally attributed to the Zodiac took place on the twentieth of December, 1968, on Lake Herman Road, a quiet country road on the edge of the town of Benicia, northeast of San Francisco.
+
+Two teenagers, David Faraday, aged seventeen, and Betty Lou Jensen, aged sixteen, were on their first date. They had parked in a gravel area beside the road. Late that evening, they were both shot. Neither survived.
+
+There were no witnesses to the attack itself. There was no obvious motive. The case baffled local police.
+
+[atmos: Lake Herman Road]
+
+[chapter: Blue Rock Springs]
+
+[fact: 4 July 1969 | A second attack, at Blue Rock Springs Park in Vallejo.]
+
+Six months later, shortly before midnight on the fourth of July, 1969, a car pulled up behind another parked car at Blue Rock Springs Park, a golf course parking area in the nearby city of Vallejo.
+
+Inside the parked car were Darlene Ferrin, aged twenty-two, and Michael Mageau, aged nineteen. A man walked up to their car with a flashlight and opened fire. Darlene Ferrin died. Michael Mageau was shot several times, but survived.
+
+Less than an hour later, a man called the Vallejo police. In a calm voice, he reported the attack, and said he had also killed the two young people the year before.
+
+[doc: The phone call, 5 July 1969 | A man reports the Blue Rock Springs attack. ; He claims the Lake Herman Road murders. ; He hangs up. | Vallejo Police]
+
+Police traced the call to a public telephone booth very close to the Vallejo police station. By the time officers arrived, the caller was gone.
+
+[chapter: The Survivor's Story]
+
+[fact: Michael Mageau | Shot several times at Blue Rock Springs. He survived, and gave police their first description.]
+
+The two people who survived the Zodiac's attacks became some of the most important witnesses in the case.
+
+Michael Mageau, who survived the shooting at Blue Rock Springs, was badly injured. He later described the attacker as a heavy-set white man, perhaps in his late twenties, with a large face and light brown, curly hair. He had only a brief, terrifying look, in the glare of a flashlight, but his account gave police their first real description.
+
+[atmos: A flashlight in the dark]
+
+Bryan Hartnell, who survived the attack at Lake Berryessa, spent the most time with the attacker of anyone who lived. He could not see the man's face under the hood, but he noticed his build, his clothes, his voice and his manner. He described the attacker as heavy-set and calm, and said that the man spoke in a slow, quiet voice. He also remembered that, under the hood, the man seemed to be wearing glasses.
+
+Hartnell has spoken publicly about the attack many times over the decades. He has described how the man first told them a story about having escaped from prison and needing their car and money, and how the situation changed. He has also spoken about Cecelia Shepard, and the loss of his friend.
+
+The descriptions from the two survivors, and from the teenage witnesses in Presidio Heights, do not match perfectly. Some describe a heavier man, some a thinner one. That is not unusual. Eyewitness memory, especially in moments of fear and in darkness, is often unreliable. But it has made the task of narrowing down suspects even harder.
+
+[chapter: The First Letters]
+
+[fact: 31 July 1969 | Three newspapers receive letters, each with a third of a cipher.]
+
+On the thirty-first of July, 1969, three newspapers received almost identical letters: the San Francisco Chronicle, the San Francisco Examiner and the Vallejo Times-Herald.
+
+The writer claimed responsibility for the attacks, and gave details that he said only the killer would know, to prove he was genuine. And each letter contained one third of a cipher, a block of strange symbols. The writer demanded that the newspapers publish them on their front pages, and threatened more violence if they did not.
+
+The newspapers published the cipher. Police asked the public for help. And in a letter sent a few days later, the writer introduced the name that would make him infamous.
+
+[quote: This is the Zodiac speaking. | Opening line of a letter, August 1969]
+
+[chapter: The 408 Cipher]
+
+[doc: The 408 cipher | 408 symbols ; Sent in three parts, July 1969 ; Solved by Donald and Bettye Harden ; Did not reveal the killer's name | Solved 1969]
+
+The cipher contained four hundred and eight symbols, and it became known as the 408.
+
+Codebreakers at military and intelligence agencies tried to solve it. But the first people to crack it were an ordinary couple from Salinas, California: Donald Harden, a high school teacher, and his wife, Bettye. Working at their kitchen table, they guessed that the message might begin with the word I, and contain words like kill. They also realised that the writer used several different symbols for common letters, to make the code harder to break.
+
+Within days, they had solved it.
+
+The message was disturbing. It described killing as a source of excitement, and said that the people the writer killed would become his slaves in the afterlife. But it did not include his name. At the end was a string of letters that some believe was meaningless filler, and others have tried, without success, to decode further.
+
+[chapter: Lake Berryessa]
+
+[map: 38.6, -122.23, 6 | Lake Berryessa, Napa County]
+
+On the twenty-seventh of September, 1969, the Zodiac attacked again, in a very different setting.
+
+Two college students, Bryan Hartnell, aged twenty, and Cecelia Shepard, aged twenty-two, were relaxing on the shore of Lake Berryessa, a large reservoir in Napa County, in the afternoon. A man approached them, wearing a black hood with a white crossed-circle symbol on the chest.
+
+He tied them up and attacked them with a knife. Bryan Hartnell survived. Cecelia Shepard died two days later in hospital.
+
+[fact: A hood and a symbol | The attacker wore a black executioner-style hood with the crossed-circle sign.]
+
+Before leaving, the attacker wrote on the door of Hartnell's car. He drew the crossed-circle symbol and listed the dates of the previous attacks. Then, from a phone booth in the town of Napa, he called the police to report the crime.
+
+Hartnell's survival was crucial. He was able to describe the attacker's build and voice, though not his face, which had been covered by the hood.
+
+[chapter: Presidio Heights]
+
+[map: 37.788, -122.45, 3 | Washington and Cherry Streets, Presidio Heights, San Francisco]
+
+Two weeks later, on the eleventh of October, 1969, the Zodiac struck in San Francisco itself.
+
+A man got into a yellow cab driven by Paul Stine, a twenty-nine-year-old graduate student who drove a taxi to pay for his studies. The passenger directed him to Presidio Heights, a wealthy neighbourhood. At the corner of Washington and Cherry Streets, he shot Paul Stine and killed him.
+
+This time, there were witnesses. Teenagers in a house across the street saw a man in the cab, apparently wiping it down, before walking away. They called the police.
+
+[doc: The Presidio Heights investigation | Witnesses saw the attacker leave the cab ; A police patrol passed a man nearby ; A description mix-up sent officers looking for the wrong man ; The attacker escaped | October 1969]
+
+In one of the most painful moments of the entire case, a police patrol car passed a man walking near the scene shortly afterwards. Because of a mix-up in the description radioed to officers, they were not looking for someone who matched him, and they did not stop him. Many believe that man was the Zodiac.
+
+A few days later, the Chronicle received a letter containing a piece of Paul Stine's bloodstained shirt, proving the writer was involved.
+
+Police produced a composite sketch based on the witnesses' descriptions: a white man, perhaps in his thirties or forties, with short hair and glasses. It became one of the most famous police sketches in American history.
+
+[chapter: The 340 Cipher]
+
+[fact: November 1969 | The Zodiac sends a new cipher of 340 symbols.]
+
+In November 1969, the Zodiac sent the Chronicle another cipher. It had three hundred and forty symbols, and became known as the 340.
+
+This one was much harder. For decades, professional cryptographers, intelligence agencies, academics and thousands of amateurs tried to solve it. It became one of the most famous unsolved codes in the world. Some people even concluded it was meaningless.
+
+[doc: The 340 cipher | 340 symbols ; Sent November 1969 ; Unsolved for 51 years ; Solved December 2020 | Confirmed by FBI]
+
+Then, in December 2020, three people announced they had cracked it: David Oranchak, an American web designer who had worked on the cipher for many years; Sam Blake, an applied mathematician in Australia; and Jarl Van Eycke, a warehouse operator in Belgium who wrote codebreaking software.
+
+They discovered that the 340 had been written in an unusual way, using a pattern that moved diagonally through the grid of symbols. Using powerful computer analysis, they tested hundreds of thousands of possible arrangements until a readable message emerged.
+
+The FBI confirmed their solution was correct.
+
+The message was, again, deeply unsettling. The writer said he hoped people were having fun trying to catch him, and said he was not afraid of the gas chamber, because it would send him to paradise sooner. Like the 408, it did not reveal his name.
+
+[chapter: How Ciphers Like These Work]
+
+[list: Homophonic substitution | Each letter can be replaced by several different symbols ; Common letters get more symbols ; This hides the usual letter frequencies ; The 340 also scrambled the order |]
+
+Why were the Zodiac's ciphers so hard to break? The answer lies in the kind of code he used.
+
+The simplest ciphers replace each letter with a single symbol. Every A becomes a triangle, every B becomes a square, and so on. These ciphers are easy to break, because in any language, some letters are much more common than others. In English, E, T and A appear far more often than Q or Z. A codebreaker can count the symbols, match the most common ones to the most common letters, and the message begins to reveal itself.
+
+The Zodiac's ciphers used a cleverer method called homophonic substitution. Each letter could be represented by several different symbols, and common letters like E had more symbols than rare ones. This flattens out the frequencies, so that simple counting no longer works.
+
+[atmos: Symbols on a grid]
+
+The 408 could still be cracked, because the Hardens guessed some likely words, a method codebreakers call using cribs. But the 340 had an extra twist. As the three solvers discovered in 2020, the writer had not only replaced letters with symbols, he had also rearranged the order of the symbols, writing parts of the message diagonally through the grid. On top of that, there appear to have been some mistakes in the encoding.
+
+To find the right arrangement, the solvers used software that could test an enormous number of possible patterns and score how much each result looked like English. It was a mixture of modern computing power and decades of patient human study by a community of enthusiasts.
+
+That history matters for the shorter ciphers, too. The Z13 and Z32 are simply too short for these statistical methods to work reliably. Any proposed solution has to be backed by something more than the cipher itself.
+
+[chapter: My Name Is]
+
+[list: The Zodiac ciphers | The 408: solved in 1969 ; The 340: solved in 2020 ; The 13: My name is... ; The 32: with a map | 3]
+
+The Zodiac sent two more short ciphers in 1970. These remain officially unsolved.
+
+The first, sent in April 1970, contains just thirteen symbols. Before it, the writer wrote: My name is. The cipher became known as the Z13. If it truly contains the killer's name, it is perhaps the most important set of symbols in the case. But thirteen symbols are far too few to solve with certainty. Many different names and phrases can be made to fit.
+
+The second, sent in June 1970, contains thirty-two symbols and came with a map of the San Francisco Bay Area, marked with the crossed-circle symbol around Mount Diablo. The writer said it would reveal the location of a bomb. It has never been solved in a way that experts agree on.
+
+[chapter: The Letters Continue]
+
+[fact: 37 | The number of victims the Zodiac later claimed. Police confirmed seven.]
+
+The letters continued for several years. In them, the writer claimed more and more victims, eventually saying he had killed thirty-seven people. Police could only confirm the seven attacks we have discussed, five deaths and two survivors.
+
+Investigators have looked at many other unsolved crimes from the period that might be connected, including the 1966 murder of a young woman named Cheri Jo Bates in Riverside, California, which was followed by letters that some believe resemble the Zodiac's. But no other cases have been officially linked.
+
+The last letter that police believe is genuine was received in 1974. After that, the Zodiac seemed to fall silent.
+
+[atmos: Silence]
+
+[chapter: The Prime Suspect]
+
+[list: Famous suspects | Arthur Leigh Allen ; Gary Francis Poste ; Many others named by researchers | 1]
+
+Over the years, thousands of people have been suggested as the Zodiac. The most famous official suspect was a man named Arthur Leigh Allen.
+
+Allen lived in Vallejo, and he became a suspect in 1971, after a friend told police about troubling comments Allen had made. There were several things that made detectives suspicious, including his ownership of a watch with a Zodiac brand symbol, and his presence in the areas where attacks took place. In 1991, the survivor Michael Mageau picked Allen's photograph out of a set of photographs, although this was more than twenty years after the attack.
+
+But no physical evidence ever linked Allen to the crimes. His handwriting did not match the letters. His fingerprints did not match prints from the scene of Paul Stine's murder. And later DNA testing of material from the Zodiac letters did not match his DNA, although that DNA was partial, and some question whether it came from the killer at all.
+
+Allen died in 1992. He was never charged.
+
+[list: Famous suspects | Arthur Leigh Allen ; Gary Francis Poste ; Many others named by researchers | 2]
+
+In 2021, a group of retired investigators and journalists called the Case Breakers announced that they believed the Zodiac was a man named Gary Francis Poste, who had died in 2018. They pointed to scars on his forehead, which they compared to marks on the police sketch, and other circumstantial clues.
+
+But the FBI and local police were not persuaded. The FBI said the case remained open, and that there was no new information to report. Police in Riverside also rejected the group's claim linking the Zodiac to the Cheri Jo Bates case.
+
+[chapter: The 2025 Claim]
+
+[doc: The claim, December 2025 | Investigator: Alex Baber ; Claims the Z13 spells MARVIN MERRILL ; An alias of Marvin Margolis ; Links the Zodiac to the 1947 Black Dahlia case | Unproven]
+
+In December 2025, a new claim made headlines around the world.
+
+An independent investigator named Alex Baber, a self-taught codebreaker from West Virginia who runs a group called Cold Case Consultants of America, told the Los Angeles Times that he had solved the Z13 cipher, the one that followed the words My name is.
+
+Baber said that, using a combination of computer analysis, artificial intelligence tools, historical records and classical codebreaking, he had narrowed down a vast list of names to a single result: Marvin Merrill.
+
+[fact: Marvin Merrill | The name Baber says is hidden in the 13-symbol cipher.]
+
+Marvin Merrill, Baber said, was an alias used by a man named Marvin Margolis, a former Navy medical corpsman who had once been considered a suspect in another famous unsolved case: the 1947 murder of Elizabeth Short in Los Angeles, known as the Black Dahlia. Margolis had briefly lived with Elizabeth Short. He later changed his name, and he died many years ago.
+
+Baber argued that the same man was responsible for both the Black Dahlia murder and the Zodiac killings. He has said that he believes his conclusion is beyond doubt. He also said he had compared the wording of letters sent after the Black Dahlia murder with the Zodiac letters, and found similarities. Former intelligence codebreakers have reviewed his cipher work, according to reports, and some experts in both cases have expressed support.
+
+[chapter: Proof or Pattern?]
+
+But it is important to be clear about what this claim is, and what it is not.
+
+[list: Why caution is needed | 13 symbols can fit many names ; Not endorsed by law enforcement ; No physical evidence made public ; The suspect cannot answer |]
+
+With only thirteen symbols, many different names can be made to fit the Z13, depending on the method used. Critics argue that any solution to such a short cipher needs independent evidence to back it up, such as DNA, fingerprints or handwriting.
+
+As of the latest reports in 2026, law enforcement has not endorsed Baber's conclusion. Some reports said the FBI was reviewing the material, but the FBI has declined to comment publicly. Police in Los Angeles did not confirm any link to the Black Dahlia case. And Marvin Margolis, who died long ago, cannot respond to the accusation.
+
+[fact: 7 December 2026 | Reports confirm no one has been officially identified as the Zodiac. The case remains open.]
+
+In 2026, the crime novelist Michael Connelly explored the claim in a podcast, and presented the two-cases-one-killer theory to forensic scientists. The idea has drawn huge public interest. But as of December 2026, no one has been officially confirmed as the Zodiac, and the investigation remains open.
+
+It is also worth remembering that Baber is not the first person to claim that the Zodiac and the Black Dahlia killer were the same man. A former Los Angeles detective, Steve Hodel, reached that conclusion years earlier, and named someone entirely different: his own father.
+
+[chapter: The Detectives and the Writers]
+
+[list: People who shaped the case | Inspector Dave Toschi, San Francisco police ; Robert Graysmith, Chronicle cartoonist and author ; Paul Avery, Chronicle reporter ; Thousands of amateur sleuths |]
+
+The Zodiac case has been shaped not only by police, but by journalists, writers and filmmakers.
+
+In San Francisco, the lead detectives on the Paul Stine murder were Inspector Dave Toschi and his partner Bill Armstrong. Toschi became a famous figure, and investigated the case for years. He reportedly inspired the style of film detectives of the 1970s.
+
+At the San Francisco Chronicle, the reporter Paul Avery covered the case closely, and in 1970 he received a threatening card that appeared to come from the Zodiac. And a young cartoonist at the paper, Robert Graysmith, became fascinated by the ciphers and the letters.
+
+[fact: 1986 | Robert Graysmith publishes Zodiac. In 2007, it becomes a major Hollywood film.]
+
+Graysmith spent years researching the case, and in 1986 he published a bestselling book, simply called Zodiac, which pointed strongly at Arthur Leigh Allen. In 2007, the book was adapted into a major film directed by David Fincher. The film brought the case to a new generation, and inspired many new amateur investigators.
+
+[atmos: A city in fear]
+
+These stories have kept the case alive. But they have also blurred the line between fact and storytelling. Many people's understanding of the Zodiac comes from a film or a bestselling book, which, like any account, makes choices about which evidence to emphasise and which suspects to focus on. Some details that are widely believed, because they appeared in popular accounts, are disputed by people who have studied the original police files.
+
+That is one reason why it is important, when looking at any new claim, to go back to the primary evidence: the letters, the ciphers, the crime scenes and the survivors' testimony.
+
+[chapter: Why the Case Is So Hard]
+
+[atmos: Fifty years of evidence]
+
+Why has the Zodiac case resisted solution for so long?
+
+Part of the answer is the era. In the late 1960s, there was no DNA testing, no national fingerprint database of the kind we have now, and very limited communication between different police departments. The attacks took place in several different jurisdictions, each with its own investigators.
+
+Part of the answer is the evidence itself. Many items have been handled by countless people over the decades. Some evidence may have been lost or degraded. DNA from the stamps and envelopes of the Zodiac letters might have come from the killer, or from someone else who touched them.
+
+And part of the answer is the sheer number of suspects. Thousands of people have been named by police, journalists, amateur detectives, and even by their own relatives. Each new theory adds noise as well as information.
+
+Today, investigators have hoped that genetic genealogy, the same technique that helped identify the Golden State Killer in 2018, could one day do the same for the Zodiac. But it would need a reliable DNA sample that definitely came from the killer.
+
+[chapter: The Victims]
+
+It is easy, with a case like this, to focus on the codes and the puzzle, and to forget the people.
+
+[list: Remembered | David Faraday, 17 ; Betty Lou Jensen, 16 ; Darlene Ferrin, 22 ; Cecelia Shepard, 22 ; Paul Stine, 29 |]
+
+David Faraday was a high school student and Eagle Scout. Betty Lou Jensen was a high school student. Darlene Ferrin was a young mother, who worked as a waitress. Cecelia Shepard was a college student. Paul Stine was a graduate student, working nights to pay for his education.
+
+And there were the survivors, Michael Mageau and Bryan Hartnell, who lived the rest of their lives with the memory of what happened to them and their friends.
+
+For their families, the Zodiac is not a puzzle. It is a loss that was never answered, and a killer who was never held to account.
+
+[chapter: The Verdict]
+
+So, who was the Zodiac?
+
+The honest answer is that, as of today, nobody knows for certain. Two of his four ciphers have been solved, and neither revealed his name. One amateur codebreaker now says the third does, but that claim has not been confirmed by investigators. Suspects have come and gone. The case remains open.
+
+[quote: The case remains open and there is no new information to report. | FBI spokesperson, 2021]
+
+What we do know is this. Between 1968 and 1969, a man attacked seven people in Northern California, killing five. He taunted police and the public for years, and then he disappeared into history. If he is still alive, he would be a very old man. More likely, he has already died, taking his name with him.
+
+Perhaps one day, a DNA test, a document, or a solved cipher will finally give his victims' families an answer. Until then, the Zodiac case remains one of the most famous unsolved crimes in the world.
+
+Who do you think the Zodiac was? Do you find the newest cipher claim convincing? Tell me in the comments, and please, keep the discussion respectful to the victims and their families.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

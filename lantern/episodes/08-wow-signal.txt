@@ -1,0 +1,305 @@
+TITLE: The Wow! Signal: 72 Seconds From Deep Space That Never Came Back
+SUBTITLE: One night in 1977, a radio telescope heard something. An astronomer circled it and wrote one word.
+THUMB: 72 Seconds / From Space | The Wow! Signal
+HOOK: On 15 August 1977, a radio telescope in Ohio picked up a powerful, narrow signal from the direction of the constellation Sagittarius. It lasted 72 seconds. The astronomer who found it circled it and wrote Wow! in the margin. It has never been detected again. Was it aliens, or something stranger? This is the full story, including the latest science.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: wow signal, seti, aliens, space mystery, unsolved mysteries
+SOURCES:
+Méndez, A., Ortiz Ceballos, K. and Zuluaga, J. (2024). Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal. arXiv:2408.08513.
+Planetary Habitability Laboratory, University of Puerto Rico at Arecibo. The Arecibo Observatory reveals new explanation for the Wow! Signal.
+Phys.org (2024). The Wow! Signal deciphered: it was hydrogen all along, study says.
+National Geographic. This mysterious radio signal has puzzled astronomers for nearly 50 years.
+Big Ear Radio Observatory / North American AstroPhysical Observatory records (Ehman's account of the signal).
+---
+[title]
+
+A few days after the fifteenth of August, 1977, an astronomer named Jerry Ehman sat at his kitchen table in Ohio, working through a stack of computer printouts. They were long sheets of paper covered in rows of numbers and letters, the record of what a large radio telescope had heard as it scanned the sky.
+
+It was slow, repetitive work. Most of the numbers were ones, twos and blank spaces: the quiet hiss of the universe.
+
+Then he saw something that made him stop.
+
+[doc: Big Ear printout, 15 August 1977 | 6 E Q U J 5 ; Circled in red pen ; Note in the margin: Wow!]
+
+In one column, a sequence of characters jumped out: six, E, Q, U, J, five. In the code the telescope used, those characters meant a signal that rose sharply, far above the background noise, peaked, and then faded away. It was exactly the shape you would expect from a powerful signal coming from a single point in space as the telescope swept past it.
+
+Ehman picked up a red pen, circled the characters, and wrote a single word in the margin.
+
+Wow!
+
+[fact: 72 seconds | The length of the signal. It has never been detected again.]
+
+It became the most famous signal in the history of the search for extraterrestrial intelligence. It lasted seventy-two seconds. It came from the direction of the constellation Sagittarius. It was close to a frequency that many scientists had predicted aliens might use to contact us.
+
+And it has never been heard again.
+
+Tonight, on The Lantern Files, we are going to look closely at the Wow! signal. What exactly was detected, why it excited scientists so much, why it is so hard to explain, and the latest scientific research, including a 2024 study that may have found a natural cause, one stranger and more beautiful than many people expected.
+
+[chapter: The Big Ear]
+
+[map: 40.25, -83.04, 8 | Big Ear Radio Observatory, Delaware, Ohio]
+
+The signal was detected by a radio telescope known as the Big Ear, at Ohio State University. It stood near the town of Delaware, Ohio, north of Columbus.
+
+The Big Ear did not look like the dish-shaped radio telescopes most people imagine. It was a huge flat reflector and a curved reflector, facing each other across a field covered in aluminium, about the size of three football fields. Radio waves from space bounced off the flat reflector onto the curved one, and were focused onto detectors, called feed horns, in between.
+
+[list: How the Big Ear worked | Fixed to the ground, it could not move ; It used Earth's rotation to scan the sky ; Each point passed through its view in about 72 seconds ; Two feed horns listened, a few minutes apart |]
+
+The telescope could not move in the way a dish can. Instead, it pointed at a fixed strip of sky, and let the rotation of the Earth carry the stars across its view. As a result, any fixed point in the sky would pass through the telescope's field of view in about seventy-two seconds.
+
+And that is the key to understanding the Wow! signal. A signal from a fixed point in space would rise steadily over about thirty-six seconds, as the telescope's view swept toward it, peak in the middle, and then fall over the next thirty-six seconds. That is exactly what the Wow! signal did.
+
+[fact: 1973 | The Big Ear begins searching for signals from extraterrestrial civilisations.]
+
+From 1973, the Big Ear was used for one of the first long-running projects in the search for extraterrestrial intelligence, often called SETI. Volunteers like Jerry Ehman examined its printouts, looking for anything unusual.
+
+[chapter: How SETI Began]
+
+[fact: 1960 | Frank Drake points a radio telescope at two nearby stars, in the first modern search for alien signals.]
+
+The idea of listening for alien radio signals is younger than you might think.
+
+In 1960, a young American astronomer named Frank Drake used an eighty-five-foot radio telescope at Green Bank, in West Virginia, to listen to two nearby Sun-like stars, Tau Ceti and Epsilon Eridani. He called it Project Ozma, after the princess of the land of Oz. He listened for several weeks, tuned near the hydrogen line. He heard nothing unusual.
+
+But Project Ozma launched a new field of science. A year later, Drake wrote down a famous formula, now called the Drake equation, to estimate how many civilisations in our galaxy might be able to communicate with us. It multiplied together factors such as how many stars form, how many have planets, how many planets could support life, how many develop intelligence, and how long technological civilisations last.
+
+[list: The Drake equation asks | How many stars form each year? ; How many have planets? ; How many planets could support life? ; How many develop intelligence and technology? ; How long do they keep transmitting? |]
+
+Nobody knew the answers then, and we still do not know most of them today. But the equation turned a wild question into a scientific one. And it inspired a generation of astronomers to start listening.
+
+[atmos: Listening for others]
+
+By the 1970s, several observatories, including the Big Ear in Ohio, were scanning the sky for artificial signals. The search was cheap, often run by volunteers, and frequently mocked. But its supporters argued that the payoff, if anything was found, would be one of the greatest discoveries in human history.
+
+So when Jerry Ehman saw that sequence of characters on the printout in 1977, he knew exactly what it might mean.
+
+[chapter: Why the Hydrogen Line Matters]
+
+[fact: 1420 MHz | The natural radio frequency of hydrogen, the most common element in the universe.]
+
+To understand why scientists were so excited, we need to talk about hydrogen.
+
+Hydrogen is the most common element in the universe. Clouds of cold hydrogen gas fill the space between the stars. And these clouds give off a faint natural radio signal at a very specific frequency: about fourteen hundred and twenty megahertz. Astronomers call this the hydrogen line.
+
+In 1959, two physicists, Giuseppe Cocconi and Philip Morrison, published a famous paper suggesting that if alien civilisations wanted to contact other worlds, they might choose a frequency near the hydrogen line. Any technological civilisation would know about hydrogen. And the radio sky is relatively quiet around that frequency. It would be a natural meeting point.
+
+[atmos: The hydrogen line]
+
+Partly because of this idea, many searches for alien signals focused on frequencies near the hydrogen line. That is where the Big Ear was listening in 1977.
+
+The Wow! signal appeared very close to it.
+
+[chapter: What Made It Special]
+
+[list: Why the signal stood out | Very strong, about 30 times the background ; Very narrow in frequency ; Close to the hydrogen line ; Matched the pattern of a point in space |]
+
+The Wow! signal had several features that made it extraordinary.
+
+First, it was strong. At its peak, it was around thirty times stronger than the normal background noise.
+
+Second, it was narrow. Natural radio sources in space, like stars and galaxies, usually spread their energy across a broad range of frequencies. The Wow! signal was concentrated in a very narrow band. For many scientists, a narrowband signal like this was the hallmark of technology, like a radio transmitter.
+
+Third, it was close to the hydrogen line, the frequency that SETI researchers had long considered the most likely for an alien beacon.
+
+And fourth, its shape matched what you would expect from a source fixed among the stars, not a satellite or an aircraft moving across the sky.
+
+[quote: Wow! | Jerry Ehman, written on the printout, 1977]
+
+Put together, it looked almost exactly like what SETI researchers had been hoping to find.
+
+[chapter: Reading 6EQUJ5]
+
+[doc: The Big Ear intensity code | 1 to 9: weak to moderate ; A to Z: 10 to 35 ; 6 E Q U J 5 = 6, 14, 26, 30, 19, 5 ; Peak: U, about 30 | Signal strength]
+
+Let us decode those famous characters, because they tell us exactly what the telescope saw.
+
+The Big Ear's computer printed the strength of the signal in each channel every twelve seconds or so. To save space, it used a single character for each number. Blank spaces and the digits one to nine meant weak to moderate signals. For stronger signals, it switched to letters: A meant ten, B meant eleven, and so on, all the way up to Z.
+
+Most of the printout was filled with ones, twos and blanks. The background noise of space.
+
+The Wow! signal read six, E, Q, U, J, five. That means the signal strength went six, then fourteen, then twenty-six, then thirty, then nineteen, then five. In other words, it rose steeply, peaked at around thirty times the background level, and then fell away again, over about seventy-two seconds.
+
+[fact: A perfect curve | The rise and fall matched exactly what a source fixed in space would produce.]
+
+That smooth rise and fall is what made Ehman's heart jump. A random burst of interference would usually look ragged, or appear across many channels. This signal sat in a single narrow channel, and its shape followed almost perfectly the curve that the telescope's design predicted for a point source passing through its view.
+
+[atmos: The printout]
+
+There is one more detail that has been debated for decades: the signal's exact frequency. Because of the way the Big Ear's channels were arranged, there were two possible values recorded in different sources. Later analysis of the original data by Ehman and others settled on a frequency very close to fourteen hundred and twenty megahertz, the hydrogen line itself.
+
+[chapter: The Problem]
+
+[doc: The two feed horns | Horn one and horn two pointed at slightly different areas ; Any fixed source should appear in both ; A few minutes apart ; The Wow! signal appeared in only one | Unexplained]
+
+But there was a problem. A very big one.
+
+The Big Ear had two feed horns, pointing at slightly different areas of sky. As the Earth turned, any fixed source in space should have passed through the first horn's view, and then, a few minutes later, the second.
+
+The Wow! signal appeared in only one of them.
+
+That meant one of two things. Either the source switched on or off in the few minutes between the two horns' views, or it was not a fixed source at all. And because of the way the data was recorded, it was not even possible to say for certain which of the two horns had picked it up. That means there are two possible positions for the source in the sky, both in the constellation Sagittarius.
+
+[map: -27.0, 0.0, 60 | Constellation Sagittarius, toward the centre of our galaxy]
+
+There is another important limitation. In 1977, the telescope recorded only the strength of the signal, in one narrow channel. It did not record the signal itself in a way that could be analysed for patterns or messages. So even if it was an alien transmission, there is no way to know what, if anything, it said.
+
+[chapter: The Search to Hear It Again]
+
+[fact: Never repeated | Dozens of searches since 1977 have found nothing.]
+
+If the Wow! signal came from aliens, perhaps it was a beacon, sweeping the sky like a lighthouse, and it would come back. So astronomers went looking.
+
+Jerry Ehman and his colleagues pointed the Big Ear at the same region dozens of times over the following months. Nothing.
+
+In later decades, a researcher named Robert Gray devoted years to the search. He used the Very Large Array in New Mexico, one of the most sensitive radio telescope systems in the world, and other telescopes in Australia, to look at the region for hours at a time. Nothing.
+
+Other teams searched using new telescopes and better equipment. Nothing.
+
+The Wow! signal, whatever it was, had never returned.
+
+[chapter: Could We Even Hear Aliens?]
+
+[fact: Hundreds of light years | Even a nearby civilisation would need enormous power to reach us.]
+
+Before we look at the explanations, let us ask a simpler question. If an alien civilisation were out there, how hard would it be to hear them?
+
+Radio signals spread out as they travel. A signal that is strong near its source becomes extraordinarily weak over the distances between stars. The everyday radio and television signals that leak from Earth would be almost impossible to detect from even the nearest stars with telescopes like ours.
+
+So, for us to detect an alien signal, it would probably need to be deliberately powerful and focused: a beacon, aimed in our direction, using huge amounts of energy. The Wow! signal, if it came from far away in Sagittarius, would have required a transmitter far more powerful than anything humanity has ever built.
+
+[atmos: A beam sweeping the galaxy]
+
+That is not impossible. A civilisation more advanced than ours might use power on a scale we can barely imagine. Or it might send a narrow beam toward promising stars in turn, so that each star receives only a brief pulse. In that case, catching a signal once and never again is exactly what you might expect, unless you happen to be listening at the right moment when the beam comes round again.
+
+There is also the question of time. Our civilisation has been sending strong radio signals into space for only about a hundred years. If other civilisations go through a similar radio-loud phase, perhaps it is short. Two civilisations might simply miss each other, like ships passing in the night, separated not just by space, but by time.
+
+All of this means that a single signal, never repeated, is both exciting and frustrating. It could be the most important event in history. Or it could be nothing at all.
+
+[chapter: The Explanations]
+
+[list: Possible explanations | An alien transmission ; Interference from Earth ; A comet ; A natural cosmic event | 1]
+
+So what could it have been? Let us look at the main possibilities.
+
+The first, of course, is that it really was a signal from an alien civilisation. It had many of the features scientists had predicted. Perhaps it was a powerful beacon that swept past Earth once. Perhaps it was a one-time transmission, or a signal that is only rarely directed toward us.
+
+The problem is that a single, unrepeated observation is very weak evidence. In science, an extraordinary claim needs to be confirmed. And without a second detection, there is no way to study the source or rule out other causes.
+
+[list: Possible explanations | An alien transmission ; Interference from Earth ; A comet ; A natural cosmic event | 2]
+
+The second explanation is interference. Some radio astronomers, including the SETI Institute's Seth Shostak, have long suspected that the most likely cause was a signal from Earth, perhaps reflected off a piece of space debris or a satellite, which happened to fall at that frequency.
+
+But this explanation also has problems. The frequency near the hydrogen line is protected by international agreement, and transmitters are not supposed to use it. And the signal's shape matched a source fixed in the sky, not something moving.
+
+[list: Possible explanations | An alien transmission ; Interference from Earth ; A comet ; A natural cosmic event | 3]
+
+The third explanation came in 2016 and 2017, when a researcher named Antonio Paris suggested that the signal came from a comet, surrounded by a cloud of hydrogen gas, which happened to be passing through that region of the sky in 1977.
+
+The idea received a lot of media attention. But many astronomers criticised it. They pointed out that comets do not produce strong, narrow signals at the hydrogen line of the kind the Big Ear detected, and that the comets proposed were not in the right position. Most scientists today do not accept the comet theory.
+
+[chapter: A Sun-Like Star]
+
+[fact: 2022 | An amateur astronomer finds a sun-like star in the area the signal came from.]
+
+In 2022, an amateur astronomer named Alberto Caballero searched catalogues of stars in the region of the sky where the signal came from. He was looking for stars similar to our Sun, which might be good candidates for hosting habitable planets.
+
+He found one: a star known by its catalogue number, 2MASS 19281982 minus 2640123, about eighteen hundred light years away. It is very similar to our Sun.
+
+That does not mean the star sent the signal. There may be many other stars in the area, too faint to be catalogued. But it gave SETI researchers a specific target to study.
+
+[chapter: The 2024 Breakthrough]
+
+[doc: Arecibo Wow! I, 2024 | Authors: Abel Méndez, Kevin Ortiz Ceballos, Jorge Zuluaga ; Data from the Arecibo Observatory, 2017 to 2020 ; Narrowband signals near the hydrogen line ; Coming from cold hydrogen clouds]
+
+Then, in August 2024, a team led by the astrobiologist Abel Méndez, of the Planetary Habitability Laboratory at the University of Puerto Rico at Arecibo, published a new study. And it proposed an explanation that nobody had considered before.
+
+The team was searching old data from the Arecibo Observatory, the giant radio telescope in Puerto Rico, which collapsed in 2020. They were looking at observations of nearby stars, made between 2017 and 2020.
+
+In that data, they found something remarkable. Narrow signals near the hydrogen line, very similar in shape to the Wow! signal, but much weaker. And they were coming from small, cold clouds of hydrogen gas in our own galaxy.
+
+[fact: 100 times weaker | The signals Arecibo found were similar to Wow!, but far fainter.]
+
+These clouds, it turns out, can produce narrow signals at the hydrogen line, not broad ones. That challenges one of the main reasons scientists thought the Wow! signal had to be artificial.
+
+So what could make one of these clouds suddenly flare up to a brightness strong enough to produce the Wow! signal?
+
+[chapter: A Cosmic Flash]
+
+[list: The proposed sequence | A cold hydrogen cloud sits in space ; A distant magnetar releases a huge flare ; Radiation hits the cloud ; The cloud briefly brightens at the hydrogen line |]
+
+The team's answer involved one of the most extreme objects in the universe: a magnetar.
+
+A magnetar is a type of neutron star, the collapsed core of a dead star, only about twenty kilometres across, but heavier than our Sun, with a magnetic field billions of times stronger than anything on Earth. Magnetars sometimes release enormous flares of energy.
+
+The researchers proposed that, in 1977, a powerful flare from a magnetar or a similar object behind a cold hydrogen cloud struck the cloud. The burst of radiation stimulated the hydrogen to release its energy all at once, in a single direction, causing the cloud's hydrogen line to brighten suddenly, like a laser, but for radio waves.
+
+[fact: A cosmic maser | A natural flash of radio light, like a laser in space.]
+
+Scientists call this kind of natural, laser-like emission a maser. The flare, the researchers suggested, might have lasted for seconds or minutes, long enough for the Big Ear to catch it once, but not long enough to still be there when the second feed horn looked.
+
+[quote: The first documented instance of an astrophysical maser-like flare. | Méndez and colleagues, 2024, describing what the signal might be]
+
+If they are right, the Wow! signal was not a message from aliens. But it would be something remarkable in its own right: the first time anyone had recorded this kind of natural cosmic flash.
+
+[chapter: Not Everyone Is Convinced]
+
+The 2024 study has been widely discussed, and many researchers find it intriguing. But it is not the final word.
+
+[list: Open questions | No magnetar has been found at the right spot ; A rare event, hard to confirm ; The original signal cannot be re-examined ; Interference has never been ruled out |]
+
+The theory requires a rare combination of events: a cold hydrogen cloud and a powerful flare source lined up just right. No one has yet found the specific source responsible. The original 1977 data cannot be studied in more detail, because the telescope did not record enough information.
+
+And some scientists still suspect interference from Earth is the simplest explanation.
+
+The authors themselves describe their idea as a hypothesis that can be tested. If they are right, future telescopes, watching the hydrogen line carefully, might catch another flare like the Wow! signal, from a cloud somewhere else in the galaxy. That would be a powerful confirmation.
+
+[chapter: Listening Today]
+
+[list: The modern search | Breakthrough Listen, launched 2015 ; Billions of radio channels at once ; Machine learning to spot unusual signals ; New telescopes coming online |]
+
+The search for signals like the Wow! has changed enormously since 1977.
+
+In 2015, the Breakthrough Listen project was launched, with a commitment of one hundred million dollars over ten years. It uses some of the world's largest radio telescopes to survey nearby stars and the centre of our galaxy, scanning billions of radio channels at the same time. Where the Big Ear recorded fifty channels, modern instruments record billions.
+
+Today, scientists also use machine learning to sift through huge amounts of data, looking for signals that stand out from the noise. And they have learned a great deal about the kinds of false alarms that can fool them: signals from satellites, aircraft, mobile phones, microwave ovens and even faulty equipment.
+
+[fact: BLC1 | A 2019 candidate signal from Proxima Centauri. It was traced back to human interference.]
+
+In 2020, news broke of a candidate signal, called BLC1, apparently coming from the direction of Proxima Centauri, our nearest neighbouring star. It caused excitement around the world. But after careful analysis, the Breakthrough Listen team concluded it was almost certainly interference from human technology on Earth.
+
+That case is a reminder of why scientists are so careful with the Wow! signal. A single, unrepeated detection cannot rule out interference completely. Modern searches are designed so that any promising signal can be checked again quickly, with other telescopes, before anyone gets too excited.
+
+[atmos: Billions of channels]
+
+And yet, despite all this progress, nothing as striking as the Wow! signal has ever been found. Forty years of better technology, bigger telescopes and smarter software have not produced another moment quite like the one Jerry Ehman had at his kitchen table.
+
+[chapter: What Happened to the Big Ear]
+
+[fact: 1998 | The Big Ear is demolished. The land becomes part of a golf course.]
+
+The Big Ear itself no longer exists. In the 1990s, the land it stood on was sold to developers, and in 1998, the telescope was demolished. The site became part of a golf course.
+
+Jerry Ehman remained modest about his discovery for the rest of his career. He was careful not to claim that it was an alien signal. Over the years, he said that he hoped it was, but that a single detection is not enough to draw conclusions.
+
+The original printout, with its red circle and the word Wow!, has become an icon. It has appeared in books, documentaries and museums around the world, and even inspired a reply. In 2012, on the signal's thirty-fifth anniversary, the Arecibo Observatory transmitted a response toward the region in Sagittarius, carrying thousands of short messages from people on Earth.
+
+[chapter: The Verdict]
+
+So, what was the Wow! signal?
+
+We still do not know for certain. For more than four decades, it has been the most famous candidate for a message from another civilisation. Its strength, its narrow frequency, and its timing made it look exactly like what scientists had been hoping to find.
+
+Today, the most interesting scientific explanation is not aliens, but something we did not know existed until recently: a natural cosmic flash, produced when a burst of energy struck a cold cloud of hydrogen in our galaxy.
+
+[atmos: Listening to the sky]
+
+And yet, the mystery is not completely closed. The source has never been found, and the signal has never returned. Perhaps one day, as new telescopes listen to the sky, we will hear something like it again. And this time, we will be ready to record every detail.
+
+Until then, the Wow! signal remains seventy-two seconds of mystery, and one word, written in red ink, by a man at his kitchen table, who saw something no one had ever seen before.
+
+What do you think the Wow! signal was? Aliens, interference, or a natural cosmic flash? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.
