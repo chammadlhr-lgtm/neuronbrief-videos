@@ -147,6 +147,7 @@ def scene_map(lat, lon, span, label, seed=3, extra=None):
     fig = plt.figure(figsize=(BIG[0] / dpi, BIG[1] / dpi), dpi=dpi)
     ax = fig.add_axes([0, 0, 1, 1])
     fig.patch.set_facecolor("#0b0e13"); ax.set_facecolor("#0b0e13")
+    span = max(span, 40.0)   # very small spans show only empty land or sea at this map resolution
     coslat = max(0.25, math.cos(math.radians(lat)))
     half_w = span / 2
     half_h = half_w * BIG[1] / BIG[0] * coslat
@@ -156,7 +157,7 @@ def scene_map(lat, lon, span, label, seed=3, extra=None):
     w.plot(ax=ax, color="#1d232b", edgecolor="#4a5562", linewidth=1.1)
     ax.set_aspect("auto")
     ax.set_xlim(lon - half_w, lon + half_w)
-    ax.set_ylim(lat - half_h * 1.3, lat + half_h * 0.7)
+    ax.set_ylim(lat - half_h * 0.85, lat + half_h * 1.15)
     # graticule
     step = 1 if span <= 12 else 5 if span <= 60 else 15
     for gx in np.arange(math.floor((lon - span) / step) * step, lon + span, step):
@@ -179,10 +180,10 @@ def scene_map(lat, lon, span, label, seed=3, extra=None):
     atm = atmosphere(seed, glow=(0.5, 0.5), strength=0.0)
     img = Image.blend(img, atm, 0.18)
     d = ImageDraw.Draw(img, "RGBA")
-    d.rectangle([0, BIG[1] - 280, BIG[0], BIG[1]], fill=(8, 10, 13, 200))
-    d.text((220, BIG[1] - 250), label.upper(), font=font("title", 64), fill=WHITE)
+    d.rectangle([0, 0, BIG[0], 300], fill=(8, 10, 13, 200))
+    d.text((220, 175), label.upper(), font=font("title", 64), fill=WHITE)
     ns = "N" if lat >= 0 else "S"; ew = "E" if lon >= 0 else "W"
-    d.text((224, BIG[1] - 168), f"{abs(lat):.2f}° {ns}   {abs(lon):.2f}° {ew}", font=font("type", 38), fill=AMBER)
+    d.text((1500 - 0, 192), f"{abs(lat):.2f}° {ns}   {abs(lon):.2f}° {ew}", font=font("type", 38), fill=AMBER)
     return brand_mark(img)
 
 
