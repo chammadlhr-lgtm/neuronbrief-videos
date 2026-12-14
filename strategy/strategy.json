@@ -18,7 +18,7 @@
   },
   "slot_formats": null,
   "overrides": {},
-  "uploads_paused_until": "2099-12-31",
+  "uploads_paused_until": null,
   "monthly_upload_cap": 90,
   "learnings": [
     "Tiny sample: only 4 videos are 48h+ old (A x2, C x1, legacy x1); channel has 282 views and 0 subscribers, so no format verdict yet.",
