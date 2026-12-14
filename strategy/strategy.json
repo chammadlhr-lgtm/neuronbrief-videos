@@ -17,7 +17,23 @@
     "E": "Myth vs fact"
   },
   "slot_formats": null,
-  "overrides": {},
+  "overrides": {
+    "2026-12-14": [
+      "A"
+    ],
+    "2026-12-15": [
+      "A"
+    ],
+    "2026-12-16": [
+      "A"
+    ],
+    "2026-12-17": [
+      "A"
+    ],
+    "2026-12-18": [
+      "A"
+    ]
+  },
   "uploads_paused_until": null,
   "monthly_upload_cap": 90,
   "learnings": [
@@ -32,5 +48,16 @@
   "zapier_free_until": "2027-01-05T17:00:00Z",
   "monthly_task_budget": 95,
   "competitor_notes": [],
-  "hits": []
+  "hits": [
+    {
+      "video_id": "QklKhYri1ds",
+      "format": "A",
+      "topic_type": "AI safety test result: a hard number from a named lab (hidden failure behind a passing score)",
+      "date": "2026-12-12",
+      "views_at_detection": 200,
+      "baseline_median": 14.5,
+      "multiple": 13.8,
+      "detected": "2026-12-14"
+    }
+  ]
 }

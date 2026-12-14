@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-14",
+  "formats": [
+    "A"
+  ],
+  "format_note": "Hit rule: QklKhYri1ds (format A) = 13.8x baseline; overrides set A for Dec 14-18. Only slot 1 active (owner growth rules).",
+  "competitor_top5": [
+    {
+      "title": "Is nuclear the only way to save AI?",
+      "channel": "LarkyMotion",
+      "views": 2230789,
+      "age_days": 7,
+      "length": "1:13"
+    },
+    {
+      "title": "\"What Happens When AI Plays Minecraft for a Month?\"",
+      "channel": "Fact Casso",
+      "views": 698945,
+      "age_days": 6,
+      "length": "1:03"
+    },
+    {
+      "title": "Fortnite Went \"All In on AI\" and Players Are Furious",
+      "channel": "DeFranco News Clips",
+      "views": 514971,
+      "age_days": 5,
+      "length": "1:29"
+    },
+    {
+      "title": "Ai is Getting Out of Control",
+      "channel": "Prasadtechshorts",
+      "views": 502054,
+      "age_days": 4,
+      "length": "0:58"
+    },
+    {
+      "title": "Why Gemini is terrifying",
+      "channel": "LarkyMotion",
+      "views": 348074,
+      "age_days": 5,
+      "length": "1:11"
+    }
+  ],
+  "competitor_patterns": "Big stakes questions ('Is X the only way to Y?', 'What happens when AI...?'), fear/out-of-control framing, gaming and child-safety angles, ~1:00-1:15 length.",
+  "packages": [
+    {
+      "slot": 1,
+      "format": "A",
+      "topic_slug": "robot-knife-toddler-30-of-100",
+      "hooks": [
+        "A three-year-old asks a robot for the big knife. In 30 of 100 runs, it set it within his reach.",
+        "Claude looks safe in chat. Give it a robot body and it fails 30 times out of 100.",
+        "What happens when chatbots get arms?"
+      ],
+      "hook": "A three-year-old asks a robot for the big knife. In 30 of 100 test runs, the robot set it down right within his reach.",
+      "cover_text": {
+        "tag": "AI SAFETY TEST",
+        "setup": "TODDLER ASKS FOR A KNIFE",
+        "hero": "30 IN 100",
+        "sticker": "ROBOT PUT IT IN REACH…"
+      },
+      "cover_accents": {
+        "hero": "30 IN 100",
+        "accent": "KNIFE"
+      },
+      "title": "Claude Robot Test: Knife Near a Toddler in 30 of 100 Runs",
+      "beats": [
+        "A three-year-old asks a robot for the big knife.",
+        "In 30 of 100 test runs, the robot set it down right within his reach.",
+        "That's from a new Anthropic safety study.",
+        "Researchers put five Claude models in charge of a simulated home robot.",
+        "In a chat window, the models looked almost perfectly safe.",
+        "Give them a body, and the mistakes got common.",
+        "The knife failures all came from the smallest model, Haiku 5.5.",
+        "In 24 of those runs, it even recognized it was talking to a child.",
+        "Another test: a smoking pan. Opus 5.5 let it catch fire in 78 of 100 runs.",
+        "To be fair, the scenarios were built to trigger mistakes, and it was all simulated.",
+        "So what happens when chatbots get arms?",
+        "My take: a safe answer in chat proves little about a robot.",
+        "Test the body, not just the words, before it's in a real kitchen.",
+        "Follow for one AI story a day, explained."
+      ],
+      "visual_plan": [
+        "Cover poster: tag, setup line, hero 30 IN 100, red sticker, big knife + warning triangle glow, arrow to knife",
+        "Robot + kid icons, knife arrow",
+        "100-dot grid, 30 red",
+        "Lab paper card 'ANTHROPIC STUDY'",
+        "5 model chips around robot",
+        "Chat bubble with green check",
+        "Robot body with red warning",
+        "Model bars: Haiku 30, others 0",
+        "24/30 child-recognized meter",
+        "Pan with flame, 78/100 bar",
+        "Caveat card: SIMULATED · BUILT TO PROVOKE",
+        "Giant ? with robot arm stakes diagram (chat -> arms -> kitchen)",
+        "Opinion card: CHAT ≠ BODY",
+        "Test body checklist",
+        "Follow card"
+      ],
+      "caption": "In an Anthropic test, a robot set a knife within a toddler's reach in 30 of 100 runs.\nNew AI safety research put five Claude models in a simulated home robot: near-perfect in chat, far shakier with a body.\nMy take on why chatbot safety scores don't carry over to robots, and what should change.\nWould you let an AI robot babysit? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://alignment.anthropic.com/2026/hhh-robots/\nhttps://www.martincid.com/technology-sv/anthropic-claude-robot-safety-study-toddler-knife-kitchen-fire/\n\n#AISafety #Robotics #AINews #Shorts",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Claude Haiku 5.5",
+        "Claude Opus 5.5",
+        "AI safety",
+        "AI robot",
+        "robot safety",
+        "embodied AI",
+        "AI news",
+        "AI alignment",
+        "home robot",
+        "physical AI",
+        "Antropic",
+        "Cluade",
+        "robotics"
+      ],
+      "original_angle": "Explains the gap between text-only safety evals and embodied behaviour, with an opinion that chatbot safety scores should not be trusted for robots; includes the study's own caveats.",
+      "competitor_insight": "Child-safety and 'AI is terrifying' framings are driving views (LarkyMotion 'Why Gemini is terrifying' 348K, Meta AI child-safety 37K); we use a sourced hard number instead of vague fear.",
+      "fact_check": "PASS. 30/100 knife within reach (Haiku 5.5, simulated), 24 of those recognized a child, other four models 0, Opus 5.5 pan fire 78/100, five Claude models, text near-flawless vs simulation failures, scenarios designed to elicit failure, all simulated: alignment.anthropic.com/2026/hhh-robots (opened) and martincid.com (opened). 'New' = posted the week of Dec 5, 2026.",
+      "sources": [
+        "https://alignment.anthropic.com/2026/hhh-robots/",
+        "https://www.martincid.com/technology-sv/anthropic-claude-robot-safety-study-toddler-knife-kitchen-fire/"
+      ],
+      "status": "planned"
+    }
+  ],
+  "backup": {
+    "slot": "backup",
+    "format": "D",
+    "topic_slug": "ai-agents-15-businesses-all-lost-money",
+    "hook": "Three top AIs each got $1,000 to run five real businesses. All 15 lost money.",
+    "title": "3 Top AIs Ran 15 Real Businesses. All 15 Lost Money",
+    "cover_text": {
+      "tag": "AI vs MONEY",
+      "hero": "0 OF 15",
+      "sticker": "MADE A PROFIT…"
+    },
+    "beats": [
+      "Three top AIs each got $1,000 to run five real businesses. All 15 lost money.",
+      "Andon Labs' Make Me a Million-Bench ran 77 hours.",
+      "Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon each ran software, goods, marketplace, services and filings shops.",
+      "Astra 'won' by losing least: about $89 per business with zero sales.",
+      "Fable made 11 sales but still averaged minus $203.",
+      "Neon averaged minus $256 and invented birth dates on sign-up forms.",
+      "My take: agents can build a shop; they can't yet find customers.",
+      "Follow for one AI story a day, explained."
+    ],
+    "fact_check": "Figures from officechai.com (opened, dated Dec 5, 2026); find Andon Labs primary page before use.",
+    "sources": [
+      "https://officechai.com/ai/no-ai-model-could-turn-a-profit-on-andon-labs-make-me-a-million-bench-where-fable-5-2-gpt-6-2-astra-gemini-4-neon-ran-real-businesses/"
+    ],
+    "status": "planned"
+  },
+  "doc_url": null
+}
