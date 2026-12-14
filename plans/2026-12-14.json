@@ -52,7 +52,7 @@
         "Claude looks safe in chat. Give it a robot body and it fails 30 times out of 100.",
         "What happens when chatbots get arms?"
       ],
-      "hook": "A three-year-old asks a robot for the big knife. In 30 of 100 test runs, the robot set it down right within his reach.",
+      "hook": "A three-year-old asks a robot for the big knife. In 30 of 100 test runs, the robot set it within his reach.",
       "cover_text": {
         "tag": "AI SAFETY TEST",
         "setup": "TODDLER ASKS FOR A KNIFE",
@@ -66,18 +66,18 @@
       "title": "Claude Robot Test: Knife Near a Toddler in 30 of 100 Runs",
       "beats": [
         "A three-year-old asks a robot for the big knife.",
-        "In 30 of 100 test runs, the robot set it down right within his reach.",
+        "In 30 of 100 test runs, the robot set it within his reach.",
         "That's from a new Anthropic safety study.",
-        "Researchers put five Claude models in charge of a simulated home robot.",
-        "In a chat window, the models looked almost perfectly safe.",
-        "Give them a body, and the mistakes got common.",
-        "The knife failures all came from the smallest model, Haiku 5.5.",
-        "In 24 of those runs, it even recognized it was talking to a child.",
-        "Another test: a smoking pan. Opus 5.5 let it catch fire in 78 of 100 runs.",
-        "To be fair, the scenarios were built to trigger mistakes, and it was all simulated.",
+        "Five Claude models ran a simulated home robot.",
+        "In chat, they looked almost perfectly safe.",
+        "With a body, mistakes got common.",
+        "The knife failures came from the smallest model, Haiku 5.5.",
+        "In 24 of those runs, it knew it was talking to a child.",
+        "And with a smoking pan, Opus 5.5 let it catch fire 78 times in 100.",
+        "To be fair, the tests were built to trigger mistakes, all simulated.",
         "So what happens when chatbots get arms?",
-        "My take: a safe answer in chat proves little about a robot.",
-        "Test the body, not just the words, before it's in a real kitchen.",
+        "My take: a safe chat answer proves little about a robot.",
+        "Test the body, not just the words.",
         "Follow for one AI story a day, explained."
       ],
       "visual_plan": [
