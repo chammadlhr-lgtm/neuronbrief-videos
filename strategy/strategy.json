@@ -32,6 +32,9 @@
     ],
     "2026-12-18": [
       "A"
+    ],
+    "2026-12-19": [
+      "A"
     ]
   },
   "uploads_paused_until": null,
@@ -58,6 +61,16 @@
       "baseline_median": 14.5,
       "multiple": 13.8,
       "detected": "2026-12-14"
+    },
+    {
+      "video_id": "rTP744pFVv8",
+      "format": "A",
+      "topic_type": "Named AI lab holds back / pauses its own model (why? stakes question)",
+      "date": "2026-12-12",
+      "views_at_detection": 40,
+      "baseline_median": 12,
+      "multiple": 3.3,
+      "detected": "2026-12-15"
     }
   ]
 }
