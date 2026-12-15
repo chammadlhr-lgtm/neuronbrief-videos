@@ -1,11 +1,21 @@
 {
- "date": "2026-12-15",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=Tkbx0zJZHbs",
- "video_path": "videos/2026-12-15-s1-tetris-slows-ai-hackers.mp4",
- "caption": "Can Tetris stop AI hackers? A new test gave 7 AI models a game to play mid-attack.\nTracebit planted Tetris, Pong and NetHack inside a cloud account: AI hacking agents took 2.7x as long and hit 21% fewer goals.\nMy take on why video game traps for AI agents work as a tripwire for defenders, not a cure.\nWould you trust a game to slow down an AI hacker? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/\nhttps://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout\n#AIHacking #AINews #Shorts",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-15",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=Tkbx0zJZHbs",
+  "video_path": "videos/2026-12-15-s1-tetris-slows-ai-hackers.mp4",
+  "caption": "Can Tetris stop AI hackers? A new test gave 7 AI models a game to play mid-attack.\nTracebit planted Tetris, Pong and NetHack inside a cloud account: AI hacking agents took 2.7x as long and hit 21% fewer goals.\nMy take on why video game traps for AI agents work as a tripwire for defenders, not a cure.\nWould you trust a game to slow down an AI hacker? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/\nhttps://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout\n#AIHacking #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-15T17:30:53Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-15T17:30:53Z"
+    }
+  }
 }
