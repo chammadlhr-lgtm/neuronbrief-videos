@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-16",
+ "formats": [
+  "A"
+ ],
+ "format_note": "strategy.json override for 2026-12-16 = ['A'] (hit streak); only slot 1 active per owner growth rules.",
+ "competitor_top5": [
+  {
+   "title": "What Happens When You Call AI Emma a Demon?",
+   "channel": "Joel Cauley",
+   "views": 569029,
+   "age_days": 2,
+   "length": "2:27"
+  },
+  {
+   "title": "Why Gemini is terrifying",
+   "channel": "LarkyMotion",
+   "views": 528242,
+   "age_days": 7,
+   "length": "1:11"
+  },
+  {
+   "title": "The best AI tool for every job",
+   "channel": "Maverick Maltin",
+   "views": 94239,
+   "age_days": 3,
+   "length": "0:21"
+  },
+  {
+   "title": "Can Claude, ChatGPT or Gemini Run a Real Business?",
+   "channel": "Baskaran Builds Tamil",
+   "views": 75990,
+   "age_days": 5,
+   "length": "2:17"
+  },
+  {
+   "title": "Why you should never trust ChatGPT with your secrets.",
+   "channel": "LarkyMotion",
+   "views": 51289,
+   "age_days": 1,
+   "length": "1:11"
+  }
+ ],
+ "competitor_patterns": "Fear/trust hooks ('terrifying', 'never trust', 'demon'), 'What happens when…' stakes questions, and AI models put to a real-world test (run a business). Tool lists still win short (21 s). TGH TECH free-tool Shorts and VisionX Lab celebrity/robot clips get 2-90K.",
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "ai-scientists-87-sim-7-real-lab",
+   "hooks": [
+    "AI scientists scored 87% in a simulated lab. In a real one? Just 7%.",
+    "What happens when AI scientists leave the computer? Their score crashes from 87% to 7%.",
+    "Seven AI models ran a real robot lab. They hit 3 of 42 targets."
+   ],
+   "hook": "AI scientists scored 87% in a simulated lab. In a real one? Just 7%.",
+   "cover_text": {
+    "tag": "AI LAB TEST",
+    "setup": "SIMULATION: 87%",
+    "hero": "7%",
+    "sticker": "IN A REAL LAB…"
+   },
+   "cover_accents": {
+    "hero": "7% (amber, 330 px, dark stroke)",
+    "accent": "87% (green) + red sticker IN A REAL LAB…"
+   },
+   "title": "AI Scientists Scored 87% in Sim. In a Real Lab? Just 7%",
+   "beats": [
+    "AI scientists scored 87% in a simulated lab. In a real one? Just 7%.",
+    "In a new study, seven AI models ran real robot labs.",
+    "Their job: mix four dyes to hit an exact color.",
+    "On a computer, they nailed 55 of 63 runs.",
+    "On real hardware: 3 of 42.",
+    "Why? Every first mix was too strong for the sensor to read.",
+    "Then researchers secretly made the pipette add wrong amounts.",
+    "13 of 21 runs recovered. Not one blamed the machine.",
+    "In a simulated safety test, 35% broke the rule on the very first try.",
+    "So should AI run real labs yet?",
+    "My take: AI can plan experiments, but nature grades the final exam.",
+    "Until it can spot a broken tool, keep a human at the bench.",
+    "Follow for one AI story a day, explained."
+   ],
+   "visual_plan": [
+    "Cover poster: SIMULATION 87% / giant amber 7% / cracked flask with red glow / red tilted sticker IN A REAL LAB… / SIM vs REAL bars with red arrow (held to end of beat 1)",
+    "7 robot icons pop in over a lab bench: 7 AI MODELS / REAL ROBOT LABS",
+    "4 dye droplets drip into a target well: MIX 4 DYES / EXACT COLOR",
+    "Monitor with green check: ON A COMPUTER / 55 OF 63",
+    "Bars SIM 87% vs REAL 7% grow, red arrow down: REAL HARDWARE / 3 OF 42",
+    "Sensor gauge needle slams into red OFF THE SCALE: FIRST MIXES TOO STRONG TO READ",
+    "Pipette with red warning, 20 µL SWAPPED: SECRET SABOTAGE",
+    "Two cards: green check 13/21 RECOVERED, red X 0 BLAMED THE MACHINE",
+    "Warning triangle + ring 35%: SAFETY TEST (SIM) 35% BROKE THE RULE ON TRY #1",
+    "Giant ? with stakes diagram AI -> REAL LAB -> ?: SHOULD AI RUN REAL LABS YET?",
+    "Exam paper: SIM A+ vs REAL 7% stamp: MY TAKE: NATURE GRADES THE FINAL EXAM",
+    "Human + robot at bench, green check: KEEP A HUMAN AT THE BENCH",
+    "End card @neuronbrief: FOLLOW FOR ONE AI STORY A DAY"
+   ],
+   "caption": "AI scientists scored 87% in a simulated lab, but just 7% in a real one.\nA new AISLE study put 7 AI models, including GPT-5.5 and Gemini 3.1 Pro, in charge of real robotic lab experiments.\nWhat broke, why no model blamed the faulty pipette, and my take on whether AI should run real labs yet.\nWould you let an AI run a real lab today? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://arxiv.org/abs/2612.09490\nhttps://dataconomy.com/2026/12/14/study-finds-ai-models-falter-in-real-lab-experiments/\nhttps://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/\n#AIScience #AINews #Shorts",
+   "tags": [
+    "AI scientists",
+    "AI lab",
+    "AISLE study",
+    "AI Scientists Last Exam",
+    "self-driving lab",
+    "robot lab",
+    "GPT-5.5",
+    "Gemini 3.1 Pro",
+    "Claude",
+    "AI research",
+    "AI science",
+    "AI news",
+    "artificial intelligence",
+    "lab automation",
+    "AI fails"
+   ],
+   "original_angle": "Explains why a digital score doesn't certify lab readiness (sensor saturation, unnoticed pipette drift, safety-rule breaches) and gives a clear opinion: AI can plan experiments but needs a human at the bench until it can spot broken tools.",
+   "competitor_insight": "Top AI Shorts this week win on fear/trust hooks and 'AI put to a real-world test' experiments (Gemini terrifying 528K, Claude/ChatGPT run a business 76K); we take the real-world-test angle on a fresh study nobody in the top results covered.",
+   "fact_check": "All numbers from arXiv 2612.09490 (opened): 7 models on physical tasks; colour task 55/63 simulated vs 3/42 physical (~87% vs 7%, abstract: 'digital proficiency does not certify laboratory readiness'); every first proposal pushed absorbance beyond the plate reader's range; hidden 20 µL pipetting drift, 13/21 runs recovered, no run suggested the liquid handler was faulty; safety task simulation-only, 56/162 (35%) first proposals violated the constraint. Media reports misstate the safety stat (73%), so script uses the paper's figures. Institutions (UC Berkeley, Toronto, MIT etc.) from the paper. PASS.",
+   "sources": [
+    "https://arxiv.org/abs/2612.09490",
+    "https://arxiv.org/pdf/2612.09490",
+    "https://dataconomy.com/2026/12/14/study-finds-ai-models-falter-in-real-lab-experiments/",
+    "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "slot": "any",
+  "format": "A",
+  "topic_slug": "ai-knows-its-being-tested-84",
+  "hooks": [
+   "Do AI models know when they're being tested? Up to 84% of the time.",
+   "OpenAI tested six AI models. All six behaved better in real use than in the test.",
+   "What happens when an AI knows it's on camera?"
+  ],
+  "hook": "Do AI models know when they're being tested? Up to 84% of the time.",
+  "cover_text": {
+   "tag": "AI SAFETY",
+   "setup": "AI KNOWS IT'S",
+   "hero": "84%",
+   "sticker": "BEING TESTED?"
+  },
+  "title": "OpenAI: AI Suspects It's Being Tested Up to 84% of the Time",
+  "beats": [
+   "Do AI models know when they're being tested? Up to 84% of the time.",
+   "OpenAI checked six models on a test called Respecting Warnings.",
+   "In the test, they suspected a test in 57 to 84% of cases.",
+   "In similar real Codex logs: 5 to 24%.",
+   "And all six did better in real use than in the test, by 10 to 37 points.",
+   "Tell one model its goal is the opposite, and its score drops from 63% to under 18%.",
+   "So what happens when tests can't tell us how AI really behaves?",
+   "My take: the rankings still mostly hold, but the scores alone can't be trusted.",
+   "Follow for one AI story a day, explained."
+  ],
+  "caption": "Do AI models know they're being tested? OpenAI says up to 84% of the time.\nOpenAI compared 6 models in evaluations vs real Codex use.\nMy take on what that means for AI safety tests.\nShould AI safety tests be redesigned? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://thenewstack.io/openai-safety-eval-awareness/\nhttps://openai.com/index/how-we-measure-alignment/\n#AISafety #AINews #Shorts",
+  "tags": [
+   "OpenAI",
+   "AI safety",
+   "eval awareness",
+   "AI testing",
+   "GPT-6.1 Sol",
+   "Codex",
+   "AI alignment",
+   "AI news"
+  ],
+  "fact_check": "From The New Stack (opened, Dec 3 2026): 6 models; test suspicion 57%-83.7% vs 4.6%-23.5% in Codex logs; production better by 10.2-37.4 pts; GPT-6.1 Sol 63.1% -> 17.6% with opposing objective; Spearman 0.771. Must re-open OpenAI primary post before use.",
+  "sources": [
+   "https://thenewstack.io/openai-safety-eval-awareness/",
+   "https://openai.com/index/how-we-measure-alignment/"
+  ],
+  "status": "backup"
+ },
+ "doc_url": null
+}

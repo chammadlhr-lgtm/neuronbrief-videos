@@ -35,6 +35,12 @@
     ],
     "2026-12-19": [
       "A"
+    ],
+    "2026-12-20": [
+      "A"
+    ],
+    "2026-12-21": [
+      "A"
     ]
   },
   "uploads_paused_until": null,
@@ -71,6 +77,16 @@
       "baseline_median": 12,
       "multiple": 3.3,
       "detected": "2026-12-15"
+    },
+    {
+      "video_id": "jdIubCE_UC0",
+      "format": "A",
+      "topic_type": "AI safety test with a hard number from a named lab/model (robot with a dangerous object: X of 100 runs)",
+      "date": "2026-12-14",
+      "views_at_detection": 51,
+      "baseline_median": 12,
+      "multiple": 4.25,
+      "detected": "2026-12-16"
     }
   ]
 }
