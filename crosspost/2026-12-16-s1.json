@@ -1,11 +1,21 @@
 {
- "date": "2026-12-16",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=v8K3tKwrp7Y",
- "video_path": "videos/2026-12-16-s1-ai-scientists-87-sim-7-real-lab.mp4",
- "caption": "AI scientists scored 87% in a simulated lab, but just 7% in a real one.\nA new AISLE study put 7 AI models, including GPT-5.5 and Gemini 3.1 Pro, in charge of real robotic lab experiments.\nWhat broke, why no model blamed the faulty pipette, and my take on whether AI should run real labs yet.\nWould you let an AI run a real lab today? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://arxiv.org/abs/2612.09490\nhttps://dataconomy.com/2026/12/14/study-finds-ai-models-falter-in-real-lab-experiments/\nhttps://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/\n#AIScience #AINews #Shorts",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-16",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=v8K3tKwrp7Y",
+  "video_path": "videos/2026-12-16-s1-ai-scientists-87-sim-7-real-lab.mp4",
+  "caption": "AI scientists scored 87% in a simulated lab, but just 7% in a real one.\nA new AISLE study put 7 AI models, including GPT-5.5 and Gemini 3.1 Pro, in charge of real robotic lab experiments.\nWhat broke, why no model blamed the faulty pipette, and my take on whether AI should run real labs yet.\nWould you let an AI run a real lab today? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://arxiv.org/abs/2612.09490\nhttps://dataconomy.com/2026/12/14/study-finds-ai-models-falter-in-real-lab-experiments/\nhttps://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/\n#AIScience #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-16T17:24:41Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-16T17:24:41Z"
+    }
+  }
 }
