@@ -22,7 +22,16 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 - Streak rule: when an episode at least 48 h old gets at least 3x the channel's median views per day, choose its category for the next 3 new episodes (new cases, same kind of mystery), unless the task prompt's launch step still applies. Record it in lantern/data/strategy.md.
 - Same format every time: one clear case per episode, the case name first in the title, a curiosity line, and a thumbnail that reads at phone size.
 
+## Lantern teaser Reels on Facebook + Instagram (owner, 17 Dec 2026)
+- Accounts: Facebook Page "The Lantern Files" (page 1498592036676531, Zapier FacebookV2CLIAPI connection 02fdc978-a989-83ab-8ea2-ec8fa77b7277) and Instagram @thelanternfile (instagramPageId 17841452765916551, Zapier InstagramBusinessCLIAPI connection 02ef4849-2979-874e-b08e-44c265239dac). Never post Lantern teasers to any other page or account.
+- When: the Lantern daily run, on Monday, Wednesday and Friday (UTC), after its own YouTube work is done. One teaser per teaser day: the most recently posted episode that has no row in lantern/data/social.csv; if every posted episode has one, skip.
+- Make it: `cd lantern && python3 teaser.py <slug>` (cold open cut at a sentence end, 45-80 s, 1080x1920, captions, end card). Add a 2-line cover hook for the slug in lantern/teasers/hooks.json first (short, factual, from the script). Check frame 0 and the end card with one Read of a 3-frame tile. Commit lantern/teasers/<slug>.mp4 + .txt, push, confirm the raw URL returns 200.
+- Until 31 Dec 2026, post through Zapier: Instagram action publish_video (caption = teasers/<slug>.txt) and Facebook action page_video (title = case name + cover hook, description = the hook sentence + the episode's YouTube link + hashtags). If Instagram answers "still processing", do not repost at once: wait 2 minutes, check the account's media (Instagram Make API GET Request on graph.facebook.com/v21.0/17841452765916551?fields=media.limit(3){id,permalink,timestamp}), and repost once only if it is not there.
+- From 1 Jan 2027, do not use Zapier for these: write crosspost/lantern-<date>.json ({"account": "lantern", "date", "video_path": "lantern/teasers/<slug>.mp4", "caption", "platforms": ["instagram", "facebook"]}) and push; the Cross-post Action posts it for free. If its results say skipped_no_credentials, say in the report that the owner still needs to do docs/LANTERN_SOCIAL_SETUP.md.
+- Log every post in lantern/data/social.csv (slug,platform,post_id,url,posted_at_utc,via) with Python's csv module, and list the links in the report.
+
 ## Zapier budget (replaces the "Used" and "Projected" lines in the task prompts)
+- Zapier teaser posts count too: add the rows this month in lantern/data/social.csv with via=zapier to Used. If Used + 2 for a teaser would push Projected over 95, skip the teaser (YouTube uploads come first).
 - Used = rows this calendar month in data/log.csv + lantern/data/log.csv + lantern/data/thumbnails.csv (each upload and each thumbnail is one Zapier task).
 - Projected = used + 1 + 3 x (days left in the month after today): 1 Short + 1 Lantern upload + 1 Lantern thumbnail a day.
 - If projected is over 95: Lantern uploads come first. Neuron Brief does not upload (ready_not_posted) and notifies the owner.

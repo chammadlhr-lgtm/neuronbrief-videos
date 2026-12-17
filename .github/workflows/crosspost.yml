@@ -47,6 +47,9 @@ jobs:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          LANTERN_META_ACCESS_TOKEN: ${{ secrets.LANTERN_META_ACCESS_TOKEN }}
+          LANTERN_IG_USER_ID: ${{ secrets.LANTERN_IG_USER_ID }}
+          LANTERN_FB_PAGE_ID: ${{ secrets.LANTERN_FB_PAGE_ID }}
           REPO: ${{ github.repository }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
           FORCE: ${{ github.event_name == 'workflow_dispatch' && 'true' || 'false' }}

@@ -1,7 +1,9 @@
-"""Post a Neuron Brief Short to Instagram Reels and a Facebook Page via the Meta Graph API.
+"""Post a Short/Reel to Instagram Reels and a Facebook Page via the Meta Graph API.
 
 Usage: python crosspost.py crosspost/<file>.json [...]
-Env: META_ACCESS_TOKEN, IG_USER_ID, FB_PAGE_ID, REPO, DRY_RUN, FORCE
+Env: META_ACCESS_TOKEN, IG_USER_ID, FB_PAGE_ID (Neuron Brief),
+     LANTERN_META_ACCESS_TOKEN (falls back to META_ACCESS_TOKEN), LANTERN_IG_USER_ID, LANTERN_FB_PAGE_ID
+     (The Lantern Files; used when the request has "account": "lantern"), REPO, DRY_RUN, FORCE
 Results are written back into each request file under "results".
 """
 import json, os, sys, time, datetime
@@ -14,6 +16,15 @@ PAGE = os.environ.get("FB_PAGE_ID", "").strip()
 REPO = os.environ.get("REPO", "chammadlhr-lgtm/neuronbrief-videos")
 DRY = os.environ.get("DRY_RUN", "false").lower() == "true"
 FORCE = os.environ.get("FORCE", "false").lower() == "true"
+
+ACCOUNTS = {
+    "neuronbrief": (TOKEN, IG_USER, PAGE),
+    "lantern": (
+        os.environ.get("LANTERN_META_ACCESS_TOKEN", "").strip() or TOKEN,
+        os.environ.get("LANTERN_IG_USER_ID", "").strip() or "17841452765916551",
+        os.environ.get("LANTERN_FB_PAGE_ID", "").strip() or "1498592036676531",
+    ),
+}
 
 
 def now():
@@ -84,7 +95,9 @@ POSTERS = {
 
 
 def handle(path):
+    global TOKEN, IG_USER, PAGE
     req = json.load(open(path))
+    TOKEN, IG_USER, PAGE = ACCOUNTS[req.get("account", "neuronbrief")]
     results = req.setdefault("results", {})
     video_url = f"https://raw.githubusercontent.com/{REPO}/main/{req['video_path']}"
     head = requests.head(video_url, timeout=30, allow_redirects=True)
