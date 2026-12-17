@@ -1,7 +1,80 @@
 {
- "01-dyatlov-pass": ["Nine hikers dead", "Tent cut from inside"],
- "02-mh370": ["239 people", "Never found"],
- "03-flannan-isles": ["Three keepers", "Gone without a trace"],
- "04-mary-celeste": ["Found sailing", "Nobody on board"],
- "05-somerton-man": ["Found dead on a beach", "Every label cut out"]
+ "01-dyatlov-pass": {
+  "a": {
+   "cover": [
+    "Nine hikers dead",
+    "Tent cut from inside"
+   ]
+  }
+ },
+ "02-mh370": {
+  "a": {
+   "cover": [
+    "239 people",
+    "Never found"
+   ]
+  }
+ },
+ "03-flannan-isles": {
+  "a": {
+   "cover": [
+    "Three keepers",
+    "Gone without a trace"
+   ]
+  }
+ },
+ "04-mary-celeste": {
+  "a": {
+   "cover": [
+    "Found sailing",
+    "Nobody on board"
+   ]
+  }
+ },
+ "05-somerton-man": {
+  "a": {
+   "cover": [
+    "Found dead on a beach",
+    "Every label cut out"
+   ],
+   "punch": [
+    [
+     32.9,
+     "No wallet. No ID."
+    ],
+    [
+     39.8,
+     "Every label: gone"
+    ],
+    [
+     68.7,
+     "74 years. No name."
+    ]
+   ],
+   "caption": "Found dead on a beach. Every label cut from his clothes. No wallet, no name, for 74 years. 🕯️\n\nWho was the Somerton Man?"
+  },
+  "b": {
+   "start": 719.2,
+   "end": 783.5,
+   "cover": [
+    "A dead man's code",
+    "Nobody can crack it"
+   ],
+   "punch": [
+    [
+     29.6,
+     "The torn edge matched"
+    ],
+    [
+     46.5,
+     "A secret code"
+    ],
+    [
+     62.4,
+     "Never decoded"
+    ]
+   ],
+   "caption": "A book left in a stranger's car. A torn page that matched the scrap in a dead man's secret pocket. And a pencilled code that has never been solved. 🔍\n\nCould you crack it?"
+  }
+ }
 }
