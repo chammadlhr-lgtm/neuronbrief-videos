@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-17",
+ "formats": [
+  "A"
+ ],
+ "format_note": "override (hit streak) through 2026-12-21; only slot 1 active per owner growth rules",
+ "competitor_top5": [
+  {
+   "title": "Introducing GPT-6.3 Astra",
+   "channel": "OpenAI",
+   "views": 2604234,
+   "age": "6 d",
+   "length": "2:10"
+  },
+  {
+   "title": "AI से दुनिया को खतरा! (AI threat to the world)",
+   "channel": "A2 Motivation by Arvind Arora",
+   "views": 1809826,
+   "age": "1 d",
+   "length": "2:07"
+  },
+  {
+   "title": "Meet Skydive in ChatGPT",
+   "channel": "OpenAI",
+   "views": 1762233,
+   "age": "3 d",
+   "length": "2:20"
+  },
+  {
+   "title": "Tu hija trae a casa a un novio peligroso… ChatGPT se pone SERIO",
+   "channel": "Raptor Gamesxd2",
+   "views": 475755,
+   "age": "2 d",
+   "length": "0:46"
+  },
+  {
+   "title": "La IA socorrista: ¿salvar al niño o al criminal?",
+   "channel": "Raptor Gamesxd2",
+   "views": 286998,
+   "age": "1 d",
+   "length": "1:40"
+  }
+ ],
+ "competitor_patterns": "Official launch clips and fear / moral-dilemma hooks win; tracked channels post trust/danger hooks (LarkyMotion 'never trust ChatGPT with your secrets'), free-tool listicles (TGH TECH) and robot clips (VisionX Lab). Nobody in the top results covered the OpenAI Beal proof.",
+ "hit_check": "Baseline median of 9 Shorts 48h+ old = 12 views (3x = 36). Shorts 2-6 days old: Tkbx0zJZHbs 10, jdIubCE_UC0 52 (already a hit), HCza7j8HeRk 12, W0UpOLfpBcI 12, QklKhYri1ds 200 (hit), rTP744pFVv8 40 (hit). No new hits.",
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "openai-ai-beal-conjecture-1m-proof",
+   "hooks": [
+    "Did an AI just crack a one-million-dollar math problem?",
+    "OpenAI's unreleased model says it proved a conjecture open since 1993.",
+    "A computer just checked an AI's proof of Fermat's bigger cousin. Is the $1M prize next?"
+   ],
+   "hook": "Did an AI just crack a one-million-dollar math problem?",
+   "cover_text": {
+    "tag": "AI NEWS",
+    "setup": "DID AI CRACK A",
+    "hero": "$1M",
+    "sticker": "MATH PROBLEM?"
+   },
+   "cover_accents": {
+    "hero": "$1M (amber, 330 px, dark stroke)",
+    "accent": "red sticker MATH PROBLEM? + green check on Beal equation board"
+   },
+   "title": "Did OpenAI's AI Just Solve a $1 Million Math Problem?",
+   "beats": [
+    "Did an AI just crack a one-million-dollar math problem?",
+    "It's called Beal's conjecture, and it has been unsolved since nineteen ninety-three.",
+    "Think of it as Fermat's Last Theorem's bigger cousin.",
+    "This week, OpenAI quietly posted a forty-five page paper on GitHub.",
+    "Its claim, in plain words: we prove Beal's conjecture.",
+    "The author? An unreleased internal OpenAI model.",
+    "And it's not just words: a separate Lean proof is checked by a computer.",
+    "It even gives Fermat's Last Theorem as a bonus.",
+    "So, is the million-dollar prize claimed? Not yet.",
+    "The prize needs a peer-reviewed proof. Outside experts haven't signed off.",
+    "They must confirm the computer proved the right statement.",
+    "My take: if this holds, AI just went from math student to math discoverer.",
+    "Would you trust a proof no human wrote?",
+    "Follow for one AI story a day, explained."
+   ],
+   "visual_plan": [
+    "0 cover poster: AI NEWS pill, DID AI CRACK A / $1M / red sticker MATH PROBLEM?, Beal equation board + green check + red arrow",
+    "1 BEAL'S CONJECTURE UNSOLVED SINCE 1993 + equation board, SINCE 1993 pill",
+    "2 Fermat's bigger cousin: small Fermat board -> big Beal board",
+    "3 45-page paper stack + 45 PAGES badge",
+    "4 quote card 'We prove Beal's conjecture.' highlighted + arrow",
+    "5 chip with ? : unreleased OpenAI model",
+    "6 Lean proof screen with green checks",
+    "7 Fermat board + green check BONUS",
+    "8 $1M coin + red padlock: NOT YET",
+    "9 checklist: Lean check ✓, peer review …, experts sign-off ✗",
+    "10 FORMAL STATEMENT =? Beal equation",
+    "11 My take: rising bars STUDENT -> DISCOVERER",
+    "12 YES vs NO comment prompt",
+    "13 follow + badge"
+   ],
+   "caption": "Did OpenAI's AI just crack Beal's conjecture, a $1 million math problem?\nAn unreleased OpenAI model wrote a 45-page proof, and a Lean proof checked by computer backs it up.\nWhat's verified, what isn't yet, and my take on AI as a math discoverer.\nWould you trust a proof no human wrote? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://github.com/openai/math/blob/main/lean/docs/385.md\nhttps://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/\nhttps://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/\nhttps://en.wikipedia.org/wiki/Beal_conjecture\n#BealConjecture #AINews #OpenAI #Shorts",
+   "tags": [
+    "Beal conjecture",
+    "Beal's conjecture",
+    "OpenAI",
+    "OpenAI math",
+    "AI math proof",
+    "Fermat's Last Theorem",
+    "Lean proof",
+    "Lean 4",
+    "AI solves math problem",
+    "$1 million math prize",
+    "Beal prize",
+    "AI news",
+    "artificial intelligence",
+    "OpenAI proof",
+    "bael conjecture"
+   ],
+   "original_angle": "Separates what is actually verified (a machine-checked Lean proof of the central theorem) from what is not (peer review, expert sign-off, whether the formal statement matches the conjecture, the prize), and gives an opinion: if it holds, AI moves from math student to math discoverer.",
+   "competitor_insight": "Top AI Shorts this week are official OpenAI launch clips (GPT-6.3 Astra 2.6M, Skydive 1.76M) and fear/moral-dilemma hooks (AI threat 1.8M, ChatGPT 'dangerous boyfriend' 476K); none of the top results cover the Beal proof, so we take a big-money stakes question on a story competitors missed.",
+   "fact_check": "PASS. Beal's conjecture from 1993, $1M prize held by AMS for a peer-reviewed proof (Wikipedia). OpenAI posted manuscripts to its public GitHub math repo Dec 15 with no formal announcement; 45-page paper states 'We prove Beal's conjecture'; written by an unreleased internal OpenAI model (cryptobriefing, unite.ai). Lean formalization proves Beal's conjecture by a different route and yields Fermat's Last Theorem (OpenAI Lean guide 385.md, opened raw). Not peer-reviewed, no outside number theorists confirmed as of upload; experts must check the formal statement matches (cryptobriefing). Prize not claimable yet (cryptobriefing + Wikipedia). Kept 'claim' framing; no claim that the proof is confirmed.",
+   "sources": [
+    "https://raw.githubusercontent.com/openai/math/main/lean/docs/385.md",
+    "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+    "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/",
+    "https://en.wikipedia.org/wiki/Beal_conjecture"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "anthropic-43000-agents-8-per-employee",
+  "hook": "Anthropic now runs 43,000 AI agents at once. That's eight for every employee.",
+  "title": "Anthropic Has 8 AI Agents Per Employee. What Happens Next?",
+  "notes": "Anthropic 'Evidence from scaling agents' (Dec 15): ~43,000 concurrent agents in Oct vs ~5,300 employees; agents author >90% of merged code; one agent team sent 61,435 permission requests in a day; 75% of agent code changes survive a month vs 85% human. Anthropic says counts likely overstate productivity.",
+  "sources": [
+   "https://www.anthropic.com/institute/scaling-agents",
+   "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees"
+  ],
+  "status": "unused"
+ },
+ "doc_url": null
+}
