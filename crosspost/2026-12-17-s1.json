@@ -1,11 +1,21 @@
 {
- "date": "2026-12-17",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=8-O9bQhLqlw",
- "video_path": "videos/2026-12-17-s1-openai-ai-beal-conjecture-1m-proof.mp4",
- "caption": "Did OpenAI's AI just crack Beal's conjecture, a $1 million math problem?\nAn unreleased OpenAI model wrote a 45-page proof, and a Lean proof checked by computer backs it up.\nWhat's verified, what isn't yet, and my take on AI as a math discoverer.\nWould you trust a proof no human wrote? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://github.com/openai/math/blob/main/lean/docs/385.md\nhttps://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/\nhttps://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/\nhttps://en.wikipedia.org/wiki/Beal_conjecture\n#BealConjecture #AINews #OpenAI #Shorts",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-17",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=8-O9bQhLqlw",
+  "video_path": "videos/2026-12-17-s1-openai-ai-beal-conjecture-1m-proof.mp4",
+  "caption": "Did OpenAI's AI just crack Beal's conjecture, a $1 million math problem?\nAn unreleased OpenAI model wrote a 45-page proof, and a Lean proof checked by computer backs it up.\nWhat's verified, what isn't yet, and my take on AI as a math discoverer.\nWould you trust a proof no human wrote? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://github.com/openai/math/blob/main/lean/docs/385.md\nhttps://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/\nhttps://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/\nhttps://en.wikipedia.org/wiki/Beal_conjecture\n#BealConjecture #AINews #OpenAI #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-17T17:28:32Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-17T17:28:32Z"
+    }
+  }
 }
