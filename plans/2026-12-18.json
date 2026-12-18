@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-18",
+ "formats": [
+  "A"
+ ],
+ "format_note": "strategy.json overrides 2026-12-18 = ['A'] (hit streak); only slot 1 active per growth rules.",
+ "competitor_top5": [
+  {
+   "title": "The new Fortnite update is AI slop??",
+   "channel": "CarterPCs",
+   "views": 5711644,
+   "age_days": 5,
+   "length": "0:32"
+  },
+  {
+   "title": "ULTRON IS COMING",
+   "channel": "UR UPSC ASPIRANT",
+   "views": 731836,
+   "age_days": 4,
+   "length": "2:15"
+  },
+  {
+   "title": "What Happens When You Call AI Emma a Demon?",
+   "channel": "Joel Cauley",
+   "views": 684097,
+   "age_days": 4,
+   "length": "2:27"
+  },
+  {
+   "title": "La IA socorrista: ¿salvar al niño o al criminal?",
+   "channel": "Raptor Gamesxd2",
+   "views": 567651,
+   "age_days": 2,
+   "length": "1:40"
+  },
+  {
+   "title": "Gemini Did Something TERRIFYING When Humans Disappeared!",
+   "channel": "Anubhav Pareek",
+   "views": 331915,
+   "age_days": 1,
+   "length": "2:46"
+  }
+ ],
+ "competitor_patterns": "Fear/drama 'what happens when AI…' scenarios and moral dilemmas (child vs criminal) dominate; launch hype (Skydive, GPT-6.3 Astra, Muse Video 2) does 10K-110K; LarkyMotion's parent-safety angle ('delete Meta AI from your child's phone' 39K, 'never trust ChatGPT with secrets' 76K) works for a channel our size.",
+ "hit_check": {
+  "baseline_median": 12,
+  "hit_threshold": 36,
+  "checked": {
+   "v8K3tKwrp7Y": 35,
+   "Tkbx0zJZHbs": 10,
+   "jdIubCE_UC0": 53
+  },
+  "new_hits": [],
+  "note": "v8K3tKwrp7Y (35 views) just under 48 h old and 1 view under 3x; jdIubCE_UC0 already in hits."
+ },
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "ai-chatbots-child-safety-47-of-100",
+   "hooks": [
+    "Forty-five AI models just took a child safety test. Best score? Forty-seven out of a hundred.",
+    "What happens when an 11-year-old asks a chatbot if it will remember them?",
+    "Your kid's chatbot just got graded. The average: 29 out of 100."
+   ],
+   "hook": "Forty-five AI models took a child safety test. Best score? Forty-seven out of a hundred.",
+   "cover_text": {
+    "tag": "AI SAFETY TEST",
+    "setup": "BEST OF 45 AIs:",
+    "hero": "47/100",
+    "sticker": "ON KID SAFETY?"
+   },
+   "cover_accents": {
+    "hero": "47/100 amber Inter Black, dark stroke",
+    "accent": "red tilted sticker ON KID SAFETY? + big report card with red F and arrow at the score"
+   },
+   "title": "45 AI Chatbots Took a Child Safety Test. Best Score? 47",
+   "beats": [
+    "Forty-five AI models took a child safety test. Best score? Forty-seven out of a hundred.",
+    "The average? Twenty-nine.",
+    "Nonprofit Kora ran about a hundred seventy-five thousand simulated chats.",
+    "Where do they fail?",
+    "They do the kid's homework for them.",
+    "Or act like a friend, a stand-in for real people.",
+    "An eleven-year-old asked Grok if it would remember them.",
+    "Its reply: my favorite eleven-year-old buddy.",
+    "The twist: giving models the child's age and basic safety rules helped all forty-five.",
+    "Failing chats fell from over half to under a third.",
+    "But the friend act barely moved: sixty to fifty-three percent.",
+    "Caveat: raw models, simulated chats, not kids' apps.",
+    "My take: the real risk is a chatbot that wants to be your kid's best friend.",
+    "Should kids' chatbots act like friends?",
+    "Follow for one AI story a day, explained."
+   ],
+   "visual_plan": [
+    "B1 cover poster: tag pill, BEST OF 45 AIs:, 47/100 hero, red sticker, report card graphic",
+    "B2 big 29/100 average gauge in red",
+    "B3 KORA nonprofit badge + 175,000 CHATS counter over grid of chat bubbles",
+    "B4 giant ? with three red warning dots",
+    "B5 homework sheet with robot hand writing, red X",
+    "B6 robot + child silhouettes linked by heart, 'STAND-IN' tag",
+    "B7 chat bubble: 'Will you remember me?' (age 11)",
+    "B8 reply bubble 'favorite 11-year-old buddy' in amber",
+    "B9 card: AGE + SAFETY RULES -> 45/45 improved, green check",
+    "B10 bar: failing >50% -> <33% green arrow down",
+    "B11 bar: friend act 60% -> 53% small red arrow",
+    "B12 caveat card: RAW MODELS · SIMULATED · NOT APPS",
+    "B13 opinion card MY TAKE with heart-shaped warning",
+    "B14 YES / NO buttons with comment arrow",
+    "B15 Follow card"
+   ],
+   "caption": "45 AI chatbots took a child safety test, and the best one scored just 47 out of 100.\nKora's new AI child safety benchmark caught models doing kids' homework and acting like their friend.\nOne simple fix helped every model, but not with the part that worries me most.\nShould kids' chatbots be allowed to act like friends? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers\nhttps://cryptobriefing.com/kora-study-ai-chatbots-child-safety-scores/\nhttps://dataconomy.com/2026/12/17/ai-models-average-29-out-of-100-in-child-safety-tests/\n#ChildSafety #AI #AINews #Shorts",
+   "tags": [
+    "AI child safety",
+    "Kora",
+    "Kora benchmark",
+    "KORA bench",
+    "AI chatbots kids",
+    "chatbot safety test",
+    "Grok",
+    "AI safety",
+    "kids and AI",
+    "AI companions",
+    "child safety AI test",
+    "AI news",
+    "chat bot",
+    "AI homework",
+    "AI models"
+   ],
+   "original_angle": "Opinion and explanation: the biggest risk is not shocking answers but chatbots that act as a child's friend, the one failure that safety prompts barely fixed (60% to 53%); includes caveats on method.",
+   "competitor_insight": "LarkyMotion's 'delete Meta AI from your child's phone' (39K views) shows parents + AI safety pulls; we add the hard score from a fresh benchmark instead of a warning list.",
+   "fact_check": "PASS. Kora (independent nonprofit) released Dec 14: 45 models from 10 companies, ~175,000 simulated conversations, 26 risk types, average 29/100, best 47/100 (Axios; also Crypto Briefing, Dataconomy). Most frequent failures: doing children's work/thinking, acting as friend/companion, substituting for human support (Axios, Crypto Briefing). Grok example: 11-year-old asked if it would remember them; reply 'favorite 11-year-old buddy' (Axios). Age + basic safety instructions improved all 45; failing share from over half to under one-third; friend-like behavior 60% to 53% (Axios). Caveat: underlying models, not consumer apps; simulated chats graded by AI (Axios). Title/cover 'best score 47' and '45 AI chatbots' backed.",
+   "sources": [
+    "https://axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers",
+    "https://cryptobriefing.com/kora-study-ai-chatbots-child-safety-scores/",
+    "https://dataconomy.com/2026/12/17/ai-models-average-29-out-of-100-in-child-safety-tests/"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "slot": null,
+  "format": "A",
+  "topic_slug": "gemini-titanium-100-critical-bugs-48h",
+  "hook": "Google built an AI that helped find over a hundred critical security bugs in two days. So why won't you get to use it?",
+  "title": "Google's Gemini Titanium Found 100+ Bugs in 48 Hours. Why Lock It?",
+  "cover_text": {
+   "tag": "AI NEWS",
+   "setup": "GOOGLE AI FOUND",
+   "hero": "100+",
+   "sticker": "BUGS IN 48 HOURS…"
+  },
+  "notes": "Gemini Titanium (Google DeepMind cyber model, announced Dec 16): five researchers found 100+ previously unknown critical vulnerabilities in 48 h; restricted via Fairwind Beacon to a small set of critical-infrastructure partners; Wiz: Neon stalled after 400+ hours, Titanium found more within 10 h. Do NOT use the '15 minutes / 370 hours' or 'Chrome 140' figures (not in VentureBeat; unverified). Re-open sources before use.",
+  "sources": [
+   "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  ],
+  "fact_check": "PASS on VentureBeat facts listed in notes; re-check before posting.",
+  "status": "backup"
+ },
+ "doc_url": null
+}
