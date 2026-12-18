@@ -1,11 +1,21 @@
 {
- "date": "2026-12-18",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=CnTMDmmzw6M",
- "video_path": "videos/2026-12-18-s1-ai-chatbots-child-safety-47-of-100.mp4",
- "caption": "45 AI chatbots took a child safety test, and the best one scored just 47 out of 100.\nKora's new AI child safety benchmark caught models doing kids' homework and acting like their friend.\nOne simple fix helped every model, but not with the part that worries me most.\nShould kids' chatbots be allowed to act like friends? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers\nhttps://cryptobriefing.com/kora-study-ai-chatbots-child-safety-scores/\nhttps://dataconomy.com/2026/12/17/ai-models-average-29-out-of-100-in-child-safety-tests/\n#ChildSafety #AI #AINews #Shorts",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-18",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=CnTMDmmzw6M",
+  "video_path": "videos/2026-12-18-s1-ai-chatbots-child-safety-47-of-100.mp4",
+  "caption": "45 AI chatbots took a child safety test, and the best one scored just 47 out of 100.\nKora's new AI child safety benchmark caught models doing kids' homework and acting like their friend.\nOne simple fix helped every model, but not with the part that worries me most.\nShould kids' chatbots be allowed to act like friends? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://axios.com/2026/12/14/ai-chatbots-child-safety-kora-dangers\nhttps://cryptobriefing.com/kora-study-ai-chatbots-child-safety-scores/\nhttps://dataconomy.com/2026/12/17/ai-models-average-29-out-of-100-in-child-safety-tests/\n#ChildSafety #AI #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-18T17:22:03Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-18T17:22:03Z"
+    }
+  }
 }
