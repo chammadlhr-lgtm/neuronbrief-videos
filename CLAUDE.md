@@ -22,6 +22,12 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 - The next Neuron Brief Shorts cover this article's points, one point per Short, in the order of strategy.json "series".topics (skip any whose topic_slug is in data/log.csv). This replaces the daily news pick until the list is done; keep that day's format and all fact-check rules.
 - Frame predictions as Elad Gil's predictions, not facts. Mark the topic "posted" in strategy.json after upload.
 
+## Hot on X (owner, 19 Dec 2026)
+- Every slot-1 run, the news research starts on X: WebSearch with allowed_domains ["x.com"] (queries like "AI", "OpenAI", "Anthropic Claude", "Gemini", "AI trending today", "x.com/i/trending AI"). X pages cannot be opened, so date each post from its status ID: utc_ms = (id >> 22) + 1288834974657. Keep only posts from the last 48 h.
+- Never use an X post as a source: confirm every fact on an opened non-X page (company blog/docs + one reputable outlet).
+- Topic pick: if a verified X topic from the last 24 h is clearly bigger than today's series point (a major launch, a viral test or incident), make today's Short about it and move the series point to the next day; otherwise do the series point.
+- The daily summary notification adds a "Hot on X" section: the top 3-5 verified AI topics of the last 24-48 h, one line each with a link.
+
 ## The Lantern Files
 - Streak rule: when an episode at least 48 h old gets at least 3x the channel's median views per day, choose its category for the next 3 new episodes (new cases, same kind of mystery), unless the task prompt's launch step still applies. Record it in lantern/data/strategy.md.
 - Same format every time: one clear case per episode, the case name first in the title, a curiosity line, and a thumbnail that reads at phone size.
