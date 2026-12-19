@@ -66,9 +66,9 @@
    "hook": "An AI guessed four of five phone PINs without seeing the screen.",
    "cover_text": {
     "tag": "AI PRIVACY TEST",
-    "setup": "SCREEN HIDDEN. AI GOT",
+    "setup": "SCREEN HIDDEN.",
     "hero": "4 OF 5",
-    "sticker": "PHONE PINS?"
+    "sticker": "PINS GUESSED?"
    },
    "cover_accents": {
     "hero": "4 OF 5 amber Inter Black, thick dark stroke",
@@ -132,7 +132,7 @@
     "https://www.ithinkdiff.com/gpt-6-3-astra-passcode-test-hidden-screen-video/",
     "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/"
    ],
-   "status": "planned"
+   "status": "rendered"
   }
  ],
  "backup": {
