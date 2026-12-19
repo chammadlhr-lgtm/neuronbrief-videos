@@ -28,6 +28,14 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 - Topic pick: if a verified X topic from the last 24 h is clearly bigger than today's series point (a major launch, a viral test or incident), make today's Short about it and move the series point to the next day; otherwise do the series point.
 - The daily summary notification adds a "Hot on X" section: the top 3-5 verified AI topics of the last 24-48 h, one line each with a link.
 
+## Writing craft (owner, 19 Dec 2026; applies to every Neuron Brief package)
+- Hooks: instead of 3 candidates, write 12 opening lines, 3 in each of 4 modes: (1) immediate tension, (2) a counterintuitive claim, (3) naming the viewer's exact feeling, (4) an open loop they can't close without watching to the end. Pick the strongest true one, and save all 12 in the package's "hooks".
+- Retention pass, before the voiceover: go through the script line by line as an editor with a stopwatch. Flag every line where a viewer would swipe away and say why (setup without payoff, a number with no stakes, repetition, filler). Rewrite so each line creates enough tension to pull the next. Save the flags in the package as "retention_notes".
+- Point of view: draft the "My take" line 3 ways: precise and specific, confident and simple, and an opinion strong enough that disagreeing feels like a choice. Use the third unless a fact can't support it. No hype, guru talk or vanity claims.
+- Reason to follow, not just like: every Short ends by promising something specific next (for example "Part 3 tomorrow: the 10,000-agent experiment"), not only the generic follow line. In a series, show "PART n/8" on the cover tag. Keep the closing line "Follow for one AI story a day, explained." after it.
+- Faceless, text-led: the visual plan stays scene by scene with the exact on-screen text for every beat. No trending audio, no faces.
+- Weekly review: add a growth audit naming the three patterns that stop viewers from following (not just from liking), each with a fix.
+
 ## The Lantern Files
 - Streak rule: when an episode at least 48 h old gets at least 3x the channel's median views per day, choose its category for the next 3 new episodes (new cases, same kind of mystery), unless the task prompt's launch step still applies. Record it in lantern/data/strategy.md.
 - Same format every time: one clear case per episode, the case name first in the title, a curiosity line, and a thumbnail that reads at phone size.
