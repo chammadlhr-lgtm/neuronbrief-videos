@@ -18,6 +18,10 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 - After a run of 5 or more Shorts in a row under half the baseline: change the kind of topic or hook, not the posting time.
 - Checkpoint (weekly review): if the channel has 30 or more Shorts and no hit at all, say so clearly in the report and recommend a new idea or format for the owner to decide.
 
+## Series: Elad Gil "AI 10X acceleration in 2027" (owner, 19 Dec 2026)
+- The next Neuron Brief Shorts cover this article's points, one point per Short, in the order of strategy.json "series".topics (skip any whose topic_slug is in data/log.csv). This replaces the daily news pick until the list is done; keep that day's format and all fact-check rules.
+- Frame predictions as Elad Gil's predictions, not facts. Mark the topic "posted" in strategy.json after upload.
+
 ## The Lantern Files
 - Streak rule: when an episode at least 48 h old gets at least 3x the channel's median views per day, choose its category for the next 3 new episodes (new cases, same kind of mystery), unless the task prompt's launch step still applies. Record it in lantern/data/strategy.md.
 - Same format every time: one clear case per episode, the case name first in the title, a curiosity line, and a thumbnail that reads at phone size.
