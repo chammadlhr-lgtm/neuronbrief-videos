@@ -1,144 +1,144 @@
 {
- "phase": "explore",
- "rotation_start": "2026-12-12",
- "explore_until": "2027-01-02",
- "formats": [
-  "A",
-  "B",
-  "C",
-  "D",
-  "E"
- ],
- "format_names": {
-  "A": "Stakes question",
-  "B": "AI vs AI (published tests only)",
-  "C": "Tool how-to",
-  "D": "Rivalry / money",
-  "E": "Myth vs fact"
- },
- "slot_formats": null,
- "overrides": {
-  "2026-12-14": [
-   "A"
+  "phase": "explore",
+  "rotation_start": "2026-12-12",
+  "explore_until": "2027-01-02",
+  "formats": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
   ],
-  "2026-12-15": [
-   "A"
-  ],
-  "2026-12-16": [
-   "A"
-  ],
-  "2026-12-17": [
-   "A"
-  ],
-  "2026-12-18": [
-   "A"
-  ],
-  "2026-12-19": [
-   "A"
-  ],
-  "2026-12-20": [
-   "A"
-  ],
-  "2026-12-21": [
-   "A"
-  ]
- },
- "uploads_paused_until": null,
- "monthly_upload_cap": 90,
- "learnings": [
-  "Tiny sample: only 4 videos are 48h+ old (A x2, C x1, legacy x1); channel has 282 views and 0 subscribers, so no format verdict yet.",
-  "Stakes questions (A) lead reach: 40 and 21 views vs 2 for the only judged tool how-to (C); A scores 60 vs C 40.",
-  "Pending but strong: A 'AI Code Passed Its Tests. Why Was 1 in 17 Still Unsafe?' hit 200 views in ~32h, 5x any other video; a hard number (1 in 17) plus a named lab (NVIDIA) in the hook.",
-  "Same-day Dec 12 launches: B (AI vs AI) got 8 views and C (how-to) 7 vs A's 200; early signal against B/C, recheck next week.",
-  "Retention is not the bottleneck: average view % 42-85% (Planet Nine 85% on 63s) while views stay under 50; work on hooks/cover to win the swipe.",
-  "Uploads paused by owner since Dec 13 (D, E untested; 0 videos); explore data will not grow until uploads resume."
- ],
- "last_review": "2026-12-14",
- "zapier_free_until": "2027-01-05T17:00:00Z",
- "monthly_task_budget": 95,
- "competitor_notes": [],
- "hits": [
-  {
-   "video_id": "QklKhYri1ds",
-   "format": "A",
-   "topic_type": "AI safety test result: a hard number from a named lab (hidden failure behind a passing score)",
-   "date": "2026-12-12",
-   "views_at_detection": 200,
-   "baseline_median": 14.5,
-   "multiple": 13.8,
-   "detected": "2026-12-14"
+  "format_names": {
+    "A": "Stakes question",
+    "B": "AI vs AI (published tests only)",
+    "C": "Tool how-to",
+    "D": "Rivalry / money",
+    "E": "Myth vs fact"
   },
-  {
-   "video_id": "rTP744pFVv8",
-   "format": "A",
-   "topic_type": "Named AI lab holds back / pauses its own model (why? stakes question)",
-   "date": "2026-12-12",
-   "views_at_detection": 40,
-   "baseline_median": 12,
-   "multiple": 3.3,
-   "detected": "2026-12-15"
+  "slot_formats": null,
+  "overrides": {
+    "2026-12-14": [
+      "A"
+    ],
+    "2026-12-15": [
+      "A"
+    ],
+    "2026-12-16": [
+      "A"
+    ],
+    "2026-12-17": [
+      "A"
+    ],
+    "2026-12-18": [
+      "A"
+    ],
+    "2026-12-19": [
+      "A"
+    ],
+    "2026-12-20": [
+      "A"
+    ],
+    "2026-12-21": [
+      "A"
+    ]
   },
-  {
-   "video_id": "jdIubCE_UC0",
-   "format": "A",
-   "topic_type": "AI safety test with a hard number from a named lab/model (robot with a dangerous object: X of 100 runs)",
-   "date": "2026-12-14",
-   "views_at_detection": 51,
-   "baseline_median": 12,
-   "multiple": 4.25,
-   "detected": "2026-12-16"
+  "uploads_paused_until": null,
+  "monthly_upload_cap": 90,
+  "learnings": [
+    "Tiny sample: only 4 videos are 48h+ old (A x2, C x1, legacy x1); channel has 282 views and 0 subscribers, so no format verdict yet.",
+    "Stakes questions (A) lead reach: 40 and 21 views vs 2 for the only judged tool how-to (C); A scores 60 vs C 40.",
+    "Pending but strong: A 'AI Code Passed Its Tests. Why Was 1 in 17 Still Unsafe?' hit 200 views in ~32h, 5x any other video; a hard number (1 in 17) plus a named lab (NVIDIA) in the hook.",
+    "Same-day Dec 12 launches: B (AI vs AI) got 8 views and C (how-to) 7 vs A's 200; early signal against B/C, recheck next week.",
+    "Retention is not the bottleneck: average view % 42-85% (Planet Nine 85% on 63s) while views stay under 50; work on hooks/cover to win the swipe.",
+    "Uploads paused by owner since Dec 13 (D, E untested; 0 videos); explore data will not grow until uploads resume."
+  ],
+  "last_review": "2026-12-14",
+  "zapier_free_until": "2027-01-05T17:00:00Z",
+  "monthly_task_budget": 95,
+  "competitor_notes": [],
+  "hits": [
+    {
+      "video_id": "QklKhYri1ds",
+      "format": "A",
+      "topic_type": "AI safety test result: a hard number from a named lab (hidden failure behind a passing score)",
+      "date": "2026-12-12",
+      "views_at_detection": 200,
+      "baseline_median": 14.5,
+      "multiple": 13.8,
+      "detected": "2026-12-14"
+    },
+    {
+      "video_id": "rTP744pFVv8",
+      "format": "A",
+      "topic_type": "Named AI lab holds back / pauses its own model (why? stakes question)",
+      "date": "2026-12-12",
+      "views_at_detection": 40,
+      "baseline_median": 12,
+      "multiple": 3.3,
+      "detected": "2026-12-15"
+    },
+    {
+      "video_id": "jdIubCE_UC0",
+      "format": "A",
+      "topic_type": "AI safety test with a hard number from a named lab/model (robot with a dangerous object: X of 100 runs)",
+      "date": "2026-12-14",
+      "views_at_detection": 51,
+      "baseline_median": 12,
+      "multiple": 4.25,
+      "detected": "2026-12-16"
+    }
+  ],
+  "series": {
+    "name": "Elad Gil 'AI 10X acceleration in 2027' (owner request 19 Dec 2026)",
+    "rule": "Next Shorts take the first topic not yet posted (check data/log.csv topic_slug), one per day, framed in that day's format. Open sources for every fact; the original is an X article (not fetchable), so use reputable write-ups and say 'investor Elad Gil predicts'. Never present predictions as facts.",
+    "sources": [
+      "https://www.chaincatcher.com/en/article/2314216",
+      "https://thereader.ai/news/technology/the-ai-take-that-everyone-from-elon-musk-to-eric-schmidt-is-talking-about-6b26009a27a2652e9753b297",
+      "https://longbridge.com/en/news/309265871",
+      "https://x.com/eladgil/status/2133665154470683001"
+    ],
+    "topics": [
+      {
+        "topic_slug": "elad-99-1-0001",
+        "idea": "99% / 1% / 0.0001%: three groups living on different AI timelines. Which one are you? (+ Schmidt's 'best 2027 summary', Musk reposted)",
+        "status": "posted"
+      },
+      {
+        "topic_slug": "elad-6-month-gap",
+        "idea": "The understanding gap: top labs ~6 months ahead of Bay Area AI, which is 6 months ahead of tech, which is 1+ year ahead of everyone",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-10000-agents",
+        "idea": "Agent swarms: OpenAI reportedly ran ~10,000 agents in parallel on Navier-Stokes; companies rebuild around AI like factories did for electricity",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-nation-state-hacker",
+        "idea": "Cybersecurity: one person now has attack power a nation state had a few years ago; more attacks in 2027, first big AI-native security company",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-ai-builds-next-ai",
+        "idea": "Weak recursive self-improvement: each AI generation helps build the next; what 'strong' RSI would need (Ali Ghodsi's 4 conditions)",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-ai-drug-giant",
+        "idea": "Pharma: biggest drug company in 10 years will be a full-stack AI company; GitLab founder Sid Sijbrandij used AI on his own cancer treatment",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-exponential-companies",
+        "idea": "Exponential vs linear companies: startups hitting $1B revenue in ~2 years; 'exponential prices for exponential companies' (Chris Emanuel, GIC)",
+        "status": "queued"
+      },
+      {
+        "topic_slug": "elad-open-source-gap",
+        "idea": "Open-weight models trail the frontier by only 2-3 quarters; why regulators may target them in 2027",
+        "status": "queued"
+      }
+    ]
   }
- ],
- "series": {
-  "name": "Elad Gil 'AI 10X acceleration in 2027' (owner request 19 Dec 2026)",
-  "rule": "Next Shorts take the first topic not yet posted (check data/log.csv topic_slug), one per day, framed in that day's format. Open sources for every fact; the original is an X article (not fetchable), so use reputable write-ups and say 'investor Elad Gil predicts'. Never present predictions as facts.",
-  "sources": [
-   "https://www.chaincatcher.com/en/article/2314216",
-   "https://thereader.ai/news/technology/the-ai-take-that-everyone-from-elon-musk-to-eric-schmidt-is-talking-about-6b26009a27a2652e9753b297",
-   "https://longbridge.com/en/news/309265871",
-   "https://x.com/eladgil/status/2133665154470683001"
-  ],
-  "topics": [
-   {
-    "topic_slug": "elad-99-1-0001",
-    "idea": "99% / 1% / 0.0001%: three groups living on different AI timelines. Which one are you? (+ Schmidt's 'best 2027 summary', Musk reposted)",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-6-month-gap",
-    "idea": "The understanding gap: top labs ~6 months ahead of Bay Area AI, which is 6 months ahead of tech, which is 1+ year ahead of everyone",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-10000-agents",
-    "idea": "Agent swarms: OpenAI reportedly ran ~10,000 agents in parallel on Navier-Stokes; companies rebuild around AI like factories did for electricity",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-nation-state-hacker",
-    "idea": "Cybersecurity: one person now has attack power a nation state had a few years ago; more attacks in 2027, first big AI-native security company",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-ai-builds-next-ai",
-    "idea": "Weak recursive self-improvement: each AI generation helps build the next; what 'strong' RSI would need (Ali Ghodsi's 4 conditions)",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-ai-drug-giant",
-    "idea": "Pharma: biggest drug company in 10 years will be a full-stack AI company; GitLab founder Sid Sijbrandij used AI on his own cancer treatment",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-exponential-companies",
-    "idea": "Exponential vs linear companies: startups hitting $1B revenue in ~2 years; 'exponential prices for exponential companies' (Chris Emanuel, GIC)",
-    "status": "queued"
-   },
-   {
-    "topic_slug": "elad-open-source-gap",
-    "idea": "Open-weight models trail the frontier by only 2-3 quarters; why regulators may target them in 2027",
-    "status": "queued"
-   }
-  ]
- }
 }
