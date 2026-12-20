@@ -1,11 +1,21 @@
 {
- "date": "2026-12-20",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=hy1YeobQ1F0",
- "video_path": "videos/2026-12-20-s1-elad-99-1-0001.mp4",
- "caption": "Are 99% of AI users living in the past? Investor Elad Gil says yes.\nHis AI 2027 prediction splits us into 3 groups: the 99% using ChatGPT or Claude, the 1% of AI natives, and the 0.0001% inside the top AI labs.\nMy take: you don't need a lab badge to leave the 99%. Here's what does.\nWhich group are you in: 99%, 1% or 0.0001%? 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-20",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=hy1YeobQ1F0",
+  "video_path": "videos/2026-12-20-s1-elad-99-1-0001.mp4",
+  "caption": "Are 99% of AI users living in the past? Investor Elad Gil says yes.\nHis AI 2027 prediction splits us into 3 groups: the 99% using ChatGPT or Claude, the 1% of AI natives, and the 0.0001% inside the top AI labs.\nMy take: you don't need a lab badge to leave the 99%. Here's what does.\nWhich group are you in: 99%, 1% or 0.0001%? 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-20T17:22:07Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-20T17:22:07Z"
+    }
+  }
 }
