@@ -46,14 +46,14 @@
   "uploads_paused_until": null,
   "monthly_upload_cap": 90,
   "learnings": [
-    "Tiny sample: only 4 videos are 48h+ old (A x2, C x1, legacy x1); channel has 282 views and 0 subscribers, so no format verdict yet.",
-    "Stakes questions (A) lead reach: 40 and 21 views vs 2 for the only judged tool how-to (C); A scores 60 vs C 40.",
-    "Pending but strong: A 'AI Code Passed Its Tests. Why Was 1 in 17 Still Unsafe?' hit 200 views in ~32h, 5x any other video; a hard number (1 in 17) plus a named lab (NVIDIA) in the hook.",
-    "Same-day Dec 12 launches: B (AI vs AI) got 8 views and C (how-to) 7 vs A's 200; early signal against B/C, recheck next week.",
-    "Retention is not the bottleneck: average view % 42-85% (Planet Nine 85% on 63s) while views stay under 50; work on hooks/cover to win the swipe.",
-    "Uploads paused by owner since Dec 13 (D, E untested; 0 videos); explore data will not grow until uploads resume."
+    "Still a small sample: 12 videos are 48h+ old (A 8, C 2, B 1, legacy 1; D and E untested). Scores A 75, C 40, B 35, but B and C rest on 1-2 videos each. 0 subscribers from 1,212 lifetime views.",
+    "Stakes questions (A) lead reach: median 30.5 views vs 12 (B) and 8 (C). The best A Shorts put a hard number from a named test on the cover (1 in 17 = 200 views, 30 in 100 = 54).",
+    "A hook without a number at frame 0 flops even in format A: Tetris ('Can Tetris stop an AI hacker?') got 10 views and 25% average view; B's opener kept only 11%.",
+    "Pending breakout: 'Can AI Read Your PIN From Your Thumb? It Got 4 of 5' reached 763 views in ~32h, about 35x the 22-view median. Personal-device stakes (your phone, your PIN) plus an 'X of Y' hero beat abstract lab tests; slot 1 should log it as a hit once it is 48h old.",
+    "Series start looks healthy: Elad Gil Part 1/8 got 96 views in ~8h, above any non-hit Short at that age.",
+    "Watching is not the problem, following is: average view 25-85% (one 203% loop) but 0 subscribers gained on any video. Every ending must promise a specific next part."
   ],
-  "last_review": "2026-12-14",
+  "last_review": "2026-12-21",
   "zapier_free_until": "2027-01-05T17:00:00Z",
   "monthly_task_budget": 95,
   "competitor_notes": [],
