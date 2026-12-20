@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-20",
+ "formats": [
+  "A"
+ ],
+ "format_note": "overrides[2026-12-20]=A; series part 1/8 (Elad Gil). No X topic in last 24h clearly bigger (Skydive Windows is an expansion of a 14 Dec launch).",
+ "competitor_top5": [
+  {
+   "title": "अब बिना माउस-कीबोर्ड चलेगा कंप्यूटर! OpenAI का नया AI फीचर Skydive",
+   "channel": "CNBC Awaaz.",
+   "views": 4910397,
+   "age_days": 4,
+   "length_s": 46
+  },
+  {
+   "title": "Gemini can save your Life in an Apocalypse",
+   "channel": "Mayankshah",
+   "views": 4226026,
+   "age_days": 5,
+   "length_s": 104
+  },
+  {
+   "title": "Meet Skydive in ChatGPT",
+   "channel": "OpenAI",
+   "views": 2131931,
+   "age_days": 6,
+   "length_s": 140
+  },
+  {
+   "title": "What Happens When You Call AI Emma a Demon?",
+   "channel": "Joel Cauley",
+   "views": 1013978,
+   "age_days": 6,
+   "length_s": 147
+  },
+  {
+   "title": "He Asked This AI to Spell \"Kaboom.\" Knocks It Out Cold.",
+   "channel": "SOCIETAL MEDIA",
+   "views": 884128,
+   "age_days": 3,
+   "length_s": 85
+  }
+ ],
+ "competitor_patterns": "Views go to (1) 'what happens if' AI scenario tests with fear/curiosity (Gemini apocalypse, AI Emma demon, Kaboom), (2) Skydive 'control your PC without mouse' framing, (3) 'Why you should never trust ChatGPT…' personal-risk hooks (LarkyMotion 80k). Competitor channel uploads: LarkyMotion 38-80k, VisionX Lab 25-59k (Nvidia/Musk clips), TGH TECH 5-31k (tool demos), Aniket Khera inactive since 28 Nov.",
+ "hit_check": {
+  "baseline_median": 22,
+  "hit_threshold": 66,
+  "checked": {
+   "jdIubCE_UC0": 54,
+   "Tkbx0zJZHbs": 10,
+   "v8K3tKwrp7Y": 37,
+   "8-O9bQhLqlw": 23,
+   "CnTMDmmzw6M": 24
+  },
+  "new_hits": [],
+  "note": "No Short posted 2-6 days ago reached 3x baseline. Watch: 0Q0jXNgY9l8 (PIN test, posted 19 Dec) has 763 views after ~19h; it enters the 2-6 day window tomorrow."
+ },
+ "hot_on_x": [
+  {
+   "topic": "OpenAI Skydive (ChatGPT controls your computer) reached Windows on 18 Dec; Plus users get a free hour a week until 2 Jan",
+   "x_post_utc": "2026-12-20T00:47Z",
+   "link": "https://openai.com/index/meet-skydive/",
+   "confirm": "https://contextbolt.com/blog/chatgpt-skydive-windows/"
+  },
+  {
+   "topic": "Meta Muse Glimmer 1.5: open-weight 30B model that runs on one consumer GPU (18 Dec)",
+   "x_post_utc": "2026-12-18T21:38Z",
+   "link": "https://research.meta.ai/blog/muse-glimmer-1-5"
+  },
+  {
+   "topic": "Anthropic Claude Conjectures: AI-made biology hypotheses + up to $100M in grants (17 Dec)",
+   "x_post_utc": "2026-12-17T17:45Z",
+   "link": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+  }
+ ],
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-99-1-0001",
+   "series_part": "1/8",
+   "hooks": {
+    "tension": [
+     "One investor says 99% of AI users are living a year or two in the past.",
+     "A tiny group is already using AI the rest of us haven't seen.",
+     "There's a group living in AI's future, and you're almost certainly not in it."
+    ],
+    "counterintuitive": [
+     "Using ChatGPT every day might still put you in the 99% that's behind.",
+     "Being an AI user doesn't mean you're up to date. Gil says 99% aren't.",
+     "The people furthest ahead in AI are one in a million."
+    ],
+    "viewer_feeling": [
+     "Feel like AI news moves too fast to keep up? There's a reason.",
+     "If the AI hype makes you feel lost, you're in the 99%.",
+     "Ever feel like everyone else gets AI and you don't?"
+    ],
+    "open_loop": [
+     "There are three AI groups. Stay to the end to find out which one you're in.",
+     "One group lives in AI's future. Here's who they are.",
+     "Elad Gil sorted everyone into three AI timelines. The last one is one in a million."
+    ]
+   },
+   "hook": "One investor says 99% of AI users are living a year or two in the past.",
+   "cover_text": {
+    "tag": "PART 1/8 · AI 2027",
+    "setup": "AI USERS:",
+    "hero": "99%",
+    "sticker": "LIVING IN THE PAST?"
+   },
+   "cover_accents": {
+    "hero": "99% amber Inter Black, thick dark stroke",
+    "accent": "red tilted sticker LIVING IN THE PAST? + big 3-tier timeline graphic (PAST / TODAY / FUTURE) with glow, arrow at the 99% tier"
+   },
+   "title": "Are 99% of AI Users Living in the Past? Elad Gil Thinks So",
+   "beats": [
+    "One investor says 99% of AI users are living a year or two in the past.",
+    "That's Elad Gil, predicting AI in 2027.",
+    "He sees three groups.",
+    "The 99% use ChatGPT or Claude, and feel lost in the hype.",
+    "The 1% are AI natives. They live in today.",
+    "Then the 0.0001%. One in a million.",
+    "Insiders at the few top labs, using models before anyone else.",
+    "Gil says they live in the future.",
+    "And everything in AI keeps speeding up.",
+    "So what happens to the 99% when the future arrives even faster?",
+    "My take: you don't need a lab badge to leave the 99%. Hand AI one real task every day.",
+    "Which group are you?",
+    "Part 2 tomorrow: the six-month gap between the labs and everyone else.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": {
+    "precise": "Gil's 1% isn't defined by access to secret models; it's defined by daily, real use of public tools.",
+    "confident_simple": "Use AI for real work every day and you leave the 99%.",
+    "strong_opinion": "You don't need a lab badge to leave the 99%. Hand AI one real task every day. (used)"
+   },
+   "retention_notes": [
+    "B2 'Elad Gil, investor and early backer of AI startups' = setup without payoff for most viewers; cut to name + 2027 prediction.",
+    "B3 'He splits the world into three groups of people based on how they use AI' was slow; cut to 4 words so the list starts at ~5 s.",
+    "B4 first draft only listed apps (no stakes); added 'feel lost in the hype' so the 99% viewer recognises themself.",
+    "B6 '0.0001%' is a number with no stakes; added 'One in a million' to make it instantly readable.",
+    "B7 '2 to 4 SOTA labs' is jargon; rewritten to 'insiders at the few top labs, using models before anyone else'.",
+    "B9 risked repetition of 'future'; turned into the stakes turn ('everything keeps speeding up') that pulls into the A-format question.",
+    "B12 'Be honest in the comments below' trimmed to 'Which group are you?' to keep pace into the Part 2 promise."
+   ],
+   "visual_plan": [
+    "B1 COVER poster (frame 0): amber pill PART 1/8 · AI 2027; white 'AI USERS:'; giant amber 99%; red tilted sticker 'LIVING IN THE PAST?'; 3-tier timeline graphic PAST/TODAY/FUTURE with glow, arrow at the 99% PAST block",
+    "B2 'ELAD GIL' / 'AI IN 2027' text; calendar card 2027 with forward arrows",
+    "B3 'THREE GROUPS' ; three stacked bars of very different widths",
+    "B4 '99%' / 'FEEL LOST IN THE HYPE' ; big crowd grid of dots (99 grey) with chat bubbles",
+    "B5 '1%' / 'LIVE IN TODAY' ; one cyan glowing dot with rocket-style arrow, clock reading NOW",
+    "B6 '0.0001%' / '1 IN A MILLION' ; a single tiny green star circled among many dots",
+    "B7 'TOP LABS' / 'MODELS FIRST' ; lab building block with padlock and 'EARLY ACCESS' tag",
+    "B8 'LIVING IN' / 'THE FUTURE' ; timeline arrow PAST-TODAY-FUTURE, green marker on FUTURE",
+    "B9 'EVERYTHING' / 'SPEEDS UP' ; accelerating curve chart",
+    "B10 giant amber '?' and stakes diagram: gap arrow between 99% and 0.0001% widening",
+    "B11 'MY TAKE' / '1 REAL TASK A DAY' ; checklist card with green check",
+    "B12 'WHICH ONE' / 'ARE YOU?' ; three pills 99% / 1% / 0.0001% with comment icon",
+    "B13 'PART 2 TOMORROW' / 'THE 6-MONTH GAP' ; next-part card",
+    "B14 'FOLLOW' / 'ONE AI STORY A DAY' ; follow button"
+   ],
+   "caption": "Are 99% of AI users living in the past? Investor Elad Gil says yes.\nHis AI 2027 prediction splits us into 3 groups: the 99% using ChatGPT or Claude, the 1% of AI natives, and the 0.0001% inside the top AI labs.\nMy take: you don't need a lab badge to leave the 99%. Here's what does.\nWhich group are you in: 99%, 1% or 0.0001%? 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts",
+   "tags": [
+    "Elad Gil",
+    "AI 2027",
+    "AI predictions",
+    "AI 10X",
+    "99% of AI users",
+    "AI timeline",
+    "ChatGPT",
+    "Claude",
+    "AI labs",
+    "AI natives",
+    "frontier AI",
+    "AI news",
+    "AI explained",
+    "Elad Gil essay",
+    "ai 2027 prediction"
+   ],
+   "original_angle": "Not a recap: explains Gil's three-timeline idea in plain terms, frames it as a stakes question (what happens to the 99% as AI speeds up) and gives a clear opinion on how a normal viewer moves out of the 99%. Predictions are attributed to Gil, not stated as facts.",
+   "competitor_insight": "Top AI Shorts this week win with 'you' stakes and fear/curiosity scenarios (Gemini apocalypse, Skydive 'no mouse'); our angle is personal sorting ('which group are you?') instead of another Skydive explainer.",
+   "fact_check": "PASS. 99% 'living in the world of a year or two ago', 1% 'living in today', 0.0001% at '2 or 3 or 4 big SOTA labs' with early model access 'living in the future' (both sources). 99% rely on ChatGPT/Claude and 'may feel bewildered by the online media frenzy' (TechFlow translation). 'Everything about AI continues to speed up' (TechFlow). 0.0001% = 1 in 1,000,000 (arithmetic). Essay dated 17 Dec 2026 (FourWeekMBA). Six-month gap teaser = Gil's labs ~6 months ahead of Bay Area AI (FourWeekMBA). All presented as Gil's predictions; Schmidt/Musk reactions dropped (not confirmed on an opened page). My take is labelled opinion.",
+   "sources": [
+    "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027",
+    "https://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "slot": null,
+  "format": "A",
+  "topic_slug": "anthropic-claude-conjectures-100m",
+  "hook": "Anthropic's AI came up with tens of thousands of biology ideas. Now it will pay scientists up to $100 million to test them.",
+  "title": "Claude Made 1000s of Biology Guesses. Who Pays to Test Them?",
+  "cover_text": {
+   "tag": "AI SCIENCE",
+   "setup": "AI'S BIOLOGY IDEAS:",
+   "hero": "$100M",
+   "sticker": "REAL OR NOISE?"
+  },
+  "summary": "Claude Conjectures catalog (17 Dec 2026): tens of thousands of AI-generated biology conjectures in ~2 months; up to $100M in grants, $120k cash + $100k Claude credits per project.",
+  "sources": [
+   "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+  ],
+  "status": "backup",
+  "fact_check": "Needs one primary (Anthropic page) opened before use."
+ },
+ "doc_url": null
+}
