@@ -21,6 +21,7 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 ## Series: Elad Gil "AI 10X acceleration in 2027" (owner, 19 Dec 2026)
 - The next Neuron Brief Shorts cover this article's points, one point per Short, in the order of strategy.json "series".topics (skip any whose topic_slug is in data/log.csv). This replaces the daily news pick until the list is done; keep that day's format and all fact-check rules.
 - Frame predictions as Elad Gil's predictions, not facts. Mark the topic "posted" in strategy.json after upload.
+- Series playlist (21 Dec 2026): after each series upload, add the video to the public playlist strategy.json "series".playlist_id (YouTube Make API mutating request POST playlistItems?part=snippet, body {"snippet":{"playlistId", "resourceId":{"kind":"youtube#video","videoId"}}}). Part 1 is already in it. Mention the playlist in the video description ("All parts: https://www.youtube.com/playlist?list=<playlist_id>"). The playlist add costs no Zapier task so far (billingTasksUsed 0); if a run shows it does, count it under Zapier budget.
 
 ## Hot on X (owner, 19 Dec 2026)
 - Every slot-1 run, the news research starts on X: WebSearch with allowed_domains ["x.com"] (queries like "AI", "OpenAI", "Anthropic Claude", "Gemini", "AI trending today", "x.com/i/trending AI"). X pages cannot be opened, so date each post from its status ID: utc_ms = (id >> 22) + 1288834974657. Keep only posts from the last 48 h.
