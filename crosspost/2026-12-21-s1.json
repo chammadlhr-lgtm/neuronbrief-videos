@@ -1,11 +1,21 @@
 {
- "date": "2026-12-21",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=wBGRZvM4r-E",
- "video_path": "videos/2026-12-21-s1-elad-6-month-gap.mp4",
- "caption": "Are AI labs 2 years ahead of you? Investor Elad Gil's 'understanding gap' says maybe.\nHis AI 2027 prediction: top labs lead Bay Area AI by 6 months, which leads tech by 6 months, which leads everyone else by a year or more.\nMy take: this gap is a choice, and one habit closes it. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nHow far behind do you feel? Answer in months 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts\nHow far behind do you feel? Answer in months.",
- "platforms": [
-  "instagram",
-  "facebook"
- ]
+  "date": "2026-12-21",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=wBGRZvM4r-E",
+  "video_path": "videos/2026-12-21-s1-elad-6-month-gap.mp4",
+  "caption": "Are AI labs 2 years ahead of you? Investor Elad Gil's 'understanding gap' says maybe.\nHis AI 2027 prediction: top labs lead Bay Area AI by 6 months, which leads tech by 6 months, which leads everyone else by a year or more.\nMy take: this gap is a choice, and one habit closes it. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nHow far behind do you feel? Answer in months 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts\nHow far behind do you feel? Answer in months.",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-21T17:18:34Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2026-12-21T17:18:34Z"
+    }
+  }
 }
