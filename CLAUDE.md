@@ -1,6 +1,7 @@
 # Run rules for this repo
 
 These rules apply to every scheduled run here: the Neuron Brief Shorts slots, the weekly review and The Lantern Files.
+- Never ask the owner anything (owner, 21 Dec 2026): decide yourself, act, and report what you did and why in the run's notification or report.
 - "Growth rules" below were set by the owner on 14 Dec 2026. Where they differ from a task prompt, they win.
 - "Token efficiency" rules only change HOW the work is done. The task prompt always wins on quality and fact-checking: never skip a required check or step to save tokens.
 
