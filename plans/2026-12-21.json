@@ -45,7 +45,7 @@
  "hit_check": {
   "baseline_median_48h": 22,
   "window": "Shorts posted 2026-12-15..19",
-  "new_hit": "0Q0jXNgY9l8 (PIN, 769 views = 35x) - logged once 48 h old (17:22 UTC today)"
+  "new_hit": "0Q0jXNgY9l8 (PIN, 769 views at ~48 h = 35x the 22-view baseline) added to strategy hits; overrides A for 2026-12-22..26"
  },
  "hot_on_x": [
   {
@@ -176,7 +176,10 @@
     "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027",
     "https://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/"
    ],
-   "status": "planned"
+   "status": "posted",
+   "video_id": "wBGRZvM4r-E",
+   "url": "https://www.youtube.com/watch?v=wBGRZvM4r-E",
+   "playlist_item": "added to PLCS8B7VGs6ec (position 1)"
   }
  ],
  "backup": {

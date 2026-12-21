@@ -41,6 +41,21 @@
     ],
     "2026-12-21": [
       "A"
+    ],
+    "2026-12-22": [
+      "A"
+    ],
+    "2026-12-23": [
+      "A"
+    ],
+    "2026-12-24": [
+      "A"
+    ],
+    "2026-12-25": [
+      "A"
+    ],
+    "2026-12-26": [
+      "A"
     ]
   },
   "uploads_paused_until": null,
@@ -87,6 +102,16 @@
       "baseline_median": 12,
       "multiple": 4.25,
       "detected": "2026-12-16"
+    },
+    {
+      "video_id": "0Q0jXNgY9l8",
+      "format": "A",
+      "topic_type": "Personal-device AI security stakes: AI attacks YOUR phone/PIN, hard 'X of Y' number from a named test",
+      "date": "2026-12-19",
+      "views_at_detection": 769,
+      "baseline_median": 22,
+      "multiple": 35.0,
+      "detected": "2026-12-21"
     }
   ],
   "series": {
@@ -107,7 +132,7 @@
       {
         "topic_slug": "elad-6-month-gap",
         "idea": "The understanding gap: top labs ~6 months ahead of Bay Area AI, which is 6 months ahead of tech, which is 1+ year ahead of everyone",
-        "status": "queued"
+        "status": "posted"
       },
       {
         "topic_slug": "elad-10000-agents",
