@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-21",
+ "formats": [
+  "A"
+ ],
+ "format_note": "Override A (strategy.json overrides 2026-12-21); series point 2/8 replaces the news pick (no bigger verified X topic in the last 24 h).",
+ "competitor_top5": [
+  {
+   "title": "OpenAI's new AI feature Skydive (Hindi)",
+   "channel": "CNBC Awaaz.",
+   "views": 4909514,
+   "age_days": 5,
+   "length": "0:46"
+  },
+  {
+   "title": "Gemini can save your Life in an Apocalypse",
+   "channel": "Mayankshah",
+   "views": 4266824,
+   "age_days": 6,
+   "length": "1:44"
+  },
+  {
+   "title": "AI threat to the world (Hindi)",
+   "channel": "A2 Motivation by Arvind Arora",
+   "views": 2890255,
+   "age_days": 5,
+   "length": "2:07"
+  },
+  {
+   "title": "Meet Skydive in ChatGPT",
+   "channel": "OpenAI",
+   "views": 2205051,
+   "age_days": 7,
+   "length": "2:20"
+  },
+  {
+   "title": "Gemini Did Something TERRIFYING When Humans Disappeared!",
+   "channel": "Anubhav Pareek",
+   "views": 1056093,
+   "age_days": 4,
+   "length": "2:46"
+  }
+ ],
+ "competitor_patterns": "Views go to (1) AI-in-a-scenario dread/dilemmas ('when humans disappeared', 'save the child or the criminal?'), (2) big feature launches (ChatGPT Skydive computer use), (3) personal-device fear: TGH TECH posted 'Can AI Guess Your Phone Password?' a day after our PIN hit. LarkyMotion: personal-safety 'never trust ChatGPT with your secrets'.",
+ "hit_check": {
+  "baseline_median_48h": 22,
+  "window": "Shorts posted 2026-12-15..19",
+  "new_hit": "0Q0jXNgY9l8 (PIN, 769 views = 35x) - logged once 48 h old (17:22 UTC today)"
+ },
+ "hot_on_x": [
+  {
+   "topic": "Google DeepMind interpretability lead Neel Nanda quits for METR, warns of an 'AI Chernobyl'",
+   "link": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094"
+  },
+  {
+   "topic": "OpenAI: Codex made 16x more research design decisions in Nov than in April; researchers unsure 43% of the time",
+   "link": "https://www.unite.ai/openai-finds-researchers-struggle-to-track-codex-research-decisions/"
+  },
+  {
+   "topic": "Unverified (X only, 19 Dec): claims Anthropic's next Opus will block LLM pretraining research - not confirmed on a reputable outlet, not used",
+   "link": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
+  }
+ ],
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-6-month-gap",
+   "series_part": "2/8",
+   "personal_stakes": "Your job and know-how: add up Gil's steps and the average person is ~2 years behind what the labs already understand. Hardest number (2 YEARS) on the cover.",
+   "hooks": {
+    "immediate_tension": [
+     "You might be two years behind on AI, and not know it.",
+     "The labs already know what's coming for your job. You'll find out in two years.",
+     "Right now, a few labs see 2027. Most of us are still in 2025."
+    ],
+    "counterintuitive": [
+     "Using ChatGPT every day doesn't mean you're keeping up.",
+     "The AI gap isn't about money or chips. It's about knowing.",
+     "Living in tech doesn't put you ahead. It puts you a year behind the labs."
+    ],
+    "viewer_feeling": [
+     "If AI news makes you feel behind, an investor says you're right.",
+     "That feeling that everyone knows something about AI you don't? It has a number.",
+     "Feel like AI is moving faster than you can follow? Here's how far behind you are."
+    ],
+    "open_loop": [
+     "One investor drew a ladder of who understands AI. Guess which rung you're on.",
+     "There are four rungs on Elad Gil's AI ladder. The last one is you.",
+     "Add up three small gaps and you get one scary number. Watch till the end."
+    ]
+   },
+   "hook": "You might be two years behind on AI, and not know it.",
+   "cover_text": {
+    "tag": "PART 2/8 · AI 2027",
+    "setup": "AI LABS ARE",
+    "hero": "2 YEARS",
+    "sticker": "AHEAD OF YOU?"
+   },
+   "cover_accents": {
+    "hero": "2 YEARS amber Inter Black, 13 px dark stroke",
+    "accent": "red tilted sticker AHEAD OF YOU? + glowing 4-step staircase LABS/BAY AREA/TECH/YOU with 6 MO/6 MO/1 YR+ gaps, amber circle on YOU"
+   },
+   "cover_variants_tested": [
+    "A: AI LABS ARE / 2 YEARS (amber) / AHEAD OF YOU? + staircase (chosen: personal 'YOU' and graphic read at 200 px)",
+    "B: YOU'RE / 2 YEARS (cyan) / BEHIND AI LABS? + 6+6+12 bar (weaker graphic, less emotion)"
+   ],
+   "title": "Are AI Labs 2 Years Ahead of You? Elad Gil's Gap",
+   "beats": [
+    "You might be two years behind on AI, and not know it.",
+    "Investor Elad Gil calls it the understanding gap.",
+    "At the top: a few AI labs.",
+    "He says they're six months ahead of other Bay Area AI.",
+    "Which is six months ahead of the rest of tech.",
+    "And tech is a year-plus ahead of everyone else.",
+    "Add up his steps: the world is about two years behind the labs.",
+    "Gil says most people are sleepwalking into the AI age.",
+    "So what happens to your job when labs see it coming two years early?",
+    "My take: this gap is a choice. Test one new AI tool weekly, and climb a rung.",
+    "How far behind do you feel? Answer in months.",
+    "Part 3 tomorrow: the ten-thousand-agent experiment.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": {
+    "precise": "My take: the labs' lead is real, but most of the 2 years is unused tools, not secret models.",
+    "simple": "My take: you can close this gap faster than you think.",
+    "strong": "My take: this gap is a choice. Test one new AI tool weekly, and climb a rung. (used)"
+   },
+   "retention_notes": [
+    "B1 first draft 'The AI you use may be two years behind the labs' had no 'you' stakes; rewritten to 'You might be two years behind on AI, and not know it.'",
+    "B2 'Investor Elad Gil wrote an essay called AI 10X in 2027' = setup without payoff; cut to the named idea 'the understanding gap'.",
+    "B3 'At the top: a few frontier AI labs' - 'frontier' is jargon; cut.",
+    "B4-B6 risk of repetition (three 'ahead of' lines): kept short, each rung adds a new place, staircase fills one step per beat so the eye has progress.",
+    "B7 'Add up his steps' turns three small numbers into the one big number (pays off the hook at ~15 s).",
+    "B9 'when the labs see the change coming two years before you do' too long; trimmed to 'see it coming two years early?'.",
+    "B10 opinion moved right after the stakes question so the answer feels earned; 'every week' -> 'weekly' to stay under 135 words.",
+    "B11 one-word/number answer question kept to 9 words so the Part 3 promise lands before the swipe."
+   ],
+   "visual_plan": [
+    "B1 COVER poster (frame 0): amber pill PART 2/8 · AI 2027; white 'AI LABS ARE'; giant amber '2 YEARS'; red tilted sticker 'AHEAD OF YOU?'; glowing staircase LABS/BAY AREA/TECH/YOU with 6 MO / 6 MO / 1 YR+ labels, amber circle on YOU",
+    "B2 'ELAD GIL:' / 'THE UNDERSTANDING' / 'GAP'; LABS block <-> GAP <-> WORLD block",
+    "B3 'AT THE TOP:' / 'A FEW AI LABS'; staircase with only LABS lit green",
+    "B4 '+6 MONTHS' / 'AHEAD OF' / 'BAY AREA AI'; staircase steps 1-2 lit, 6 MO label",
+    "B5 '+6 MONTHS' / 'AHEAD OF' / 'THE REST OF TECH'; steps 1-3 lit",
+    "B6 '+1 YEAR' / 'AHEAD OF' / 'EVERYONE ELSE'; all 4 steps lit, YOU circled",
+    "B7 'ADD IT UP:' / '~2 YEARS' / 'BEHIND THE LABS'; 6+6+12+ segment bar '≈ 24 MONTHS BEHIND THE LABS'",
+    "B8 'MOST PEOPLE:' / 'SLEEPWALKING' / 'INTO THE AI AGE'; crescent moon + Z Z Z",
+    "B9 giant amber '?' / 'YOUR JOB?'; stakes diagram LABS SEE IT -> 2 YEARS -> YOUR JOB",
+    "B10 'MY TAKE:' / 'THE GAP IS' / 'A CHOICE' / '1 NEW TOOL A WEEK'; staircase with green arrow climbing from YOU",
+    "B11 'HOW FAR BEHIND' / 'DO YOU FEEL?' / 'ANSWER IN MONTHS'; comment bubble '__ MONTHS'",
+    "B12 'PART 3 TOMORROW' / 'THE 10,000-AGENT' / 'EXPERIMENT'; next-part card, grid of agent dots, 'NEXT: 10,000 AGENTS'",
+    "B13 'FOLLOW' / 'ONE AI STORY' / 'A DAY, EXPLAINED'; red + FOLLOW button"
+   ],
+   "caption": "Are AI labs 2 years ahead of you? Investor Elad Gil's 'understanding gap' says maybe.\nHis AI 2027 prediction: top labs lead Bay Area AI by 6 months, which leads tech by 6 months, which leads everyone else by a year or more.\nMy take: this gap is a choice, and one habit closes it. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nHow far behind do you feel? Answer in months 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\nhttps://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/\n#EladGil #AI2027 #AINews #Shorts\nHow far behind do you feel? Answer in months.",
+   "tags": [
+    "Elad Gil",
+    "AI 2027",
+    "AI 10X 2027",
+    "understanding gap",
+    "AI labs",
+    "OpenAI",
+    "Anthropic",
+    "Bay Area AI",
+    "AI predictions",
+    "AI and jobs",
+    "future of AI",
+    "Elad Gill",
+    "AI news",
+    "artificial intelligence",
+    "Shorts"
+   ],
+   "original_angle": "Turns Gil's 3-step ladder into one personal number (~2 years, our sum of his steps, said as such) and a stated opinion that the gap is a habit choice, with a concrete weekly action.",
+   "competitor_insight": "Top AI Shorts this week win with personal stakes and scenario dread (Gemini 'when humans disappeared', 'Can AI guess your phone password?'); we use a personal 'ahead of YOU?' frame with a sourced number instead of fiction.",
+   "fact_check": "PASS. Ladder (labs 6 mo ahead of other Bay Area AI labs; Bay Area 6 mo ahead of rest of tech; tech 'a year +' ahead of the world) and 'understanding gap' name: techflowpost + fourweekmba. '~2 years' = sum of Gil's steps (fourweekmba states the same sum as its own arithmetic; script says 'Add up his steps'). 'Sleepwalking into the AI age': techflowpost quote. Job question and 'My take' are framed as question/opinion. Gil framed as investor's prediction/view.",
+   "sources": [
+    "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027",
+    "https://fourweekmba.com/ai-elad-gil-puts-the-rest-of-the-world-2-years-behind-ai-labs/"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "slot": "backup",
+  "format": "A",
+  "topic_slug": "neel-nanda-ai-chernobyl-warning",
+  "idea": "Google DeepMind's interpretability lead Neel Nanda resigned to join METR and warned of an 'AI Chernobyl'. Stakes question: what would an AI Chernobyl look like, and who is checking?",
+  "title": "DeepMind Safety Lead Quits, Warns of 'AI Chernobyl'. Why?",
+  "cover_text": {
+   "tag": "AI SAFETY",
+   "setup": "GOOGLE AI LEAD",
+   "hero": "QUITS",
+   "sticker": "'AI CHERNOBYL'?"
+  },
+  "sources": [
+   "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094",
+   "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/"
+  ],
+  "fact_check": "Resignation, METR move and 'AI Chernobyl' quote confirmed on ibtimes (18 Dec 2026); re-check unite.ai before use.",
+  "status": "planned"
+ },
+ "doc_url": null
+}
