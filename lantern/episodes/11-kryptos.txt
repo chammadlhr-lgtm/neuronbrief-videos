@@ -1,0 +1,280 @@
+TITLE: Kryptos: The CIA's Unbroken Code and the $962,500 Secret
+SUBTITLE: A copper sculpture outside CIA headquarters. Four coded messages. Three cracked in the 1990s. The last one still beats the world.
+THUMB: Inside the CIA / Nobody Can Crack It | Kryptos K4
+HOOK: Outside CIA headquarters stands a copper sculpture carved with four secret messages. Three were cracked in the 1990s. The fourth, just 97 letters long, has defeated codebreakers, the NSA and artificial intelligence for 36 years. Then, in 2025, two writers found its answer in a museum archive, and the secret sold for $962,500. This is the full story of Kryptos.
+SPEED: 0.88
+CATEGORY: unbreakable code
+TAGS: kryptos, kryptos k4, cia sculpture, jim sanborn, codes and ciphers, unsolved code, cryptography
+SOURCES:
+Central Intelligence Agency. About the Kryptos Sculpture (cia.gov).
+National Security Agency. Kryptos summary, declassified internal paper (media.defense.gov, released 2021).
+Scientific American (2025). How the CIA's Kryptos sculpture gave up its final secret.
+History.com, Dave Roos (2025). The CIA sculpture with a mystery code.
+Smithsonian Magazine (January 2020). Third and final clue released for CIA sculpture's last puzzling passage.
+WBUR / Associated Press (November 2025). Info to decipher secret message in Kryptos sculpture sells for close to $1M.
+RR Auction (November 2025). Jim Sanborn's complete Kryptos archive sells for $962,500.
+The New York Times, via Yahoo News (2025). This CIA code went unsolved for 35 years. An amateur discovered the answer.
+Paradigm, Dan Robinson and Matt Huang (June 2026). Kryptos.
+Gizmodo (March 2025). Chatbots and the Kryptos sculpture.
+---
+[title]
+
+On the grounds of the Central Intelligence Agency in Langley, Virginia, there is a courtyard most people will never see. In the middle of it stands a sculpture. A tall, curving wall of copper rises out of a log of petrified wood, like a sheet of paper rolling out of an old printer. Cut through the copper are hundreds of letters. They do not spell any words you can read.
+
+They are a code. Four coded messages, hidden in plain sight, in the courtyard of the most famous spy agency in the world.
+
+[fact: 4 secret messages | Cut into copper at CIA headquarters in 1990.]
+
+The sculpture is called Kryptos, from the Greek word for hidden. It was unveiled in 1990. Within a decade, codebreakers had cracked three of its four messages. But the fourth, a short passage of just 97 letters, has never been publicly broken. Not by professional cryptographers. Not by the National Security Agency. Not by countless amateurs around the world. Not by artificial intelligence.
+
+And then, in 2025, something strange happened. Two writers found the answer, not by breaking the code, but in a box of papers in a museum archive. Weeks later, the secret was sold at auction for nearly one million dollars.
+
+Tonight, on The Lantern Files, we are going to stand in front of that copper wall. We will look at how it was made, how the first three messages were cracked, what the clues say about the fourth, and how a code that beat the world ended up locked inside a sealed envelope. And at the end, we will ask the question nobody can quite agree on. Is Kryptos solved?
+
+[chapter: A Sculpture for Spies]
+
+[map: 38.9517, -77.1467, 8 | CIA headquarters, Langley, Virginia]
+
+In the late 1980s, the CIA was building a new headquarters building next to its original one in Langley, Virginia, just outside Washington. As with many federal buildings, part of the budget was set aside for art, through a government program called Art in Architecture.
+
+According to the CIA, a panel chose the winning design in November 1988. The artist was James Sanborn, usually known as Jim, a sculptor born in Washington, D.C., who had studied at Randolph-Macon College and the Pratt Institute. The commission was worth 250,000 dollars.
+
+[doc: The Kryptos commission | Program: GSA Art in Architecture ; Design chosen: November 1988 ; Artist: James Sanborn ; Commission: $250,000 ; Dedicated: 3 November 1990 | CIA]
+
+Sanborn had never made art for a government building before. He has said that when he thought of the CIA, he thought of spies and cryptography. So the piece he designed would not just be about secrets. It would contain one.
+
+There was one problem. Sanborn was an artist, not a cryptographer. So the agency introduced him to a man who knew codes from the inside.
+
+[chapter: The Cryptographer]
+
+[fact: Ed Scheidt | Former head of the CIA's Cryptographic Center.]
+
+Ed Scheidt was a former head of the CIA's Cryptographic Center. According to History.com, Scheidt presented Sanborn with different options for each of the messages, different ways of hiding text, and Sanborn then added his own artistic twists.
+
+That partnership is important to the whole mystery. Scheidt brought methods that real intelligence agencies had used. Sanborn brought the words, the design, and, as we will see, a willingness to break the rules. The result was a set of puzzles that start out like a classic textbook cipher, and then become something stranger.
+
+[atmos: Pencil, paper and code]
+
+It also meant that, from the very beginning, only a very small number of people knew what the sculpture actually said. Sanborn has said that he gave the agency's director, William Webster, a sealed envelope with the answers. Webster died in August 2025, aged 101. What happened to that envelope is not known.
+
+[chapter: The Copper Wall]
+
+[list: What makes up Kryptos | Red granite and copper plates at the entrance ; A lodestone and a compass rose ; A reflecting pool between granite slabs ; Petrified wood and an S-shaped copper screen ; A bubbling pool at its base |]
+
+The sculpture was dedicated on the third of November, 1990. It is not one single object, but a group of pieces spread across the CIA's grounds.
+
+At the entrance to the new headquarters building, there are two constructions of polished red granite and copper plates, with a piece of lodestone, a naturally magnetic rock, and a compass rose. History.com reports that the copper sheets between these rocks carry messages in Morse code. In the courtyard, there is a reflecting pool between two layered slabs of granite.
+
+[map: 38.9517, -77.1467, 2 | The courtyard between the old and new headquarters buildings]
+
+And then there is the centrepiece. A large log of petrified wood supports an S-shaped screen of copper, which curves around a small bubbling pool. History.com describes the main piece as about twelve feet tall and twenty feet long.
+
+[fact: 1,735 letters | Cut through the copper screen, according to the CIA.]
+
+According to the CIA, the copper screen carries exactly 1,735 letters. Sanborn cut them by hand with a jigsaw. On one side are the coded messages. On the other side is a large table of shifted alphabets, the tool used to encode the first messages. According to the CIA, the table is flipped, so that it can only be read properly from the back.
+
+[chapter: The Table of Alphabets]
+
+[doc: The Vigenère tableau | A grid of 26 alphabets ; Each row shifted one letter along ; A keyword decides which row to use ; Named after Blaise de Vigenère, 16th century]
+
+That table is the key to understanding the first two messages. It is a version of something called a Vigenère tableau, named after the sixteenth century French writer Blaise de Vigenère.
+
+Here is how it works, in simple terms. Imagine writing out the alphabet twenty six times, each time shifted one letter further along. To hide a message, you pick a secret keyword. Each letter of the keyword tells you which shifted alphabet to use for each letter of your message. Because the alphabet keeps changing, the same letter in your message can turn into many different letters in the code. That makes it much harder to break than a simple substitution, where A always becomes the same thing.
+
+[list: A tiny example | Message: MEET ; Keyword: KEY, repeated ; M shifted by K becomes W ; E shifted by E becomes I ; E shifted by Y becomes C ; T shifted by K becomes D ; Result: WICD |]
+
+Let us try a tiny example. Say the message is the word MEET, and the keyword is KEY, repeated as often as needed. M is shifted using the K alphabet and becomes W. The first E is shifted using the E alphabet and becomes I. The second E is shifted using the Y alphabet and becomes C. And T, using K again, becomes D. So MEET becomes WICD. Notice that the two Es in the message turned into two different letters. That is exactly what makes this kind of cipher so frustrating to attack.
+
+[atmos: Letters in copper]
+
+Codebreakers do have ways to attack this kind of cipher, for example by hunting for repeated patterns that give away the length of the keyword. But it takes skill and patience. And on Kryptos, the CIA says, the first three messages were hidden using this table together with a second technique, called matrix coding, layered on top.
+
+[chapter: The Race to Crack It]
+
+[timeline: 1990 - Kryptos is dedicated ; 1992 - NSA team reads three of four parts in secret ; 1998 - CIA analyst David Stein solves three parts by hand ; 1999 - Jim Gillogly announces a computer solution ; 1999 - Stein's work is made public]
+
+As soon as the sculpture was unveiled, people started trying to read it. It stands right beside the agency's cafeteria, so CIA staff walked past it every day. Outside the agency, puzzle lovers copied down the letters and began to work on them.
+
+For years, it seemed nobody had cracked it. Then, in 1999, the story broke. A California computer scientist named Jim Gillogly announced that he had solved the first three sections, using a computer program to do much of the heavy work.
+
+Almost immediately, the CIA revealed that one of its own had beaten him to it. A CIA analyst named David Stein had solved the same three sections in 1998, working with pencil and paper alone.
+
+[fact: Pencil and paper | David Stein solved three of the four messages by hand.]
+
+And there was one more twist, which only came out much later. A declassified internal paper from the National Security Agency says that in 1992, the CIA's director challenged the NSA to read the sculpture. According to that paper, a team at the NSA read three of the four parts that same year. The NSA's head start only became public in 2013. So the code that the CIA put in its own courtyard was quietly cracked by a rival agency, years before anyone else.
+
+But every one of these solvers hit the same wall. All of them stopped at the fourth section.
+
+[chapter: What the First Three Say]
+
+[quote: Between subtle shading and the absence of light lies the nuance of iqlusion | Kryptos, section K1]
+
+The first message, known as K1, is 63 letters long and was hidden using the Vigenère method with the keyword PALIMPSEST. A palimpsest is an old manuscript where the original writing has been scraped away and written over, a good word for a sculpture about hidden layers. When decoded, K1 reads like a line of poetry about shadow and illusion. Notice the spelling. Illusion is written with a Q. That is not a mistake by the codebreakers. It is in the original. And it is one of many deliberate oddities on the sculpture.
+
+[doc: Section K2 | 372 letters ; Keyword: ABSCISSA ; Mentions the Earth's magnetic field ; Information gathered and sent underground ; Gives map coordinates]
+
+The second message, K2, is much longer, 372 letters, and used the keyword ABSCISSA. It reads like a fragment of a spy report. It talks about something being totally invisible, about the Earth's magnetic field, and about information that was gathered and sent underground. It asks whether Langley knows about this, and says, it's buried out there somewhere. Then it gives a set of map coordinates. According to History.com, they point to the area of CIA headquarters itself. And it mentions someone called only W W, a reference widely understood to be William Webster, the director who held the sealed envelope.
+
+[fact: 2006 | Sanborn reveals an error in section K2.]
+
+There was another twist. In 2006, Sanborn admitted that a character had been left out of the second section on the copper. Even the solved parts of Kryptos were not quite what they seemed.
+
+[map: 25.7402, 32.6014, 30 | Valley of the Kings, Egypt]
+
+The third message, K3, used a different method entirely. Instead of swapping letters, it moved them around, a technique called transposition. When unscrambled, it turned out to be based on the words of Howard Carter, the archaeologist who discovered the tomb of Tutankhamun in Egypt in 1922. It describes working slowly, desperately slowly, to clear the debris that blocked the lower part of a doorway, on the way into a tomb that had been sealed for thousands of years. A hidden chamber, opened at last. It is a perfect image for a codebreaker.
+
+[chapter: K4: Ninety-Seven Letters]
+
+[fact: 97 letters | The final section, K4. Never publicly decoded.]
+
+And then comes the last section, at the very bottom of the copper scroll. K4. Ninety-seven letters. It begins with the letters O, B, K, R.
+
+[doc: NSA notes on K4 | Length: 97 characters ; Fairly flat letter frequencies ; Eight Ks ; No long repeats ; Standard attacks gave nothing readable | Unsolved]
+
+Codebreakers can tell a lot about a cipher from its statistics. The declassified NSA paper notes that K4 has a fairly flat spread of letters, with no long repeated sequences. That makes it very hard to attack. With only 97 letters, there simply is not much material to work with. Many of the classic tricks for breaking ciphers need hundreds or thousands of letters to find patterns.
+
+[atmos: The bottom of the scroll]
+
+The NSA paper also records what did not work. Its author tried standard techniques, such as autokey ciphers, where the message itself becomes part of the key, and got nothing readable. Remember, Scheidt offered the methods, and Sanborn added his own twists. Whatever those twists were in K4, nobody outside the small circle of its creators has ever been able to show how it was put together.
+
+So for decades, K4 has been one of the most famous unsolved codes in the world. A worldwide community of amateur and professional sleuths has grown up around it, and some of them have spent much of their lives on it.
+
+[chapter: The Clues]
+
+[timeline: 2010 - Letters 64 to 69 decode to BERLIN ; 2014 - Letters 70 to 74 decode to CLOCK ; January 2020 - Letters 26 to 34 decode to NORTHEAST ; 2020 - The four letters before it decode to EAST]
+
+As the years passed with no solution, Sanborn did something unusual. He began giving out clues.
+
+In 2010, he revealed that six of the letters in K4, positions sixty four to sixty nine, decode to the word BERLIN. Four years later, in 2014, he revealed that the next five letters decode to CLOCK. Berlin clock. He told solvers to look into that particular clock.
+
+[map: 52.5215, 13.4135, 6 | The World Clock, Berlin]
+
+In January 2020, he released what he called the third and final clue. Letters twenty six to thirty four decode to NORTHEAST. And then, later that year, he broke his own promise, and confirmed to people he corresponded with that the four letters just before it spell EAST. East northeast.
+
+[fact: BERLIN CLOCK | EAST NORTHEAST]
+
+In codebreaking, knowing even a few words of a hidden message is valuable. Codebreakers call it a crib. If you know that certain letters in the code become certain letters in the answer, you can test a method against them, and throw it away the moment it fails.
+
+So the world knew small pieces of the answer. A clock in Berlin. A compass direction. But knowing a handful of words in the answer did not reveal how the rest of the letters had been scrambled. Even with these clues, codebreakers could not find a method that turned the ciphertext into readable English.
+
+[chapter: Berlin, 1989]
+
+[atmos: The Berlin Wall, 1989]
+
+In 2025, as he prepared to step away from the mystery, Sanborn published an open letter with more clues. According to Scientific American, he pointed to two real world events. A trip to Egypt in 1986. And the fall of the Berlin Wall in 1989, which happened while he was making the sculpture.
+
+He also confirmed that the Berlin clock in the message is the World Clock, a famous public clock in Berlin. And he said the codes were about delivering a message.
+
+[list: Sanborn's 2025 clues | A 1986 trip to Egypt ; The fall of the Berlin Wall, 1989 ; BERLINCLOCK means the World Clock ; The codes are about delivering a message |]
+
+Put all of this together, and a picture starts to form. A sculpture made for a spy agency at the very end of the Cold War. A message that seems to mention the Berlin Wall falling, a famous clock in a city that had just been reunited, and a compass bearing. Many people believe K4 is a kind of spy's message about Berlin in 1989. But a theme is not a solution. To claim K4 is solved, you need the exact words, and the method that produces them from the letters on the copper.
+
+[chapter: The Flood of Solutions]
+
+[fact: $50 | Sanborn's fee for checking a proposed solution.]
+
+For many years, Sanborn read the solutions people sent him. Over time there were so many that he began charging a fee of fifty dollars to review one, according to Gizmodo.
+
+[atmos: A screen full of answers]
+
+Then came artificial intelligence. In early 2025, Sanborn told Wired that he was being flooded with messages from people who had asked chatbots to solve K4, and who were completely convinced they had succeeded. According to Gizmodo, one wrote that they had cracked it in days with an AI model. Another claimed to have solved in three hours what the NSA could not. Sanborn said none of these AI answers had come close.
+
+That is a familiar problem in the world of codes. A computer is very good at finding patterns, and very good at producing text that sounds confident. But a real solution has to be exact, and it has to come from a method that anyone can repeat and check.
+
+[chapter: The Auction]
+
+[fact: August 2025 | Sanborn announces he will auction the solution.]
+
+By 2025, Jim Sanborn was nearly eighty. He had carried the secret of K4 for thirty five years. He decided it was time to hand it on.
+
+He announced that he would auction his private Kryptos archive, including the answer to K4, through RR Auction, an auction house based in Boston. According to Scientific American, he wanted to relieve himself of the role of sole guardian of the secret. The auction house expected it to sell for up to 500,000 dollars.
+
+[doc: The auction lot | Sanborn's handwritten plaintext of K4 ; The original K4 coding system ; Coding charts for K1 to K3 ; An unpublished alternate message, now called K5 ; His CIA escort required badge | RR Auction]
+
+The lot was remarkable. According to RR Auction, it included Sanborn's handwritten plain text of K4, the original coding system used to create it, the coding charts for the first three sections, and an unpublished alternative message from 1988, which has become known as K5. The winner would also get a private afternoon with Sanborn, to walk through how it all worked.
+
+But before the auction could happen, someone else found the answer.
+
+[chapter: The Archive]
+
+[map: 38.8995, -77.0239, 3 | Smithsonian's Archives of American Art, Washington, D.C.]
+
+Jarett Kobek is a journalist, author and amateur codebreaker in California. According to The New York Times, he read that Sanborn's coding charts were held at the Smithsonian Institution, in the Archives of American Art in Washington, where Sanborn had donated a collection of his papers.
+
+Kobek asked a friend in Washington, the journalist Richard Byrne, to request the file and photograph what was inside. Among the papers were scraps with words they recognised from Sanborn's clues. BERLIN CLOCK. EAST NORTHEAST. They kept digging through the documents. And among them was what nobody outside Sanborn's circle had ever seen: a yellowing scrap of taped paper with the original, unencrypted message of K4.
+
+[fact: 3 September 2025 | Kobek and Byrne email Sanborn: they have the answer.]
+
+Sanborn had included it in the archive by mistake. He later said that when he donated his papers, he was being treated for metastatic cancer, and was not sure how long he would be around.
+
+On the third of September 2025, the two men emailed Sanborn to tell him what they had found. Kobek later summed it up. Cryptography had failed to crack Kryptos, he said, but library science could.
+
+[chapter: Discovered, Not Deciphered]
+
+[quote: They discovered it. They did not decipher it. | Jim Sanborn, to the Associated Press]
+
+Sanborn was shaken. According to the Times, he asked the Smithsonian to seal the files until the year 2075. He proposed that the two men sign non disclosure agreements, in exchange for a share of the auction money. They refused, worried that they could be accused of fraud. But, according to Scientific American, they did agree to keep the answer secret.
+
+The auction house posted a notice that the plain text had been found. And a fierce debate began. Was K4 now solved?
+
+[atmos: Two sides of the copper]
+
+Sanborn's position was clear. The two men had found the answer, but they had not broken the code. They did not have the key. For many in the Kryptos community, that is the whole point. Elonka Dunin, a cryptographer who is widely seen as the leader of the worldwide effort to crack the sculpture, put it simply to the Times: without a method, it is not solved.
+
+[fact: Answer vs method | The words of K4 were found. The method behind them is still secret.]
+
+Others argued the opposite. The goal was always to learn what K4 says. If the words are known, the mystery of the message is over, whatever route was taken to find them. Both sides are describing something real. K4 has an answer, and a handful of people now know it. But nobody has publicly shown how those 97 letters were encrypted.
+
+[chapter: Nearly One Million Dollars]
+
+[fact: $962,500 | The final price, 20 November 2025.]
+
+The auction went ahead. On the twentieth of November 2025, Sanborn's complete Kryptos archive sold for 962,500 dollars, including the buyer's premium. That is almost twice the auction house's top estimate. The buyer was anonymous.
+
+For almost seven months, nobody outside the sale knew who now held the secret.
+
+[doc: Paradigm's announcement, June 2026 | New stewards of the Kryptos secret ; An automated answer checker ; $1 per K4 guess ; Ten new Kryptos style puzzles ; K5 to be released later | Paradigm]
+
+In June 2026, the buyer stepped forward. It was Paradigm, a venture capital firm known for investing in cryptocurrency. In a post signed by Dan Robinson and Matt Huang, the firm called itself the new steward of the Kryptos secret.
+
+And then came a surprise. Paradigm said it had arranged things so that nobody at the firm, including the two authors of that post, would ever see the answer.
+
+Here is how it works, according to Paradigm. Sanborn typed the plain text of K4 into a brand new computer. A program turned it into a kind of digital fingerprint, called a hash, which can be used to check an answer but cannot be turned back into the text. The plain text never left that machine, and the laptop was wiped afterwards.
+
+[list: How the K4 checker works | Sanborn types the answer on a new laptop ; The text becomes a one-way fingerprint ; The laptop is wiped ; Anyone can submit a guess for $1 ; A match means K4 is solved |]
+
+Now anyone in the world can submit a guess for K4 on Paradigm's website. Each guess costs one dollar, to stop people simply trying millions of combinations. If a guess matches the fingerprint, it is correct.
+
+Paradigm also launched a set of ten new puzzles in the style of Kryptos, with a thousand dollar prize for the first person to solve each one. The firm said that AI assisted attempts at Kryptos had not succeeded so far, perhaps because solvers had no feedback loop, no way of knowing whether their tools were getting closer. The new puzzles, with answers that can actually be checked, are meant to provide one. And it said that K5, the second, never published 97 letter message that Sanborn created at the same time, would be released later.
+
+[chapter: What Is Still Hidden]
+
+[list: What we still do not know | The full text of K4 ; How K4 was encrypted ; What K5 says ; Where Webster's envelope went ; Whether there is a final riddle beyond K4 |]
+
+So where does that leave Kryptos at the end of 2026?
+
+The full plain text of K4 exists on scraps of paper sealed in a Smithsonian archive until 2075, in the memories of Sanborn, Kobek and Byrne, and as a one way fingerprint on a website. The original coding system is in the hands of a new owner. And still, nobody has publicly shown how those 97 letters were made.
+
+[atmos: The courtyard at Langley]
+
+There are also deeper layers. Sanborn has long hinted that even when K4 is read, it will not be the end. According to the Times, he has said that two more phrases are needed to reach a final riddle. And then there is K5. According to RR Auction, it began life in 1988 as an alternative version of K4, with its own plain text and coding chart, and it is the same length, 97 letters. Sanborn has also linked it to the text of K2. If it was made with the same system, its release could give codebreakers something they have never had: a second sample to test their theories against.
+
+Meanwhile, the copper wall still stands in the courtyard at Langley. Most of the people who walk past it each day work in a world of secrets. And one of the oldest secrets in the building is the one carved into its own sculpture.
+
+[chapter: The Verdict]
+
+So, is Kryptos solved?
+
+Here is what we know. The first three messages were cracked in the 1990s, by an NSA team, by a CIA analyst with pencil and paper, and by a computer scientist with a program. The fourth message, K4, was not broken by codebreaking. Its answer was found in 2025 in an archive, through a mistake by its creator. The full archive, including the secret method, sold for 962,500 dollars, and its new owners say they have chosen not to look.
+
+My verdict: the message of K4 has been found, but the code has not been broken. In the language of cryptography, a cipher is solved when someone can show the method that turns the ciphertext into the plaintext, and nobody has done that in public. Until someone does, or until Paradigm's checker lights up with a match, Kryptos keeps its title as one of the great unbroken codes.
+
+[quote: ...what I wrote is a mystery itself. | Jim Sanborn, quoted by the CIA]
+
+And perhaps that is exactly what Sanborn intended. He made a sculpture about secrets, for an agency built on secrets. Thirty six years later, it is still doing its job.
+
+Should the answer to K4 stay secret until someone breaks the code, or should it be published now? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.
