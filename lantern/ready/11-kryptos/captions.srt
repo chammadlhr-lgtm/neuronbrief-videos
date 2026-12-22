@@ -1,0 +1,1791 @@
+1
+00:00:00,000 --> 00:00:04,093
+On the grounds of the Central Intelligence Agency in Langley,
+
+2
+00:00:04,093 --> 00:00:07,984
+Virginia, there is a courtyard most people will never see.
+
+3
+00:00:08,434 --> 00:00:10,482
+In the middle of it stands a sculpture.
+
+4
+00:00:10,932 --> 00:00:14,279
+A tall, curving wall of copper rises out of
+
+5
+00:00:14,279 --> 00:00:17,393
+a log of petrified wood, like a sheet of
+
+6
+00:00:17,393 --> 00:00:20,195
+paper rolling out of an old printer.
+
+7
+00:00:20,645 --> 00:00:23,390
+Cut through the copper are hundreds of letters.
+
+8
+00:00:23,840 --> 00:00:26,300
+They do not spell any words you can read.
+
+9
+00:00:27,300 --> 00:00:28,469
+They are a code.
+
+10
+00:00:28,919 --> 00:00:33,379
+Four coded messages, hidden in plain sight, in the courtyard
+
+11
+00:00:33,379 --> 00:00:36,575
+of the most famous spy agency in the world.
+
+12
+00:00:37,575 --> 00:00:41,605
+The sculpture is called Kryptos, from the Greek word for hidden.
+
+13
+00:00:42,055 --> 00:00:44,885
+It was unveiled in 1990.
+
+14
+00:00:45,335 --> 00:00:49,976
+Within a decade, codebreakers had cracked three of its four messages.
+
+15
+00:00:50,426 --> 00:00:53,453
+But the fourth, a short passage of just
+
+16
+00:00:53,453 --> 00:00:56,791
+97 letters, has never been publicly broken.
+
+17
+00:00:57,241 --> 00:00:59,681
+Not by professional cryptographers.
+
+18
+00:01:00,131 --> 00:01:02,899
+Not by the National Security Agency.
+
+19
+00:01:03,349 --> 00:01:05,972
+Not by countless amateurs around the world.
+
+20
+00:01:06,422 --> 00:01:08,805
+Not by artificial intelligence.
+
+21
+00:01:09,805 --> 00:01:14,001
+And then, in 2025, something strange happened.
+
+22
+00:01:14,451 --> 00:01:18,581
+Two writers found the answer, not by breaking the code,
+
+23
+00:01:18,581 --> 00:01:21,810
+but in a box of papers in a museum archive.
+
+24
+00:01:22,260 --> 00:01:24,657
+Weeks later, the secret was sold at
+
+25
+00:01:24,657 --> 00:01:27,327
+auction for nearly one million dollars.
+
+26
+00:01:28,327 --> 00:01:31,036
+Tonight, on The Lantern Files, we are going
+
+27
+00:01:31,036 --> 00:01:33,429
+to stand in front of that copper wall.
+
+28
+00:01:33,879 --> 00:01:36,602
+We will look at how it was made, how the
+
+29
+00:01:36,602 --> 00:01:40,617
+first three messages were cracked, what the clues say about
+
+30
+00:01:40,617 --> 00:01:43,749
+the fourth, and how a code that beat the world
+
+31
+00:01:43,749 --> 00:01:46,539
+ended up locked inside a sealed envelope.
+
+32
+00:01:46,989 --> 00:01:48,847
+And at the end, we will ask
+
+33
+00:01:48,847 --> 00:01:51,529
+the question nobody can quite agree on.
+
+34
+00:01:51,979 --> 00:01:53,426
+Is Kryptos solved?
+
+35
+00:02:00,226 --> 00:02:03,501
+In the late 1980s, the CIA was building
+
+36
+00:02:03,501 --> 00:02:07,532
+a new headquarters building next to its original
+
+37
+00:02:07,532 --> 00:02:11,731
+one in Langley, Virginia, just outside Washington.
+
+38
+00:02:12,181 --> 00:02:16,141
+As with many federal buildings, part of the budget was set
+
+39
+00:02:16,141 --> 00:02:20,990
+aside for art, through a government program called Art in Architecture.
+
+40
+00:02:21,990 --> 00:02:25,382
+According to the CIA, a panel chose
+
+41
+00:02:25,382 --> 00:02:28,870
+the winning design in November 1988.
+
+42
+00:02:29,320 --> 00:02:33,444
+The artist was James Sanborn, usually known as Jim,
+
+43
+00:02:33,444 --> 00:02:37,648
+a sculptor born in Washington, D.C., who had studied
+
+44
+00:02:37,648 --> 00:02:41,690
+at Randolph-Macon College and the Pratt Institute.
+
+45
+00:02:42,140 --> 00:02:45,869
+The commission was worth 250,000 dollars.
+
+46
+00:02:46,869 --> 00:02:50,626
+Sanborn had never made art for a government building before.
+
+47
+00:02:51,076 --> 00:02:53,464
+He has said that when he thought of
+
+48
+00:02:53,464 --> 00:02:56,603
+the CIA, he thought of spies and cryptography.
+
+49
+00:02:57,053 --> 00:03:00,877
+So the piece he designed would not just be about secrets.
+
+50
+00:03:01,327 --> 00:03:02,744
+It would contain one.
+
+51
+00:03:03,744 --> 00:03:05,104
+There was one problem.
+
+52
+00:03:05,554 --> 00:03:08,891
+Sanborn was an artist, not a cryptographer.
+
+53
+00:03:09,341 --> 00:03:11,538
+So the agency introduced him to a
+
+54
+00:03:11,538 --> 00:03:13,869
+man who knew codes from the inside.
+
+55
+00:03:20,669 --> 00:03:25,155
+Ed Scheidt was a former head of the CIA's Cryptographic Center.
+
+56
+00:03:25,605 --> 00:03:31,179
+According to History.com, Scheidt presented Sanborn with different options
+
+57
+00:03:31,179 --> 00:03:34,946
+for each of the messages, different ways of hiding
+
+58
+00:03:34,946 --> 00:03:38,938
+text, and Sanborn then added his own artistic twists.
+
+59
+00:03:39,938 --> 00:03:42,956
+That partnership is important to the whole mystery.
+
+60
+00:03:43,406 --> 00:03:47,881
+Scheidt brought methods that real intelligence agencies had used.
+
+61
+00:03:48,331 --> 00:03:51,664
+Sanborn brought the words, the design, and, as we
+
+62
+00:03:51,664 --> 00:03:54,588
+will see, a willingness to break the rules.
+
+63
+00:03:55,038 --> 00:03:58,136
+The result was a set of puzzles that start out
+
+64
+00:03:58,136 --> 00:04:02,647
+like a classic textbook cipher, and then become something stranger.
+
+65
+00:04:03,647 --> 00:04:07,464
+It also meant that, from the very beginning, only a very
+
+66
+00:04:07,464 --> 00:04:11,622
+small number of people knew what the sculpture actually said.
+
+67
+00:04:12,072 --> 00:04:15,749
+Sanborn has said that he gave the agency's director,
+
+68
+00:04:15,749 --> 00:04:19,427
+William Webster, a sealed envelope with the answers.
+
+69
+00:04:19,877 --> 00:04:24,871
+Webster died in August 2025, aged 101.
+
+70
+00:04:25,321 --> 00:04:27,962
+What happened to that envelope is not known.
+
+71
+00:04:34,762 --> 00:04:39,776
+The sculpture was dedicated on the third of November, 1990.
+
+72
+00:04:40,226 --> 00:04:42,742
+It is not one single object, but a
+
+73
+00:04:42,742 --> 00:04:46,294
+group of pieces spread across the CIA's grounds.
+
+74
+00:04:47,294 --> 00:04:51,731
+At the entrance to the new headquarters building, there are two
+
+75
+00:04:51,731 --> 00:04:56,592
+constructions of polished red granite and copper plates, with a piece
+
+76
+00:04:56,592 --> 00:05:00,818
+of lodestone, a naturally magnetic rock, and a compass rose.
+
+77
+00:05:01,268 --> 00:05:04,738
+History.com reports that the copper sheets between
+
+78
+00:05:04,738 --> 00:05:07,584
+these rocks carry messages in Morse code.
+
+79
+00:05:08,034 --> 00:05:10,474
+In the courtyard, there is a reflecting
+
+80
+00:05:10,474 --> 00:05:13,102
+pool between two layered slabs of granite.
+
+81
+00:05:14,102 --> 00:05:16,020
+And then there is the centrepiece.
+
+82
+00:05:16,470 --> 00:05:20,536
+A large log of petrified wood supports an S-shaped screen
+
+83
+00:05:20,536 --> 00:05:24,316
+of copper, which curves around a small bubbling pool.
+
+84
+00:05:24,766 --> 00:05:28,224
+History.com describes the main piece as about
+
+85
+00:05:28,224 --> 00:05:31,144
+twelve feet tall and twenty feet long.
+
+86
+00:05:32,144 --> 00:05:39,419
+According to the CIA, the copper screen carries exactly 1,735 letters.
+
+87
+00:05:39,869 --> 00:05:42,617
+Sanborn cut them by hand with a jigsaw.
+
+88
+00:05:43,067 --> 00:05:45,753
+On one side are the coded messages.
+
+89
+00:05:46,203 --> 00:05:49,580
+On the other side is a large table of shifted
+
+90
+00:05:49,580 --> 00:05:53,631
+alphabets, the tool used to encode the first messages.
+
+91
+00:05:54,081 --> 00:05:57,643
+According to the CIA, the table is flipped, so that
+
+92
+00:05:57,643 --> 00:06:00,646
+it can only be read properly from the back.
+
+93
+00:06:07,446 --> 00:06:11,526
+That table is the key to understanding the first two messages.
+
+94
+00:06:11,976 --> 00:06:15,748
+It is a version of something called a Vigenère tableau,
+
+95
+00:06:15,748 --> 00:06:20,343
+named after the sixteenth century French writer Blaise de Vigenère.
+
+96
+00:06:21,343 --> 00:06:23,933
+Here is how it works, in simple terms.
+
+97
+00:06:24,383 --> 00:06:27,905
+Imagine writing out the alphabet twenty six times,
+
+98
+00:06:27,905 --> 00:06:30,934
+each time shifted one letter further along.
+
+99
+00:06:31,384 --> 00:06:34,341
+To hide a message, you pick a secret keyword.
+
+100
+00:06:34,791 --> 00:06:37,804
+Each letter of the keyword tells you which shifted
+
+101
+00:06:37,804 --> 00:06:40,697
+alphabet to use for each letter of your message.
+
+102
+00:06:41,147 --> 00:06:44,894
+Because the alphabet keeps changing, the same letter in your
+
+103
+00:06:44,894 --> 00:06:48,453
+message can turn into many different letters in the code.
+
+104
+00:06:48,903 --> 00:06:51,545
+That makes it much harder to break than a
+
+105
+00:06:51,545 --> 00:06:55,346
+simple substitution, where A always becomes the same thing.
+
+106
+00:06:56,346 --> 00:06:58,263
+Let us try a tiny example.
+
+107
+00:06:58,713 --> 00:07:01,950
+Say the message is the word MEET, and the
+
+108
+00:07:01,950 --> 00:07:05,422
+keyword is KEY, repeated as often as needed.
+
+109
+00:07:05,872 --> 00:07:09,773
+M is shifted using the K alphabet and becomes
+
+110
+00:07:09,773 --> 00:07:12,979
+W. The first E is shifted using the E
+
+111
+00:07:12,979 --> 00:07:17,053
+alphabet and becomes I. The second E is shifted
+
+112
+00:07:17,053 --> 00:07:20,693
+using the Y alphabet and becomes C. And T,
+
+113
+00:07:20,693 --> 00:07:24,766
+using K again, becomes D. So MEET becomes WICD.
+
+114
+00:07:25,216 --> 00:07:27,140
+Notice that the two Es in the
+
+115
+00:07:27,140 --> 00:07:29,927
+message turned into two different letters.
+
+116
+00:07:30,377 --> 00:07:32,738
+That is exactly what makes this kind
+
+117
+00:07:32,738 --> 00:07:35,033
+of cipher so frustrating to attack.
+
+118
+00:07:36,033 --> 00:07:39,239
+Codebreakers do have ways to attack this kind of
+
+119
+00:07:39,239 --> 00:07:43,045
+cipher, for example by hunting for repeated patterns that
+
+120
+00:07:43,045 --> 00:07:45,449
+give away the length of the keyword.
+
+121
+00:07:45,899 --> 00:07:47,769
+But it takes skill and patience.
+
+122
+00:07:48,219 --> 00:07:51,553
+And on Kryptos, the CIA says, the first three
+
+123
+00:07:51,553 --> 00:07:55,481
+messages were hidden using this table together with a
+
+124
+00:07:55,481 --> 00:07:59,556
+second technique, called matrix coding, layered on top.
+
+125
+00:08:06,356 --> 00:08:08,818
+As soon as the sculpture was unveiled,
+
+126
+00:08:08,818 --> 00:08:10,956
+people started trying to read it.
+
+127
+00:08:11,406 --> 00:08:15,199
+It stands right beside the agency's cafeteria, so
+
+128
+00:08:15,199 --> 00:08:17,909
+CIA staff walked past it every day.
+
+129
+00:08:18,359 --> 00:08:21,691
+Outside the agency, puzzle lovers copied down the
+
+130
+00:08:21,691 --> 00:08:24,003
+letters and began to work on them.
+
+131
+00:08:25,003 --> 00:08:27,620
+For years, it seemed nobody had cracked it.
+
+132
+00:08:28,070 --> 00:08:31,770
+Then, in 1999, the story broke.
+
+133
+00:08:32,220 --> 00:08:36,825
+A California computer scientist named Jim Gillogly announced that
+
+134
+00:08:36,825 --> 00:08:40,156
+he had solved the first three sections, using a
+
+135
+00:08:40,156 --> 00:08:43,415
+computer program to do much of the heavy work.
+
+136
+00:08:44,415 --> 00:08:47,860
+Almost immediately, the CIA revealed that one of
+
+137
+00:08:47,860 --> 00:08:49,942
+its own had beaten him to it.
+
+138
+00:08:50,392 --> 00:08:54,960
+A CIA analyst named David Stein had solved the same
+
+139
+00:08:54,960 --> 00:09:00,335
+three sections in 1998, working with pencil and paper alone.
+
+140
+00:09:01,335 --> 00:09:03,182
+And there was one more twist,
+
+141
+00:09:03,182 --> 00:09:05,156
+which only came out much later.
+
+142
+00:09:05,606 --> 00:09:10,760
+A declassified internal paper from the National Security
+
+143
+00:09:10,760 --> 00:09:14,809
+Agency says that in 1992, the CIA's director
+
+144
+00:09:14,809 --> 00:09:18,582
+challenged the NSA to read the sculpture.
+
+145
+00:09:19,032 --> 00:09:21,973
+According to that paper, a team at the NSA
+
+146
+00:09:21,973 --> 00:09:25,053
+read three of the four parts that same year.
+
+147
+00:09:25,503 --> 00:09:30,054
+The NSA's head start only became public in 2013.
+
+148
+00:09:30,504 --> 00:09:34,271
+So the code that the CIA put in its own courtyard
+
+149
+00:09:34,271 --> 00:09:39,192
+was quietly cracked by a rival agency, years before anyone else.
+
+150
+00:09:40,192 --> 00:09:43,029
+But every one of these solvers hit the same wall.
+
+151
+00:09:43,479 --> 00:09:45,693
+All of them stopped at the fourth section.
+
+152
+00:09:52,493 --> 00:09:56,712
+The first message, known as K1, is 63 letters long and
+
+153
+00:09:56,712 --> 00:10:01,791
+was hidden using the Vigenère method with the keyword PALIMPSEST.
+
+154
+00:10:02,241 --> 00:10:06,022
+A palimpsest is an old manuscript where the original
+
+155
+00:10:06,022 --> 00:10:09,584
+writing has been scraped away and written over, a
+
+156
+00:10:09,584 --> 00:10:12,929
+good word for a sculpture about hidden layers.
+
+157
+00:10:13,379 --> 00:10:16,019
+When decoded, K1 reads like a line
+
+158
+00:10:16,019 --> 00:10:18,815
+of poetry about shadow and illusion.
+
+159
+00:10:19,265 --> 00:10:20,556
+Notice the spelling.
+
+160
+00:10:21,006 --> 00:10:23,380
+Illusion is written with a Q. That
+
+161
+00:10:23,380 --> 00:10:25,964
+is not a mistake by the codebreakers.
+
+162
+00:10:26,414 --> 00:10:27,926
+It is in the original.
+
+163
+00:10:28,376 --> 00:10:32,116
+And it is one of many deliberate oddities on the sculpture.
+
+164
+00:10:33,116 --> 00:10:36,808
+The second message, K2, is much longer,
+
+165
+00:10:36,808 --> 00:10:40,878
+372 letters, and used the keyword ABSCISSA.
+
+166
+00:10:41,328 --> 00:10:44,103
+It reads like a fragment of a spy report.
+
+167
+00:10:44,553 --> 00:10:49,864
+It talks about something being totally invisible, about the Earth's magnetic
+
+168
+00:10:49,864 --> 00:10:54,615
+field, and about information that was gathered and sent underground.
+
+169
+00:10:55,065 --> 00:10:57,647
+It asks whether Langley knows about this,
+
+170
+00:10:57,647 --> 00:11:00,293
+and says, it's buried out there somewhere.
+
+171
+00:11:00,743 --> 00:11:03,123
+Then it gives a set of map coordinates.
+
+172
+00:11:03,573 --> 00:11:06,604
+According to History.com, they point to
+
+173
+00:11:06,604 --> 00:11:09,401
+the area of CIA headquarters itself.
+
+174
+00:11:09,851 --> 00:11:12,890
+And it mentions someone called only W W,
+
+175
+00:11:12,890 --> 00:11:16,841
+a reference widely understood to be William Webster,
+
+176
+00:11:16,841 --> 00:11:20,031
+the director who held the sealed envelope.
+
+177
+00:11:21,031 --> 00:11:22,452
+There was another twist.
+
+178
+00:11:22,902 --> 00:11:26,577
+In 2006, Sanborn admitted that a character had been
+
+179
+00:11:26,577 --> 00:11:29,820
+left out of the second section on the copper.
+
+180
+00:11:30,270 --> 00:11:32,365
+Even the solved parts of Kryptos
+
+181
+00:11:32,365 --> 00:11:34,459
+were not quite what they seemed.
+
+182
+00:11:35,459 --> 00:11:40,024
+The third message, K3, used a different method entirely.
+
+183
+00:11:40,474 --> 00:11:42,999
+Instead of swapping letters, it moved
+
+184
+00:11:42,999 --> 00:11:46,139
+them around, a technique called transposition.
+
+185
+00:11:46,589 --> 00:11:50,357
+When unscrambled, it turned out to be based on
+
+186
+00:11:50,357 --> 00:11:55,272
+the words of Howard Carter, the archaeologist who discovered
+
+187
+00:11:55,272 --> 00:11:58,631
+the tomb of Tutankhamun in Egypt in 1922.
+
+188
+00:11:59,081 --> 00:12:04,319
+It describes working slowly, desperately slowly, to clear the debris that
+
+189
+00:12:04,319 --> 00:12:08,050
+blocked the lower part of a doorway, on the way into
+
+190
+00:12:08,050 --> 00:12:11,710
+a tomb that had been sealed for thousands of years.
+
+191
+00:12:12,160 --> 00:12:14,452
+A hidden chamber, opened at last.
+
+192
+00:12:14,902 --> 00:12:17,291
+It is a perfect image for a codebreaker.
+
+193
+00:12:24,091 --> 00:12:26,329
+And then comes the last section, at
+
+194
+00:12:26,329 --> 00:12:28,695
+the very bottom of the copper scroll.
+
+195
+00:12:29,145 --> 00:12:30,017
+K4.
+
+196
+00:12:30,467 --> 00:12:31,981
+Ninety-seven letters.
+
+197
+00:12:32,431 --> 00:12:35,162
+It begins with the letters O, B, K, R.
+
+198
+00:12:36,162 --> 00:12:40,206
+Codebreakers can tell a lot about a cipher from its statistics.
+
+199
+00:12:40,656 --> 00:12:45,076
+The declassified NSA paper notes that K4 has a fairly
+
+200
+00:12:45,076 --> 00:12:49,746
+flat spread of letters, with no long repeated sequences.
+
+201
+00:12:50,196 --> 00:12:52,284
+That makes it very hard to attack.
+
+202
+00:12:52,734 --> 00:12:55,678
+With only 97 letters, there simply is
+
+203
+00:12:55,678 --> 00:12:58,144
+not much material to work with.
+
+204
+00:12:58,594 --> 00:13:02,338
+Many of the classic tricks for breaking ciphers need
+
+205
+00:13:02,338 --> 00:13:05,937
+hundreds or thousands of letters to find patterns.
+
+206
+00:13:06,937 --> 00:13:10,630
+The NSA paper also records what did not work.
+
+207
+00:13:11,080 --> 00:13:16,141
+Its author tried standard techniques, such as autokey ciphers, where the
+
+208
+00:13:16,141 --> 00:13:20,710
+message itself becomes part of the key, and got nothing readable.
+
+209
+00:13:21,160 --> 00:13:25,735
+Remember, Scheidt offered the methods, and Sanborn added his own twists.
+
+210
+00:13:26,185 --> 00:13:30,002
+Whatever those twists were in K4, nobody outside the
+
+211
+00:13:30,002 --> 00:13:33,452
+small circle of its creators has ever been able
+
+212
+00:13:33,452 --> 00:13:35,801
+to show how it was put together.
+
+213
+00:13:36,801 --> 00:13:39,430
+So for decades, K4 has been one of
+
+214
+00:13:39,430 --> 00:13:42,832
+the most famous unsolved codes in the world.
+
+215
+00:13:43,282 --> 00:13:47,260
+A worldwide community of amateur and professional sleuths has
+
+216
+00:13:47,260 --> 00:13:49,934
+grown up around it, and some of them have
+
+217
+00:13:49,934 --> 00:13:52,021
+spent much of their lives on it.
+
+218
+00:13:58,821 --> 00:14:03,736
+As the years passed with no solution, Sanborn did something unusual.
+
+219
+00:14:04,186 --> 00:14:06,063
+He began giving out clues.
+
+220
+00:14:07,063 --> 00:14:11,610
+In 2010, he revealed that six of the letters in K4,
+
+221
+00:14:11,610 --> 00:14:17,137
+positions sixty four to sixty nine, decode to the word BERLIN.
+
+222
+00:14:17,587 --> 00:14:21,245
+Four years later, in 2014, he revealed that
+
+223
+00:14:21,245 --> 00:14:24,478
+the next five letters decode to CLOCK.
+
+224
+00:14:24,928 --> 00:14:26,082
+Berlin clock.
+
+225
+00:14:26,532 --> 00:14:29,703
+He told solvers to look into that particular clock.
+
+226
+00:14:30,703 --> 00:14:33,678
+In January 2020, he released what he
+
+227
+00:14:33,678 --> 00:14:36,323
+called the third and final clue.
+
+228
+00:14:36,773 --> 00:14:40,699
+Letters twenty six to thirty four decode to NORTHEAST.
+
+229
+00:14:41,149 --> 00:14:44,116
+And then, later that year, he broke his own
+
+230
+00:14:44,116 --> 00:14:48,117
+promise, and confirmed to people he corresponded with that
+
+231
+00:14:48,117 --> 00:14:51,084
+the four letters just before it spell EAST.
+
+232
+00:14:51,534 --> 00:14:52,741
+East northeast.
+
+233
+00:14:53,741 --> 00:14:56,643
+In codebreaking, knowing even a few words
+
+234
+00:14:56,643 --> 00:14:58,908
+of a hidden message is valuable.
+
+235
+00:14:59,358 --> 00:15:01,054
+Codebreakers call it a crib.
+
+236
+00:15:01,504 --> 00:15:04,792
+If you know that certain letters in the code become
+
+237
+00:15:04,792 --> 00:15:08,145
+certain letters in the answer, you can test a method
+
+238
+00:15:08,145 --> 00:15:11,498
+against them, and throw it away the moment it fails.
+
+239
+00:15:12,498 --> 00:15:15,280
+So the world knew small pieces of the answer.
+
+240
+00:15:15,730 --> 00:15:17,125
+A clock in Berlin.
+
+241
+00:15:17,575 --> 00:15:18,915
+A compass direction.
+
+242
+00:15:19,365 --> 00:15:22,689
+But knowing a handful of words in the answer did not
+
+243
+00:15:22,689 --> 00:15:26,142
+reveal how the rest of the letters had been scrambled.
+
+244
+00:15:26,592 --> 00:15:30,018
+Even with these clues, codebreakers could not find a
+
+245
+00:15:30,018 --> 00:15:33,708
+method that turned the ciphertext into readable English.
+
+246
+00:15:40,508 --> 00:15:44,262
+In 2025, as he prepared to step away from the
+
+247
+00:15:44,262 --> 00:15:49,102
+mystery, Sanborn published an open letter with more clues.
+
+248
+00:15:49,552 --> 00:15:54,586
+According to Scientific American, he pointed to two real world events.
+
+249
+00:15:55,036 --> 00:15:58,137
+A trip to Egypt in 1986.
+
+250
+00:15:58,587 --> 00:16:01,828
+And the fall of the Berlin Wall in 1989,
+
+251
+00:16:01,828 --> 00:16:05,799
+which happened while he was making the sculpture.
+
+252
+00:16:06,799 --> 00:16:10,651
+He also confirmed that the Berlin clock in the message
+
+253
+00:16:10,651 --> 00:16:14,360
+is the World Clock, a famous public clock in Berlin.
+
+254
+00:16:14,810 --> 00:16:18,143
+And he said the codes were about delivering a message.
+
+255
+00:16:19,143 --> 00:16:22,675
+Put all of this together, and a picture starts to form.
+
+256
+00:16:23,125 --> 00:16:25,785
+A sculpture made for a spy agency at
+
+257
+00:16:25,785 --> 00:16:27,928
+the very end of the Cold War.
+
+258
+00:16:28,378 --> 00:16:31,749
+A message that seems to mention the Berlin Wall
+
+259
+00:16:31,749 --> 00:16:34,760
+falling, a famous clock in a city that had
+
+260
+00:16:34,760 --> 00:16:37,772
+just been reunited, and a compass bearing.
+
+261
+00:16:38,222 --> 00:16:41,487
+Many people believe K4 is a kind
+
+262
+00:16:41,487 --> 00:16:45,363
+of spy's message about Berlin in 1989.
+
+263
+00:16:45,813 --> 00:16:47,895
+But a theme is not a solution.
+
+264
+00:16:48,345 --> 00:16:52,028
+To claim K4 is solved, you need the exact words, and
+
+265
+00:16:52,028 --> 00:16:56,348
+the method that produces them from the letters on the copper.
+
+266
+00:17:03,148 --> 00:17:07,133
+For many years, Sanborn read the solutions people sent him.
+
+267
+00:17:07,583 --> 00:17:11,397
+Over time there were so many that he began charging a
+
+268
+00:17:11,397 --> 00:17:15,499
+fee of fifty dollars to review one, according to Gizmodo.
+
+269
+00:17:16,499 --> 00:17:18,930
+Then came artificial intelligence.
+
+270
+00:17:19,380 --> 00:17:23,286
+In early 2025, Sanborn told Wired that he was being
+
+271
+00:17:23,286 --> 00:17:27,805
+flooded with messages from people who had asked chatbots to
+
+272
+00:17:27,805 --> 00:17:32,631
+solve K4, and who were completely convinced they had succeeded.
+
+273
+00:17:33,081 --> 00:17:36,156
+According to Gizmodo, one wrote that they had
+
+274
+00:17:36,156 --> 00:17:38,616
+cracked it in days with an AI model.
+
+275
+00:17:39,066 --> 00:17:41,663
+Another claimed to have solved in three
+
+276
+00:17:41,663 --> 00:17:43,594
+hours what the NSA could not.
+
+277
+00:17:44,044 --> 00:17:47,707
+Sanborn said none of these AI answers had come close.
+
+278
+00:17:48,707 --> 00:17:51,692
+That is a familiar problem in the world of codes.
+
+279
+00:17:52,142 --> 00:17:55,495
+A computer is very good at finding patterns, and
+
+280
+00:17:55,495 --> 00:17:58,987
+very good at producing text that sounds confident.
+
+281
+00:17:59,437 --> 00:18:02,536
+But a real solution has to be exact, and it has
+
+282
+00:18:02,536 --> 00:18:06,162
+to come from a method that anyone can repeat and check.
+
+283
+00:18:12,962 --> 00:18:17,073
+By 2025, Jim Sanborn was nearly eighty.
+
+284
+00:18:17,523 --> 00:18:21,387
+He had carried the secret of K4 for thirty five years.
+
+285
+00:18:21,837 --> 00:18:24,264
+He decided it was time to hand it on.
+
+286
+00:18:25,264 --> 00:18:28,760
+He announced that he would auction his private
+
+287
+00:18:28,760 --> 00:18:32,713
+Kryptos archive, including the answer to K4, through
+
+288
+00:18:32,713 --> 00:18:36,133
+RR Auction, an auction house based in Boston.
+
+289
+00:18:36,583 --> 00:18:40,738
+According to Scientific American, he wanted to relieve himself
+
+290
+00:18:40,738 --> 00:18:43,620
+of the role of sole guardian of the secret.
+
+291
+00:18:44,070 --> 00:18:46,612
+The auction house expected it to
+
+292
+00:18:46,612 --> 00:18:49,075
+sell for up to 500,000 dollars.
+
+293
+00:18:50,075 --> 00:18:51,782
+The lot was remarkable.
+
+294
+00:18:52,232 --> 00:18:58,240
+According to RR Auction, it included Sanborn's handwritten plain text of
+
+295
+00:18:58,240 --> 00:19:03,247
+K4, the original coding system used to create it, the coding
+
+296
+00:19:03,247 --> 00:19:09,505
+charts for the first three sections, and an unpublished alternative message
+
+297
+00:19:09,505 --> 00:19:12,843
+from 1988, which has become known as K5.
+
+298
+00:19:13,293 --> 00:19:16,459
+The winner would also get a private afternoon with
+
+299
+00:19:16,459 --> 00:19:19,182
+Sanborn, to walk through how it all worked.
+
+300
+00:19:20,182 --> 00:19:24,049
+But before the auction could happen, someone else found the answer.
+
+301
+00:19:30,849 --> 00:19:36,629
+Jarett Kobek is a journalist, author and amateur codebreaker in California.
+
+302
+00:19:37,079 --> 00:19:40,338
+According to The New York Times, he read that
+
+303
+00:19:40,338 --> 00:19:45,045
+Sanborn's coding charts were held at the Smithsonian Institution,
+
+304
+00:19:45,045 --> 00:19:48,811
+in the Archives of American Art in Washington, where
+
+305
+00:19:48,811 --> 00:19:52,215
+Sanborn had donated a collection of his papers.
+
+306
+00:19:53,215 --> 00:19:58,113
+Kobek asked a friend in Washington, the journalist Richard Byrne,
+
+307
+00:19:58,113 --> 00:20:01,957
+to request the file and photograph what was inside.
+
+308
+00:20:02,407 --> 00:20:04,620
+Among the papers were scraps with
+
+309
+00:20:04,620 --> 00:20:07,503
+words they recognised from Sanborn's clues.
+
+310
+00:20:07,953 --> 00:20:09,108
+BERLIN CLOCK.
+
+311
+00:20:09,558 --> 00:20:10,766
+EAST NORTHEAST.
+
+312
+00:20:11,216 --> 00:20:13,380
+They kept digging through the documents.
+
+313
+00:20:13,830 --> 00:20:18,185
+And among them was what nobody outside Sanborn's circle
+
+314
+00:20:18,185 --> 00:20:21,907
+had ever seen: a yellowing scrap of taped paper
+
+315
+00:20:21,907 --> 00:20:25,471
+with the original, unencrypted message of K4.
+
+316
+00:20:26,471 --> 00:20:29,872
+Sanborn had included it in the archive by mistake.
+
+317
+00:20:30,322 --> 00:20:33,597
+He later said that when he donated his papers,
+
+318
+00:20:33,597 --> 00:20:37,228
+he was being treated for metastatic cancer, and was
+
+319
+00:20:37,228 --> 00:20:39,862
+not sure how long he would be around.
+
+320
+00:20:40,862 --> 00:20:44,406
+On the third of September 2025, the two men
+
+321
+00:20:44,406 --> 00:20:48,362
+emailed Sanborn to tell him what they had found.
+
+322
+00:20:48,812 --> 00:20:50,453
+Kobek later summed it up.
+
+323
+00:20:50,903 --> 00:20:53,818
+Cryptography had failed to crack Kryptos,
+
+324
+00:20:53,818 --> 00:20:56,307
+he said, but library science could.
+
+325
+00:21:03,107 --> 00:21:04,573
+Sanborn was shaken.
+
+326
+00:21:05,023 --> 00:21:09,120
+According to the Times, he asked the Smithsonian
+
+327
+00:21:09,120 --> 00:21:12,363
+to seal the files until the year 2075.
+
+328
+00:21:12,813 --> 00:21:16,960
+He proposed that the two men sign non disclosure agreements,
+
+329
+00:21:16,960 --> 00:21:20,071
+in exchange for a share of the auction money.
+
+330
+00:21:20,521 --> 00:21:24,341
+They refused, worried that they could be accused of fraud.
+
+331
+00:21:24,791 --> 00:21:27,884
+But, according to Scientific American, they did
+
+332
+00:21:27,884 --> 00:21:29,990
+agree to keep the answer secret.
+
+333
+00:21:30,990 --> 00:21:33,492
+The auction house posted a notice that
+
+334
+00:21:33,492 --> 00:21:35,467
+the plain text had been found.
+
+335
+00:21:35,917 --> 00:21:37,633
+And a fierce debate began.
+
+336
+00:21:38,083 --> 00:21:39,763
+Was K4 now solved?
+
+337
+00:21:40,763 --> 00:21:42,736
+Sanborn's position was clear.
+
+338
+00:21:43,186 --> 00:21:45,332
+The two men had found the answer,
+
+339
+00:21:45,332 --> 00:21:47,479
+but they had not broken the code.
+
+340
+00:21:47,929 --> 00:21:49,465
+They did not have the key.
+
+341
+00:21:49,915 --> 00:21:53,763
+For many in the Kryptos community, that is the whole point.
+
+342
+00:21:54,213 --> 00:21:58,880
+Elonka Dunin, a cryptographer who is widely seen as the leader
+
+343
+00:21:58,880 --> 00:22:03,471
+of the worldwide effort to crack the sculpture, put it simply
+
+344
+00:22:03,471 --> 00:22:07,160
+to the Times: without a method, it is not solved.
+
+345
+00:22:08,160 --> 00:22:09,975
+Others argued the opposite.
+
+346
+00:22:10,425 --> 00:22:13,381
+The goal was always to learn what K4 says.
+
+347
+00:22:13,831 --> 00:22:17,137
+If the words are known, the mystery of the message
+
+348
+00:22:17,137 --> 00:22:20,246
+is over, whatever route was taken to find them.
+
+349
+00:22:20,696 --> 00:22:23,337
+Both sides are describing something real.
+
+350
+00:22:23,787 --> 00:22:25,585
+K4 has an answer, and a
+
+351
+00:22:25,585 --> 00:22:27,931
+handful of people now know it.
+
+352
+00:22:28,381 --> 00:22:33,257
+But nobody has publicly shown how those 97 letters were encrypted.
+
+353
+00:22:40,057 --> 00:22:41,438
+The auction went ahead.
+
+354
+00:22:41,888 --> 00:22:48,303
+On the twentieth of November 2025, Sanborn's complete Kryptos
+
+355
+00:22:48,303 --> 00:22:55,033
+archive sold for 962,500 dollars, including the buyer's premium.
+
+356
+00:22:55,483 --> 00:22:58,715
+That is almost twice the auction house's top estimate.
+
+357
+00:22:59,165 --> 00:23:00,835
+The buyer was anonymous.
+
+358
+00:23:01,835 --> 00:23:04,801
+For almost seven months, nobody outside the
+
+359
+00:23:04,801 --> 00:23:07,147
+sale knew who now held the secret.
+
+360
+00:23:08,147 --> 00:23:12,103
+In June 2026, the buyer stepped forward.
+
+361
+00:23:12,553 --> 00:23:15,020
+It was Paradigm, a venture capital
+
+362
+00:23:15,020 --> 00:23:18,140
+firm known for investing in cryptocurrency.
+
+363
+00:23:18,590 --> 00:23:22,235
+In a post signed by Dan Robinson and Matt Huang, the
+
+364
+00:23:22,235 --> 00:23:26,232
+firm called itself the new steward of the Kryptos secret.
+
+365
+00:23:27,232 --> 00:23:28,849
+And then came a surprise.
+
+366
+00:23:29,299 --> 00:23:32,434
+Paradigm said it had arranged things so that
+
+367
+00:23:32,434 --> 00:23:35,640
+nobody at the firm, including the two authors
+
+368
+00:23:35,640 --> 00:23:38,490
+of that post, would ever see the answer.
+
+369
+00:23:39,490 --> 00:23:42,539
+Here is how it works, according to Paradigm.
+
+370
+00:23:42,989 --> 00:23:45,527
+Sanborn typed the plain text of
+
+371
+00:23:45,527 --> 00:23:47,901
+K4 into a brand new computer.
+
+372
+00:23:48,351 --> 00:23:52,033
+A program turned it into a kind of digital fingerprint,
+
+373
+00:23:52,033 --> 00:23:54,979
+called a hash, which can be used to check an
+
+374
+00:23:54,979 --> 00:23:58,126
+answer but cannot be turned back into the text.
+
+375
+00:23:58,576 --> 00:24:01,291
+The plain text never left that machine,
+
+376
+00:24:01,291 --> 00:24:03,798
+and the laptop was wiped afterwards.
+
+377
+00:24:04,798 --> 00:24:07,503
+Now anyone in the world can submit
+
+378
+00:24:07,503 --> 00:24:10,447
+a guess for K4 on Paradigm's website.
+
+379
+00:24:10,897 --> 00:24:13,487
+Each guess costs one dollar, to stop
+
+380
+00:24:13,487 --> 00:24:16,796
+people simply trying millions of combinations.
+
+381
+00:24:17,246 --> 00:24:20,462
+If a guess matches the fingerprint, it is correct.
+
+382
+00:24:21,462 --> 00:24:24,795
+Paradigm also launched a set of ten new puzzles
+
+383
+00:24:24,795 --> 00:24:28,128
+in the style of Kryptos, with a thousand dollar
+
+384
+00:24:28,128 --> 00:24:31,319
+prize for the first person to solve each one.
+
+385
+00:24:31,769 --> 00:24:36,089
+The firm said that AI assisted attempts at Kryptos had not
+
+386
+00:24:36,089 --> 00:24:41,004
+succeeded so far, perhaps because solvers had no feedback loop, no
+
+387
+00:24:41,004 --> 00:24:45,100
+way of knowing whether their tools were getting closer.
+
+388
+00:24:45,550 --> 00:24:48,620
+The new puzzles, with answers that can actually
+
+389
+00:24:48,620 --> 00:24:51,037
+be checked, are meant to provide one.
+
+390
+00:24:51,487 --> 00:24:54,512
+And it said that K5, the second, never
+
+391
+00:24:54,512 --> 00:24:58,572
+published 97 letter message that Sanborn created at
+
+392
+00:24:58,572 --> 00:25:01,677
+the same time, would be released later.
+
+393
+00:25:08,477 --> 00:25:12,664
+So where does that leave Kryptos at the end of 2026?
+
+394
+00:25:13,664 --> 00:25:17,411
+The full plain text of K4 exists on scraps
+
+395
+00:25:17,411 --> 00:25:22,050
+of paper sealed in a Smithsonian archive until 2075,
+
+396
+00:25:22,050 --> 00:25:26,333
+in the memories of Sanborn, Kobek and Byrne, and
+
+397
+00:25:26,333 --> 00:25:29,723
+as a one way fingerprint on a website.
+
+398
+00:25:30,173 --> 00:25:32,431
+The original coding system is in
+
+399
+00:25:32,431 --> 00:25:34,196
+the hands of a new owner.
+
+400
+00:25:34,646 --> 00:25:37,365
+And still, nobody has publicly shown
+
+401
+00:25:37,365 --> 00:25:39,706
+how those 97 letters were made.
+
+402
+00:25:40,706 --> 00:25:42,552
+There are also deeper layers.
+
+403
+00:25:43,002 --> 00:25:46,256
+Sanborn has long hinted that even when K4
+
+404
+00:25:46,256 --> 00:25:48,796
+is read, it will not be the end.
+
+405
+00:25:49,246 --> 00:25:52,038
+According to the Times, he has said that two
+
+406
+00:25:52,038 --> 00:25:55,084
+more phrases are needed to reach a final riddle.
+
+407
+00:25:55,534 --> 00:25:57,168
+And then there is K5.
+
+408
+00:25:57,618 --> 00:26:02,547
+According to RR Auction, it began life in 1988 as an
+
+409
+00:26:02,547 --> 00:26:08,329
+alternative version of K4, with its own plain text and coding
+
+410
+00:26:08,329 --> 00:26:12,594
+chart, and it is the same length, 97 letters.
+
+411
+00:26:13,044 --> 00:26:16,298
+Sanborn has also linked it to the text of K2.
+
+412
+00:26:16,748 --> 00:26:19,408
+If it was made with the same system, its
+
+413
+00:26:19,408 --> 00:26:23,530
+release could give codebreakers something they have never had:
+
+414
+00:26:23,530 --> 00:26:26,655
+a second sample to test their theories against.
+
+415
+00:26:27,655 --> 00:26:31,773
+Meanwhile, the copper wall still stands in the courtyard at Langley.
+
+416
+00:26:32,223 --> 00:26:34,422
+Most of the people who walk past it
+
+417
+00:26:34,422 --> 00:26:36,684
+each day work in a world of secrets.
+
+418
+00:26:37,134 --> 00:26:40,098
+And one of the oldest secrets in the building
+
+419
+00:26:40,098 --> 00:26:42,799
+is the one carved into its own sculpture.
+
+420
+00:26:45,599 --> 00:26:47,307
+So, is Kryptos solved?
+
+421
+00:26:48,307 --> 00:26:49,710
+Here is what we know.
+
+422
+00:26:50,160 --> 00:26:54,950
+The first three messages were cracked in the 1990s, by
+
+423
+00:26:54,950 --> 00:26:58,942
+an NSA team, by a CIA analyst with pencil and
+
+424
+00:26:58,942 --> 00:27:03,377
+paper, and by a computer scientist with a program.
+
+425
+00:27:03,827 --> 00:27:08,245
+The fourth message, K4, was not broken by codebreaking.
+
+426
+00:27:08,695 --> 00:27:11,719
+Its answer was found in 2025 in an
+
+427
+00:27:11,719 --> 00:27:15,454
+archive, through a mistake by its creator.
+
+428
+00:27:15,904 --> 00:27:22,597
+The full archive, including the secret method, sold for 962,500 dollars,
+
+429
+00:27:22,597 --> 00:27:27,432
+and its new owners say they have chosen not to look.
+
+430
+00:27:28,432 --> 00:27:31,448
+My verdict: the message of K4 has been
+
+431
+00:27:31,448 --> 00:27:34,623
+found, but the code has not been broken.
+
+432
+00:27:35,073 --> 00:27:38,870
+In the language of cryptography, a cipher is solved when
+
+433
+00:27:38,870 --> 00:27:42,802
+someone can show the method that turns the ciphertext into
+
+434
+00:27:42,802 --> 00:27:46,192
+the plaintext, and nobody has done that in public.
+
+435
+00:27:46,642 --> 00:27:50,585
+Until someone does, or until Paradigm's checker lights
+
+436
+00:27:50,585 --> 00:27:53,505
+up with a match, Kryptos keeps its title
+
+437
+00:27:53,505 --> 00:27:56,061
+as one of the great unbroken codes.
+
+438
+00:27:57,061 --> 00:28:00,582
+And perhaps that is exactly what Sanborn intended.
+
+439
+00:28:01,032 --> 00:28:03,492
+He made a sculpture about secrets,
+
+440
+00:28:03,492 --> 00:28:05,734
+for an agency built on secrets.
+
+441
+00:28:06,184 --> 00:28:09,931
+Thirty six years later, it is still doing its job.
+
+442
+00:28:10,931 --> 00:28:14,344
+Should the answer to K4 stay secret until someone
+
+443
+00:28:14,344 --> 00:28:17,618
+breaks the code, or should it be published now?
+
+444
+00:28:18,068 --> 00:28:19,432
+Tell me in the comments.
+
+445
+00:28:22,232 --> 00:28:26,636
+If you want the next case, subscribe and turn on notifications.
+
+446
+00:28:27,086 --> 00:28:30,066
+A new file opens on this channel every day.
+
+447
+00:28:30,516 --> 00:28:32,765
+Until then, keep a lantern burning.
+
+448
+00:28:33,215 --> 00:28:35,222
+This has been The Lantern Files.
