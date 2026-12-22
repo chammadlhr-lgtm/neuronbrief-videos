@@ -56,6 +56,9 @@
     ],
     "2026-12-26": [
       "A"
+    ],
+    "2026-12-27": [
+      "A"
     ]
   },
   "uploads_paused_until": null,
@@ -112,6 +115,16 @@
       "baseline_median": 22,
       "multiple": 35.0,
       "detected": "2026-12-21"
+    },
+    {
+      "video_id": "hy1YeobQ1F0",
+      "format": "A",
+      "topic_type": "Series part 1 of a famous investor's AI prediction with a 'which group are you?' personal hook and a % hero (99% / 1% / 0.0001%)",
+      "date": "2026-12-20",
+      "views_at_detection": 135,
+      "baseline_median": 23,
+      "multiple": 5.9,
+      "detected": "2026-12-22"
     }
   ],
   "series": {
