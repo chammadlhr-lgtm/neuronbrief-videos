@@ -87,3 +87,8 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 ## Writing
 - No narration between tool calls. Reports, notifications and docs: complete but short, no repeated content.
 - Skills: load a skill once per run.
+
+## Owner topic request (22 Dec 2026)
+- The 23 Dec 2026 Neuron Brief Short (slot 1) covers the AI-driven cyberattacks on state unemployment systems: Kansas declared a disaster emergency on 21 Dec (Gov. Laura Kelly, Executive Order 26-08); KDOL says an AI agent got personal data of claimants who filed from 1 Jul 2018 to 9 Dec; Kelly says Kansas is one of "over 30" states hit; Maryland (11 Dec) and Missouri (15 Dec) declared emergencies earlier. Leads: https://www.govtech.com/security/ai-cyber-attacks-prompt-kansas-too-to-declare-emergency, https://www.forbes.com/sites/ronschmelzer/2026/12/15/ai-cyberattacks-are-bringing-government-services-to-a-standstill/ (confirm on a Kansas/KDOL official page and re-open every source; normal fact-check rules apply).
+- This beats the Hot on X pick and the series for that day. We already posted "AI Attacks Hit 17 States' Unemployment Systems. Now What?" (4hVCRitr5bE, 11 Dec), so take a new angle with personal stakes: your SSN and bank details, what to check and freeze, and the jump from 17 to 30+ states.
+- Elad Gil Part 3 (elad-10000-agents) moves to 24 Dec. On 23 Dec, end with "Part 3 of our 2027 series: the ten-thousand-agent experiment, next."
