@@ -96,7 +96,45 @@
       "cover": [
         "Three keepers",
         "Gone without a trace"
-      ]
+      ],
+      "punch": [
+        [
+          27.4,
+          "The light was dark"
+        ],
+        [
+          43.1,
+          "Clocks stopped"
+        ],
+        [
+          58.8,
+          "Not a single trace"
+        ]
+      ],
+      "caption": "December 1900. A new lighthouse on a lonely Scottish island went dark. When help arrived, the clocks had stopped, the beds were empty, and three keepers were gone. 🌊\n\nWhat do you think happened to them? Tell me in one word."
+    },
+    "b": {
+      "start": 664.5,
+      "end": 737.2,
+      "cover": [
+        "The clock had stopped",
+        "One coat left behind"
+      ],
+      "punch": [
+        [
+          8.2,
+          "The clock had stopped"
+        ],
+        [
+          40.3,
+          "One coat left behind"
+        ],
+        [
+          70.5,
+          "They found nothing"
+        ]
+      ],
+      "caption": "The gate was shut. The kitchen clock had stopped. Two keepers' oilskins were gone, but one set still hung on its hook. 🧥\n\nWhy would a man walk into a winter storm without his coat? Guess below."
     }
   },
   "04-mary-celeste": {
