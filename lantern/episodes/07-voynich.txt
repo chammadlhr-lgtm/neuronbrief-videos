@@ -1,6 +1,7 @@
 TITLE: The Voynich Manuscript: The Book Nobody Can Read
 SUBTITLE: 600 years old. An unknown alphabet. Plants that do not exist. And no one has ever read a single sentence.
-THUMB: Nobody Can / Read This Book | Voynich Manuscript
+THUMB: What / Language? | Voynich Manuscript
+THUMBCLUE: CARBON DATED: 1404–1438
 HOOK: Somewhere in Europe in the early 1400s, someone wrote an entire book in an alphabet no one has ever identified, filled with plants that do not seem to exist, star charts and strange bathing women. Codebreakers, linguists and computers have all failed to read it. This is the full story of the Voynich Manuscript, and the newest research from 2026.
 SPEED: 0.88
 CATEGORY: unbreakable code

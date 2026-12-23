@@ -1,6 +1,7 @@
 TITLE: Kryptos: The CIA's Unbroken Code and the $962,500 Secret
 SUBTITLE: A copper sculpture outside CIA headquarters. Four coded messages. Three cracked in the 1990s. The last one still beats the world.
-THUMB: Inside the CIA / Nobody Can Crack It | Kryptos K4
+THUMB: Still / Secret? | Kryptos K4
+THUMBCLUE: BERLIN · CLOCK · NORTHEAST
 HOOK: Outside CIA headquarters stands a copper sculpture carved with four secret messages. Three were cracked in the 1990s. The fourth, just 97 letters long, has defeated codebreakers, the NSA and artificial intelligence for 36 years. Then, in 2025, two writers found its answer in a museum archive, and the secret sold for $962,500. This is the full story of Kryptos.
 SPEED: 0.88
 CATEGORY: unbreakable code

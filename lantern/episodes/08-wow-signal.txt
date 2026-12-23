@@ -1,6 +1,7 @@
 TITLE: The Wow! Signal: 72 Seconds From Deep Space That Never Came Back
 SUBTITLE: One night in 1977, a radio telescope heard something. An astronomer circled it and wrote one word.
-THUMB: 72 Seconds / From Space | The Wow! Signal
+THUMB: Who / Sent It? | The Wow! Signal
+THUMBCLUE: 6EQUJ5
 HOOK: On 15 August 1977, a radio telescope in Ohio picked up a powerful, narrow signal from the direction of the constellation Sagittarius. It lasted 72 seconds. The astronomer who found it circled it and wrote Wow! in the margin. It has never been detected again. Was it aliens, or something stranger? This is the full story, including the latest science.
 SPEED: 0.88
 CATEGORY: space signal

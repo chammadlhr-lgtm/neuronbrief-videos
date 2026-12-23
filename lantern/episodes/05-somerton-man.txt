@@ -1,6 +1,8 @@
 TITLE: The Somerton Man: The Body on the Beach, the Secret Code and a Name 74 Years Later
 SUBTITLE: Labels cut from his clothes. A scrap of poetry in a hidden pocket. A code no one could read.
-THUMB: Tamam Shud / It Is Ended | The Somerton Man
+THUMB: What Does / It Mean? | The Somerton Man
+THUMBCLUE: TAMÁM SHUD
+THUMBGLOW: 0.5,0.45
 HOOK: In December 1948, a well-dressed man was found dead on an Adelaide beach with no identification, every label cut from his clothes, and a scrap of Persian poetry hidden in his trousers. For 74 years, nobody knew who he was. This is the full story of the Somerton Man, the Tamam Shud code, and the DNA breakthrough that may finally have named him.
 SPEED: 0.88
 CATEGORY: unidentified person

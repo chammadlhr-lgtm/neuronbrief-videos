@@ -1,6 +1,7 @@
 TITLE: The Mary Celeste: The Ghost Ship Found Sailing With No One on Board
 SUBTITLE: Ten people. A seaworthy ship. An empty deck in the middle of the Atlantic.
-THUMB: Found Sailing / With No One | Mary Celeste 1872
+THUMB: Why / Leave? | Mary Celeste 1872
+THUMBCLUE: LAST LOG: 25 NOV 1872
 HOOK: In December 1872, sailors found a ship drifting in the Atlantic with its sails set, its cargo intact and six months of food on board. The captain, his wife, their two-year-old daughter and the crew were gone. This is the true story of the Mary Celeste, separated from the fiction that made it famous.
 SPEED: 0.88
 CATEGORY: ghost ship

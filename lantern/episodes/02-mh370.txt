@@ -1,6 +1,7 @@
 TITLE: MH370: How Does a Boeing 777 Vanish Without a Trace?
 SUBTITLE: 239 people. One last radio call. Twelve years of searching.
-THUMB: 239 People / Vanished | MH370
+THUMB: Where / Is It? | MH370
+THUMBCLUE: "GOOD NIGHT, MALAYSIAN 370"
 HOOK: On 8 March 2014, Malaysia Airlines Flight 370 disappeared with 239 people on board. More than a decade and the biggest search in aviation history later, the plane has still not been found. This is the full story: the last radio call, the satellite clues, the debris, the theories, and the 2026 search that came up empty.
 CATEGORY: aviation disappearance
 TAGS: mh370, malaysia airlines, aviation mystery, unsolved mysteries, missing plane

@@ -1,6 +1,8 @@
 TITLE: The Flannan Isles Lighthouse: Three Keepers Who Vanished in 1900
 SUBTITLE: A dark lamp. An empty tower. A mystery the sea never explained.
-THUMB: The Light / Went Out | Flannan Isles 1900
+THUMB: What Took / Them? | Flannan Isles 1900
+THUMBCLUE: DEC 1900 · THE CLOCK HAD STOPPED
+THUMBGLOW: 0.6,0.14
 HOOK: In December 1900, a passing ship noticed that a brand-new lighthouse off the coast of Scotland had gone dark. When the relief boat finally arrived, all three keepers were gone. This is the true story of the Flannan Isles mystery, separated from the legends that grew around it.
 SPEED: 0.88
 CATEGORY: isolated vanishing

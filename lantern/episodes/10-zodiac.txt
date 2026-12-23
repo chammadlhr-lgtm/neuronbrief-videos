@@ -1,6 +1,8 @@
 TITLE: The Zodiac Killer: The Ciphers, the Suspects and the Latest Claims
 SUBTITLE: Five murders. Taunting letters. Codes that took 51 years to crack, and one that still has not been.
-THUMB: The Code / Still Unsolved | The Zodiac Killer
+THUMB: Who / Was He? | The Zodiac Killer
+THUMBCLUE: "THIS IS THE ZODIAC SPEAKING"
+THUMBGLOW: 0.56,0.44
 HOOK: Between 1968 and 1969, a killer who called himself the Zodiac attacked seven people in Northern California and taunted police with letters and ciphers. One cipher was cracked within days. Another took 51 years. Two remain unsolved, and in 2025 a new claim said one of them spells a name. This is the full story of the Zodiac case, told with care for the victims.
 SPEED: 0.88
 CATEGORY: serial killer true crime

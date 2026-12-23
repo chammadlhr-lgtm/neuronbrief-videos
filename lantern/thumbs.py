@@ -44,10 +44,18 @@ def _art_panel(img, art_path, glow=None):
     W, H = 1280, 720
     pw = 860
     art = ImageOps.fit(art, (pw, H), Image.LANCZOS, centering=(0.5, 0.45))
-    art = ImageEnhance.Brightness(art).enhance(1.35)
-    art = ImageEnhance.Contrast(ImageEnhance.Color(art).enhance(1.05)).enhance(1.25)
-    a = np.asarray(art).astype(np.float32) / 255
-    a = np.clip(a * np.array([1.10, 0.95, 0.72], np.float32), 0, 1)
+    hsv = np.asarray(art.convert("HSV")).astype(np.float32) / 255
+    if hsv[..., 1].mean() < 0.12:
+        # black-and-white or sepia archive picture: dramatic duotone, deep shadows, amber lights
+        g = np.asarray(ImageOps.autocontrast(art.convert("L"), cutoff=1)).astype(np.float32) / 255
+        g = np.clip((g - 0.5) * 1.35 + 0.5, 0, 1) ** 1.25
+        lo, hi = np.array([0.03, 0.035, 0.05]), np.array([1.0, 0.80, 0.50])
+        a = (lo + (hi - lo) * g[..., None]).astype(np.float32)
+    else:
+        art = ImageEnhance.Brightness(art).enhance(1.35)
+        art = ImageEnhance.Contrast(ImageEnhance.Color(art).enhance(1.05)).enhance(1.25)
+        a = np.asarray(art).astype(np.float32) / 255
+        a = np.clip(a * np.array([1.10, 0.95, 0.72], np.float32), 0, 1)
     yy, xx = np.mgrid[0:H, 0:pw].astype(np.float32)
     vig = 1 - 0.45 * (((xx - pw * 0.6) / pw) ** 2 + ((yy - H * 0.5) / H) ** 2) * 1.6
     a = a * np.clip(vig, 0.35, 1)[..., None]
