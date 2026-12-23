@@ -1,0 +1,38 @@
+In 1885, a pamphlet appeared in Lynchburg, Virginia, with three pages of numbers. One page, decoded with the Declaration of Independence, described tons of gold and silver buried in Bedford County. The other two pages were said to reveal exactly where, and they have never been broken. This is the full story of the Beale ciphers.
+
+Chapters:
+0:00 Intro
+1:54 A Pamphlet for Fifty Cents
+3:22 The Stranger at the Washington Hotel
+4:36 The Letter from St. Louis
+5:40 Inside the Iron Box
+7:22 Three Pages of Numbers
+8:24 The Key Was the Declaration
+9:45 The Treasure Inventory
+11:14 A Warning to Readers
+12:16 The Treasure Hunters
+14:34 The Codebreakers
+16:37 The Problem With Cipher Three
+18:38 Too Perfect to Be Chance
+20:53 Who Was Thomas Beale?
+23:06 The Man Who Printed It
+24:53 Machines Against the Ciphers
+26:56 The Verdict
+
+Sources and further reading:
+- The Beale Papers (Lynchburg, Virginia: J. B. Ward, 1885). Public-domain text via Wikisource.
+- National Security Agency. The Beale Papers, declassified collection (nsa.gov, released 2001 and 2021), including a True Treasure magazine article, about 1968.
+- Gillogly, J. J. (1980). The Beale Cipher: A Dissenting Opinion. Cryptologia.
+- Nickell, J. (1982). Study of the Beale treasure story. Virginia Magazine of History and Biography.
+- Nuhn, M., Schamper, J. and Ney, H. (2014). Improved Decipherment of Homophonic Ciphers. Proceedings of EMNLP 2014.
+- Wassmer, R. (2024). Beale Cipher 1 and Cipher 3: Numbers With No Messages. IACR Cryptology ePrint Archive 2024/695.
+- Mental Floss. The Beale Ciphers: A Buried Treasure Mystery.
+- Explorersweb (2024). Exploration Mysteries: The Beale Ciphers.
+- Virginia Places (Charles Grymes). The Beale Treasure.
+- Skeptoid, Brian Dunning. The Beale Ciphers.
+- Klaus Schmeh. The Top 50 Unsolved Encrypted Messages: The Beale Cryptograms.
+- Wikipedia. Beale ciphers (overview and timeline).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+#BealeCiphers #BealeTreasure #BealePapers #BedfordCountyVirginia

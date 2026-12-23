@@ -1,0 +1,1743 @@
+1
+00:00:00,000 --> 00:00:04,734
+Somewhere in the green hills of Bedford County, Virginia, there
+
+2
+00:00:04,734 --> 00:00:08,868
+may be a stone-lined pit, six feet deep, holding nearly
+
+3
+00:00:08,868 --> 00:00:13,452
+three thousand pounds of gold, more than five thousand pounds
+
+4
+00:00:13,452 --> 00:00:15,781
+of silver, and a box of jewels.
+
+5
+00:00:16,781 --> 00:00:18,812
+Or there may be nothing there at all.
+
+6
+00:00:19,812 --> 00:00:24,533
+The only evidence that this treasure exists is a
+
+7
+00:00:24,533 --> 00:00:29,844
+thin pamphlet printed in Lynchburg, Virginia, in 1885.
+
+8
+00:00:30,294 --> 00:00:34,735
+It tells the story of a mysterious adventurer named Thomas
+
+9
+00:00:34,735 --> 00:00:38,487
+J. Beale, an iron box left with an innkeeper, and
+
+10
+00:00:38,487 --> 00:00:42,546
+three sheets of paper covered in nothing but numbers.
+
+11
+00:00:43,546 --> 00:00:46,628
+One of those sheets was cracked, using one
+
+12
+00:00:46,628 --> 00:00:50,150
+of the most famous documents in American history
+
+13
+00:00:50,150 --> 00:00:53,379
+as the key: the Declaration of Independence.
+
+14
+00:00:53,829 --> 00:00:56,091
+It describes the treasure, what it
+
+15
+00:00:56,091 --> 00:00:58,021
+is and roughly where it lies.
+
+16
+00:00:59,021 --> 00:01:02,158
+The other two sheets are said to give the exact
+
+17
+00:01:02,158 --> 00:01:05,629
+location, and the names of the people it belongs to.
+
+18
+00:01:06,079 --> 00:01:07,640
+They have never been broken.
+
+19
+00:01:08,090 --> 00:01:11,520
+Not by the codebreakers of the United States Army.
+
+20
+00:01:11,970 --> 00:01:14,056
+Not by early supercomputers.
+
+21
+00:01:14,506 --> 00:01:17,463
+Not by modern code-breaking software that
+
+22
+00:01:17,463 --> 00:01:20,421
+cracks other historic ciphers in seconds.
+
+23
+00:01:21,421 --> 00:01:24,196
+People have dug up hillsides for this treasure.
+
+24
+00:01:24,646 --> 00:01:27,743
+They have used dynamite, a hypnotized medium
+
+25
+00:01:27,743 --> 00:01:30,276
+and a backhoe in a church graveyard.
+
+26
+00:01:30,726 --> 00:01:32,295
+One woman went to jail.
+
+27
+00:01:33,295 --> 00:01:37,332
+Tonight, on The Lantern Files, we open the Beale ciphers.
+
+28
+00:01:37,782 --> 00:01:41,092
+We will follow the story exactly as the pamphlet
+
+29
+00:01:41,092 --> 00:01:43,988
+tells it, see how the one cracked code was
+
+30
+00:01:43,988 --> 00:01:47,160
+solved, and then look at the evidence that has
+
+31
+00:01:47,160 --> 00:01:50,608
+convinced most experts that the real secret is not
+
+32
+00:01:50,608 --> 00:01:53,780
+where the gold is buried, but who invented it.
+
+33
+00:02:00,580 --> 00:02:05,980
+The Beale story begins, for the public, in 1885.
+
+34
+00:02:06,430 --> 00:02:10,751
+That year a pamphlet called The Beale Papers was published in
+
+35
+00:02:10,751 --> 00:02:15,142
+Lynchburg, a busy town on the James River in central Virginia.
+
+36
+00:02:15,592 --> 00:02:18,762
+The copyright notice gives the name J. B.
+
+37
+00:02:19,212 --> 00:02:19,917
+Ward.
+
+38
+00:02:20,367 --> 00:02:22,320
+A man named James B. Ward
+
+39
+00:02:22,320 --> 00:02:25,131
+is usually treated as its publisher.
+
+40
+00:02:26,131 --> 00:02:28,765
+It sold for fifty cents, which was a lot
+
+41
+00:02:28,765 --> 00:02:31,464
+of money for a small booklet at the time.
+
+42
+00:02:32,464 --> 00:02:35,956
+The man who tells the story inside is not Ward.
+
+43
+00:02:36,406 --> 00:02:38,033
+He never gives his name.
+
+44
+00:02:38,483 --> 00:02:41,422
+He says he has decided to withdraw his name
+
+45
+00:02:41,422 --> 00:02:44,772
+from the publication, because he does not want to
+
+46
+00:02:44,772 --> 00:02:48,258
+be pestered by strangers asking about the treasure.
+
+47
+00:02:49,258 --> 00:02:51,716
+He describes himself as a friend of
+
+48
+00:02:51,716 --> 00:02:55,086
+an old Lynchburg innkeeper named Robert Morriss.
+
+49
+00:02:55,536 --> 00:02:57,882
+And he says he spent more than twenty
+
+50
+00:02:57,882 --> 00:03:00,672
+years trying to break the codes that Morriss
+
+51
+00:03:00,672 --> 00:03:03,272
+left him, and that the effort ruined him.
+
+52
+00:03:04,272 --> 00:03:08,661
+So everything we know about Beale, his gold and his codes
+
+53
+00:03:08,661 --> 00:03:13,589
+comes from one source: an anonymous narrator, in a pamphlet sold
+
+54
+00:03:13,589 --> 00:03:18,517
+for profit, more than sixty years after the events it describes.
+
+55
+00:03:18,967 --> 00:03:20,233
+Keep that in mind.
+
+56
+00:03:20,683 --> 00:03:21,908
+It will matter later.
+
+57
+00:03:28,708 --> 00:03:32,653
+According to the pamphlet, the story begins in
+
+58
+00:03:32,653 --> 00:03:37,027
+January 1820, at the Washington Hotel in Lynchburg,
+
+59
+00:03:37,027 --> 00:03:40,886
+which Robert Morriss was running at the time.
+
+60
+00:03:41,886 --> 00:03:44,099
+A stranger arrived and took a room.
+
+61
+00:03:44,549 --> 00:03:47,411
+He gave his name as Thomas J. Beale.
+
+62
+00:03:47,861 --> 00:03:51,482
+Morriss describes him as about six feet tall, with
+
+63
+00:03:51,482 --> 00:03:54,525
+jet black eyes and black hair, and he says
+
+64
+00:03:54,525 --> 00:03:58,291
+the man's most distinguishing feature was a dark and
+
+65
+00:03:58,291 --> 00:04:02,203
+swarthy complexion, as if he had spent years outdoors.
+
+66
+00:04:03,203 --> 00:04:06,483
+Beale stayed at the hotel until about the end of
+
+67
+00:04:06,483 --> 00:04:10,445
+March, and then rode away, without saying much about where
+
+68
+00:04:10,445 --> 00:04:13,110
+he had come from or where he was going.
+
+69
+00:04:14,110 --> 00:04:18,094
+Then, in 1822, he came back.
+
+70
+00:04:18,544 --> 00:04:21,079
+This time, before leaving again, he
+
+71
+00:04:21,079 --> 00:04:23,324
+gave Morriss a locked iron box.
+
+72
+00:04:23,774 --> 00:04:27,760
+It contained, he said, papers of value and importance.
+
+73
+00:04:28,210 --> 00:04:31,664
+Morriss was to keep it safe until it was asked for.
+
+74
+00:04:32,664 --> 00:04:35,333
+It was the last time Morriss ever saw him.
+
+75
+00:04:42,133 --> 00:04:46,522
+A few weeks later, a letter arrived, written in
+
+76
+00:04:46,522 --> 00:04:50,537
+St. Louis and dated the ninth of May, 1822.
+
+77
+00:04:51,537 --> 00:04:54,189
+In it, Beale explained that the box held
+
+78
+00:04:54,189 --> 00:04:57,504
+papers that would be unintelligible without a key.
+
+79
+00:04:57,954 --> 00:05:00,125
+He asked Morriss to keep it carefully.
+
+80
+00:05:00,575 --> 00:05:03,830
+If no one came to claim it within ten years from
+
+81
+00:05:03,830 --> 00:05:07,492
+the date of the letter, Morriss was to open it, which,
+
+82
+00:05:07,492 --> 00:05:11,018
+the letter said, could be done by removing the lock.
+
+83
+00:05:11,468 --> 00:05:15,824
+The key to the codes, Beale promised, would be
+
+84
+00:05:15,824 --> 00:05:19,895
+sent separately, by a friend, in June 1832.
+
+85
+00:05:20,895 --> 00:05:24,465
+The year 1832 came and went.
+
+86
+00:05:24,915 --> 00:05:26,162
+No key arrived.
+
+87
+00:05:26,612 --> 00:05:28,929
+No friend of Beale's ever appeared.
+
+88
+00:05:29,379 --> 00:05:34,789
+Morriss, the pamphlet says, waited many more years, out of
+
+89
+00:05:34,789 --> 00:05:39,452
+loyalty, before he finally broke the lock in 1845.
+
+90
+00:05:46,252 --> 00:05:50,322
+Inside the box, Morriss found two letters written in plain
+
+91
+00:05:50,322 --> 00:05:54,743
+English, and three sheets of paper covered entirely in numbers.
+
+92
+00:05:55,743 --> 00:05:58,654
+The plain letters told an extraordinary story.
+
+93
+00:05:59,104 --> 00:06:03,888
+In early April 1817, the letters said, Beale and a group
+
+94
+00:06:03,888 --> 00:06:08,672
+of about thirty men had left Virginia for St. Louis, and
+
+95
+00:06:08,672 --> 00:06:13,798
+from there headed out onto the Great Plains to hunt buffalo.
+
+96
+00:06:14,798 --> 00:06:18,755
+Somewhere around two hundred and fifty or three hundred
+
+97
+00:06:18,755 --> 00:06:21,706
+miles north of Santa Fe, then part of the
+
+98
+00:06:21,706 --> 00:06:25,519
+Spanish frontier, the party camped in a small ravine.
+
+99
+00:06:25,969 --> 00:06:28,707
+One of the men noticed something in a cleft
+
+100
+00:06:28,707 --> 00:06:31,572
+of the rocks that had the appearance of gold.
+
+101
+00:06:32,022 --> 00:06:32,829
+It was.
+
+102
+00:06:33,829 --> 00:06:36,831
+The men stayed and mined for about eighteen months.
+
+103
+00:06:37,281 --> 00:06:41,751
+They decided their fortune would be safer hidden near home, so
+
+104
+00:06:41,751 --> 00:06:46,076
+Beale led wagon trains loaded with gold and silver more than
+
+105
+00:06:46,076 --> 00:06:49,896
+a thousand miles back to Virginia, and buried it in a
+
+106
+00:06:49,896 --> 00:06:54,366
+secret vault in Bedford County, near the Blue Ridge Mountains.
+
+107
+00:06:55,366 --> 00:06:59,011
+The men wanted someone trustworthy to hold the secret,
+
+108
+00:06:59,011 --> 00:07:01,711
+in case they all died in the wilderness.
+
+109
+00:07:02,161 --> 00:07:03,565
+Beale chose Morriss.
+
+110
+00:07:04,565 --> 00:07:08,493
+The three numbered sheets, the letters said, would reveal everything.
+
+111
+00:07:08,943 --> 00:07:10,686
+One described the treasure.
+
+112
+00:07:11,136 --> 00:07:13,229
+One gave its exact location.
+
+113
+00:07:13,679 --> 00:07:16,195
+And one listed the names of the men who
+
+114
+00:07:16,195 --> 00:07:18,775
+owned it, and their next of kin, so that
+
+115
+00:07:18,775 --> 00:07:21,936
+their shares could be paid out to their families.
+
+116
+00:07:28,736 --> 00:07:30,792
+Each of the three sheets is a
+
+117
+00:07:30,792 --> 00:07:33,770
+long line of numbers, separated by commas.
+
+118
+00:07:34,220 --> 00:07:37,201
+The first sheet has 520 numbers.
+
+119
+00:07:37,651 --> 00:07:40,506
+The second has 763.
+
+120
+00:07:40,956 --> 00:07:43,117
+The third has 618.
+
+121
+00:07:44,117 --> 00:07:49,296
+The first one begins: seventy-one, one hundred and ninety-four, thirty-eight.
+
+122
+00:07:49,746 --> 00:07:52,306
+Some of the numbers are small, under ten.
+
+123
+00:07:52,756 --> 00:07:54,731
+Others run into the thousands.
+
+124
+00:07:55,731 --> 00:07:59,068
+There are no spaces, no words and no letters.
+
+125
+00:07:59,518 --> 00:08:00,627
+Just numbers.
+
+126
+00:08:01,627 --> 00:08:03,661
+Morriss could make nothing of them.
+
+127
+00:08:04,111 --> 00:08:08,488
+Eventually, the pamphlet says, before his death, he passed the box
+
+128
+00:08:08,488 --> 00:08:12,400
+and its secret to the anonymous narrator, a younger friend.
+
+129
+00:08:12,850 --> 00:08:16,572
+Morriss died in 1865.
+
+130
+00:08:17,572 --> 00:08:19,560
+The narrator took up the challenge.
+
+131
+00:08:20,010 --> 00:08:23,707
+And after a long struggle, he made one stunning breakthrough.
+
+132
+00:08:30,507 --> 00:08:33,718
+The narrator guessed that the codes might be a book cipher.
+
+133
+00:08:34,168 --> 00:08:36,295
+In a book cipher, the sender and
+
+134
+00:08:36,295 --> 00:08:38,421
+receiver both own the same text.
+
+135
+00:08:38,871 --> 00:08:41,204
+Each number points to a word in that
+
+136
+00:08:41,204 --> 00:08:43,730
+text, and the first letter of that word
+
+137
+00:08:43,730 --> 00:08:46,257
+becomes a letter of the hidden message.
+
+138
+00:08:47,257 --> 00:08:48,670
+He tried many books.
+
+139
+00:08:49,120 --> 00:08:52,554
+Finally, he tried the Declaration of Independence.
+
+140
+00:08:53,554 --> 00:08:55,063
+Here is how it works.
+
+141
+00:08:55,513 --> 00:08:58,059
+Number every word of the Declaration,
+
+142
+00:08:58,059 --> 00:09:00,606
+starting at the beginning: When, one.
+
+143
+00:09:01,056 --> 00:09:01,968
+In, two.
+
+144
+00:09:02,418 --> 00:09:03,331
+The, three.
+
+145
+00:09:03,781 --> 00:09:04,834
+Course, four.
+
+146
+00:09:05,284 --> 00:09:06,272
+And so on.
+
+147
+00:09:06,722 --> 00:09:10,308
+Now take each number in the second cipher, find that
+
+148
+00:09:10,308 --> 00:09:14,240
+word in the Declaration, and write down its first letter.
+
+149
+00:09:15,240 --> 00:09:16,833
+When he did this with the
+
+150
+00:09:16,833 --> 00:09:19,127
+second sheet, words began to appear.
+
+151
+00:09:20,127 --> 00:09:23,984
+The second cipher, decoded, said that the treasure lay
+
+152
+00:09:23,984 --> 00:09:27,699
+in Bedford County, about four miles from Buford's, a
+
+153
+00:09:27,699 --> 00:09:30,414
+tavern on the road through the county.
+
+154
+00:09:30,864 --> 00:09:35,132
+It was buried six feet below the surface, packed in iron
+
+155
+00:09:35,132 --> 00:09:39,629
+pots with iron covers, in a vault roughly lined with stone,
+
+156
+00:09:39,629 --> 00:09:44,126
+the vessels resting on solid stone and covered with others.
+
+157
+00:09:50,926 --> 00:09:55,348
+The decoded message also listed exactly what was in the vault.
+
+158
+00:09:55,798 --> 00:10:02,466
+The first deposit, made in November 1819, held 1,014
+
+159
+00:10:02,466 --> 00:10:07,852
+pounds of gold and 3,812 pounds of silver.
+
+160
+00:10:08,302 --> 00:10:14,596
+The second, in December 1821, added 1,907 pounds of gold and
+
+161
+00:10:14,596 --> 00:10:21,203
+1,288 pounds of silver, along with jewels obtained in St. Louis
+
+162
+00:10:21,203 --> 00:10:27,497
+in exchange for silver, valued at thirteen thousand dollars.
+
+163
+00:10:28,497 --> 00:10:32,454
+That is about 2,921 pounds of gold
+
+164
+00:10:32,454 --> 00:10:36,412
+and 5,100 pounds of silver in all.
+
+165
+00:10:37,412 --> 00:10:40,747
+In the 1960s, a treasure magazine valued
+
+166
+00:10:40,747 --> 00:10:43,914
+the hoard at over two million dollars.
+
+167
+00:10:44,364 --> 00:10:48,931
+Today, with gold prices far higher, writers commonly put it at
+
+168
+00:10:48,931 --> 00:10:53,939
+more than sixty million dollars, and some estimates go higher still.
+
+169
+00:10:54,939 --> 00:10:58,526
+And the message ended with the most frustrating line of all.
+
+170
+00:10:58,976 --> 00:11:03,302
+The other paper, it said, describes the exact location of the
+
+171
+00:11:03,302 --> 00:11:07,202
+vault, so that no difficulty will be had in finding it.
+
+172
+00:11:08,202 --> 00:11:10,711
+That other paper is cipher number one.
+
+173
+00:11:11,161 --> 00:11:13,139
+And the narrator could not break it.
+
+174
+00:11:19,939 --> 00:11:23,878
+The narrator tried the Declaration on the first and third sheets.
+
+175
+00:11:24,328 --> 00:11:25,748
+It produced nonsense.
+
+176
+00:11:26,198 --> 00:11:29,995
+He tried other documents, other books, other systems.
+
+177
+00:11:30,445 --> 00:11:31,543
+Nothing worked.
+
+178
+00:11:32,543 --> 00:11:35,369
+He writes that it has been more than twenty
+
+179
+00:11:35,369 --> 00:11:38,458
+years since the papers came into his hands, and
+
+180
+00:11:38,458 --> 00:11:41,152
+that the time he gave to them had reduced
+
+181
+00:11:41,152 --> 00:11:44,438
+him from comparative affluence to absolute penury.
+
+182
+00:11:44,888 --> 00:11:46,297
+His family suffered.
+
+183
+00:11:46,747 --> 00:11:48,425
+He neglected his business.
+
+184
+00:11:49,425 --> 00:11:52,081
+So he decided to publish the ciphers, so
+
+185
+00:11:52,081 --> 00:11:54,539
+that others might take up the search.
+
+186
+00:11:54,989 --> 00:11:56,460
+But he added a warning.
+
+187
+00:11:56,910 --> 00:11:59,846
+He advised readers to devote only the time
+
+188
+00:11:59,846 --> 00:12:02,711
+they could spare, and if they could spare
+
+189
+00:12:02,711 --> 00:12:05,018
+no time, to let the matter alone.
+
+190
+00:12:06,018 --> 00:12:09,213
+It is a remarkable piece of writing: a treasure
+
+191
+00:12:09,213 --> 00:12:11,592
+map that begs you not to follow it.
+
+192
+00:12:12,042 --> 00:12:15,572
+As we will see, very few people took his advice.
+
+193
+00:12:22,372 --> 00:12:25,385
+Buford's tavern stood at a place that is now
+
+194
+00:12:25,385 --> 00:12:28,603
+called Montvale, at the foot of the Blue Ridge,
+
+195
+00:12:28,603 --> 00:12:31,137
+not far from the twin Peaks of Otter.
+
+196
+00:12:31,587 --> 00:12:35,169
+Four miles from Buford's, in any direction, covers
+
+197
+00:12:35,169 --> 00:12:37,533
+a lot of farms, woods and creeks.
+
+198
+00:12:37,983 --> 00:12:41,376
+And for more than a century, people have been digging there.
+
+199
+00:12:42,376 --> 00:12:46,924
+One of the first famous searches came in 1898, when
+
+200
+00:12:46,924 --> 00:12:52,095
+two brothers, Clayton and George Hart, consulted a medium.
+
+201
+00:12:52,545 --> 00:12:55,621
+Clayton hypnotized her, and she pointed them to
+
+202
+00:12:55,621 --> 00:12:58,042
+a spot near Goose Creek, in Montvale.
+
+203
+00:12:58,492 --> 00:13:01,502
+Guided by her, they dug there and found nothing.
+
+204
+00:13:01,952 --> 00:13:04,906
+A week later, Clayton came back with dynamite.
+
+205
+00:13:05,356 --> 00:13:06,396
+Still nothing.
+
+206
+00:13:06,846 --> 00:13:12,125
+George later wrote about it in a pamphlet published in 1964.
+
+207
+00:13:13,125 --> 00:13:18,072
+By 1972, The Washington Post reported that local landowners were
+
+208
+00:13:18,072 --> 00:13:22,633
+firing warning shots at night to scare off trespassers, and
+
+209
+00:13:22,633 --> 00:13:26,807
+that holes dug by treasure hunters had injured cattle.
+
+210
+00:13:27,807 --> 00:13:32,843
+In 1983, a woman from Pennsylvania named Marilyn Parsons rented
+
+211
+00:13:32,843 --> 00:13:36,359
+a backhoe and dug into an unmarked plot in a
+
+212
+00:13:36,359 --> 00:13:40,995
+church graveyard, convinced the treasure was hidden there.
+
+213
+00:13:41,445 --> 00:13:43,465
+She found a coffin handle and
+
+214
+00:13:43,465 --> 00:13:45,833
+human bones, and she was arrested.
+
+215
+00:13:46,283 --> 00:13:51,241
+According to a 1984 report in The Washington Post, she spent
+
+216
+00:13:51,241 --> 00:13:56,612
+two months in the Bedford County jail for desecrating a cemetery.
+
+217
+00:13:57,612 --> 00:14:00,015
+Even professional treasure hunters came.
+
+218
+00:14:00,465 --> 00:14:05,470
+In 1989, Mel Fisher, who had found a famous shipwreck treasure
+
+219
+00:14:05,470 --> 00:14:10,233
+in the Florida Keys, searched in Bedford County and failed.
+
+220
+00:14:10,683 --> 00:14:13,101
+According to reports, he concluded that
+
+221
+00:14:13,101 --> 00:14:15,209
+the treasure must have been moved.
+
+222
+00:14:16,209 --> 00:14:18,080
+There have been quieter digs, too.
+
+223
+00:14:18,530 --> 00:14:23,095
+In the late 1980s, one group dug on Porter's Mountain with
+
+224
+00:14:23,095 --> 00:14:29,234
+the landowner's permission, agreeing to split anything they found fifty-fifty.
+
+225
+00:14:29,684 --> 00:14:33,021
+They found Civil War artifacts, and that was all.
+
+226
+00:14:39,821 --> 00:14:42,916
+The Beale ciphers did not only attract diggers.
+
+227
+00:14:43,366 --> 00:14:46,984
+They attracted some of the most serious codebreakers in America.
+
+228
+00:14:47,984 --> 00:14:51,653
+In the 1930s, William F. Friedman, of the
+
+229
+00:14:51,653 --> 00:14:56,485
+US Army's Signal Intelligence Service, a forerunner of
+
+230
+00:14:56,485 --> 00:15:01,496
+today's National Security Agency, worked on the ciphers.
+
+231
+00:15:01,946 --> 00:15:06,321
+Friedman is one of the most celebrated cryptologists in history.
+
+232
+00:15:06,771 --> 00:15:07,735
+He failed.
+
+233
+00:15:08,185 --> 00:15:11,678
+According to accounts of his work, the ciphers were
+
+234
+00:15:11,678 --> 00:15:14,828
+even used as a training exercise for his team.
+
+235
+00:15:15,828 --> 00:15:20,747
+In the late 1960s, the Beale Cipher Association was formed,
+
+236
+00:15:20,747 --> 00:15:25,083
+with members who paid a fee for workshops and talks.
+
+237
+00:15:25,533 --> 00:15:28,032
+One of its leading figures was Carl
+
+238
+00:15:28,032 --> 00:15:31,316
+Hammer, a computer scientist at Sperry UNIVAC.
+
+239
+00:15:31,766 --> 00:15:34,333
+In 1970, at a symposium in
+
+240
+00:15:34,333 --> 00:15:38,677
+Tampa, Hammer presented a computer analysis.
+
+241
+00:15:39,127 --> 00:15:43,351
+He concluded that the first and third ciphers were not random,
+
+242
+00:15:43,351 --> 00:15:47,711
+and that they probably did contain real messages worth decoding.
+
+243
+00:15:48,711 --> 00:15:54,460
+The National Security Agency later released a collection of Beale
+
+244
+00:15:54,460 --> 00:16:01,183
+material under the Freedom of Information Act, including association papers,
+
+245
+00:16:01,183 --> 00:16:06,402
+studies from 1970 and 1972, and treasure magazine articles.
+
+246
+00:16:06,852 --> 00:16:10,669
+One article, from around 1968, reported that a
+
+247
+00:16:10,669 --> 00:16:13,988
+group of four men claimed to have solved
+
+248
+00:16:13,988 --> 00:16:16,975
+cipher one, apart from a small part.
+
+249
+00:16:17,425 --> 00:16:21,747
+The magazine admitted that it had received no firm evidence.
+
+250
+00:16:22,197 --> 00:16:25,916
+No one has ever produced a solution that others could check.
+
+251
+00:16:26,916 --> 00:16:30,696
+The association held symposia for years,
+
+252
+00:16:30,696 --> 00:16:33,437
+and it had dissolved by 1999.
+
+253
+00:16:33,887 --> 00:16:36,058
+The ciphers had not moved an inch.
+
+254
+00:16:42,858 --> 00:16:46,194
+Long before anyone proved anything, some readers
+
+255
+00:16:46,194 --> 00:16:49,182
+noticed a simple problem with cipher three.
+
+256
+00:16:50,182 --> 00:16:54,270
+According to the pamphlet, cipher three lists the names of
+
+257
+00:16:54,270 --> 00:16:58,710
+every member of Beale's party, around thirty men, together with
+
+258
+00:16:58,710 --> 00:17:02,445
+their next of kin and where those relatives lived, so
+
+259
+00:17:02,445 --> 00:17:06,321
+that each man's share could be delivered to his family.
+
+260
+00:17:07,321 --> 00:17:08,294
+Now count.
+
+261
+00:17:08,744 --> 00:17:12,013
+Cipher three has 618 numbers.
+
+262
+00:17:12,463 --> 00:17:15,704
+In a book cipher, each number gives just one letter.
+
+263
+00:17:16,154 --> 00:17:18,514
+So the whole of cipher three
+
+264
+00:17:18,514 --> 00:17:20,959
+can hold at most 618 letters.
+
+265
+00:17:21,409 --> 00:17:23,753
+Divide that among thirty men, and
+
+266
+00:17:23,753 --> 00:17:26,239
+each one gets about twenty letters.
+
+267
+00:17:27,239 --> 00:17:29,592
+Twenty letters is barely enough for
+
+268
+00:17:29,592 --> 00:17:31,272
+one full name and a town.
+
+269
+00:17:31,722 --> 00:17:34,714
+It is nowhere near enough for a man's name,
+
+270
+00:17:34,714 --> 00:17:38,472
+his relative's name and an address, thirty times over.
+
+271
+00:17:38,922 --> 00:17:42,348
+Writers who have studied the case have pointed out
+
+272
+00:17:42,348 --> 00:17:45,295
+that cipher three seems far too short to do
+
+273
+00:17:45,295 --> 00:17:47,625
+the job the pamphlet says it does.
+
+274
+00:17:48,625 --> 00:17:51,375
+It is a small detail, but it is the kind
+
+275
+00:17:51,375 --> 00:17:55,295
+of detail a real treasure party would have thought about.
+
+276
+00:17:55,745 --> 00:18:00,210
+Men trusting their fortunes, and their families' futures, to a single
+
+277
+00:18:00,210 --> 00:18:03,510
+sheet of paper would want that list to be complete.
+
+278
+00:18:03,960 --> 00:18:07,241
+A storyteller, writing years later and inventing
+
+279
+00:18:07,241 --> 00:18:09,908
+the numbers, might never stop to count.
+
+280
+00:18:10,908 --> 00:18:14,390
+And it raises a question that runs through the whole case.
+
+281
+00:18:14,840 --> 00:18:18,445
+When something about the Beale papers does not add up,
+
+282
+00:18:18,445 --> 00:18:21,849
+is it because the secret is cleverer than we think,
+
+283
+00:18:21,849 --> 00:18:24,719
+or because there was never a secret at all?
+
+284
+00:18:25,719 --> 00:18:30,298
+In the decades that followed, codebreakers kept asking that question.
+
+285
+00:18:30,748 --> 00:18:33,383
+And in 1980, one of them found
+
+286
+00:18:33,383 --> 00:18:37,072
+an answer hidden inside cipher one itself.
+
+287
+00:18:43,872 --> 00:18:49,329
+Then, in 1980, a computer scientist at the RAND Corporation named
+
+288
+00:18:49,329 --> 00:18:55,039
+James Gillogly published a short article in the journal Cryptologia.
+
+289
+00:18:55,489 --> 00:18:59,277
+Its title was The Beale Cipher: A Dissenting Opinion.
+
+290
+00:19:00,277 --> 00:19:02,342
+Gillogly did something simple.
+
+291
+00:19:02,792 --> 00:19:06,695
+He took the unsolved first cipher and decoded it with
+
+292
+00:19:06,695 --> 00:19:11,187
+the same Declaration of Independence that unlocks cipher two.
+
+293
+00:19:11,637 --> 00:19:14,150
+Everyone agreed this produced nonsense.
+
+294
+00:19:14,600 --> 00:19:17,513
+But Gillogly looked closely at the nonsense,
+
+295
+00:19:17,513 --> 00:19:20,029
+and found something strange inside it.
+
+296
+00:19:21,029 --> 00:19:25,706
+In the middle of the meaningless letters was a long
+
+297
+00:19:25,706 --> 00:19:30,384
+run that was almost in alphabetical order: a, b, c,
+
+298
+00:19:30,384 --> 00:19:33,044
+d, e, f, g, h, i, i, j, k, l,
+
+299
+00:19:33,044 --> 00:19:34,878
+m, m, n, o, h, p, p.
+
+300
+00:19:35,878 --> 00:19:37,637
+That cannot be an accident.
+
+301
+00:19:38,087 --> 00:19:42,812
+According to an estimate by the American Cryptogram Association, a
+
+302
+00:19:42,812 --> 00:19:47,322
+sequence like that turning up by chance would be astronomically
+
+303
+00:19:47,322 --> 00:19:50,257
+unlikely, far less than one in a million.
+
+304
+00:19:51,257 --> 00:19:52,695
+So what does it mean?
+
+305
+00:19:53,145 --> 00:19:56,245
+It means the person who made cipher one was
+
+306
+00:19:56,245 --> 00:19:58,984
+using the very same key as cipher two.
+
+307
+00:19:59,434 --> 00:20:02,720
+And at least in part, they were picking numbers
+
+308
+00:20:02,720 --> 00:20:05,727
+whose words started with a, then b, then c,
+
+309
+00:20:05,727 --> 00:20:09,502
+in order, like someone filling space without thinking.
+
+310
+00:20:09,952 --> 00:20:13,220
+Gillogly's conclusion was that cipher one was
+
+311
+00:20:13,220 --> 00:20:15,108
+not a real message at all.
+
+312
+00:20:15,558 --> 00:20:18,863
+It was most likely a hoax, built to look like one.
+
+313
+00:20:19,863 --> 00:20:21,298
+And there was another clue.
+
+314
+00:20:21,748 --> 00:20:27,288
+In 2013, Todd Mateer, a former NSA mathematician, showed that
+
+315
+00:20:27,288 --> 00:20:32,192
+if you decode cipher two using an exact, original copy
+
+316
+00:20:32,192 --> 00:20:37,187
+of the Declaration, you do not get the pamphlet's text.
+
+317
+00:20:37,637 --> 00:20:41,333
+To make it work, the Declaration has to be altered
+
+318
+00:20:41,333 --> 00:20:46,360
+in particular ways, with several words added, dropped or miscounted.
+
+319
+00:20:46,810 --> 00:20:49,364
+The cracked cipher fits one specific,
+
+320
+00:20:49,364 --> 00:20:52,401
+slightly mangled version of the Declaration.
+
+321
+00:20:59,201 --> 00:21:02,769
+If the codes were invented, what about Beale himself?
+
+322
+00:21:03,769 --> 00:21:08,489
+In 1982, the investigator Joe Nickell published a study
+
+323
+00:21:08,489 --> 00:21:12,780
+in the Virginia Magazine of History and Biography.
+
+324
+00:21:13,230 --> 00:21:17,050
+He searched historical records for a Thomas J. Beale of
+
+325
+00:21:17,050 --> 00:21:20,871
+the right age and place, and found no convincing match.
+
+326
+00:21:21,321 --> 00:21:25,793
+Census records list a few men named Thomas Beale, and
+
+327
+00:21:25,793 --> 00:21:30,433
+a Thomas Beall appears on a St. Louis postmaster's list
+
+328
+00:21:30,433 --> 00:21:34,314
+from 1820, but none can be tied to this story.
+
+329
+00:21:35,314 --> 00:21:36,813
+Then there are the dates.
+
+330
+00:21:37,263 --> 00:21:42,491
+Records suggest that Robert Morriss did not become keeper
+
+331
+00:21:42,491 --> 00:21:46,526
+of the Washington Hotel until at least 1823.
+
+332
+00:21:46,976 --> 00:21:51,735
+Yet the pamphlet has him running it when Beale
+
+333
+00:21:51,735 --> 00:21:56,806
+arrived in 1820, and when Beale returned in 1822.
+
+334
+00:21:57,806 --> 00:21:59,796
+The language is suspicious too.
+
+335
+00:22:00,246 --> 00:22:05,118
+Beale's letters, supposedly written in 1822, use
+
+336
+00:22:05,118 --> 00:22:08,873
+words such as stampede and improvise.
+
+337
+00:22:09,323 --> 00:22:14,018
+As far as historians of the language can tell, the
+
+338
+00:22:14,018 --> 00:22:19,463
+word stampede first appeared in English print in 1832, and
+
+339
+00:22:19,463 --> 00:22:24,628
+improvise was not recorded in English before the 1820s.
+
+340
+00:22:25,078 --> 00:22:31,378
+Not impossible, but odd for a frontiersman's letter of 1822.
+
+341
+00:22:32,378 --> 00:22:36,504
+Most striking of all, analysts compared the writing style of
+
+342
+00:22:36,504 --> 00:22:40,561
+Beale's letters with the writing of the anonymous narrator.
+
+343
+00:22:41,011 --> 00:22:46,182
+In 1982, the linguist Jean Pival found that they shared unusual
+
+344
+00:22:46,182 --> 00:22:52,912
+patterns, and Nickell and the cryptologist Louis Kruh reached similar conclusions.
+
+345
+00:22:53,362 --> 00:23:00,214
+The letters from the bold adventurer of 1822 and the pamphlet
+
+346
+00:23:00,214 --> 00:23:05,381
+of 1885 read as if one person wrote them both.
+
+347
+00:23:12,181 --> 00:23:16,256
+If one person wrote it all, the obvious suspect is the
+
+348
+00:23:16,256 --> 00:23:19,953
+man whose name is on the pamphlet: James B. Ward.
+
+349
+00:23:20,953 --> 00:23:24,065
+Ward was not a stranger to the Morriss family.
+
+350
+00:23:24,515 --> 00:23:28,840
+Records show that a James B. Ward owned the
+
+351
+00:23:28,840 --> 00:23:34,371
+house where Robert Morriss's wife, Sarah, died in 1863.
+
+352
+00:23:34,821 --> 00:23:39,835
+So Ward knew the real innkeeper, a well-known figure
+
+353
+00:23:39,835 --> 00:23:43,982
+in Lynchburg, who had died in 1865, and who
+
+354
+00:23:43,982 --> 00:23:47,936
+could no longer confirm or deny anything.
+
+355
+00:23:48,936 --> 00:23:55,861
+Ward was also recorded as becoming a Master Mason in 1863.
+
+356
+00:23:56,311 --> 00:24:00,193
+Joe Nickell argued that the Beale story reads like an
+
+357
+00:24:00,193 --> 00:24:04,881
+allegory of Freemasonry, with its secret vault lined with stone,
+
+358
+00:24:04,881 --> 00:24:08,762
+its hidden treasure and its sworn brotherhood of men.
+
+359
+00:24:09,212 --> 00:24:11,513
+That part is a theory, not proof.
+
+360
+00:24:12,513 --> 00:24:14,373
+There is one more odd detail.
+
+361
+00:24:14,823 --> 00:24:18,230
+Ward reportedly claimed that most copies of the pamphlet
+
+362
+00:24:18,230 --> 00:24:21,150
+were destroyed in a fire at the printing office.
+
+363
+00:24:21,600 --> 00:24:25,491
+Yet researchers have found no newspaper record of such a
+
+364
+00:24:25,491 --> 00:24:29,036
+fire, and the pamphlet was never reprinted by Ward.
+
+365
+00:24:30,036 --> 00:24:34,141
+Some people have suggested other authors, including Edgar
+
+366
+00:24:34,141 --> 00:24:37,671
+Allan Poe, who loved ciphers and buried treasure.
+
+367
+00:24:38,121 --> 00:24:42,492
+But Poe died in 1849, more than thirty years before
+
+368
+00:24:42,492 --> 00:24:47,721
+the pamphlet appeared, and a stylistic analysis by the writer
+
+369
+00:24:47,721 --> 00:24:52,607
+William Poundstone found that Poe's prose does not match.
+
+370
+00:24:59,407 --> 00:25:02,835
+In recent years, computers have joined the hunt, and
+
+371
+00:25:02,835 --> 00:25:06,131
+they have produced the most revealing results yet.
+
+372
+00:25:07,131 --> 00:25:11,880
+In 2014, Malte Nuhn, Julian Schamper and Hermann Ney, at
+
+373
+00:25:11,880 --> 00:25:16,714
+RWTH Aachen University in Germany, presented a paper at a
+
+374
+00:25:16,714 --> 00:25:23,837
+leading language-technology conference on cracking ciphers like these automatically.
+
+375
+00:25:24,287 --> 00:25:28,519
+Their program was able to solve Beale cipher two without
+
+376
+00:25:28,519 --> 00:25:32,071
+being told the key, with an error rate of about
+
+377
+00:25:32,071 --> 00:25:36,303
+five percent, after about thirty hours of computer time.
+
+378
+00:25:36,753 --> 00:25:40,074
+The same kind of program solved the Zodiac
+
+379
+00:25:40,074 --> 00:25:44,028
+killer's 408-symbol cipher in about three seconds.
+
+380
+00:25:45,028 --> 00:25:47,575
+But when the same methods were pointed at
+
+381
+00:25:47,575 --> 00:25:50,867
+ciphers one and three, nothing intelligible came out.
+
+382
+00:25:51,867 --> 00:25:52,855
+That matters.
+
+383
+00:25:53,305 --> 00:25:57,581
+A real message in English, even one using an unknown
+
+384
+00:25:57,581 --> 00:26:02,763
+key, leaves patterns behind, the way real language always does.
+
+385
+00:26:03,213 --> 00:26:07,057
+Cipher two has those patterns, and the machine found them.
+
+386
+00:26:07,507 --> 00:26:09,735
+Ciphers one and three, as far as
+
+387
+00:26:09,735 --> 00:26:11,893
+these methods can tell, do not.
+
+388
+00:26:12,893 --> 00:26:17,342
+In 2024, a researcher named Richard Wassmer posted a
+
+389
+00:26:17,342 --> 00:26:22,134
+study to the cryptology archive run by the International
+
+390
+00:26:22,134 --> 00:26:27,525
+Association for Cryptologic Research, with a blunt title: Beale
+
+391
+00:26:27,525 --> 00:26:31,632
+Cipher 1 and Cipher 3: Numbers With No Messages.
+
+392
+00:26:32,082 --> 00:26:36,414
+He reported a strong connection between where certain numbers sit
+
+393
+00:26:36,414 --> 00:26:39,612
+in the ciphers and the positions of words in the
+
+394
+00:26:39,612 --> 00:26:44,477
+Declaration of Independence, and linked it to Gillogly's alphabet string.
+
+395
+00:26:44,927 --> 00:26:49,113
+His conclusion: no key will ever turn them into sentences.
+
+396
+00:26:49,563 --> 00:26:52,236
+They were most likely designed as part of
+
+397
+00:26:52,236 --> 00:26:55,496
+an elaborate puzzle game by the pamphlet's writer.
+
+398
+00:26:58,296 --> 00:27:00,904
+So, is there gold under Bedford County?
+
+399
+00:27:01,904 --> 00:27:03,513
+Here is what is proven.
+
+400
+00:27:03,963 --> 00:27:07,393
+A pamphlet called The Beale Papers
+
+401
+00:27:07,393 --> 00:27:10,923
+was published in Lynchburg in 1885.
+
+402
+00:27:11,373 --> 00:27:15,548
+Robert Morriss was real, and so was the Washington Hotel.
+
+403
+00:27:15,998 --> 00:27:19,690
+Cipher two can be decoded with a modified copy of
+
+404
+00:27:19,690 --> 00:27:24,286
+the Declaration of Independence, and it describes a treasure.
+
+405
+00:27:25,286 --> 00:27:27,718
+And here is what the evidence points to.
+
+406
+00:27:28,168 --> 00:27:32,323
+Cipher one contains part of the alphabet, made with the
+
+407
+00:27:32,323 --> 00:27:36,554
+very same key, which no genuine secret message would do.
+
+408
+00:27:37,004 --> 00:27:39,795
+Computers that can crack cipher two find
+
+409
+00:27:39,795 --> 00:27:41,819
+no language in the other two.
+
+410
+00:27:42,269 --> 00:27:45,634
+There is no solid trace of Thomas J. Beale.
+
+411
+00:27:46,084 --> 00:27:49,690
+The dates do not fit Morriss's life,
+
+412
+00:27:49,690 --> 00:27:52,694
+and the words do not fit 1822.
+
+413
+00:27:53,144 --> 00:27:55,815
+The adventurer's letters and the narrator's
+
+414
+00:27:55,815 --> 00:27:57,864
+story appear to share one author.
+
+415
+00:27:58,864 --> 00:28:02,849
+Our verdict: the Beale treasure is almost certainly a
+
+416
+00:28:02,849 --> 00:28:06,609
+hoax, a carefully built story, probably by the man
+
+417
+00:28:06,609 --> 00:28:11,271
+who published it, possibly as a money-making booklet, possibly
+
+418
+00:28:11,271 --> 00:28:14,204
+as a puzzle game or a Masonic allegory.
+
+419
+00:28:14,654 --> 00:28:17,007
+Cipher two was made to be solved,
+
+420
+00:28:17,007 --> 00:28:19,219
+to prove the treasure was real.
+
+421
+00:28:19,669 --> 00:28:22,223
+Ciphers one and three were most likely
+
+422
+00:28:22,223 --> 00:28:24,373
+never meant to be solved at all.
+
+423
+00:28:25,373 --> 00:28:28,406
+But a hoax is not quite the end of the story.
+
+424
+00:28:28,856 --> 00:28:32,823
+Because whoever built it understood something deep about people.
+
+425
+00:28:33,273 --> 00:28:36,354
+Give us a locked box, a stranger with black
+
+426
+00:28:36,354 --> 00:28:39,362
+eyes, and two codes that no one can break,
+
+427
+00:28:39,362 --> 00:28:42,443
+and we will keep digging, for a hundred and
+
+428
+00:28:42,443 --> 00:28:47,170
+forty years, through hillsides, graveyards and supercomputer time.
+
+429
+00:28:48,170 --> 00:28:49,252
+What do you think?
+
+430
+00:28:49,702 --> 00:28:53,352
+Is there a fortune buried four miles from Buford's, or
+
+431
+00:28:53,352 --> 00:28:57,070
+was the real treasure the fifty cents for the pamphlet?
+
+432
+00:28:57,520 --> 00:28:58,885
+Tell me in the comments.
+
+433
+00:29:01,685 --> 00:29:06,089
+If you want the next case, subscribe and turn on notifications.
+
+434
+00:29:06,539 --> 00:29:09,518
+A new file opens on this channel every day.
+
+435
+00:29:09,968 --> 00:29:12,218
+Until then, keep a lantern burning.
+
+436
+00:29:12,668 --> 00:29:14,675
+This has been The Lantern Files.
