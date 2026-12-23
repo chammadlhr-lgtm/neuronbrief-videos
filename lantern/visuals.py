@@ -327,3 +327,41 @@ def scene_atmos(word, seed=9):
         f = font("type", 46)
         d.text((220, BIG[1] - 260), word.upper(), font=f, fill=(*AMBER,))
     return brand_mark(img)
+
+
+def scene_image(path, caption="", credit="", seed=10):
+    """A real picture (public domain or licensed, saved under art/): sharp photo framed over
+    a blurred, darkened copy of itself, warm grade, caption and credit line."""
+    from PIL import ImageEnhance, ImageOps
+    base = os.path.dirname(os.path.abspath(__file__))
+    src = Image.open(path if os.path.isabs(path) else os.path.join(base, path)).convert("RGB")
+    bg = ImageOps.fit(src, BIG, Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+    bg = ImageEnhance.Brightness(bg).enhance(0.35)
+    img = bg
+    maxw, maxh = 1500, 740
+    s = min(maxw / src.width, maxh / src.height)
+    ph = src.resize((int(src.width * s), int(src.height * s)), Image.LANCZOS)
+    ph = ImageEnhance.Contrast(ImageEnhance.Color(ph).enhance(0.8)).enhance(1.08)
+    a = np.asarray(ph).astype(np.float32) * np.array([1.05, 0.96, 0.82], np.float32)
+    ph = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    x, y = (BIG[0] - ph.width) // 2, 100 + (maxh - ph.height) // 2
+    sh = Image.new("RGBA", (ph.width + 60, ph.height + 60), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rectangle([30, 30, ph.width + 30, ph.height + 30], fill=(0, 0, 0, 170))
+    sh = sh.filter(ImageFilter.GaussianBlur(18))
+    img.paste(sh, (x - 20, y - 14), sh)
+    img.paste(ph, (x, y))
+    d = ImageDraw.Draw(img)
+    d.rectangle([x, y, x + ph.width - 1, y + ph.height - 1], outline=(236, 230, 218), width=3)
+    cx = (BIG[0] - 1500) // 2 if ph.width < 900 else x
+    cy = y + ph.height + 22
+    if caption:
+        f = font("head", 42)
+        for ln in _wrap(d, caption.upper(), f, 1500)[:2]:
+            tw = d.textlength(ln, font=f)
+            d.text(((BIG[0] - tw) / 2, cy), ln, font=f, fill=AMBER); cy += 50
+    if credit:
+        f = font("sans", 22)
+        tw = d.textlength(credit, font=f)
+        d.text(((BIG[0] - tw) / 2, cy + 4), credit, font=f, fill=(190, 182, 170))
+    brand_mark(img)
+    return img

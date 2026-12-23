@@ -36,11 +36,37 @@ def _lantern(size, glow=True):
     return im.resize((size, size), Image.LANCZOS)
 
 
-def thumbnail(hook, small="", seed=0):
-    """1280x720 YouTube thumbnail: big hook words, lantern glow, red accent bar."""
+def _art_panel(img, art_path):
+    """Story picture on the right ~60%, graded warm and dark, fading into the text side."""
+    from PIL import ImageEnhance, ImageOps
+    art = Image.open(art_path).convert("RGB")
+    W, H = 1280, 720
+    pw = 800
+    art = ImageOps.fit(art, (pw, H), Image.LANCZOS, centering=(0.5, 0.45))
+    art = ImageEnhance.Contrast(ImageEnhance.Color(art).enhance(0.75)).enhance(1.15)
+    a = np.asarray(art).astype(np.float32) / 255
+    warm = np.array([1.08, 0.92, 0.70], np.float32)
+    a = np.clip(a * warm * 0.95, 0, 1)
+    yy, xx = np.mgrid[0:H, 0:pw].astype(np.float32)
+    vig = 1 - 0.55 * (((xx - pw * 0.55) / pw) ** 2 + ((yy - H * 0.5) / H) ** 2) * 1.6
+    a = a * np.clip(vig, 0.25, 1)[..., None]
+    art = Image.fromarray((a * 255).astype(np.uint8))
+    mask = np.clip((xx - 40) / 330, 0, 1) ** 1.3
+    img.paste(art, (W - pw, 0), Image.fromarray((mask * 255).astype(np.uint8)))
+    return img
+
+
+def thumbnail(hook, small="", seed=0, art=None):
+    """1280x720 YouTube thumbnail: big hook words, red accent bar, and either a story
+    picture (art = path to a public-domain/licensed image) or the lantern glow."""
     img = V.atmosphere(seed + 101, glow=(0.78, 0.45), strength=1.5).resize((1280, 720))
-    lan = _lantern(520)
-    img.paste(lan, (790, 120), lan)
+    if art:
+        img = _art_panel(img, art)
+        lan = _lantern(120, glow=True)
+        img.paste(lan, (1150, 590), lan)
+    else:
+        lan = _lantern(520)
+        img.paste(lan, (790, 120), lan)
     d = ImageDraw.Draw(img)
     if "/" in hook:
         lines = [x.strip().upper() for x in hook.split("/")]

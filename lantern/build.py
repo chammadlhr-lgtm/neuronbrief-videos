@@ -33,9 +33,34 @@ import visuals as V
 
 SR = 24000
 FPS = 24
+# Narrator voices rotate by episode number (owner, 23 Dec 2026: "change the voice every
+# now and then, captivating and suspenseful"). A VOICE: line in the episode header or
+# LF_VOICE overrides. British voices (bm_/bf_) are spoken with en-gb.
+VOICE_POOL = ["am_fenrir", "bm_george", "af_heart", "am_michael"]  # ep 13 = am_fenrir
 VOICE = os.environ.get("LF_VOICE", "am_michael")
 SPEED = float(os.environ.get("LF_SPEED", "0.92"))
 GAP_SENT, GAP_PARA, GAP_SCENE_BIG = 0.45, 1.0, 1.8
+# Suspense pacing: short punchy lines are said a touch slower and followed by a
+# longer beat; questions and paragraph-ending reveals get room to land.
+GAP_SHORT, GAP_QUESTION, GAP_REVEAL, SHORT_WORDS, SHORT_SLOW = 0.85, 0.75, 1.15, 7, 0.93
+
+
+def voice_for(meta, slug):
+    if os.environ.get("LF_VOICE"):
+        return os.environ["LF_VOICE"]
+    if meta.get("voice"):
+        return meta["voice"]
+    m = re.match(r"(\d+)", slug)
+    return VOICE_POOL[(int(m.group(1)) - 1) % len(VOICE_POOL)] if m else VOICE_POOL[0]
+
+
+def pause_after(s, last_in_para):
+    n = len(s.split())
+    if s.rstrip("\"”’)").endswith("?"):
+        return GAP_QUESTION
+    if n <= SHORT_WORDS:
+        return GAP_REVEAL if last_in_para else GAP_SHORT
+    return GAP_SENT
 
 
 def parse(path):
@@ -87,9 +112,10 @@ def sentences(par):
 _kokoro = None
 
 
-def tts(text):
+def tts(text, speed=None):
     global _kokoro
-    key = hashlib.md5(f"{VOICE}|{SPEED}|{text}".encode()).hexdigest()
+    speed = speed or SPEED
+    key = hashlib.md5(f"{VOICE}|{speed}|{text}".encode()).hexdigest()
     p = f"{ROOT}/cache/tts/{key}.wav"
     if os.path.exists(p):
         a, _ = sf.read(p, dtype="float32")
@@ -98,7 +124,8 @@ def tts(text):
         from kokoro_onnx import Kokoro
         _kokoro = Kokoro(os.path.join(MODELS, "kokoro-v1.0.onnx"), os.path.join(MODELS, "voices-v1.0.bin"))
     spoken = speakable(text)
-    a, sr = _kokoro.create(spoken, voice=VOICE, speed=SPEED, lang="en-us")
+    lang = "en-gb" if VOICE[:1] == "b" else "en-us"
+    a, sr = _kokoro.create(spoken, voice=VOICE, speed=speed, lang=lang)
     a = a.astype(np.float32)
     # trim leading/trailing silence
     nz = np.where(np.abs(a) > 0.01)[0]
@@ -133,12 +160,16 @@ def build_audio(scenes):
         sc_start = t
         sc["sents"] = []
         for pi, par in enumerate(sc["paras"]):
-            for s in sentences(par):
-                a = tts(s)
+            ss = sentences(par)
+            for k, s in enumerate(ss):
+                short = len(s.split()) <= SHORT_WORDS
+                a = tts(s, SPEED * SHORT_SLOW if short else None)
                 sc["sents"].append((t, t + len(a) / SR, s))
                 chunks.append(a); t += len(a) / SR
-                chunks.append(np.zeros(int(GAP_SENT * SR), np.float32)); t += GAP_SENT
-            chunks.append(np.zeros(int((GAP_PARA - GAP_SENT) * SR), np.float32)); t += GAP_PARA - GAP_SENT
+                g = pause_after(s, k == len(ss) - 1)
+                chunks.append(np.zeros(int(g * SR), np.float32)); t += g
+            extra = max(0.0, GAP_PARA - g)
+            chunks.append(np.zeros(int(extra * SR), np.float32)); t += extra
         if not sc["paras"]:
             hold = 4.0 if big else 3.0
             chunks.append(np.zeros(int(hold * SR), np.float32)); t += hold
@@ -206,7 +237,26 @@ def render_still(sc, i, ep):
         items = [x.strip() for x in parts[1].split(";")]
         hl = int(parts[2]) if len(parts) > 2 and parts[2] else None
         return V.scene_list(parts[0], items, hl, seed)
+    if t == "image":
+        return V.scene_image(parts[0], parts[1] if len(parts) > 1 else "",
+                             parts[2] if len(parts) > 2 else "", seed)
     return V.scene_atmos(a, seed)
+
+
+def pic_credits(slug, scenes):
+    """Credit lines for real pictures: [image] tags (3rd field) plus art/<slug>.credit.txt."""
+    seen = []
+    for sc in scenes:
+        if sc["type"] == "image":
+            parts = [p.strip() for p in sc["arg"].split("|")]
+            if len(parts) > 2 and parts[2] and parts[2] not in seen:
+                seen.append(parts[2])
+    cf = f"{ROOT}/art/{slug}.credit.txt"
+    if os.path.exists(cf):
+        for ln in open(cf, encoding="utf-8").read().splitlines():
+            if ln.strip() and ln.strip() not in seen:
+                seen.append(ln.strip())
+    return (["Pictures:"] + [f"- {c}" for c in seen] + [""]) if seen else []
 
 
 def ass_time(x):
@@ -261,9 +311,11 @@ def main(path, stage="all"):
     out = f"{ROOT}/out/{slug}"
     os.makedirs(f"{out}/scenes", exist_ok=True)
     meta, scenes = parse(path)
-    global SPEED
+    global SPEED, VOICE
     if meta.get("speed"):
         SPEED = float(meta["speed"])
+    VOICE = voice_for(meta, slug)
+    print(f"{slug}: voice {VOICE}", flush=True)
     audio, dur = build_audio(scenes)
     print(f"{slug}: narration {dur/60:.1f} min, {len(scenes)} scenes, "
           f"{sum(len(p.split()) for s in scenes for p in s['paras'])} words", flush=True)
@@ -320,7 +372,9 @@ def main(path, stage="all"):
     # thumbnail + description
     from thumbs import thumbnail
     th = [x.strip() for x in meta.get("thumb", meta["title"]).split("|")]
-    thumbnail(th[0], th[1] if len(th) > 1 else "", seed=len(slug)).save(f"{out}/thumbnail.jpg", quality=92)
+    art = f"{ROOT}/art/{slug}.jpg"
+    thumbnail(th[0], th[1] if len(th) > 1 else "", seed=len(slug),
+              art=art if os.path.exists(art) else None).save(f"{out}/thumbnail.jpg", quality=92)
     chap = ["0:00 Intro"]
     n = 0
     for sc in scenes:
@@ -330,7 +384,7 @@ def main(path, stage="all"):
     desc = [meta.get("hook", meta.get("subtitle", "")), "", "Chapters:"] + chap + [
         "", "Sources and further reading:"] + [f"- {s}" for s in meta["sources"]] + [
         "", "Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; "
-        "where the evidence is disputed, we say so.", "",
+        "where the evidence is disputed, we say so.", ""] + pic_credits(slug, scenes) + [
         " ".join("#" + re.sub(r"\W", "", t.title()) for t in meta.get("tags", "").split(",")[:4] if t.strip())]
     open(f"{out}/description.txt", "w").write("\n".join(desc))
     json.dump({"title": meta["title"], "tags": [t.strip() for t in meta.get("tags", "").split(",") if t.strip()],
