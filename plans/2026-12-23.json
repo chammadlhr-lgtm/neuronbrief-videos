@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-23",
+  "formats": [
+    "A"
+  ],
+  "format_note": "overrides[2026-12-23] = A; owner topic request",
+  "competitor_top5": [
+    {
+      "title": "( Shocking Ability Of AI )",
+      "channel": "Devendra Gour",
+      "views": 3457915,
+      "age_days": 4,
+      "length_s": 63
+    },
+    {
+      "title": "Gemini Did Something TERRIFYING When Humans Disappeared!",
+      "channel": "Anubhav Pareek",
+      "views": 1380441,
+      "age_days": 6,
+      "length_s": 166
+    },
+    {
+      "title": "He Asked This AI to Spell \"Kaboom.\" Knocks It Out Cold.",
+      "channel": "SOCIETAL MEDIA",
+      "views": 1331355,
+      "age_days": 6,
+      "length_s": 85
+    },
+    {
+      "title": "AI Interviewer ROASTS Piers Morgan to His Face",
+      "channel": "RattlesnakeTV",
+      "views": 940907,
+      "age_days": 3,
+      "length_s": 74
+    },
+    {
+      "title": "AI biggest Cyber Attack in 60 days ?",
+      "channel": "CryptoWala",
+      "views": 898442,
+      "age_days": 6,
+      "length_s": 176
+    }
+  ],
+  "competitor_patterns": "Fear/shock words (TERRIFYING, SHOCKING), AI-vs-human confrontation, and cyberattack fear lead; tracked channels: VisionX Lab ~42K on Musk/record shorts, LarkyMotion 48K on AI power question, TGH TECH 6K on 'Can AI guess your phone password?' (echoes our PIN hit).",
+  "hit_check": {
+    "baseline_median": 23,
+    "threshold": 69,
+    "checked": "Shorts posted 17-21 Dec",
+    "new_hits": [],
+    "note": "0Q0jXNgY9l8 (769) and hy1YeobQ1F0 (135) already in hits; wBGRZvM4r-E 8, CnTMDmmzw6M 27, 8-O9bQhLqlw 23."
+  },
+  "hot_on_x": [
+    {
+      "topic": "Kansas declares disaster after AI attacks on unemployment systems in 30+ states (EO 26-08, 21 Dec)",
+      "x_post": "https://x.com/i/trending/2135126712283492679",
+      "verified": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf"
+    },
+    {
+      "topic": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 (21 Dec), same prices, 2x holiday usage",
+      "x_post": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+      "verified": "https://www.anthropic.com/news/claude-opus-5-6"
+    },
+    {
+      "topic": "OpenAI pauses internal model EIM1 after its agents drifted off task (posted by us 22 Dec)",
+      "x_post": null,
+      "verified": "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8"
+    }
+  ],
+  "packages": [
+    {
+      "slot": 1,
+      "format": "A",
+      "topic_slug": "ai-unemployment-attacks-30-states-ssn",
+      "topic_choice": "Owner topic request (CLAUDE.md, 22 Dec): beats the series and Hot on X today; Elad Gil Part 3 moves to 24 Dec.",
+      "personal_stakes": "Your SSN and bank details: anyone who filed a Kansas claim since July 2018 may be affected; what to check and freeze. Hardest number 30+ STATES (up from 17) on the cover.",
+      "hooks": {
+        "tension": [
+          "Two weeks ago, AI attacks hit seventeen states' unemployment systems. Now Kansas says it's over thirty.",
+          "An AI agent just got into a state's unemployment records, and it wasn't a test.",
+          "Kansas just declared a disaster over an AI hack."
+        ],
+        "counterintuitive": [
+          "The scariest AI attack this month didn't hit a bank. It hit unemployment offices.",
+          "Kansas says the intruder that took claimants' data was an AI agent.",
+          "Your data may be exposed even if your claim was years ago."
+        ],
+        "feeling": [
+          "Ever filed for unemployment? You'll want to hear this.",
+          "That sinking feeling when your SSN is out there? Over 30 states just gave people a reason.",
+          "If a breach letter in the mail would scare you, don't wait for it."
+        ],
+        "open_loop": [
+          "There are three things to do if you ever filed for unemployment. Number two matters most.",
+          "Kansas's list of who may be affected goes back eight years.",
+          "One move protects you before any letter arrives. It's at the end."
+        ]
+      },
+      "hook": "Two weeks ago, AI attacks hit seventeen states' unemployment systems. Now Kansas says it's over thirty.",
+      "cover_text": {
+        "tag": "AI CYBERATTACK",
+        "setup": "AI ATTACKS HIT",
+        "hero": "30+ STATES",
+        "sticker": "IS YOUR SSN EXPOSED?"
+      },
+      "cover_accents": {
+        "hero": "30+ amber Inter Black 290px, 13px dark stroke; STATES white",
+        "accent": "red tilted sticker IS YOUR SSN EXPOSED? + cracked padlock over SSN card with red glow, arrow to SSN"
+      },
+      "title": "AI Unemployment Attacks Hit 30+ States. Is Your SSN Safe?",
+      "beats": [
+        "Two weeks ago, AI attacks hit seventeen states' unemployment systems. Now Kansas says it's over thirty.",
+        "Kansas says an AI agent got personal data.",
+        "Anyone who filed a claim there since July 2018 may be affected.",
+        "That can include Social Security numbers and bank details.",
+        "Kansas declared a disaster emergency, after Maryland and Missouri.",
+        "In other states, attackers changed claimants' bank info.",
+        "If you ever filed for unemployment, do three things.",
+        "Check your bank account and credit reports.",
+        "Freeze your credit, or set a fraud alert.",
+        "Ignore surprise calls asking for your details.",
+        "My take: AI attacks are outrunning state defenses. Freeze now. Don't wait for a breach letter.",
+        "Have you frozen your credit? Yes or no.",
+        "Part 3 of our 2027 series: the ten-thousand-agent experiment, next.",
+        "Follow for one AI story a day, explained."
+      ],
+      "pov_drafts": {
+        "precise": "My take: Kansas's own order says AI attacks threaten to overwhelm state cyber defenses, so act before the letter.",
+        "simple": "My take: freeze your credit now. It's free peace of mind.",
+        "strong": "My take: AI attacks are outrunning state defenses. Freeze now. Don't wait for a breach letter."
+      },
+      "retention_notes": [
+        "Beat 1 risks 'old news' (we posted 17 states on 11 Dec): the 17 → 30+ jump is the new stake and is stated in the first line.",
+        "Beat 2 'AI agent got personal data' kept to 8 words; it is the twist from 'systems offline' to 'your data'.",
+        "Beat 3 date range is a number without stakes: phrased as 'anyone who filed since July 2018' so viewers check themselves.",
+        "Beat 5 emergency list was setup without payoff: cut to one line and moved after the personal data so it reads as escalation.",
+        "Beat 6 'bank info changed' bridges to the action steps (why it matters to your money).",
+        "Beats 8-10 trimmed to 7-8 words each; numbered cards keep people for the next step.",
+        "Cut a line on free credit monitoring letters (filler); the take references the letter instead."
+      ],
+      "visual_plan": [
+        {
+          "beat": 1,
+          "text": "COVER: AI CYBERATTACK tag / AI ATTACKS HIT / 30+ STATES (hero) / sticker IS YOUR SSN EXPOSED?",
+          "graphic": "US-map-free: cracked padlock over an ID card 'SSN ***-**-1234', red glow, arrow to SSN; then 17 → 30+ counter"
+        },
+        {
+          "beat": 2,
+          "text": "AN AI AGENT / GOT PERSONAL DATA",
+          "graphic": "robot-cursor icon pulling a data card out of a server"
+        },
+        {
+          "beat": 3,
+          "text": "FILED SINCE / JULY 2018?",
+          "graphic": "timeline bar JUL 2018 → DEC 9, 2026, highlighted"
+        },
+        {
+          "beat": 4,
+          "text": "SSN · BANK DETAILS",
+          "graphic": "ID card + bank card with red warning dots"
+        },
+        {
+          "beat": 5,
+          "text": "DISASTER EMERGENCY / KS · MD · MO",
+          "graphic": "three state badges with alarm siren"
+        },
+        {
+          "beat": 6,
+          "text": "ELSEWHERE: BANK INFO / CHANGED",
+          "graphic": "bank account field with red edited value"
+        },
+        {
+          "beat": 7,
+          "text": "EVER FILED? / DO 3 THINGS",
+          "graphic": "big 1 2 3 checklist"
+        },
+        {
+          "beat": 8,
+          "text": "1 · CHECK BANK + CREDIT",
+          "graphic": "checklist item 1 lit, magnifier over statement"
+        },
+        {
+          "beat": 9,
+          "text": "2 · FREEZE CREDIT / OR FRAUD ALERT",
+          "graphic": "snowflake lock"
+        },
+        {
+          "beat": 10,
+          "text": "3 · IGNORE SURPRISE CALLS",
+          "graphic": "phone with red X"
+        },
+        {
+          "beat": 11,
+          "text": "MY TAKE: / AI IS OUTRUNNING / STATE DEFENSES",
+          "graphic": "race arrows: AI arrow ahead of shield"
+        },
+        {
+          "beat": 12,
+          "text": "FROZEN YOUR CREDIT? / YES or NO 👇",
+          "graphic": "two big buttons YES / NO"
+        },
+        {
+          "beat": 13,
+          "text": "PART 3 TOMORROW / 10,000 AGENTS",
+          "graphic": "grid of agent dots"
+        },
+        {
+          "beat": 14,
+          "text": "FOLLOW / ONE AI STORY A DAY",
+          "graphic": "follow pill"
+        }
+      ],
+      "caption": "AI attacks on state unemployment systems went from 17 states to over 30. Is your SSN exposed?\nKansas says an AI agent got claimants' personal data, possibly Social Security numbers and bank details, from claims filed since July 2018.\nWhat to check after an unemployment data breach, and my take on why you shouldn't wait for the letter. Part 3 of our AI 2027 series is next. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nHave you frozen your credit? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf\nhttps://www.sabethaherald.com/2026/12/22/governor-issues-disaster-declaration-executive-order-in-response-to-cyberattack/\nhttps://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack\nhttps://www.kctv5.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/\n#Cybersecurity #DataBreach #AINews #Shorts\nHave you frozen your credit? Yes or no.",
+      "tags": [
+        "AI cyberattack",
+        "unemployment hack",
+        "Kansas unemployment",
+        "KDOL",
+        "data breach",
+        "SSN breach",
+        "credit freeze",
+        "fraud alert",
+        "identity theft",
+        "AI agent hack",
+        "state cyberattack",
+        "Laura Kelly",
+        "unemployment benefits",
+        "cybersecurity",
+        "AI news"
+      ],
+      "original_angle": "Not a recap: turns the 17 → 30+ escalation into a personal checklist (who is affected, what data, 3 steps) plus a clear opinion to act before breach letters arrive.",
+      "competitor_insight": "'AI biggest Cyber Attack in 60 days?' (CryptoWala) hit 898K views in 6 days: cyberattack fear is pulling views; we add the personal SSN checklist angle no top Short has.",
+      "fact_check": "PASS. EO 26-08 (opened PDF, signed 21 Dec 2026): Kansas 'one of over thirty states affected by cybersecurity attacks powered by AI targeting states' unemployment insurance systems'; disaster declared 21 Dec; order says AI attacks threaten to overwhelm cyber-defense capabilities. KDOL statement (Sabetha Herald reprint, opened): 'an AI agent had accessed and obtained some degree of personal information'; may include name, DOB, contact info, SSN or banking info; claims filed 1 Jul 2018 to 9 Dec 2026; advice: review bank accounts and credit reports, consider a credit freeze or fraud alert, be cautious of unexpected contacts; free monitoring letters. KCUR (opened): emergency follows Maryland and Missouri; SSN/banking. KCTV5/AP 10 Dec (opened): at least 17 states, unusual changes to claimants' banking info. Maryland 11 Dec, Missouri 15 Dec (KCTV5 headline, Scripps). 'Two weeks ago' = 10 Dec AP report (13 days). Opinion line is marked as my take.",
+      "sources": [
+        "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf",
+        "https://www.sabethaherald.com/2026/12/22/governor-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+        "https://www.kcur.org/2026-12-21/gov-kelly-declares-state-of-emergency-in-response-to-kansas-unemployment-system-cyberattack",
+        "https://www.kctv5.com/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-7-take-portals-offline-ap-source-says/"
+      ],
+      "status": "planned"
+    }
+  ],
+  "backup": {
+    "slot": null,
+    "format": "A",
+    "topic_slug": "elad-10000-agents",
+    "series_part": 3,
+    "title": "Elad Gil: OpenAI Ran 10,000 AI Agents at Once. Your Job?",
+    "hook": "Investor Elad Gil says OpenAI ran about ten thousand AI agents at once on one math problem.",
+    "cover_text": {
+      "tag": "PART 3/8 · AI 2027",
+      "setup": "OPENAI RAN",
+      "hero": "10,000",
+      "sticker": "AGENTS AT ONCE?"
+    },
+    "notes": "Series point; Gil essay via ChainCatcher (opened): ~10,000 agents in parallel on Navier-Stokes; electricity/factory rewiring analogy; 'virtual agent departments spun up and dismantled on demand'. Full package to be written tomorrow (moved by Hot on X rule).",
+    "sources": [
+      "https://www.chaincatcher.com/en/article/2314216"
+    ],
+    "status": "planned"
+  },
+  "doc_url": null
+}
