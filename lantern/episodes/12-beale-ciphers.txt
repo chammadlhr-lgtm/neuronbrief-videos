@@ -1,0 +1,328 @@
+TITLE: The Beale Ciphers: The $60 Million Treasure Code Nobody Can Crack
+SUBTITLE: Three pages of numbers. One was cracked with the Declaration of Independence. The other two have beaten everyone for 140 years.
+THUMB: Buried Gold / 2 Codes Unbroken | Beale Ciphers
+HOOK: In 1885, a pamphlet appeared in Lynchburg, Virginia, with three pages of numbers. One page, decoded with the Declaration of Independence, described tons of gold and silver buried in Bedford County. The other two pages were said to reveal exactly where, and they have never been broken. This is the full story of the Beale ciphers.
+SPEED: 0.88
+CATEGORY: unbreakable code
+TAGS: beale ciphers, beale treasure, beale papers, bedford county virginia, buried treasure, codes and ciphers, unsolved code, cryptography
+SOURCES:
+The Beale Papers (Lynchburg, Virginia: J. B. Ward, 1885). Public-domain text via Wikisource.
+National Security Agency. The Beale Papers, declassified collection (nsa.gov, released 2001 and 2021), including a True Treasure magazine article, about 1968.
+Gillogly, J. J. (1980). The Beale Cipher: A Dissenting Opinion. Cryptologia.
+Nickell, J. (1982). Study of the Beale treasure story. Virginia Magazine of History and Biography.
+Nuhn, M., Schamper, J. and Ney, H. (2014). Improved Decipherment of Homophonic Ciphers. Proceedings of EMNLP 2014.
+Wassmer, R. (2024). Beale Cipher 1 and Cipher 3: Numbers With No Messages. IACR Cryptology ePrint Archive 2024/695.
+Mental Floss. The Beale Ciphers: A Buried Treasure Mystery.
+Explorersweb (2024). Exploration Mysteries: The Beale Ciphers.
+Virginia Places (Charles Grymes). The Beale Treasure.
+Skeptoid, Brian Dunning. The Beale Ciphers.
+Klaus Schmeh. The Top 50 Unsolved Encrypted Messages: The Beale Cryptograms.
+Wikipedia. Beale ciphers (overview and timeline).
+---
+[title]
+
+Somewhere in the green hills of Bedford County, Virginia, there may be a stone-lined pit, six feet deep, holding nearly three thousand pounds of gold, more than five thousand pounds of silver, and a box of jewels.
+
+Or there may be nothing there at all.
+
+[fact: 2,921 pounds of gold | Plus 5,100 pounds of silver and jewels. Today's estimates: more than 60 million dollars.]
+
+The only evidence that this treasure exists is a thin pamphlet printed in Lynchburg, Virginia, in 1885. It tells the story of a mysterious adventurer named Thomas J. Beale, an iron box left with an innkeeper, and three sheets of paper covered in nothing but numbers.
+
+One of those sheets was cracked, using one of the most famous documents in American history as the key: the Declaration of Independence. It describes the treasure, what it is and roughly where it lies.
+
+The other two sheets are said to give the exact location, and the names of the people it belongs to. They have never been broken. Not by the codebreakers of the United States Army. Not by early supercomputers. Not by modern code-breaking software that cracks other historic ciphers in seconds.
+
+[atmos: Bedford County, Virginia]
+
+People have dug up hillsides for this treasure. They have used dynamite, a hypnotized medium and a backhoe in a church graveyard. One woman went to jail.
+
+Tonight, on The Lantern Files, we open the Beale ciphers. We will follow the story exactly as the pamphlet tells it, see how the one cracked code was solved, and then look at the evidence that has convinced most experts that the real secret is not where the gold is buried, but who invented it.
+
+[chapter: A Pamphlet for Fifty Cents]
+
+[fact: 1885 | The Beale Papers is published in Lynchburg, Virginia. Price: 50 cents.]
+
+The Beale story begins, for the public, in 1885. That year a pamphlet called The Beale Papers was published in Lynchburg, a busy town on the James River in central Virginia. The copyright notice gives the name J. B. Ward. A man named James B. Ward is usually treated as its publisher.
+
+It sold for fifty cents, which was a lot of money for a small booklet at the time.
+
+[doc: The Beale Papers, 1885 | Publisher named: J. B. Ward, Lynchburg ; Narrator: anonymous ; Contents: a story, two letters, three ciphers ; One cipher solved, two unsolved]
+
+The man who tells the story inside is not Ward. He never gives his name. He says he has decided to withdraw his name from the publication, because he does not want to be pestered by strangers asking about the treasure.
+
+He describes himself as a friend of an old Lynchburg innkeeper named Robert Morriss. And he says he spent more than twenty years trying to break the codes that Morriss left him, and that the effort ruined him.
+
+[map: 37.414, -79.142, 8 | Lynchburg, Virginia | 37.384, -79.731, Montvale, once Buford's]
+
+So everything we know about Beale, his gold and his codes comes from one source: an anonymous narrator, in a pamphlet sold for profit, more than sixty years after the events it describes. Keep that in mind. It will matter later.
+
+[chapter: The Stranger at the Washington Hotel]
+
+[map: 37.414, -79.142, 3 | The Washington Hotel, Lynchburg]
+
+According to the pamphlet, the story begins in January 1820, at the Washington Hotel in Lynchburg, which Robert Morriss was running at the time.
+
+[quote: It was in the month of January, 1820, while keeping the Washington Hotel | Robert Morriss, as quoted in The Beale Papers, 1885]
+
+A stranger arrived and took a room. He gave his name as Thomas J. Beale. Morriss describes him as about six feet tall, with jet black eyes and black hair, and he says the man's most distinguishing feature was a dark and swarthy complexion, as if he had spent years outdoors.
+
+Beale stayed at the hotel until about the end of March, and then rode away, without saying much about where he had come from or where he was going.
+
+[atmos: An inn in old Lynchburg]
+
+Then, in 1822, he came back. This time, before leaving again, he gave Morriss a locked iron box. It contained, he said, papers of value and importance. Morriss was to keep it safe until it was asked for.
+
+It was the last time Morriss ever saw him.
+
+[chapter: The Letter from St. Louis]
+
+[fact: 9 May 1822 | A letter from St. Louis: the last message Morriss ever received from Beale.]
+
+A few weeks later, a letter arrived, written in St. Louis and dated the ninth of May, 1822.
+
+In it, Beale explained that the box held papers that would be unintelligible without a key. He asked Morriss to keep it carefully. If no one came to claim it within ten years from the date of the letter, Morriss was to open it, which, the letter said, could be done by removing the lock. The key to the codes, Beale promised, would be sent separately, by a friend, in June 1832.
+
+[timeline: Jan 1820 - Beale arrives in Lynchburg ; 1822 - Beale leaves the iron box ; May 1822 - Letter from St. Louis ; June 1832 - Promised key never arrives ; 1845 - Morriss opens the box]
+
+The year 1832 came and went. No key arrived. No friend of Beale's ever appeared. Morriss, the pamphlet says, waited many more years, out of loyalty, before he finally broke the lock in 1845.
+
+[chapter: Inside the Iron Box]
+
+[map: 38.627, -90.199, 30 | St. Louis, gateway to the West | 35.687, -105.938, Santa Fe]
+
+Inside the box, Morriss found two letters written in plain English, and three sheets of paper covered entirely in numbers.
+
+The plain letters told an extraordinary story. In early April 1817, the letters said, Beale and a group of about thirty men had left Virginia for St. Louis, and from there headed out onto the Great Plains to hunt buffalo.
+
+Somewhere around two hundred and fifty or three hundred miles north of Santa Fe, then part of the Spanish frontier, the party camped in a small ravine. One of the men noticed something in a cleft of the rocks that had the appearance of gold. It was.
+
+[list: The story in the letters | April 1817: about 30 men leave Virginia ; A buffalo hunt on the plains ; Gold found north of Santa Fe ; About 18 months of mining ; The treasure carried back to Virginia |]
+
+The men stayed and mined for about eighteen months. They decided their fortune would be safer hidden near home, so Beale led wagon trains loaded with gold and silver more than a thousand miles back to Virginia, and buried it in a secret vault in Bedford County, near the Blue Ridge Mountains.
+
+The men wanted someone trustworthy to hold the secret, in case they all died in the wilderness. Beale chose Morriss.
+
+The three numbered sheets, the letters said, would reveal everything. One described the treasure. One gave its exact location. And one listed the names of the men who owned it, and their next of kin, so that their shares could be paid out to their families.
+
+[chapter: Three Pages of Numbers]
+
+[doc: The three Beale ciphers | Cipher 1: 520 numbers, the location ; Cipher 2: 763 numbers, the contents ; Cipher 3: 618 numbers, the names ; No letters, no words, only numbers | Two unsolved]
+
+Each of the three sheets is a long line of numbers, separated by commas. The first sheet has 520 numbers. The second has 763. The third has 618.
+
+The first one begins: seventy-one, one hundred and ninety-four, thirty-eight. Some of the numbers are small, under ten. Others run into the thousands.
+
+There are no spaces, no words and no letters. Just numbers.
+
+Morriss could make nothing of them. Eventually, the pamphlet says, before his death, he passed the box and its secret to the anonymous narrator, a younger friend. Morriss died in 1865.
+
+[atmos: Numbers in faded ink]
+
+The narrator took up the challenge. And after a long struggle, he made one stunning breakthrough.
+
+[chapter: The Key Was the Declaration]
+
+[fact: The key | The Declaration of Independence, used as a book cipher.]
+
+The narrator guessed that the codes might be a book cipher. In a book cipher, the sender and receiver both own the same text. Each number points to a word in that text, and the first letter of that word becomes a letter of the hidden message.
+
+He tried many books. Finally, he tried the Declaration of Independence.
+
+[list: How a book cipher works | Number every word of the key text ; Each code number points to one word ; Take that word's first letter ; Read the letters in order |]
+
+Here is how it works. Number every word of the Declaration, starting at the beginning: When, one. In, two. The, three. Course, four. And so on. Now take each number in the second cipher, find that word in the Declaration, and write down its first letter.
+
+When he did this with the second sheet, words began to appear.
+
+[quote: I have deposited, in the county of Bedford, about four miles from Buford's | Cipher 2, as printed in The Beale Papers, 1885]
+
+The second cipher, decoded, said that the treasure lay in Bedford County, about four miles from Buford's, a tavern on the road through the county. It was buried six feet below the surface, packed in iron pots with iron covers, in a vault roughly lined with stone, the vessels resting on solid stone and covered with others.
+
+[chapter: The Treasure Inventory]
+
+[doc: Cipher 2, the deposits | November 1819: 1,014 lb gold, 3,812 lb silver ; December 1821: 1,907 lb gold, 1,288 lb silver ; Jewels obtained in St. Louis: valued at 13,000 dollars | As decoded]
+
+The decoded message also listed exactly what was in the vault. The first deposit, made in November 1819, held 1,014 pounds of gold and 3,812 pounds of silver. The second, in December 1821, added 1,907 pounds of gold and 1,288 pounds of silver, along with jewels obtained in St. Louis in exchange for silver, valued at thirteen thousand dollars.
+
+That is about 2,921 pounds of gold and 5,100 pounds of silver in all.
+
+[fact: More than 60 million dollars | A common modern estimate. Some recent estimates run higher.]
+
+In the 1960s, a treasure magazine valued the hoard at over two million dollars. Today, with gold prices far higher, writers commonly put it at more than sixty million dollars, and some estimates go higher still.
+
+And the message ended with the most frustrating line of all. The other paper, it said, describes the exact location of the vault, so that no difficulty will be had in finding it.
+
+That other paper is cipher number one. And the narrator could not break it.
+
+[chapter: A Warning to Readers]
+
+[atmos: An old man at a desk]
+
+The narrator tried the Declaration on the first and third sheets. It produced nonsense. He tried other documents, other books, other systems. Nothing worked.
+
+He writes that it has been more than twenty years since the papers came into his hands, and that the time he gave to them had reduced him from comparative affluence to absolute penury. His family suffered. He neglected his business.
+
+[quote: let the matter alone | The narrator's advice, The Beale Papers, 1885]
+
+So he decided to publish the ciphers, so that others might take up the search. But he added a warning. He advised readers to devote only the time they could spare, and if they could spare no time, to let the matter alone.
+
+It is a remarkable piece of writing: a treasure map that begs you not to follow it. As we will see, very few people took his advice.
+
+[chapter: The Treasure Hunters]
+
+[map: 37.384, -79.731, 10 | Montvale, Virginia, once Buford's | 37.447, -79.609, Peaks of Otter]
+
+Buford's tavern stood at a place that is now called Montvale, at the foot of the Blue Ridge, not far from the twin Peaks of Otter. Four miles from Buford's, in any direction, covers a lot of farms, woods and creeks. And for more than a century, people have been digging there.
+
+[fact: 1898 | The Hart brothers consult a medium, then use dynamite near Goose Creek.]
+
+One of the first famous searches came in 1898, when two brothers, Clayton and George Hart, consulted a medium. Clayton hypnotized her, and she pointed them to a spot near Goose Creek, in Montvale. Guided by her, they dug there and found nothing. A week later, Clayton came back with dynamite. Still nothing. George later wrote about it in a pamphlet published in 1964.
+
+[list: A century of digging | 1898: the Hart brothers and a medium ; 1972: landowners fire warning shots ; 1983: a backhoe in a church graveyard ; 1989: shipwreck hunter Mel Fisher ; Film crews at local farms |]
+
+By 1972, The Washington Post reported that local landowners were firing warning shots at night to scare off trespassers, and that holes dug by treasure hunters had injured cattle.
+
+In 1983, a woman from Pennsylvania named Marilyn Parsons rented a backhoe and dug into an unmarked plot in a church graveyard, convinced the treasure was hidden there. She found a coffin handle and human bones, and she was arrested. According to a 1984 report in The Washington Post, she spent two months in the Bedford County jail for desecrating a cemetery.
+
+[fact: 1989 | Mel Fisher, famous for a Florida Keys shipwreck treasure, tries Bedford County. He finds nothing.]
+
+Even professional treasure hunters came. In 1989, Mel Fisher, who had found a famous shipwreck treasure in the Florida Keys, searched in Bedford County and failed. According to reports, he concluded that the treasure must have been moved.
+
+There have been quieter digs, too. In the late 1980s, one group dug on Porter's Mountain with the landowner's permission, agreeing to split anything they found fifty-fifty. They found Civil War artifacts, and that was all.
+
+[chapter: The Codebreakers]
+
+[fact: 1930s | The ciphers become a training exercise for the US Army's Signal Intelligence Service.]
+
+The Beale ciphers did not only attract diggers. They attracted some of the most serious codebreakers in America.
+
+In the 1930s, William F. Friedman, of the US Army's Signal Intelligence Service, a forerunner of today's National Security Agency, worked on the ciphers. Friedman is one of the most celebrated cryptologists in history. He failed. According to accounts of his work, the ciphers were even used as a training exercise for his team.
+
+[atmos: A codebreakers' office, 1930s]
+
+In the late 1960s, the Beale Cipher Association was formed, with members who paid a fee for workshops and talks. One of its leading figures was Carl Hammer, a computer scientist at Sperry UNIVAC. In 1970, at a symposium in Tampa, Hammer presented a computer analysis. He concluded that the first and third ciphers were not random, and that they probably did contain real messages worth decoding.
+
+[doc: NSA, The Beale Papers collection | Released under the Freedom of Information Act ; Includes studies dated 7 March 1970 and 15 April 1972 ; Includes association papers and magazine articles | nsa.gov]
+
+The National Security Agency later released a collection of Beale material under the Freedom of Information Act, including association papers, studies from 1970 and 1972, and treasure magazine articles. One article, from around 1968, reported that a group of four men claimed to have solved cipher one, apart from a small part. The magazine admitted that it had received no firm evidence. No one has ever produced a solution that others could check.
+
+The association held symposia for years, and it had dissolved by 1999. The ciphers had not moved an inch.
+
+[chapter: The Problem With Cipher Three]
+
+[fact: 618 numbers | Cipher 3 is said to list about 30 men and their next of kin.]
+
+Long before anyone proved anything, some readers noticed a simple problem with cipher three.
+
+According to the pamphlet, cipher three lists the names of every member of Beale's party, around thirty men, together with their next of kin and where those relatives lived, so that each man's share could be delivered to his family.
+
+Now count. Cipher three has 618 numbers. In a book cipher, each number gives just one letter. So the whole of cipher three can hold at most 618 letters. Divide that among thirty men, and each one gets about twenty letters.
+
+[list: Twenty letters per man | His full name ; The name of his next of kin ; Where that relative lives ; All in about 20 letters |]
+
+Twenty letters is barely enough for one full name and a town. It is nowhere near enough for a man's name, his relative's name and an address, thirty times over. Writers who have studied the case have pointed out that cipher three seems far too short to do the job the pamphlet says it does.
+
+[atmos: A list of names that may never have existed]
+
+It is a small detail, but it is the kind of detail a real treasure party would have thought about. Men trusting their fortunes, and their families' futures, to a single sheet of paper would want that list to be complete. A storyteller, writing years later and inventing the numbers, might never stop to count.
+
+And it raises a question that runs through the whole case. When something about the Beale papers does not add up, is it because the secret is cleverer than we think, or because there was never a secret at all?
+
+In the decades that followed, codebreakers kept asking that question. And in 1980, one of them found an answer hidden inside cipher one itself.
+
+[chapter: Too Perfect to Be Chance]
+
+[fact: 1980 | James Gillogly publishes A Dissenting Opinion in the journal Cryptologia.]
+
+Then, in 1980, a computer scientist at the RAND Corporation named James Gillogly published a short article in the journal Cryptologia. Its title was The Beale Cipher: A Dissenting Opinion.
+
+Gillogly did something simple. He took the unsolved first cipher and decoded it with the same Declaration of Independence that unlocks cipher two. Everyone agreed this produced nonsense. But Gillogly looked closely at the nonsense, and found something strange inside it.
+
+[doc: Cipher 1, decoded with the Declaration | Mostly meaningless letters ; Then a run in near alphabetical order ; a b c d e f g h i i j k l m m n o h p p | Gillogly, 1980]
+
+In the middle of the meaningless letters was a long run that was almost in alphabetical order: a, b, c, d, e, f, g, h, i, i, j, k, l, m, m, n, o, h, p, p.
+
+That cannot be an accident. According to an estimate by the American Cryptogram Association, a sequence like that turning up by chance would be astronomically unlikely, far less than one in a million.
+
+[fact: Not chance | Whoever made cipher 1 knew the Declaration key, and picked numbers that spell part of the alphabet.]
+
+So what does it mean? It means the person who made cipher one was using the very same key as cipher two. And at least in part, they were picking numbers whose words started with a, then b, then c, in order, like someone filling space without thinking. Gillogly's conclusion was that cipher one was not a real message at all. It was most likely a hoax, built to look like one.
+
+And there was another clue. In 2013, Todd Mateer, a former NSA mathematician, showed that if you decode cipher two using an exact, original copy of the Declaration, you do not get the pamphlet's text. To make it work, the Declaration has to be altered in particular ways, with several words added, dropped or miscounted. The cracked cipher fits one specific, slightly mangled version of the Declaration.
+
+[chapter: Who Was Thomas Beale?]
+
+[list: Problems with the story | No clear record of this Thomas Beale ; Morriss ran the hotel later than claimed ; Words that did not exist yet ; The same writing style throughout ; A promised key that never arrived |]
+
+If the codes were invented, what about Beale himself?
+
+In 1982, the investigator Joe Nickell published a study in the Virginia Magazine of History and Biography. He searched historical records for a Thomas J. Beale of the right age and place, and found no convincing match. Census records list a few men named Thomas Beale, and a Thomas Beall appears on a St. Louis postmaster's list from 1820, but none can be tied to this story.
+
+Then there are the dates. Records suggest that Robert Morriss did not become keeper of the Washington Hotel until at least 1823. Yet the pamphlet has him running it when Beale arrived in 1820, and when Beale returned in 1822.
+
+[fact: Out of time | Words in Beale's 1822 letters appear in English print only years later.]
+
+The language is suspicious too. Beale's letters, supposedly written in 1822, use words such as stampede and improvise. As far as historians of the language can tell, the word stampede first appeared in English print in 1832, and improvise was not recorded in English before the 1820s. Not impossible, but odd for a frontiersman's letter of 1822.
+
+[atmos: Old handwriting]
+
+Most striking of all, analysts compared the writing style of Beale's letters with the writing of the anonymous narrator. In 1982, the linguist Jean Pival found that they shared unusual patterns, and Nickell and the cryptologist Louis Kruh reached similar conclusions. The letters from the bold adventurer of 1822 and the pamphlet of 1885 read as if one person wrote them both.
+
+[chapter: The Man Who Printed It]
+
+[doc: James B. Ward, Lynchburg | Named in the 1885 copyright notice ; Recorded as a Master Mason in 1863 ; A man of that name owned the home where Morriss's wife died, 1863 | The prime suspect]
+
+If one person wrote it all, the obvious suspect is the man whose name is on the pamphlet: James B. Ward.
+
+Ward was not a stranger to the Morriss family. Records show that a James B. Ward owned the house where Robert Morriss's wife, Sarah, died in 1863. So Ward knew the real innkeeper, a well-known figure in Lynchburg, who had died in 1865, and who could no longer confirm or deny anything.
+
+Ward was also recorded as becoming a Master Mason in 1863. Joe Nickell argued that the Beale story reads like an allegory of Freemasonry, with its secret vault lined with stone, its hidden treasure and its sworn brotherhood of men. That part is a theory, not proof.
+
+[fact: The fire | Ward said most copies were destroyed in a fire. No newspaper record of the fire has been found.]
+
+There is one more odd detail. Ward reportedly claimed that most copies of the pamphlet were destroyed in a fire at the printing office. Yet researchers have found no newspaper record of such a fire, and the pamphlet was never reprinted by Ward.
+
+Some people have suggested other authors, including Edgar Allan Poe, who loved ciphers and buried treasure. But Poe died in 1849, more than thirty years before the pamphlet appeared, and a stylistic analysis by the writer William Poundstone found that Poe's prose does not match.
+
+[chapter: Machines Against the Ciphers]
+
+[fact: 2014 | Researchers at RWTH Aachen crack cipher 2 by computer, without being given the key.]
+
+In recent years, computers have joined the hunt, and they have produced the most revealing results yet.
+
+In 2014, Malte Nuhn, Julian Schamper and Hermann Ney, at RWTH Aachen University in Germany, presented a paper at a leading language-technology conference on cracking ciphers like these automatically. Their program was able to solve Beale cipher two without being told the key, with an error rate of about five percent, after about thirty hours of computer time. The same kind of program solved the Zodiac killer's 408-symbol cipher in about three seconds.
+
+[list: What the computers found | Cipher 2: solved with no key given ; Zodiac 408: solved in seconds ; Ciphers 1 and 3: nothing readable |]
+
+But when the same methods were pointed at ciphers one and three, nothing intelligible came out.
+
+That matters. A real message in English, even one using an unknown key, leaves patterns behind, the way real language always does. Cipher two has those patterns, and the machine found them. Ciphers one and three, as far as these methods can tell, do not.
+
+[fact: 2024 | A new study argues ciphers 1 and 3 are numbers with no messages.]
+
+In 2024, a researcher named Richard Wassmer posted a study to the cryptology archive run by the International Association for Cryptologic Research, with a blunt title: Beale Cipher 1 and Cipher 3: Numbers With No Messages. He reported a strong connection between where certain numbers sit in the ciphers and the positions of words in the Declaration of Independence, and linked it to Gillogly's alphabet string. His conclusion: no key will ever turn them into sentences. They were most likely designed as part of an elaborate puzzle game by the pamphlet's writer.
+
+[chapter: The Verdict]
+
+So, is there gold under Bedford County?
+
+Here is what is proven. A pamphlet called The Beale Papers was published in Lynchburg in 1885. Robert Morriss was real, and so was the Washington Hotel. Cipher two can be decoded with a modified copy of the Declaration of Independence, and it describes a treasure.
+
+[list: The case for a hoax | Cipher 1 hides part of the alphabet ; Ciphers 1 and 3 show no sign of language ; No record of this Thomas Beale ; Dates and words that do not fit ; One writing style throughout |]
+
+And here is what the evidence points to. Cipher one contains part of the alphabet, made with the very same key, which no genuine secret message would do. Computers that can crack cipher two find no language in the other two. There is no solid trace of Thomas J. Beale. The dates do not fit Morriss's life, and the words do not fit 1822. The adventurer's letters and the narrator's story appear to share one author.
+
+Our verdict: the Beale treasure is almost certainly a hoax, a carefully built story, probably by the man who published it, possibly as a money-making booklet, possibly as a puzzle game or a Masonic allegory. Cipher two was made to be solved, to prove the treasure was real. Ciphers one and three were most likely never meant to be solved at all.
+
+[atmos: The Blue Ridge at dusk]
+
+But a hoax is not quite the end of the story. Because whoever built it understood something deep about people. Give us a locked box, a stranger with black eyes, and two codes that no one can break, and we will keep digging, for a hundred and forty years, through hillsides, graveyards and supercomputer time.
+
+[quote: let the matter alone | The narrator's warning, The Beale Papers, 1885]
+
+What do you think? Is there a fortune buried four miles from Buford's, or was the real treasure the fifty cents for the pamphlet? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

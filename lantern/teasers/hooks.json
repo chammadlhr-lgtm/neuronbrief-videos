@@ -1,217 +1,255 @@
 {
-  "01-dyatlov-pass": {
-    "a": {
-      "cover": [
-        "Nine hikers dead",
-        "Tent cut from inside"
-      ],
-      "punch": [
-        [
-          22.0,
-          "Cut their way out"
-        ],
-        [
-          36.3,
-          "None came back"
-        ],
-        [
-          44.0,
-          "Slashed from inside"
-        ]
-      ],
-      "caption": "February 1959. Nine experienced hikers cut their way out of their own tent and walked into the freezing dark of the Ural Mountains. Not one of them came back. ⛺\n\nWhat do you think happened on Dead Mountain?"
-    },
-    "b": {
-      "start": 936.7,
-      "end": 1002.6,
-      "cover": [
-        "Radioactive clothes",
-        "Then: files sealed"
-      ],
-      "punch": [
-        [
-          5.0,
-          "Radioactive clothing"
-        ],
-        [
-          42.0,
-          "Compelling natural force"
-        ],
-        [
-          47.0,
-          "The files sealed"
-        ]
-      ],
-      "caption": "Traces of radiation on the hikers' clothing. An official verdict that blamed a \"compelling natural force.\" Then the files were sealed. ☢️\n\nCover-up, or just a vague answer? What do you think?"
-    }
+ "01-dyatlov-pass": {
+  "a": {
+   "cover": [
+    "Nine hikers dead",
+    "Tent cut from inside"
+   ],
+   "punch": [
+    [
+     22.0,
+     "Cut their way out"
+    ],
+    [
+     36.3,
+     "None came back"
+    ],
+    [
+     44.0,
+     "Slashed from inside"
+    ]
+   ],
+   "caption": "February 1959. Nine experienced hikers cut their way out of their own tent and walked into the freezing dark of the Ural Mountains. Not one of them came back. ⛺\n\nWhat do you think happened on Dead Mountain?"
   },
-  "02-mh370": {
-    "a": {
-      "cover": [
-        "239 people",
-        "Never found"
-      ],
-      "punch": [
-        [
-          37.9,
-          "Then... nothing"
-        ],
-        [
-          53.7,
-          "It turned around"
-        ],
-        [
-          62.0,
-          "6 more hours"
-        ]
-      ],
-      "caption": "March 2014. A Boeing 777 said goodnight to air traffic control, turned around, and flew on for hours into the Indian Ocean. It has never been found. ✈️\n\nWhat do you think happened to MH370?"
-    },
-    "b": {
-      "start": 458.3,
-      "end": 536.3,
-      "cover": [
-        "Just a timestamp...",
-        "It flew 6 more hours"
-      ],
-      "punch": [
-        [
-          18.2,
-          "Just a timestamp"
-        ],
-        [
-          26.5,
-          "The most important clues"
-        ],
-        [
-          70.0,
-          "Six more hours"
-        ]
-      ],
-      "caption": "The satellite pings had no location, no altitude, no message. Just a timestamp. Yet they showed Flight 370 flew for around six hours after its last radio call. 🛰️\n\nCould you find a plane from a timestamp? Yes or no?"
-    }
-  },
-  "03-flannan-isles": {
-    "a": {
-      "cover": [
-        "Three keepers",
-        "Gone without a trace"
-      ],
-      "punch": [
-        [
-          27.4,
-          "The light was dark"
-        ],
-        [
-          43.1,
-          "Clocks stopped"
-        ],
-        [
-          58.8,
-          "Not a single trace"
-        ]
-      ],
-      "caption": "December 1900. A new lighthouse on a lonely Scottish island went dark. When help arrived, the clocks had stopped, the beds were empty, and three keepers were gone. 🌊\n\nWhat do you think happened to them? Tell me in one word."
-    },
-    "b": {
-      "start": 664.5,
-      "end": 737.2,
-      "cover": [
-        "The clock had stopped",
-        "One coat left behind"
-      ],
-      "punch": [
-        [
-          8.2,
-          "The clock had stopped"
-        ],
-        [
-          40.3,
-          "One coat left behind"
-        ],
-        [
-          70.5,
-          "They found nothing"
-        ]
-      ],
-      "caption": "The gate was shut. The kitchen clock had stopped. Two keepers' oilskins were gone, but one set still hung on its hook. 🧥\n\nWhy would a man walk into a winter storm without his coat? Guess below."
-    }
-  },
-  "04-mary-celeste": {
-    "a": {
-      "cover": [
-        "Found sailing",
-        "Nobody on board"
-      ]
-    }
-  },
-  "05-somerton-man": {
-    "a": {
-      "cover": [
-        "Found dead on a beach",
-        "Every label cut out"
-      ],
-      "punch": [
-        [
-          32.9,
-          "No wallet. No ID."
-        ],
-        [
-          39.8,
-          "Every label: gone"
-        ],
-        [
-          68.7,
-          "74 years. No name."
-        ]
-      ],
-      "caption": "Found dead on a beach. Every label cut from his clothes. No wallet, no name, for 74 years. 🕯️\n\nWho was the Somerton Man?"
-    },
-    "b": {
-      "start": 719.2,
-      "end": 783.5,
-      "cover": [
-        "A dead man's code",
-        "Nobody can crack it"
-      ],
-      "punch": [
-        [
-          29.6,
-          "The torn edge matched"
-        ],
-        [
-          46.5,
-          "A secret code"
-        ],
-        [
-          62.4,
-          "Never decoded"
-        ]
-      ],
-      "caption": "A book left in a stranger's car. A torn page that matched the scrap in a dead man's secret pocket. And a pencilled code that has never been solved. 🔍\n\nCould you crack it?"
-    }
-  },
-  "06-db-cooper": {
-    "a": {
-      "cover": [
-        "He hijacked a jet",
-        "Then jumped. Gone."
-      ],
-      "punch": [
-        [
-          38.4,
-          "$200,000 in cash"
-        ],
-        [
-          52.9,
-          "Never seen again"
-        ],
-        [
-          61.0,
-          "800+ suspects"
-        ]
-      ],
-      "caption": "1971. A quiet man in a dark suit hijacked a jet, took $200,000 and four parachutes, and jumped into a storm. He was never seen again. 🪂\n\nDid D.B. Cooper survive the jump?"
-    }
+  "b": {
+   "start": 936.7,
+   "end": 1002.6,
+   "cover": [
+    "Radioactive clothes",
+    "Then: files sealed"
+   ],
+   "punch": [
+    [
+     5.0,
+     "Radioactive clothing"
+    ],
+    [
+     42.0,
+     "Compelling natural force"
+    ],
+    [
+     47.0,
+     "The files sealed"
+    ]
+   ],
+   "caption": "Traces of radiation on the hikers' clothing. An official verdict that blamed a \"compelling natural force.\" Then the files were sealed. ☢️\n\nCover-up, or just a vague answer? What do you think?"
   }
+ },
+ "02-mh370": {
+  "a": {
+   "cover": [
+    "239 people",
+    "Never found"
+   ],
+   "punch": [
+    [
+     37.9,
+     "Then... nothing"
+    ],
+    [
+     53.7,
+     "It turned around"
+    ],
+    [
+     62.0,
+     "6 more hours"
+    ]
+   ],
+   "caption": "March 2014. A Boeing 777 said goodnight to air traffic control, turned around, and flew on for hours into the Indian Ocean. It has never been found. ✈️\n\nWhat do you think happened to MH370?"
+  },
+  "b": {
+   "start": 458.3,
+   "end": 536.3,
+   "cover": [
+    "Just a timestamp...",
+    "It flew 6 more hours"
+   ],
+   "punch": [
+    [
+     18.2,
+     "Just a timestamp"
+    ],
+    [
+     26.5,
+     "The most important clues"
+    ],
+    [
+     70.0,
+     "Six more hours"
+    ]
+   ],
+   "caption": "The satellite pings had no location, no altitude, no message. Just a timestamp. Yet they showed Flight 370 flew for around six hours after its last radio call. 🛰️\n\nCould you find a plane from a timestamp? Yes or no?"
+  }
+ },
+ "03-flannan-isles": {
+  "a": {
+   "cover": [
+    "Three keepers",
+    "Gone without a trace"
+   ],
+   "punch": [
+    [
+     27.4,
+     "The light was dark"
+    ],
+    [
+     43.1,
+     "Clocks stopped"
+    ],
+    [
+     58.8,
+     "Not a single trace"
+    ]
+   ],
+   "caption": "December 1900. A new lighthouse on a lonely Scottish island went dark. When help arrived, the clocks had stopped, the beds were empty, and three keepers were gone. 🌊\n\nWhat do you think happened to them? Tell me in one word."
+  },
+  "b": {
+   "start": 664.5,
+   "end": 737.2,
+   "cover": [
+    "The clock had stopped",
+    "One coat left behind"
+   ],
+   "punch": [
+    [
+     8.2,
+     "The clock had stopped"
+    ],
+    [
+     40.3,
+     "One coat left behind"
+    ],
+    [
+     70.5,
+     "They found nothing"
+    ]
+   ],
+   "caption": "The gate was shut. The kitchen clock had stopped. Two keepers' oilskins were gone, but one set still hung on its hook. 🧥\n\nWhy would a man walk into a winter storm without his coat? Guess below."
+  }
+ },
+ "04-mary-celeste": {
+  "a": {
+   "cover": [
+    "Still sailing",
+    "Nobody on board"
+   ],
+   "punch": [
+    [
+     27.9,
+     "No one on deck"
+    ],
+    [
+     46.0,
+     "Nobody on board"
+    ],
+    [
+     55.7,
+     "Ten people vanished"
+    ]
+   ],
+   "caption": "December 1872. A ship drifts in the Atlantic with its cargo intact and six months of food on board. The captain, his wife, their little girl and the crew are gone. ⚓\n\nWhat made ten people leave a ship that could still sail? Guess below."
+  },
+  "b": {
+   "start": 529.3,
+   "end": 604.6,
+   "cover": [
+    "The lifeboat: gone",
+    "9 days sailing alone"
+   ],
+   "punch": [
+    [
+     2.7,
+     "Lifeboat gone"
+    ],
+    [
+     41.0,
+     "Last log entry"
+    ],
+    [
+     65.3,
+     "Nine days alone"
+    ]
+   ],
+   "caption": "The lifeboat was gone. So were the sextant and the chronometer. The last log entry showed no storm and no trouble, yet the ship sailed on alone for nine more days. 🌊\n\nWhat would make you abandon a sound ship? Tell me below."
+  }
+ },
+ "05-somerton-man": {
+  "a": {
+   "cover": [
+    "Found dead on a beach",
+    "Every label cut out"
+   ],
+   "punch": [
+    [
+     32.9,
+     "No wallet. No ID."
+    ],
+    [
+     39.8,
+     "Every label: gone"
+    ],
+    [
+     68.7,
+     "74 years. No name."
+    ]
+   ],
+   "caption": "Found dead on a beach. Every label cut from his clothes. No wallet, no name, for 74 years. 🕯️\n\nWho was the Somerton Man?"
+  },
+  "b": {
+   "start": 719.2,
+   "end": 783.5,
+   "cover": [
+    "A dead man's code",
+    "Nobody can crack it"
+   ],
+   "punch": [
+    [
+     29.6,
+     "The torn edge matched"
+    ],
+    [
+     46.5,
+     "A secret code"
+    ],
+    [
+     62.4,
+     "Never decoded"
+    ]
+   ],
+   "caption": "A book left in a stranger's car. A torn page that matched the scrap in a dead man's secret pocket. And a pencilled code that has never been solved. 🔍\n\nCould you crack it?"
+  }
+ },
+ "06-db-cooper": {
+  "a": {
+   "cover": [
+    "He hijacked a jet",
+    "Then jumped. Gone."
+   ],
+   "punch": [
+    [
+     38.4,
+     "$200,000 in cash"
+    ],
+    [
+     52.9,
+     "Never seen again"
+    ],
+    [
+     61.0,
+     "800+ suspects"
+    ]
+   ],
+   "caption": "1971. A quiet man in a dark suit hijacked a jet, took $200,000 and four parachutes, and jumped into a storm. He was never seen again. 🪂\n\nDid D.B. Cooper survive the jump?"
+  }
+ }
 }
