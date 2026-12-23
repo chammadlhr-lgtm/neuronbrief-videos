@@ -36,34 +36,63 @@ def _lantern(size, glow=True):
     return im.resize((size, size), Image.LANCZOS)
 
 
-def _art_panel(img, art_path):
-    """Story picture on the right ~60%, graded warm and dark, fading into the text side."""
+def _art_panel(img, art_path, glow=None):
+    """Story picture on the right ~65%: brightened, warm graded, fading into the text side.
+    glow = (x, y) fractions of the panel for a golden light source (e.g. an open chest)."""
     from PIL import ImageEnhance, ImageOps
     art = Image.open(art_path).convert("RGB")
     W, H = 1280, 720
-    pw = 800
+    pw = 860
     art = ImageOps.fit(art, (pw, H), Image.LANCZOS, centering=(0.5, 0.45))
-    art = ImageEnhance.Contrast(ImageEnhance.Color(art).enhance(0.75)).enhance(1.15)
+    art = ImageEnhance.Brightness(art).enhance(1.35)
+    art = ImageEnhance.Contrast(ImageEnhance.Color(art).enhance(1.05)).enhance(1.25)
     a = np.asarray(art).astype(np.float32) / 255
-    warm = np.array([1.08, 0.92, 0.70], np.float32)
-    a = np.clip(a * warm * 0.95, 0, 1)
+    a = np.clip(a * np.array([1.10, 0.95, 0.72], np.float32), 0, 1)
     yy, xx = np.mgrid[0:H, 0:pw].astype(np.float32)
-    vig = 1 - 0.55 * (((xx - pw * 0.55) / pw) ** 2 + ((yy - H * 0.5) / H) ** 2) * 1.6
-    a = a * np.clip(vig, 0.25, 1)[..., None]
-    art = Image.fromarray((a * 255).astype(np.uint8))
-    mask = np.clip((xx - 40) / 330, 0, 1) ** 1.3
+    vig = 1 - 0.45 * (((xx - pw * 0.6) / pw) ** 2 + ((yy - H * 0.5) / H) ** 2) * 1.6
+    a = a * np.clip(vig, 0.35, 1)[..., None]
+    if glow:
+        gx, gy = glow[0] * pw, glow[1] * H
+        r2 = ((xx - gx) / (pw * 0.30)) ** 2 + ((yy - gy) / (H * 0.30)) ** 2
+        g = np.exp(-r2)[..., None] * np.array([1.0, 0.72, 0.25], np.float32)
+        a = 1 - (1 - a) * (1 - 0.85 * g)   # screen blend: gold light
+    art = Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8))
+    mask = np.clip((xx - 30) / 300, 0, 1) ** 1.2
     img.paste(art, (W - pw, 0), Image.fromarray((mask * 255).astype(np.uint8)))
     return img
 
 
-def thumbnail(hook, small="", seed=0, art=None):
-    """1280x720 YouTube thumbnail: big hook words, red accent bar, and either a story
-    picture (art = path to a public-domain/licensed image) or the lantern glow."""
+def _clue_strip(img, text, xy=(60, 560), angle=-3):
+    """Aged paper scrap with the case's real clue (code, date, words), typewriter font."""
+    f = V.font("type", 44)
+    d0 = ImageDraw.Draw(img)
+    tw = int(d0.textlength(text, font=f))
+    w, h = tw + 60, 84
+    paper = Image.new("RGBA", (w, h), (226, 208, 170, 255))
+    n = (np.random.default_rng(7).normal(0, 9, (h, w))).astype(np.int16)
+    arr = np.asarray(paper).astype(np.int16)
+    arr[..., :3] = np.clip(arr[..., :3] + n[..., None], 0, 255)
+    paper = Image.fromarray(arr.astype(np.uint8), "RGBA")
+    d = ImageDraw.Draw(paper)
+    d.text((30, 14), text, font=f, fill=(40, 28, 18, 255))
+    paper = paper.rotate(angle, expand=True, resample=Image.BICUBIC)
+    sh = Image.new("RGBA", paper.size, (0, 0, 0, 0))
+    sh.putalpha(paper.getchannel("A").point(lambda v: int(v * 0.7)))
+    sh = sh.filter(ImageFilter.GaussianBlur(10))
+    img.paste(sh, (xy[0] + 8, xy[1] + 10), sh)
+    img.paste(paper, xy, paper)
+    return img
+
+
+def thumbnail(hook, small="", seed=0, art=None, clue=None, glow=None):
+    """1280x720 YouTube thumbnail. With a story picture (art): 2-3 huge words, the picture
+    as the single focal point, an optional clue scrap; the red tag is dropped then, to keep
+    three elements at most. Without art: big hook words, lantern glow, red accent bar."""
     img = V.atmosphere(seed + 101, glow=(0.78, 0.45), strength=1.5).resize((1280, 720))
     if art:
-        img = _art_panel(img, art)
-        lan = _lantern(120, glow=True)
-        img.paste(lan, (1150, 590), lan)
+        img = _art_panel(img, art, glow)
+        lan = _lantern(110, glow=True)
+        img.paste(lan, (1160, 600), lan)
     else:
         lan = _lantern(520)
         img.paste(lan, (790, 120), lan)
@@ -73,19 +102,22 @@ def thumbnail(hook, small="", seed=0, art=None):
     else:
         words = hook.upper().split()
         lines = [" ".join(words)] if len(words) <= 2 else [" ".join(words[:math.ceil(len(words) / 2)]), " ".join(words[math.ceil(len(words) / 2):])]
-    size = 190
+    maxw = 620 if art else 760
+    size = 230 if art else 190
     while size > 80:
         f = V.font("title", size)
-        if all(d.textlength(l, font=f) <= 760 for l in lines):
+        if all(d.textlength(l, font=f) <= maxw for l in lines):
             break
         size -= 6
-    y = 360 - len(lines) * size * 0.55
+    y = (300 if art and clue else 360) - len(lines) * size * 0.55
     for i, l in enumerate(lines):
         colr = V.AMBER if i == len(lines) - 1 else (245, 240, 230)
-        for dx, dy in [(6, 6)]:
+        for dx, dy in [(8, 8), (4, 4)]:
             d.text((60 + dx, y + dy), l, font=f, fill=(0, 0, 0))
-        d.text((60, y), l, font=f, fill=colr); y += size * 1.02
-    if small:
+        d.text((60, y), l, font=f, fill=colr); y += size * 1.0
+    if art and clue:
+        _clue_strip(img, clue, (50, int(y) + 30))
+    elif small:
         y += 14
         d.rectangle([60, y + 24, 60 + d.textlength(small.upper(), font=V.font("head", 44)) + 40, y + 92], fill=V.RED)
         d.text((80, y + 30), small.upper(), font=V.font("head", 44), fill=(255, 245, 235))

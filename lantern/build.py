@@ -373,8 +373,10 @@ def main(path, stage="all"):
     from thumbs import thumbnail
     th = [x.strip() for x in meta.get("thumb", meta["title"]).split("|")]
     art = f"{ROOT}/art/{slug}.jpg"
+    glow = [float(x) for x in meta["thumbglow"].split(",")] if meta.get("thumbglow") else None
     thumbnail(th[0], th[1] if len(th) > 1 else "", seed=len(slug),
-              art=art if os.path.exists(art) else None).save(f"{out}/thumbnail.jpg", quality=92)
+              art=art if os.path.exists(art) else None,
+              clue=meta.get("thumbclue") or None, glow=glow).save(f"{out}/thumbnail.jpg", quality=92)
     chap = ["0:00 Intro"]
     n = 0
     for sc in scenes:

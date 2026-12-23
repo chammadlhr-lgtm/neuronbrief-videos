@@ -1,6 +1,8 @@
 TITLE: The Beale Ciphers: The $60 Million Treasure Code Nobody Can Crack
 SUBTITLE: Three pages of numbers. One was cracked with the Declaration of Independence. The other two have beaten everyone for 140 years.
-THUMB: Buried Gold / 2 Codes Unbroken | Beale Ciphers
+THUMB: Still / Buried? | Beale Ciphers
+THUMBCLUE: 71, 194, 38, 1701, 89, 76 ...
+THUMBGLOW: 0.55,0.40
 HOOK: In 1885, a pamphlet appeared in Lynchburg, Virginia, with three pages of numbers. One page, decoded with the Declaration of Independence, described tons of gold and silver buried in Bedford County. The other two pages were said to reveal exactly where, and they have never been broken. This is the full story of the Beale ciphers.
 SPEED: 0.88
 CATEGORY: unbreakable code
