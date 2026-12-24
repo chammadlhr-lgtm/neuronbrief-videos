@@ -10,12 +10,17 @@
   ],
   "results": {
     "instagram": {
-      "status": "skipped_no_credentials",
-      "at": "2026-12-23T17:39:27Z"
+      "status": "failed",
+      "via": "zapier",
+      "error": "still processing, then repost: Could not publish video file (unexpected error)",
+      "at": "2026-12-24T16:51:29Z"
     },
     "facebook": {
-      "status": "skipped_no_credentials",
-      "at": "2026-12-23T17:39:27Z"
+      "status": "posted",
+      "via": "zapier",
+      "post_id": "1202858175424908",
+      "url": "https://www.facebook.com/1559337967258649/videos/1202858175424908/",
+      "at": "2026-12-24T16:51:29Z"
     }
   }
 }
