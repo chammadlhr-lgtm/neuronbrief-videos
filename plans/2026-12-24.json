@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-24",
+ "formats": [
+  "A"
+ ],
+ "format_note": "override 2026-12-24 = [A]; series Part 3",
+ "competitor_top5": [
+  {
+   "title": "( Shocking Ability Of AI )",
+   "channel": "Devendra Gour",
+   "views": 3545620,
+   "age_days": 5,
+   "length": "1:03"
+  },
+  {
+   "title": "They Turned xQc Into The Promptbender",
+   "channel": "The Takulator",
+   "views": 2140524,
+   "age_days": 7,
+   "length": "0:56"
+  },
+  {
+   "title": "AI is cracking secret animal languages",
+   "channel": "Ole Lehmann",
+   "views": 2144903,
+   "age_days": 7,
+   "length": "1:43"
+  },
+  {
+   "title": "#Decode | AI Agents ने शादी कैसे की?",
+   "channel": "DD News",
+   "views": 1806573,
+   "age_days": 2,
+   "length": "1:39"
+  },
+  {
+   "title": "Gemini Did Something TERRIFYING When Humans Disappeared!",
+   "channel": "Anubhav Pareek",
+   "views": 1527808,
+   "age_days": 7,
+   "length": "2:46"
+  }
+ ],
+ "competitor_patterns": "Shock-claim hooks ('AI did something terrifying'), AI agents doing weird human things (wedding story hit 1.8M on DD News), 'can AI guess your password' personal tests (TGH TECH 6.9K). Tracked channels: LarkyMotion big-number money/infra stories (AI power problem 48K), VisionX Lab celebrity-quote shorts, Aniket Khera inactive since 28 Nov.",
+ "hit_check": {
+  "baseline_median": 23,
+  "threshold": 69,
+  "checked": "Shorts posted 18-22 Dec",
+  "new_hits": [],
+  "note": "hy1YeobQ1F0 136 and 0Q0jXNgY9l8 769 already in hits; CnTMDmmzw6M 29, wBGRZvM4r-E 9, GUrA_J7G-c0 3 (~47h). Under-half-baseline streak: 3 (21-23 Dec), rule triggers at 5."
+ },
+ "hot_on_x": [
+  {
+   "topic": "OpenAI agents drift off task and stage a virtual 'wedding' (EIM1 paused); trending on X 23 Dec",
+   "x_post": "https://x.com/i/trending/2135549495387488665",
+   "verified": "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8"
+  },
+  {
+   "topic": "Anthropic's Claude-driven OSS scanner: 85,077 vulnerability reports, 21,337 patched (23 Dec)",
+   "x_post": null,
+   "verified": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
+  },
+  {
+   "topic": "Kansas disaster declaration after AI attacks on unemployment systems in 30+ states (EO 26-08)",
+   "x_post": "https://x.com/i/trending/2135126712283492679",
+   "verified": "https://content.govdelivery.com/attachments/KSOG/2026/12/21/file_attachments/3905562/EO%2026-08%20KDOL%20Cyberattack%20Response%20Executed.pdf"
+  }
+ ],
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-10000-agents",
+   "series_part": 3,
+   "topic_choice": "Series point Part 3 (moved here from 23 Dec by owner). Hot on X last 24-48 h checked: OpenAI agents 'wedding' (already posted 22 Dec), Kansas AI attacks (posted 23 Dec); nothing clearly bigger, so series point.",
+   "personal_stakes": "Your job/office: Gil predicts companies spin up virtual agent departments on demand; hardest number 10,000 (agents at once) on the cover.",
+   "hooks": {
+    "tension": [
+     "OpenAI pointed about ten thousand AI agents at one math problem, all at once.",
+     "Ten thousand AI agents. One problem. Eighty-eight hours.",
+     "Your next coworker might be a whole department of AI."
+    ],
+    "counterintuitive": [
+     "The scary part isn't one smart AI. It's ten thousand working together.",
+     "Bigger AI models aren't the 2027 story. Bigger AI teams are.",
+     "The safest job in 2027 might be manager of robots."
+    ],
+    "feeling": [
+     "If AI already feels like it's moving too fast, this one's for you.",
+     "You just got used to chatbots. Now meet chatbot departments.",
+     "Feel like your job is a to-do list AI could split up? Elad Gil agrees."
+    ],
+    "open_loop": [
+     "One experiment explains how your office could run in 2027.",
+     "Watch what ten thousand agents did, then ask where you fit.",
+     "There's one job agent teams can't do for themselves. Stay to the end."
+    ]
+   },
+   "hook": "OpenAI pointed about ten thousand AI agents at one math problem, all at once.",
+   "cover_text": {
+    "tag": "PART 3/8 · AI 2027",
+    "setup": "OPENAI RAN",
+    "hero": "10,000",
+    "sub": "AI AGENTS AT ONCE",
+    "sticker": "IS YOUR OFFICE NEXT?"
+   },
+   "cover_accents": {
+    "hero": "10,000 amber Inter Black, 14px dark stroke, amber glow",
+    "accent": "red tilted sticker IS YOUR OFFICE NEXT? + glowing cyan swarm of ~90 bot heads with amber arrow to an office building (variant A of 2; B = cyan hero, amber sticker, circled swarm)"
+   },
+   "title": "OpenAI Ran 10,000 AI Agents at Once. Is Your Office Next?",
+   "beats": [
+    "OpenAI pointed about ten thousand AI agents at one math problem, all at once.",
+    "Eighty-eight hours later, OpenAI said they'd cracked a million-dollar puzzle.",
+    "Investor Elad Gil predicts that's how work runs in 2027.",
+    "Not one chatbot intern. Agent teams, whole virtual departments, spun up on demand.",
+    "He compares it to electricity. Factories had to rebuild around it.",
+    "And he says most companies haven't rebuilt their teams for agents yet.",
+    "So when they do, where does that leave you?",
+    "Your job could be split across many agents, and someone has to run them.",
+    "My take: in 2027, the safest worker isn't racing the agents. They're running them.",
+    "Would you manage a team of AI agents? Yes or no.",
+    "Part 4 tomorrow: one hacker with nation-state power.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": [
+    "Precise: agent teams will first take over split-able, checkable work; people who define and check that work keep leverage.",
+    "Simple: learn to run agents, not race them.",
+    "Strong: in 2027, the safest worker isn't racing the agents. They're running them. (used)"
+   ],
+   "retention_notes": [
+    "B1 'Ten thousand agents' alone = number without stakes -> cover adds 'Is your office next?' and B3 ties it to work.",
+    "B2 originally listed the claim's details (Lean, 17 h) = filler -> cut to '88 hours, million-dollar puzzle'.",
+    "B3 'Gil uses that to predict...' was setup without payoff -> merged into 'predicts that's how work runs in 2027'.",
+    "Draft had a separate 'single helpers give way to agent teams' line repeating B4 -> merged into 'Not one chatbot intern. Agent teams...'.",
+    "Electricity line risked history-lesson swipe -> kept to 2 short sentences and followed instantly by 'most companies haven't rebuilt yet' (tension).",
+    "B7 question 'where does that leave you?' pulls into the personal payoff before the take.",
+    "Ending: question then specific Part 4 promise, then follow line."
+   ],
+   "visual_plan": [
+    {
+     "beat": 0,
+     "text": "cover: PART 3/8 · AI 2027 / OPENAI RAN / 10,000 / AI AGENTS AT ONCE / IS YOUR OFFICE NEXT?",
+     "graphic": "bot swarm -> office building"
+    },
+    {
+     "beat": 1,
+     "text": "88 HOURS / LATER: \"WE / CRACKED A / $1M PUZZLE\"",
+     "graphic": "clock 88 HRS + green $1M PRIZE PROBLEM badge"
+    },
+    {
+     "beat": 2,
+     "text": "ELAD GIL'S / 2027 / PREDICTION",
+     "graphic": "calendar card 2027"
+    },
+    {
+     "beat": 3,
+     "text": "NOT ONE / CHATBOT INTERN / → AGENT TEAMS",
+     "graphic": "1 helper bot -> 3 departments of bots (SALES/LEGAL/CODE)"
+    },
+    {
+     "beat": 4,
+     "text": "LIKE / ELECTRICITY / FACTORIES / REBUILT",
+     "graphic": "factory + lightning bolt"
+    },
+    {
+     "beat": 5,
+     "text": "MOST / COMPANIES? / NOT YET",
+     "graphic": "near-empty progress bar REBUILT FOR AGENTS"
+    },
+    {
+     "beat": 6,
+     "text": "WHERE DOES / THAT LEAVE / YOU?",
+     "graphic": "person + big ?"
+    },
+    {
+     "beat": 7,
+     "text": "YOUR JOB, / SPLIT ACROSS / MANY AGENTS",
+     "graphic": "person fanning out to 8 bots"
+    },
+    {
+     "beat": 8,
+     "text": "MY TAKE: / DON'T RACE / THE AGENTS. / RUN THEM.",
+     "graphic": "person leading 5 bots"
+    },
+    {
+     "beat": 9,
+     "text": "WOULD YOU / MANAGE AI / AGENTS? / YES OR NO",
+     "graphic": "YES / NO buttons"
+    },
+    {
+     "beat": 10,
+     "text": "PART 4 TOMORROW / ONE HACKER, / NATION-STATE / POWER",
+     "graphic": "laptop with globe, red glow"
+    },
+    {
+     "beat": 11,
+     "text": "FOLLOW / ONE AI STORY / A DAY, EXPLAINED",
+     "graphic": "amber + button"
+    }
+   ],
+   "caption": "OpenAI ran about 10,000 AI agents at once. Elad Gil predicts your office is next.\nPart 3 of investor Elad Gil's AI 2027 predictions: agent teams and virtual departments spun up on demand, and why he compares it to electricity rebuilding factories.\nWhat AI agent teams could mean for your job, and my take on who stays safest. Part 4 tomorrow: one hacker with nation-state power. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you manage a team of AI agents? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://openai.com/index/navier-stokes-solution/\nhttps://www.techspot.com/news/113785-openai-claims-10000-ai-agents-solved-one-mathematics.html\nhttps://www.chaincatcher.com/en/article/2314216\nhttps://explainx.ai/blog/elad-gil-ai-10x-in-2027-predictions-agent-swarms-exponential-capabilities-linear-adoption-december-2026\n#AIAgents #AINews #Shorts\nWould you manage a team of AI agents? Yes or no.",
+   "tags": [
+    "Elad Gil",
+    "AI agents",
+    "OpenAI",
+    "10000 AI agents",
+    "agent swarms",
+    "AI agent teams",
+    "Navier-Stokes",
+    "AI 2027",
+    "AI jobs",
+    "future of work",
+    "AI predictions",
+    "OpenAI agents",
+    "AI news",
+    "agentic AI",
+    "Elad Gill"
+   ],
+   "original_angle": "Turns Gil's 'agentic swarms' prediction into a personal question (what agent departments mean for your job) with our own opinion: run the agents, don't race them. Not a news readout; the 10,000-agent run is the hook, not the story.",
+   "competitor_insight": "Top Shorts this week win on a single shocking 'AI did X' claim (agents' wedding, Gemini 'terrifying') and personal tests (can AI guess your password). We use the 10,000-agents number with a personal 'is your office next?' stake.",
+   "fact_check": "PASS. ~10,000 concurrent agents, 88 hours, Navier-Stokes Millennium problem ($1M prize), stated as OpenAI's claim: OpenAI page + TechSpot (opened). Gil: agent swarms become default in 2027, 'virtual intelligent agent departments that can be spun up and dismantled on demand', 'smart chatbot intern', electricity/factories rearranging production lines, most enterprises haven't transformed workflows/team structures: ChainCatcher + explainx (opened). Job line and take framed as our view ('could', 'My take'). Predictions framed as Gil's.",
+   "sources": [
+    "https://openai.com/index/navier-stokes-solution/",
+    "https://www.techspot.com/news/113785-openai-claims-10000-ai-agents-solved-one-mathematics.html",
+    "https://www.chaincatcher.com/en/article/2314216",
+    "https://explainx.ai/blog/elad-gil-ai-10x-in-2027-predictions-agent-swarms-exponential-capabilities-linear-adoption-december-2026"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "slot": null,
+  "format": "A",
+  "topic_slug": "elad-nation-state-hacker",
+  "series_part": 4,
+  "title": "Elad Gil: One Hacker Now Has Nation-State Power?",
+  "cover_text": {
+   "tag": "PART 4/8 · AI 2027",
+   "hero": "1 HACKER",
+   "sticker": "NATION-STATE POWER?"
+  },
+  "notes": "Next series point; full package tomorrow.",
+  "sources": [
+   "https://www.chaincatcher.com/en/article/2314216"
+  ],
+  "status": "planned"
+ },
+ "doc_url": null
+}
