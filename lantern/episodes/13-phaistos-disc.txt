@@ -1,0 +1,321 @@
+TITLE: The Phaistos Disc: A 3,700-Year-Old Message Nobody Can Read
+SUBTITLE: A clay disc from a Minoan palace, stamped with 241 signs in a spiral. No second copy. No translation. And some say it is a fake.
+THUMB: First Print / or Fake? | Phaistos Disc
+THUMBCLUE: 45 signs. 241 stamps. One copy.
+HOOK: In July 1908, in the ruins of a palace on Crete, Italian archaeologists found a clay disc stamped on both sides with a spiral of strange little pictures: heads with crests, fish, birds, shields. It may be the oldest printed text in the world. It may be a brilliant forgery. More than a century later, nobody can read a single word of it. This is the full story of the Phaistos Disc.
+SPEED: 0.88
+CATEGORY: unbreakable code
+TAGS: phaistos disc, phaistos disk, minoan crete, undeciphered scripts, linear a, ancient mysteries, lost languages, archaeology mysteries
+SOURCES:
+Arthur J. Evans (1909). Scripta Minoa, vol. I: The Written Documents of Minoan Crete. Oxford, Clarendon Press. Public domain, Internet Archive.
+Angelo Mosso (1907). The Palaces of Crete and Their Builders. London, T. Fisher Unwin. Public domain, Internet Archive.
+National Geographic History (2024). This ancient script has remained unsolved for over a century (Francisco del Rio).
+Andrew Robinson (2008). Ancient civilization: Cracking the Phaistos disc. Nature 453, 990-991.
+Jerome M. Eisenberg (2008). The Phaistos Disk: A 100-Year-Old Hoax? Addenda, Corrigenda, and Comments. Minerva, Sept/Oct 2008.
+Biblical Archaeology Society, Bible History Daily (2014). Phaistos Disk Deciphered? (Robin Ngo), with responses by Thomas G. Palaima and Brent Davis.
+Phys.org (2014). Phaistos disk is a prayer to a mother goddess, says researcher.
+GreekReporter (2026). Has the Mystery of the Ancient Phaistos Disc Been Solved?
+GreekReporter (2026). Phaistos: The Palatial Mountain Fortress of Minoan Crete (Patricia Claus).
+ExplorersWeb (2025). Fraud or Find? What We Know About Crete's Mysterious Phaistos Disk (Lou Bodenhemier).
+University of Cambridge (2012). Cracking the code: the decipherment of Linear B 60 years on.
+History Today. Decoding Linear B.
+Hector Zenil and Abicumaran Uthamacumaran (2026). Reconstruction of Geometric and Structural Aspects of Undeciphered Messages by Information-theoretic Methods. arXiv:2610.08861.
+Wikipedia. Phaistos Disc; Phaistos Disc decipherment claims (overview only).
+---
+[title]
+
+It is about the size of a small plate. You could hold it in one hand.
+
+It is made of clay, fired hard, a little lopsided. On both sides, a line runs round and round in a spiral, from the edge to the centre. And along that spiral, pressed into the clay, are tiny pictures. A walking man. A head wearing a crest of feathers. A fish. A bird. A shield. A flower. A ship.
+
+[fact: 241 signs | 45 different symbols, stamped in a spiral on both faces of a single clay disc.]
+
+There are two hundred and forty-one of them, made from forty-five different symbols. They were not drawn. They were stamped, one at a time, with little punches, like letters set by a printer.
+
+It was found in 1908 in the ruins of a palace on the island of Crete, in a world that had vanished more than three thousand years before. It is called the Phaistos Disc.
+
+And nobody can read it.
+
+[atmos: Ruins of a Bronze Age palace above a plain]
+
+Not the man who found it. Not the scholar who cracked the other great script of ancient Greece. Not the dozens of people who have announced, over more than a century, that they finally solved it. Every one of those solutions contradicts the others.
+
+Some experts think the disc is the oldest printed text on Earth. Others think it is a forgery, made in 1908 by the very man who claimed to have dug it up. And the one scientific test that could settle that question has never been allowed.
+
+Tonight, we open the file on the Phaistos Disc.
+
+[chapter: A Palace on a Hill]
+
+[map: 35.05, 24.81, 40 | Phaistos, southern Crete | 35.30, 25.16, Knossos]
+
+Crete is the largest of the Greek islands, a long, mountainous strip of land at the southern edge of the Aegean Sea. In the south of the island lies a broad, fertile plain called the Messara. And at its western end, on a low hill called Kastri, stand the ruins of Phaistos.
+
+Today it is about sixty-two kilometres from the city of Heraklion. Four thousand years ago, it was one of the great centres of a civilisation we now call Minoan.
+
+[image: art/13-phaistos-disc/1.jpg | The corridor of the storerooms in the palace of Phaistos, photographed in the early 1900s | From Angelo Mosso, The Palaces of Crete and Their Builders (1907), public domain, Internet Archive]
+
+The Minoans built great palaces, with courtyards, staircases, storerooms full of giant jars, and walls painted with dolphins and flowers. They traded across the eastern Mediterranean. They wrote, too, in scripts of their own. But we do not know what they called themselves. The name Minoan was invented by the British archaeologist Arthur Evans, after Minos, the legendary king of Crete.
+
+The palace at Phaistos was destroyed and rebuilt more than once over the centuries. Its ruins were first described by a British naval surveyor, Thomas Spratt, in 1853. Then, around the turn of the twentieth century, an Italian archaeological mission led by Federico Halbherr began to dig there in earnest, just as Evans was starting his famous excavations at Knossos, to the north.
+
+[image: art/13-phaistos-disc/2.jpg | A staircase in the palace of Phaistos, as excavated by the Italian mission | From Angelo Mosso, The Palaces of Crete and Their Builders (1907), public domain, Internet Archive]
+
+By 1908, the work at Phaistos was led day to day by a young Italian archaeologist named Luigi Pernier. The dig had already been going for years. It had uncovered courtyards, a grand staircase and storerooms. What it was about to uncover would make Phaistos famous for a very different reason.
+
+[chapter: The Third of July, 1908]
+
+[fact: 3 July 1908 | The disc is found in an underground room beside the palace at Phaistos.]
+
+On the third of July, 1908, the excavators were working in a group of rooms just to the north-east of the main palace. In the basement of one of these rooms, they reached a small underground space, a kind of cell, lined with fine plaster.
+
+It did not hold treasure. It held black earth, ashes, and burnt animal bones, the remains of cattle. Some archaeologists later called it a temple deposit, a place where offerings or sacred rubbish were laid away.
+
+In that dark layer lay the disc.
+
+According to later accounts, it was Zacharias Eliakis, who was supervising the dig, who brought it to Pernier. Close by, only a few centimetres away in the same black layer, lay something else: a clay tablet written in Linear A, the everyday script of the Minoans. Hold on to that tablet. It will matter later.
+
+[quote: one of the most important monuments of early Cretan writing | Luigi Pernier, 1908, as quoted by ExplorersWeb]
+
+Pernier understood at once that the disc was special. He wrote about it within months, and published it in 1909. Scholars across Europe began to study photographs of the strange spiral. Before long, they discovered that it was even stranger than it looked.
+
+[chapter: Anatomy of a Mystery]
+
+[image: art/13-phaistos-disc/3.jpg | The second face of the disc, known as face B, photographed for Arthur Evans in 1909 | Scripta Minoa vol. I (1909), Plate XIII, public domain, Internet Archive]
+
+Let us look at the object itself, because almost every argument about it comes back to the details.
+
+The disc is about sixteen centimetres across and roughly two centimetres thick. It is not a perfect circle. It was made of fine clay and then deliberately fired in a kiln. That is unusual. Most Minoan clay tablets survived only because a fire baked them by accident when a building burned.
+
+On each face, a line was scratched into the soft clay in a spiral. Short lines cut across the spiral, dividing it into boxes. There are sixty-one boxes in all, thirty-one on one side and thirty on the other. Each box holds a small cluster of signs, never more than a handful. Most scholars think each box is a word.
+
+[doc: The Phaistos Disc in numbers | Diameter: about 16 cm ; Thickness: about 2 cm ; Signs: 241 or 242 ; Different symbols: 45 ; Word boxes: 61 | Found 3 July 1908]
+
+The signs are pictures. A man's head with a crest of feathers or plumes. A walking figure. A child. A woman. A bow. An arrow. A shield. A club. A boat. A fish. A bird in flight. A beehive. A flower. An animal hide. Some are easy to name. Some are hard to name at all.
+
+At the outer edge of one face, a line of five dots seems to mark where the text begins. And beneath eighteen of the signs, someone has added a small slanting stroke, scratched by hand. Nobody knows what those strokes mean. Some think they mark the ends of phrases. Some think they change how a word is pronounced.
+
+[list: What we can see | A spiral text on both faces ; Signs stamped, not drawn ; 61 boxes, probably words ; Five dots marking a start ; 18 small hand-cut strokes |]
+
+Most researchers believe the text was read from the outside in, following the spiral clockwise towards the centre. Arthur Evans first thought the opposite, and then changed his mind. Even the direction of reading has been an argument.
+
+And if you look very closely, you can see something else. In several places, a sign has been pressed into the clay, smoothed away, and stamped again. Someone made mistakes, and fixed them. Keep that in mind, too.
+
+[chapter: The First Printed Text?]
+
+[fact: 45 stamps | Each symbol was pressed in with its own punch, so every copy of a sign is identical.]
+
+Every time a sign appears, it is the same shape, the same size, with the same tiny details. That is because each one was not drawn but pressed in with a stamp, a little carved punch, probably made of wood, metal or hard clay. The maker had a set of at least forty-five of them, one for each symbol, and pressed them in one by one along the spiral.
+
+In other words, someone took a set of reusable symbols and arranged them, in order, to make a text. That is the basic idea of movable type, the technology that Johannes Gutenberg made famous in Europe around fourteen hundred and fifty, and that had been used even earlier in China and Korea.
+
+Seals were common in the ancient world, but a seal makes one picture. Here, someone used many separate stamps to compose a whole message, sign by sign. Some writers have called it the first printed document in history.
+
+[atmos: A clay stamp pressed into soft clay]
+
+But this raises an obvious question. You do not make a full set of punches to print a single disc. So where are the other prints?
+
+There are none. In more than a century of digging across Crete and the Aegean, no second disc has ever been found. No other text uses this set of signs in full. The punches themselves have never been found either.
+
+And that single fact is the heart of the whole mystery.
+
+[chapter: Arthur Evans and the Foreign Theory]
+
+[image: art/13-phaistos-disc/4.jpg | Arthur Evans's 1909 drawing of face A, with every sign traced | Scripta Minoa vol. I (1909), Fig. 128, public domain, Internet Archive]
+
+The first great study of the disc came from Arthur Evans himself, in 1909, in a book called Scripta Minoa, the written documents of Minoan Crete.
+
+Evans gave each of the forty-five symbols a number, still used today, and drew every sign by hand. And he noticed patterns. On face A, he wrote, the head with the crested helmet appears in front of thirteen groups of signs. That plumed head is the most common symbol on the disc.
+
+But Evans did not think the disc was Cretan. He compared its signs to the Cretan hieroglyphs and the linear scripts he was finding at Knossos, and he concluded that only a few of them looked similar. He suspected the disc had been made somewhere else, perhaps in south-western Asia Minor, in what is now Turkey, and brought to Crete.
+
+[atmos: An old map of the eastern Mediterranean]
+
+For decades, that view was popular. But then the ground of Crete began to answer back.
+
+In the 1930s, the Greek archaeologist Spyridon Marinatos found a double axe at Arkalochori, in central Crete. On it was a short inscription, and several of its signs look like signs on the disc. In 1965, a team led by Doro Levi found a bowl at Phaistos itself, marked with a sign very like one of the disc's symbols, the one usually called the comb.
+
+The great American scholar Alice Kober, whose work helped crack the Cretan script Linear B, had a motto for objects like this. Of Cretan origin, she wrote, until proven otherwise.
+
+Today, most scholars think it is a reasonable working assumption that the disc was made on Crete. But reasonable is not the same as proven.
+
+[chapter: Reading the Pictures]
+
+If nobody can read the words, can we at least read the pictures? Evans tried, sign by sign, and his notes are a wonderful window into how a great archaeologist thought.
+
+[quote: In this sign I have recognized a round shield | Arthur Evans, Scripta Minoa, 1909]
+
+Sign twelve, he wrote, is a round shield with seven bosses. It often appears together with the warrior's head with the crested helmet, which fits the idea of a fighter and his shield. Sign eleven he called a horned or Asiatic bow, a type of bow already known from Cretan seals. Sign thirty-one is a flying bird, apparently an eagle, which seems to hold a serpent in its claws. Sign thirty-three is a fish, which Pernier identified as a tunny. Sign thirty-four may be a bee, seen from above.
+
+[list: Evans's notes on the signs | 11: a horned bow ; 12: a round shield ; 21: a double comb or rake ; 31: an eagle, perhaps with a serpent ; 33: a fish, a tunny |]
+
+Sign twenty-one, the one later found on that bowl at Phaistos, he described as a curious double comb or rake, perhaps connected with weaving. Sign twenty-two might be a set of double pipes. For sign twenty-three, Pernier saw a column with its capital. Evans disagreed, and listed four reasons why.
+
+Even Pernier was unsure. He wondered whether sign twelve was a shield, a dish for offerings seen from above, or even a picture of the disc itself.
+
+[atmos: An archaeologist's notebook by lamplight]
+
+This is the trap that the disc sets for everyone. Knowing what a sign shows does not tell you what it means. In many ancient scripts, a picture of an object stands for a sound, not for the object. In Egyptian hieroglyphs, a picture of an owl usually stands for the sound m, not for an owl. So a disc full of shields, birds and helmets might be a story about war. Or it might be a list of names, or a hymn, written with pictures that have nothing to do with the subject at all.
+
+That is why the scripts of Crete matter so much.
+
+[chapter: The Scripts of Crete]
+
+To understand why nobody can read the disc, we need to look at the other writing of ancient Crete.
+
+The Minoans and their successors used several scripts. There were Cretan hieroglyphs, picture-like signs found mostly on seals. There was Linear A, a script of simpler lines, used for lists and accounts, and on offerings. And later there was Linear B, used after the palace at Knossos came under Greek-speaking rulers.
+
+[image: art/13-phaistos-disc/5.jpg | Clay tablets and small discs written in Linear A, from the villa at Hagia Triada near Phaistos | Scripta Minoa vol. I (1909), Fig. 13, public domain, Internet Archive]
+
+Linear B was a famous puzzle for half a century. Then, in 1952, a young British architect named Michael Ventris cracked it. He sent out a note to other researchers on the first of June that year asking a startling question: were the tablets written in Greek?
+
+They were. On the first of July, 1952, Ventris explained his discovery on BBC radio. Working with the Cambridge classicist John Chadwick, who had broken codes during the Second World War, he showed that Linear B was an early form of Greek. One Cambridge scholar later said it added about five hundred years to our knowledge of the Greek language. Ventris died in a car crash in 1956. He was thirty-four.
+
+[timeline: 1900 - Evans begins digging at Knossos ; 3 July 1908 - Disc found at Phaistos ; 1909 - Evans publishes Scripta Minoa ; 1930s - Arkalochori axe found ; 1 July 1952 - Ventris announces Linear B is Greek]
+
+But Linear B worked because there were thousands of tablets, from several sites, and because the language turned out to be one we already knew. Linear A, the older Minoan script, has never been deciphered. We can sound out many of its signs, using the values borrowed from Linear B. But the words they make do not belong to any known language.
+
+[fact: Linear A | The Minoans' own script. Still undeciphered. The disc may be harder still.]
+
+And the Phaistos Disc is in a script that is not even Linear A. It sits on its own, next to a Linear A tablet in the same black earth, like a stranger at the table.
+
+[chapter: Why It Cannot Be Cracked]
+
+To decipher an unknown script in an unknown language, you need a lot of text: the same words in different places and combinations, so you can test your guesses against each other.
+
+The Phaistos Disc gives us two hundred and forty-one signs. That is all. The whole text would fit on a single page of a notebook.
+
+[list: What a decipherment needs | Plenty of text ; A known or related language ; A bilingual, like the Rosetta Stone ; Names we can recognise |]
+
+The Rosetta Stone worked because it carried the same decree in Greek, which scholars could read, and in Egyptian scripts, which they could not. The Phaistos Disc has no such partner. Nothing tells us what language it records, or even what kind of text it is. A prayer? A song? A list? A story? A game?
+
+With forty-five different symbols, most scholars think the script is a syllabary, where each sign stands for a syllable, like ka, or me, or tu. Alphabets usually have fewer signs, and picture-writing for whole words usually has many more. Researchers have estimated that the full script may have had around fifty-five or sixty signs. Several signs on the disc appear only once, which suggests that the complete set was larger than what we can see.
+
+[atmos: A single lamp over an old desk covered in papers]
+
+In 2014, Brent Davis of the University of Melbourne, an expert on Aegean scripts, put the problem plainly. With so few signs, he argued, any proposed reading of the disc is unproven, and unprovable.
+
+That has not stopped anyone from trying.
+
+[chapter: A Century of Solutions]
+
+The list of people who have claimed to read the Phaistos Disc is long, and it is wildly contradictory.
+
+[list: Some of the claimed readings | 1911: Greek ; 1914: Egyptian ; 1976: Hittite ; 1992: a Semitic language ; 2004: a Luwian letter ; 2005: a game board |]
+
+In 1911, an American philologist named George Hempl published a reading in Greek. In 1914, Albert Cuny argued for Egyptian. Later solutions read the disc as Hittite, as a Semitic language, as an early form of Greek, as a Luwian letter from Anatolia, and as a Proto-Georgian hymn to a fertility goddess. One researcher suggested it was not writing at all but a board for a religious game, like an Egyptian game played on a coiled snake.
+
+Each solution, when you read it, can sound convincing. The trouble is that you can make almost any language fit two hundred and forty-one signs, if you are allowed to choose the sound of each sign yourself.
+
+[quote: the equivalent of the skull and crossbones on the bottle of poison | Emmett Bennett Jr., on books with the disc on the cover, as quoted in Nature, 2008]
+
+That was Emmett Bennett, one of the founders of the study of Aegean scripts, warning readers about books with the disc on the cover. Another scholar, Yves Duhoux, titled a review of the field "How not to decipher the Phaistos Disc."
+
+The writer Andrew Robinson, in the journal Nature, reported that John Chadwick and two other classicists once persuaded National Geographic to withdraw a planned story that would have endorsed one decipherment. The experts were that wary.
+
+[chapter: The Mother Goddess]
+
+The best-known recent attempt comes from a linguist named Gareth Owens, who has worked for years at a university on Crete.
+
+[fact: February 2014 | A linguist on Crete announces that the disc is a prayer to a mother goddess.]
+
+In February 2014, at a TEDx talk in Heraklion, Owens presented a reading developed over six years with the Oxford phonetics expert John Coleman. Their approach was cautious in one way. Instead of inventing sound values, they started from the known values of Linear B and from the readable parts of Linear A, and applied them to disc signs that look similar.
+
+They said they could read more than ninety percent of the signs. And they focused on one repeated word, which they read as I-QE-KU-RJA, and which they linked to a word for a mother, or a goddess.
+
+[quote: The most stable word was mother. | Gareth Owens, 2014, as quoted by Phys.org]
+
+Owens has said that the disc is likely a religious text, a hymn or prayer to a great female deity, perhaps a pregnant goddess, which he links to Astarte. By 2026, Greek press reports said he claimed to have read about ninety-nine percent of it. But he has also added an important warning of his own.
+
+[quote: Reading something, however, does not mean understanding. | Gareth Owens, as quoted by GreekReporter, 2026]
+
+Other experts were not persuaded. Thomas Palaima of the University of Texas, a leading scholar of Aegean scripts, put it bluntly.
+
+[quote: Every proposed decipherment, Gareth Owens's included, fails the standard of probability | Thomas G. Palaima, Bible History Daily, 2014]
+
+The Owens reading is a serious attempt. But no one has been able to test it against a second text, so it remains a hypothesis.
+
+[chapter: A Hundred-Year-Old Hoax?]
+
+[fact: 2008 | On the disc's 100th anniversary, a leading expert on forgeries calls it a fake.]
+
+In 2008, exactly a hundred years after the discovery, an American antiquities expert named Jerome Eisenberg made a dramatic claim in the magazine Minerva. The Phaistos Disc, he argued, was a hoax. And he pointed to a suspect: Luigi Pernier himself.
+
+These are claims, not proven facts. But they deserve to be laid out fairly.
+
+[list: Eisenberg's case for a forgery | A motive: rivalry with Evans and the need for funding ; Signs that seemed borrowed from other cultures ; Parallels from very different centuries ; A one-of-a-kind object, never repeated ; No scientific date |]
+
+Eisenberg suggested that Pernier had a motive. Evans was making headlines at Knossos, and the Italian mission needed sensational finds to compete and to secure money from its sponsors. He suggested that some signs looked like elements copied from Egyptian paintings, Hittite carvings and Greek vases, from periods far apart in time, the kind of mix a forger might create from books. He even raised the possibility of an accomplice, the artist Emile Gillieron, who worked for Evans making reproductions.
+
+Eisenberg also reported that some other scholars leaned towards a forgery, including the Maya expert Michael Coe.
+
+Andrew Robinson, writing in Nature, summed up the hoax theory with a memorable image. If it were true, he said, the disc would be "Piltdown man with a printing set", a reference to the famous fake fossil exposed in England in 1953.
+
+[chapter: The Case for the Defence]
+
+But the defence has strong arguments, too.
+
+[image: art/13-phaistos-disc/6.jpg | A Kamares-style vase from the storerooms of the earliest palace at Phaistos | From Angelo Mosso, The Palaces of Crete and Their Builders (1907), public domain, Internet Archive]
+
+First, the place it was found. The disc lay in a sealed deposit of earth, ash and burnt bone, with a genuine Linear A tablet just centimetres away. Planting a fake in such a context, in front of the excavation team, would have been risky.
+
+Second, the corrections. Several signs were stamped, erased, and stamped again. A forger working calmly in a studio might make an object perfect. The disc looks like the work of someone who made errors in real time and fixed them.
+
+Third, the later finds. When the disc was found, almost nothing else like its signs was known. But later discoveries, like the Arkalochori axe in the 1930s and the bowl marked with the comb sign in 1965, turned up signs that resemble the disc's. A forger in 1908 could not have known about objects that had not yet been dug up.
+
+[atmos: A dusty excavation trench at evening]
+
+In 2009, the archaeologist Pavol Hnila published a detailed answer to Eisenberg, arguing that Pernier was not the jealous forger he had been made out to be. And today, the majority view is that the disc is most likely genuine.
+
+But there is one test that could end the argument, and it has never been done.
+
+[chapter: The Test That Was Never Run]
+
+[fact: Thermoluminescence | A lab test that estimates when fired clay was last heated. Never applied to the disc.]
+
+Fired clay carries a kind of hidden clock. When pottery is heated in a kiln, the energy stored in certain minerals is released, and from then on it slowly builds up again from natural radiation in the ground. A test called thermoluminescence measures that stored energy, and can estimate how long ago the clay was last fired.
+
+If the disc was fired around three and a half thousand years ago, the test should show it. If it was fired in 1908, the test should show that too.
+
+Robinson called such a test imperative. But according to his report in Nature, Greek authorities rejected several requests to carry it out, most recently in 2007. The test requires taking a tiny sample from the object, and the disc is one of the great treasures of Greece. Eisenberg argued that the authorities simply did not want to risk the answer.
+
+The disc stays where it has been for decades, in the Archaeological Museum of Heraklion, where it is one of the key attractions. Nobody has ever been allowed to date it in a lab.
+
+So its age is still estimated from where it was found. Many scholars place it roughly between eighteen hundred and fifty and sixteen hundred BC, in the period of the earlier palaces. Others argue for later dates. National Geographic describes it as about 1700 BC. Its date, like everything else about it, is still argued over.
+
+[chapter: What the Machines Say]
+
+In recent years, a different kind of researcher has joined the hunt: not linguists trying to read the disc, but scientists asking what kind of thing it is.
+
+[image: art/13-phaistos-disc/7.jpg | A room Angelo Mosso called the sanctuary, in the palace of Phaistos | From Angelo Mosso, The Palaces of Crete and Their Builders (1907), public domain, Internet Archive]
+
+In October 2026, two researchers, Hector Zenil and Abicumaran Uthamacumaran, posted a study that uses information theory, the mathematics of signals and patterns, to test undeciphered messages, including the Phaistos Disc.
+
+They did not claim to read it. Instead, they asked whether the arrangement of signs behaves like random marks or like an organised message. Their answer: the disc shows real structure. Neighbouring signs are linked more strongly than chance would predict. And the boundaries of the word boxes on one face can be used to predict the boundaries on the other face, as if the same system of words runs through both.
+
+[doc: A 2026 statistical study | Signs are not random ; Neighbouring signs are linked ; Word breaks on one face predict the other ; A long repeated passage of signs | Structure, not meaning]
+
+Much of the pattern comes from repetition, including a long passage of signs that repeats, a little like a refrain.
+
+But the authors were careful. Finding structure, they stressed, is not the same as finding meaning. A statistical test can tell you that someone was writing in a system. It cannot tell you what they were saying.
+
+[chapter: The Verdict]
+
+So, what can we say about the Phaistos Disc?
+
+[list: The verdict | Probably genuine, but never lab-dated ; Probably made on Crete ; Real language-like structure ; Possibly a religious text ; Not deciphered |]
+
+Here is what is proven. The disc exists. It was published in 1909 from an excavation at Phaistos, found beside a genuine Linear A tablet. It carries two hundred and forty-one signs from a set of forty-five, made with stamps. Its spiral was laid out, corrected and fired with care.
+
+Here is what is likely. Most experts think it is genuine, and that it was made on Crete. Statistical studies suggest that it records a real system of writing, with words that repeat in a pattern.
+
+Here is what is theory. That it is a prayer to a mother goddess. That it is Greek, or Luwian, or Hittite, or a game. That it was faked in 1908 by an ambitious archaeologist. None of these has been proven.
+
+[atmos: The Messara plain at dusk]
+
+My own verdict is this. The Phaistos Disc is most likely exactly what it appears to be: a genuine Minoan text, carefully stamped by someone who had a whole set of punches, and who almost certainly printed other things with them. Those other things are still out there, somewhere in the earth of Crete, or they have crumbled to dust. Until a second text turns up, or a lab is finally allowed to date the clay, the disc will keep its secret. And perhaps the strangest part is that it is not hidden at all. It sits in a museum, in plain sight, read by no one.
+
+What do you think? Is the Phaistos Disc a prayer to a forgotten goddess, the world's first printed page, or a brilliant hoax from 1908? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

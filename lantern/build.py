@@ -321,7 +321,10 @@ def main(path, stage="all"):
           f"{sum(len(p.split()) for s in scenes for p in s['paras'])} words", flush=True)
     if stage == "tts":
         return
-    mix = audio + ambient(dur, seed=len(slug))
+    amb = ambient(dur, seed=len(slug))
+    if len(amb) != len(audio):   # float rounding in dur*SR can differ by a few samples
+        amb = np.pad(amb, (0, max(0, len(audio) - len(amb))))[:len(audio)]
+    mix = audio + amb
     peak = np.max(np.abs(mix)); mix = mix / max(peak, 1e-6) * 0.89
     sf.write(f"{out}/audio.wav", mix, SR)
 
