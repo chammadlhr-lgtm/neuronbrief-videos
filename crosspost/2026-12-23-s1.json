@@ -10,10 +10,8 @@
   ],
   "results": {
     "instagram": {
-      "status": "failed",
-      "via": "zapier",
-      "error": "still processing, then repost: Could not publish video file (unexpected error)",
-      "at": "2026-12-24T16:51:29Z"
+      "status": "skipped_no_credentials",
+      "at": "2026-12-24T16:52:36Z"
     },
     "facebook": {
       "status": "posted",
