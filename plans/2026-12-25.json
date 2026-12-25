@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-25",
+ "formats": [
+  "A"
+ ],
+ "format_note": "override 2026-12-25 = A; only slot 1 active (CLAUDE.md growth rules); series point 4/8.",
+ "competitor_top5": [
+  {
+   "title": "( Shocking Ability Of AI )",
+   "channel": "Devendra Gour",
+   "views": 3578387,
+   "age": "6 d",
+   "length": "63 s"
+  },
+  {
+   "title": "#Decode | AI पर ये 5 भविष्यवाणी नोट कर लीजिए!",
+   "channel": "DD News",
+   "views": 2040619,
+   "age": "2.6 d",
+   "length": "134 s"
+  },
+  {
+   "title": "#Decode | AI Agents ने शादी कैसे की?",
+   "channel": "DD News",
+   "views": 1849147,
+   "age": "3 d",
+   "length": "99 s"
+  },
+  {
+   "title": "Rogue AI gets MARRIED and has a DAUGHTER",
+   "channel": "Ben Esherick",
+   "views": 1267206,
+   "age": "3.7 d",
+   "length": "40 s"
+  },
+  {
+   "title": "AI Interviewer ROASTS Piers Morgan to His Face",
+   "channel": "RattlesnakeTV",
+   "views": 1240112,
+   "age": "5 d",
+   "length": "74 s"
+  }
+ ],
+ "competitor_patterns": "Shock 'AI did something human/dangerous' stories (agent wedding, rogue AI), prediction lists (DD News 5 AI predictions 2.0M), confrontation clips. Tracked: LarkyMotion personal-safety question 'Is Your Crypto Actually Safe?' and big-money fails (0B dirt field 23K); TGH TECH Christmas Gemini photo how-tos; VisionX Lab Elon quote shorts; Aniket Khera inactive since 28 Nov.",
+ "hit_check": {
+  "baseline_median": 22.5,
+  "threshold": 67.5,
+  "checked": "Shorts posted 19-23 Dec",
+  "new_hits": [],
+  "note": "0Q0jXNgY9l8 769 and hy1YeobQ1F0 136 already in hits; wBGRZvM4r-E 9, GUrA_J7G-c0 3, FzO6Py-4kks 3 (~48h). Under-half-baseline (<11.25) streak: 21, 22, 23 Dec + 24 Dec TmE7RdL3pvw 8 views at 24h = 4; rule triggers at 5. Today's pick returns to the hit pattern (hard number from a named source + personal stakes)."
+ },
+ "hot_on_x": [
+  {
+   "topic": "Microsoft: AI hacking framework run cost ~$30 over 5 days, targeted 25 financial institutions' hostnames",
+   "x_post": "https://x.com/MsftSecIntel/status/2135865580137726251",
+   "verified": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  },
+  {
+   "topic": "Sam Altman calls for a federal agency able to cap the most powerful AI systems",
+   "x_post": "https://x.com/sama/status/2135841878721589325",
+   "verified": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/"
+  },
+  {
+   "topic": "Cloudflare: calls to its REACT attack-response team up 3,000% since 1 Dec as AI hacking tools spread",
+   "x_post": null,
+   "verified": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  {
+   "topic": "METR: Anthropic's automated monitors blocked 15% of 861 simulated rogue-agent attempts",
+   "x_post": null,
+   "verified": "https://aiweekly.co/alerts/metr-anthropic-cant-reliably-stop-rogue-internal-ai-agents"
+  }
+ ],
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-nation-state-hacker",
+   "series_part": "4/8",
+   "topic_choice": "Series point 4 (elad-nation-state-hacker), promised yesterday. Hot on X (last 48h: Microsoft agentic attackers post, Altman agency post, Cloudflare 3,000%) not bigger than the series point; the Microsoft $30 finding is folded in as the hard number that makes Gil's prediction concrete.",
+   "personal_stakes": "Your money/bank account: a $30 AI attack run aimed at 25 financial firms; hardest number $30 on the cover. Different angle from 23 Dec (unemployment/SSN) and 11 Dec (17 states).",
+   "hooks": {
+    "tension": [
+     "Thirty dollars. That's what one AI hacking run spent on AI, Microsoft estimates.",
+     "Twenty-five financial firms. Five days. One AI agent framework.",
+     "Right now, AI agents are knocking on bank doors for pocket change."
+    ],
+    "counterintuitive": [
+     "The scariest hack of the year cost less than your dinner.",
+     "Hacking a bank used to need a government. Now it needs thirty dollars.",
+     "The cheapest attacker on Earth just got nation-state power."
+    ],
+    "feeling": [
+     "You check your bank app and think your money is safe. Here's why that got harder.",
+     "That uneasy feeling when a weird charge pops up? Get ready for more of it.",
+     "If you think hackers only go after big companies, this one's for you."
+    ],
+    "open_loop": [
+     "One number in Microsoft's new report should worry every bank customer. Wait for it.",
+     "An AI agent emptied a wallet, then was told to give it back. Here's the bigger story.",
+     "Elad Gil made a 2027 prediction about hackers. Microsoft may have just proved it early."
+    ]
+   },
+   "hook": "Thirty dollars. That's what one AI hacking run spent on AI, Microsoft estimates.",
+   "cover_text": {
+    "tag": "PART 4/8 · AI 2027",
+    "setup": "AI HACKERS SPENT",
+    "hero": "$30",
+    "sub": "ON 25 FINANCE FIRMS",
+    "sticker": "IS YOUR BANK NEXT?"
+   },
+   "cover_accents": {},
+   "title": "AI Hackers Spent $30 to Target 25 Finance Firms. Your Bank?",
+   "beats": [
+    "Thirty dollars. That's what one AI hacking run spent on AI, Microsoft estimates.",
+    "In under five days, its agents targeted twenty-five finance firms.",
+    "Over seventeen thousand AI calls, by agents.",
+    "Investor Elad Gil predicts 2027 looks like this: every person with the hacking power a nation-state had a few years ago.",
+    "Cloudflare says calls to its attack-response team jumped three thousand percent this month.",
+    "Gil expects more attacks in 2027.",
+    "So what about your money?",
+    "An attack cheaper than dinner can target any bank.",
+    "My take: banks that don't fight AI with AI will lose to thirty-dollar attackers.",
+    "Turn on transaction alerts today.",
+    "Would you spot a strange charge within an hour? Yes or no.",
+    "Part five tomorrow: the AI that helps build the next AI.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": {
+    "precise": "My take: a five-day attack for $30 means banks need AI that watches every login, every hour.",
+    "simple": "My take: AI attacks just got cheap, so AI defense has to come first.",
+    "strong": "My take: banks that don't fight AI with AI will lose to thirty-dollar attackers."
+   },
+   "retention_notes": [
+    "b0 KEEP: number + named source in the first 3 words; stakes come in b1.",
+    "b1 FLAG (number with no stakes: '17,000 calls, 1.6B tokens' draft) -> cut tokens, lead with 25 finance firms = whose money.",
+    "b2 FLAG (repetition of 'AI') -> shortened to 6 words so it lands as a punch, not a stat.",
+    "b3 FLAG (setup without payoff: 'Elad Gil predicts this is what 2027 looks like' alone) -> merged with the nation-state line so the prediction pays off in the same breath.",
+    "b4 FLAG (outsider stat) -> 'defenders feel it' cut; 3,000% stated plainly as proof it's already happening.",
+    "b5 FLAG (filler: AI-native security company) -> cut to 'more attacks in 2027' to keep pace; company prediction kept in caption only.",
+    "b6 KEEP: turn to the viewer's money, pulls to b7.",
+    "b7 FLAG ('anyone can aim one at a bank' vague) -> 'cheaper than dinner' gives a felt comparison.",
+    "b8 KEEP: opinion strong enough to disagree with.",
+    "b9 KEEP: one concrete action, 5 words.",
+    "b10 KEEP: answerable in one word.",
+    "b11 KEEP: specific next-part promise."
+   ],
+   "visual_plan": [
+    {
+     "beat": 0,
+     "text": "cover: PART 4/8 · AI 2027 / AI HACKERS SPENT / $30 / ON 25 FINANCE FIRMS / IS YOUR BANK NEXT?",
+     "graphic": "glowing bank with cracked padlock + red arrow"
+    },
+    {
+     "beat": 1,
+     "text": "UNDER 5 DAYS / 25 FINANCE / FIRMS TARGETED",
+     "graphic": "5x5 grid of bank icons with red crosshairs, clock 5 DAYS"
+    },
+    {
+     "beat": 2,
+     "text": "17,000+ / AI CALLS / BY AGENTS",
+     "graphic": "row of bot heads with call bubbles"
+    },
+    {
+     "beat": 3,
+     "text": "ELAD GIL'S 2027 / PREDICTION: / 1 PERSON = / A NATION-STATE",
+     "graphic": "person icon = capitol building"
+    },
+    {
+     "beat": 4,
+     "text": "CLOUDFLARE: / ATTACK CALLS / +3,000%",
+     "graphic": "red bar chart jumping, DEC 1 -> NOW"
+    },
+    {
+     "beat": 5,
+     "text": "MORE ATTACKS / IN 2027",
+     "graphic": "calendar 2027 with warning triangles"
+    },
+    {
+     "beat": 6,
+     "text": "WHAT ABOUT / YOUR MONEY?",
+     "graphic": "wallet + big ?"
+    },
+    {
+     "beat": 7,
+     "text": "CHEAPER / THAN DINNER / ANY BANK",
+     "graphic": "plate $30 vs bank"
+    },
+    {
+     "beat": 8,
+     "text": "MY TAKE: / FIGHT AI / WITH AI",
+     "graphic": "AI shield vs AI sword"
+    },
+    {
+     "beat": 9,
+     "text": "TURN ON / TRANSACTION / ALERTS",
+     "graphic": "phone with bell alert"
+    },
+    {
+     "beat": 10,
+     "text": "SPOT A STRANGE / CHARGE IN 1 HOUR? / YES OR NO",
+     "graphic": "YES / NO buttons"
+    },
+    {
+     "beat": 11,
+     "text": "PART 5 TOMORROW / AI THAT BUILDS / THE NEXT AI",
+     "graphic": "bot building a bot"
+    },
+    {
+     "beat": 12,
+     "text": "FOLLOW / 1 AI STORY / A DAY",
+     "graphic": "follow button"
+    }
+   ],
+   "caption": "AI hackers spent about $30 on AI to target 25 finance firms, Microsoft estimates.\nPart 4 of investor Elad Gil's AI 2027 predictions: why he says one person now has nation-state hacking power, and why Cloudflare's attack-response calls jumped 3,000%.\nWhat AI hacking means for your bank account, and my take on who loses in 2027. Part 5 tomorrow: the AI that helps build the next AI. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you spot a strange charge within an hour? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\nhttps://mlq.ai/news/microsoft-says-an-ai-hacking-agent-ran-five-days-on-30-of-inference/\nhttps://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/\nhttps://www.jfeed.com/tech/elad-gil-predicts-ai-tenfold-acceleration-2027\nhttps://explainx.ai/blog/elad-gil-ai-10x-in-2027-predictions-agent-swarms-exponential-capabilities-linear-adoption-december-2026\n#AIHacking #AINews #Shorts\nWould you spot a strange charge within an hour? Yes or no.",
+   "tags": [
+    "AI hacking",
+    "AI cyberattack",
+    "Microsoft security",
+    "CyberStrikeAI",
+    "agentic AI attack",
+    "Elad Gil",
+    "AI 2027",
+    "Cloudflare",
+    "bank security",
+    "cybersecurity",
+    "AI agents",
+    "nation state hackers",
+    "AI news",
+    "AI hackng",
+    "Shorts"
+   ],
+   "original_angle": "Ties Gil's 'every individual has nation-state hacking power' prediction to Microsoft's measured $30 / 5-day / 25-firm run and Cloudflare's 3,000% jump, then turns it into a personal money question and a clear opinion (banks must defend with AI) plus one concrete action (transaction alerts).",
+   "competitor_insight": "Top AI Shorts this week are shock 'AI did something human/dangerous' stories (AI agent wedding 1.8M, rogue AI 1.3M) and prediction lists (DD News 5 AI predictions 2.0M); LarkyMotion is asking 'Is your crypto actually safe?'. We use the same personal-safety question hook with an original, sourced angle.",
+   "fact_check": "PASS. $30 inference cost over ~5 days (just under five), 17,000+ model calls, 25 distinct hostnames of financial institutions worldwide: Microsoft Security blog 23 Dec (opened) + MLQ.ai (opened). Script says 'targeted', not breached; Microsoft gives no success rate. Gil quote 'every individual has the cyber attack capabilities that a nation-state had a handful of years ago', more attacks in 2027, first big cyber-AI-native company: JFeed + explainx (opened), framed as his prediction. Cloudflare REACT calls +3,000% since 1 Dec: TechCrunch 23 Dec (opened). 'Less than dinner', 'banks will lose', transaction-alerts tip are labelled opinion/advice.",
+   "sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "https://mlq.ai/news/microsoft-says-an-ai-hacking-agent-ran-five-days-on-30-of-inference/",
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "https://www.jfeed.com/tech/elad-gil-predicts-ai-tenfold-acceleration-2027",
+    "https://explainx.ai/blog/elad-gil-ai-10x-in-2027-predictions-agent-swarms-exponential-capabilities-linear-adoption-december-2026"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "altman-federal-ai-agency-cap",
+  "title": "Sam Altman Wants a Cap on How Smart AI Gets. Why?",
+  "hook": "The man building one of the smartest AIs just asked the government to cap it.",
+  "sources": [
+   "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/",
+   "https://www.bostonglobe.com/2026/12/15/business/openai-leaders-push-new-federal-agency-regulate-ai-tech/"
+  ],
+  "note": "Outline only; must be fully written and re-verified on both pages before use.",
+  "status": "unused"
+ },
+ "doc_url": null
+}
