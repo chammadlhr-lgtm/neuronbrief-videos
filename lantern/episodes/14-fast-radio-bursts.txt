@@ -1,0 +1,305 @@
+TITLE: Fast Radio Bursts: The Signals From Deep Space Nobody Can Explain
+SUBTITLE: A flash of radio waves, a few thousandths of a second long, from billions of light-years away. Thousands arrive every day. Nobody knows for sure what makes them.
+THUMB: Thousands / Every Day | Fast Radio Bursts
+THUMBCLUE: 5 milliseconds. Billions of light-years.
+THUMBGLOW: 0.81,0.26
+HOOK: In 2007, a student searching old data from an Australian radio telescope found a single flash of radio waves that lasted less than five thousandths of a second and seemed to come from far outside our galaxy. For years, many astronomers thought it was a glitch. Today we know thousands of these flashes reach Earth every day. Some repeat. One keeps a sixteen-day rhythm. And nobody can fully explain them. This is the full story of fast radio bursts, including the newest discoveries.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: fast radio bursts, frb, space mystery, radio signal from space, magnetar, chime telescope, deep space signal, astronomy mysteries
+SOURCES:
+D. R. Lorimer, M. Bailes, M. A. McLaughlin, D. J. Narkevic and F. Crawford (2007). A bright millisecond radio burst of extragalactic origin. Science 318, 777. arXiv:0709.4301.
+D. R. Lorimer (2024). The discovery and significance of fast radio bursts. arXiv:2405.19106.
+E. Petroff et al. (2015). Identifying the source of perytons at the Parkes radio telescope. MNRAS. arXiv:1504.02165.
+National Geographic (2015). Rogue Microwave Ovens Are the Culprits Behind Mysterious Radio Signals (Nadia Drake).
+The Planetary Society (2015). The Cosmic Microwave Oven Background.
+NOIRLab / Gemini Observatory (2017). Astronomers pinpoint host galaxy of a repeating fast radio burst (announcement sci17041).
+CHIME/FRB Collaboration (2020). Periodic activity from a fast radio burst source. Nature 582, 351-355. arXiv:2001.10275.
+M. Lingam and A. Loeb (2017). Fast Radio Bursts from Extragalactic Light Sails. The Astrophysical Journal Letters 837, L23. arXiv:1701.01109.
+E. Platts et al. (2019). A living theory catalogue for fast radio bursts. Physics Reports 821. arXiv:1810.05836.
+NASA (2020). NASA Missions Help Pinpoint the Source of a Unique X-ray, Radio Burst (SGR 1935+2154).
+MIT News (2025). MIT scientists pin down the origins of a fast radio burst (Nimmo et al., Nature, 1 January 2025).
+Northwestern University (2025). First fast radio burst traced to old, dead, elliptical galaxy (FRB 20240209A).
+NSF NRAO (2025). Brightest Ever Fast Radio Burst Allows Researchers To Identify Its Origin (FRB 20250316A).
+University of Toronto (2025). Astronomers pinpoint the location of the brightest fast radio burst to date; ScienceDaily (2026).
+Sky and Telescope (2026). Fast Radio Burst Shatters Distance Record (FRB 20240304B, Science).
+Hong Kong Institute for Astronomy and Astrophysics, HKU (2026). FAST reveals binary origin of a repeating fast radio burst (FRB 220529A, Science).
+Wikipedia. Fast radio burst; Peryton (astronomy) (overview only).
+---
+[title]
+
+It lasts less time than a blink. Far less. A few thousandths of a second, and it is over.
+
+In that instant, a wave of radio energy washes across the Earth. It has been travelling for hundreds of millions of years, sometimes for billions. It passes through you right now, and you feel nothing. No eye can see it. No ear can hear it. Only a radio telescope, listening at the right moment, in the right direction, can catch it.
+
+[fact: Under 5 milliseconds | The length of the first fast radio burst ever found.]
+
+Astronomers call these flashes fast radio bursts. The first one was found by accident, in old data, by a student. For years, many experts suspected it was not real.
+
+Today we know that thousands of them reach Earth every single day, from every part of the sky. Some flash once and never again. Some repeat. One keeps time like a clock, switching on and off every sixteen days.
+
+[atmos: A radio telescope dish under a night sky full of stars]
+
+We know roughly where some of them come from. We have a leading suspect. But we still cannot say, for certain, what makes them. And every time astronomers think they are close, the universe sends another burst that breaks the rules.
+
+This is the story of the fast radio burst. The signal that was almost dismissed as a mistake, and turned into one of the great puzzles of modern astronomy.
+
+[chapter: The Burst in the Archive]
+
+[map: -33.0, 148.26, 40 | Parkes radio telescope, New South Wales | -33.87, 151.21, Sydney]
+
+Our story begins with a huge metal dish in a field of farmland in New South Wales, Australia. The Parkes radio telescope, sixty-four metres across, has been listening to the sky for decades.
+
+Like every big telescope, it produces far more data than anyone can look at as it comes in. Much of it is stored, and searched later, by computer programs and by people.
+
+In 2007, an undergraduate student at West Virginia University, Ash Narkevic, was working with the astronomer Duncan Lorimer. His job was to search through archived Parkes data from a survey of the Magellanic Clouds, two small galaxies that orbit our own. The survey was looking for pulsars, the spinning remains of dead stars that sweep beams of radio waves across space like lighthouses.
+
+[image: art/14-fast-radio-bursts/1.jpg | A large radio dish at sunset, like the telescopes that hunt for fast radio bursts | Photo: NASA/JPL-Caltech, Goldstone Deep Space Communications Complex, NASA image PIA26150]
+
+What Narkevic found was not a pulsar. It was a single, extremely bright pulse of radio waves, picked up in several of the telescope's beams at once. It lasted less than five milliseconds. Then nothing.
+
+The team looked again and again. They pointed the telescope back at the same patch of sky for ninety more hours. Nothing. Whatever it was, it had happened once.
+
+[quote: Hundreds of similar events could occur every day. | Lorimer et al., Science, 2007]
+
+In late 2007, the team published their find in the journal Science. They called it a bright millisecond radio burst of extragalactic origin. It soon got a nickname: the Lorimer burst.
+
+[chapter: Reading the Delay]
+
+How could anyone tell, from one short blip, that it came from outside our galaxy? The answer is one of the most beautiful tricks in astronomy.
+
+Space is not completely empty. Between the stars and between the galaxies there is a thin haze of free electrons. When a radio pulse passes through that haze, its different frequencies are slowed by different amounts. The higher frequencies arrive first. The lower frequencies drag behind.
+
+So a pulse that left its source as one sharp crack arrives at Earth as a sweep, high notes first, low notes last, like a chord played from top to bottom.
+
+[fact: Dispersion | The longer a pulse's low frequencies lag behind, the more space it has crossed.]
+
+Astronomers measure that delay with a number called the dispersion measure. The more electrons along the path, the larger the number, and the farther the pulse has probably travelled.
+
+For the Lorimer burst, the dispersion measure was 375. That was about ten times more than our own galaxy could produce in that direction. Most of the delay must have built up somewhere beyond the Milky Way, in the space between galaxies.
+
+[doc: The Lorimer burst | Found: 2007, in archived Parkes data ; Length: under 5 milliseconds ; Dispersion measure: 375 ; About ten times our galaxy's share ; Repeats seen in 90 more hours: none | Science, 2007]
+
+The team estimated that the source lay perhaps a billion light-years away, perhaps more. And if it was that far away and still that bright, it had released an enormous amount of energy, roughly ten to the power of thirty-three joules, in a few thousandths of a second. That is about as much energy as our Sun gives out in a month.
+
+And the size of the region it came from? Because the burst was so short, the source could not be much larger than about fifteen hundred kilometres. Something small, and incredibly violent.
+
+[chapter: The Lonely Burst]
+
+A discovery like that should have opened a floodgate. Instead, there was silence.
+
+For more than five years, nobody found another burst like it from beyond our galaxy. The Lorimer burst stood alone. And in science, a result that cannot be repeated starts to look suspicious.
+
+[atmos: Rows of old computer tape and data drives in a dim archive]
+
+Some astronomers wondered whether it was a strange kind of interference. Perhaps a fault in the equipment. Perhaps something on Earth that happened to mimic a signal from space. The Parkes telescope sits among farms and towns, and the modern world is noisy with radio.
+
+It did not help that, in 2011, astronomers reported a second family of strange signals at Parkes. These ones also swept from high to low frequency. Some even had a dispersion measure close to the Lorimer burst's 375. But they had a crucial difference. They appeared in all of the telescope's beams at the same time, which meant they were not coming from one point in the sky. They were coming from somewhere close by.
+
+These local signals were named perytons, after a mythical creature, part deer and part bird, that casts the shadow of a man. They looked like signals from space, but they were not what they seemed.
+
+[fact: Perytons | Signals at Parkes that looked like bursts from space but came from nearby.]
+
+If perytons were local, and if perytons could look like the Lorimer burst, perhaps the Lorimer burst was local too.
+
+[chapter: The Microwave in the Kitchen]
+
+The peryton puzzle was finally cracked in 2015 by a team led by the astronomer Emily Petroff.
+
+Perytons had been reported for years, dozens of them, some dating back to the 1990s. In January 2015, the telescope picked up three new ones in a single week. This time, the team had installed a new monitor that recorded radio interference around the site in real time. And at the moment each peryton appeared, the monitor caught something else: a burst of radio at 2.4 gigahertz.
+
+That is the frequency of a microwave oven.
+
+[atmos: An old microwave oven in a small staff kitchen at night]
+
+The team looked at twenty-five perytons. They noticed that most of them happened around lunchtime. So they did an experiment. They went to the ovens on site, in the staff kitchen and the visitors' centre, and opened the oven door before the timer had finished.
+
+In that moment, the oven's magnetron, the part that makes the microwaves, has not fully shut down. It lets out a brief burst of radio, and some of it falls in the band the telescope was listening to. In the experiment, opening the door early produced a peryton about half of the time.
+
+[quote: It was quite surprising that it ended up being microwaves | Emily Petroff, as quoted by National Geographic, 2015]
+
+The mystery signals at one of the world's great observatories had come from impatient people heating up their lunch.
+
+But here is the important part. The same study checked whether microwave ovens could explain the fast radio bursts too. They could not. The bursts did not cluster at lunchtime. They did not appear in all the beams at once. They behaved like signals from a single point far out in space. Clearing away the perytons made the real bursts look more real, not less.
+
+It is a small story, and a funny one. But it is also a lesson in how science is supposed to work. A strange signal turns up. Instead of announcing a discovery, or giving up, people keep testing, keep ruling things out, until only one explanation is left standing. Sometimes the answer is a new kind of star. Sometimes it is a kitchen appliance. You only find out by checking.
+
+[chapter: Four More, and a Name]
+
+In fact, by then the doubt was already fading. In 2013, a team searching new Parkes survey data reported four more bursts. One of them was extremely strong, with a dispersion measure near 1,000, from a direction well away from the crowded plane of our galaxy.
+
+The pattern was clear. The Lorimer burst was not a one-off glitch. It was the first member of a whole population of events, scattered across the sky. The 2013 paper gave them the name they still have today: fast radio bursts.
+
+[timeline: 2007 - The Lorimer burst is published ; 2011 - Perytons reported at Parkes ; 2013 - Four more bursts, and the name fast radio bursts ; 2015 - Perytons traced to microwave ovens]
+
+There was just one problem. Every burst seen so far had flashed once and vanished. You cannot point a telescope at something that will never happen again. Without knowing exactly where the bursts came from, nobody could look for their home galaxies, and nobody could tell what was making them.
+
+What astronomers needed was a burst that came back.
+
+[chapter: The One That Came Back]
+
+[map: 18.34, -66.75, 40 | Arecibo Observatory, Puerto Rico]
+
+They got one from Arecibo, the giant radio dish built into a valley in Puerto Rico. In archived Arecibo data, astronomers found a burst recorded on the second of November, 2012. It was named FRB 121102, after its date.
+
+That is how these bursts get their names: the letters FRB, then the year, the month and the day the burst arrived. Twelve, eleven, oh-two: the second of November, 2012. Today, so many are found that newer names carry the full year and a letter at the end, so that bursts arriving on the same day can be told apart.
+
+Then, in 2015, something nobody had seen before happened. More bursts arrived from the same spot in the sky. FRB 121102 was repeating.
+
+[fact: FRB 121102 | The first fast radio burst ever seen to repeat.]
+
+This changed everything. A source that repeats cannot be a single catastrophic explosion that destroys itself. Whatever was behind FRB 121102 had survived its own outbursts, and kept going.
+
+It also meant that astronomers could finally catch it in the act with a telescope that could pinpoint it. Using the Very Large Array in New Mexico, a team located the bursts precisely enough to find the galaxy they came from. Then the Gemini North telescope in Hawaii studied that galaxy.
+
+In January 2017, they announced the result. FRB 121102 lives in a small, faint dwarf galaxy, with only about one percent of the mass of the Milky Way, about three billion light-years away. A dwarf galaxy busy making new stars.
+
+[image: art/14-fast-radio-bursts/2.jpg | The Green Bank Telescope in West Virginia, one of the radio dishes used to study fast radio bursts | Photo: Carol M. Highsmith, Library of Congress (no known restrictions)]
+
+For the first time, the bursts had an address. And it was very far away, which confirmed that they really were extremely powerful. But it still did not say what, inside that little galaxy, was doing the shouting.
+
+[chapter: The Flood]
+
+[map: 49.32, -119.62, 40 | CHIME radio telescope, British Columbia, Canada]
+
+The next leap came from Canada. A radio telescope called CHIME, the Canadian Hydrogen Intensity Mapping Experiment, in British Columbia, was designed to map hydrogen across the universe. But it turned out to be superb at catching fast radio bursts.
+
+Before CHIME, the bursts were rare finds. With CHIME, they became a stream. It picks up about three a day on average. Its first catalogue, released in 2021, held more than five hundred bursts. Thousands more have followed.
+
+[fact: A few thousand a day | Astronomers estimate how often fast radio bursts reach Earth from across the whole sky.]
+
+From that flood came a startling estimate. If you could watch the entire sky at once, you would see a few thousand fast radio bursts every day. They are not rare at all. They are happening all the time. We just could not see them.
+
+The numbers also showed that most bursts do not seem to repeat. About ten percent of the known sources have repeated, and the true share in the universe may be closer to three percent. That raised a hard question. Are repeaters and one-off bursts the same kind of thing? Or are there two, or more, completely different causes hiding under one name?
+
+[chapter: A Sixteen-Day Clock]
+
+Then CHIME found a source that was stranger still.
+
+A repeating burst called FRB 180916 was traced to a spiral galaxy. CHIME recorded thirty-eight bursts from it between September 2018 and February 2020. When the team laid those bursts out on a calendar, a pattern jumped out.
+
+[fact: 16.35 days | The cycle of FRB 180916: a window of bursts, then silence.]
+
+The source was not bursting at random. It followed a cycle of about sixteen point three five days. All of its bursts arrived inside a window of about five days in each cycle, and half of them inside a window of less than a day. Then it went quiet, until the window opened again.
+
+[list: FRB 180916 | 38 bursts recorded ; September 2018 to February 2020 ; A cycle of 16.35 days ; All bursts within a five-day window | 3]
+
+A rhythm like that is a powerful clue. It suggests something that moves: a source orbiting a companion star, or a source that wobbles like a spinning top, sweeping its beam towards us only part of the time.
+
+It is also exactly the kind of thing that makes people's imaginations run wild. A regular signal from deep space. Could it be someone, rather than something?
+
+[chapter: As Many Theories as Bursts]
+
+By 2019, the ideas had piled up so fast that a group of scientists started a living catalogue just to keep track of them. As they put it, there were almost as many theories to explain fast radio bursts as there were bursts observed.
+
+The list included mergers of dead stars, collapsing neutron stars, giant flares from magnetars, active black holes in the hearts of galaxies, close encounters and collisions, and even cosmic strings. And yes, one idea was aliens.
+
+[atmos: A distant planet glowing against a field of stars]
+
+In 2017, two Harvard astrophysicists, Manasvi Lingam and Avi Loeb, published a paper asking whether fast radio bursts could be leakage from giant transmitters built by other civilisations to push spacecraft with light sails. They calculated that the transmitter would need to be about twice the diameter of the Earth, and that the best frequency for powering such a sail is close to the frequencies where bursts are seen.
+
+The authors described their idea as speculative, a hypothesis to test, not a claim. And it has a serious problem. As we will see, nature turned out to have a very good way of making these bursts without anyone's help.
+
+[doc: Some proposed causes | Magnetar flares ; Merging or collapsing dead stars ; Active galactic nuclei ; Cosmic strings ; Alien light-sail beams, a speculative idea | 2019 catalogue]
+
+[chapter: The Smoking Gun Next Door]
+
+On the twenty-seventh of April, 2020, X-ray telescopes in space saw a star in our own galaxy go wild. NASA's Swift, Fermi and NICER instruments tracked a storm of rapid X-ray bursts from an object called SGR 1935+2154, in the constellation Vulpecula, somewhere between fourteen thousand and forty-one thousand light-years away.
+
+SGR 1935 is a magnetar. A magnetar is a neutron star, the collapsed core of a giant star, about the size of a city, with an unbelievably strong magnetic field. NASA describes it as about ten trillion times stronger than a refrigerator magnet.
+
+[image: art/14-fast-radio-bursts/3.jpg | An artist's concept of a magnetar, with its magnetic field lines drawn in green | Illustration: NASA/JPL-Caltech, NASA image PIA26274]
+
+On the twenty-eighth of April, CHIME in Canada, and a small NASA-funded array called STARE2 in California and Utah, caught a radio burst from that very magnetar. It lasted about a thousandth of a second. And at the same moment, satellites recorded an X-ray burst from the same star.
+
+[fact: 28 April 2020 | The first fast radio burst ever seen inside our own galaxy, from a magnetar.]
+
+It was the first fast radio burst ever seen from inside the Milky Way, and the first with an X-ray flash at the same moment. It was thousands of times brighter than any radio flash seen from a magnetar before. It was still weaker than the bursts that arrive from other galaxies, but it was in the same family.
+
+For many astronomers, this was the smoking gun. Magnetars can make fast radio bursts. The question shifted from what makes them to whether magnetars make all of them.
+
+[chapter: Twinkle]
+
+If magnetars are the source, where exactly does the burst come from? From close to the star itself, inside its magnetic field? Or from a shock wave far out in space, where material blasted out by the star slams into its surroundings?
+
+In January 2025, a team led by Kenzie Nimmo at MIT published an answer for one burst, in the journal Nature. The burst, FRB 20221022A, came from a galaxy about two hundred million light-years away.
+
+[atmos: Stars twinkling through a thin layer of drifting gas]
+
+The trick was twinkling. Stars twinkle because their light passes through our turbulent air. In the same way, a radio burst can twinkle as it passes through gas. And just as stars twinkle while planets do not, only a very small source twinkles strongly. By measuring how much the burst twinkled, the team could work out how small its source must be.
+
+[quote: That's very close. | Kenzie Nimmo, MIT News, 2025]
+
+The answer: the burst came from a region within about ten thousand kilometres of a spinning neutron star, inside its magnetic field. One of the team compared the precision to measuring the width of a strand of DNA on the surface of the Moon, from two hundred million light-years away.
+
+For that burst, at least, the engine was right on the doorstep of a neutron star.
+
+[chapter: The Bursts That Don't Fit]
+
+And just when the magnetar story seemed to be settling, the universe sent bursts from places where young magnetars should not be.
+
+Magnetars are thought to be born when massive, short-lived stars explode. So you would expect to find them in galaxies full of young stars. But in 2022, a repeating burst was traced to a globular cluster on the edge of the spiral galaxy M81, about twelve million light-years away. Globular clusters are ancient balls of old stars.
+
+[image: art/14-fast-radio-bursts/4.jpg | The spiral galaxy M81, where one repeating burst was traced to an old cluster of stars | Image: NASA/JPL-Caltech/ESA/Harvard-Smithsonian CfA, NASA image PIA09579]
+
+Then, in February 2024, CHIME caught a burst called FRB 20240209A. Twenty-one more pulses followed from the same source, from February to July. When astronomers tracked it down, they found it in the outskirts of an elliptical galaxy about two billion light-years away. A galaxy about eleven point three billion years old, with no sign of young stars at all. In January 2025, the researchers called it the first fast radio burst traced to an old, dead galaxy.
+
+[list: Bursts that break the pattern | A repeater in an old star cluster near M81 ; A repeater in a dead elliptical galaxy ; Bright one-off bursts that never return |]
+
+So either some magnetars form in other ways, perhaps when old dead stars merge, or something else entirely can make these bursts.
+
+[chapter: The Brightest Flash of All Time]
+
+On the sixteenth of March, 2025, CHIME recorded the brightest fast radio burst it had ever seen. Its official name is FRB 20250316A. The team nicknamed it RBFLOAT: the Radio Brightest Flash Of All Time.
+
+[fact: RBFLOAT | FRB 20250316A, the brightest fast radio burst CHIME had ever recorded.]
+
+This time, CHIME was ready. It now had outrigger telescopes, smaller versions of itself, in British Columbia, in Northern California, and at Green Bank in West Virginia. All three had come online shortly before the burst. Working together as one giant instrument, they pinned the burst down to a patch of space only about forty-five light-years across, in the outskirts of the spiral galaxy NGC 4141, about a hundred and thirty million light-years away, in the constellation Ursa Major.
+
+There was even a stroke of luck. A few hours after the burst, one of the outrigger sites lost power. According to the team, that outage ended up playing a key part in locating the burst. Sometimes discovery depends on things going wrong at just the right moment.
+
+The James Webb Space Telescope then looked at that exact spot. It found a faint infrared source. It might be a red giant star, or a fading glow from the event itself. Researchers are still working out which.
+
+[image: art/14-fast-radio-bursts/5.jpg | A radio dish pointed at a starry sky. The search goes on every night | Photo: NASA/JPL-Caltech, Goldstone, September 2025, NASA image PIA26716]
+
+And here is the twist. Astronomers went back through hundreds of hours of CHIME data covering more than six years. That spot had never burst before, and it has not burst since. The brightest burst ever seen may be a true one-off, and that challenges the idea that every source would repeat if we only watched long enough.
+
+[chapter: A Ruler Across the Universe]
+
+Fast radio bursts are a mystery. But they are also becoming one of astronomy's most useful tools.
+
+Remember the dispersion measure, the delay built up by electrons along the way. Most of the ordinary matter in the universe is not in stars or planets. It is spread thin between the galaxies, and it is very hard to detect. In 2020, a team led by Jean-Pierre Macquart, using bursts pinpointed by the ASKAP telescope in Australia, showed that the farther away a burst's home galaxy, the bigger its delay. Fast radio bursts had become a way to weigh the gas between the galaxies.
+
+[fact: 3 billion years | The universe's age when the most distant known fast radio burst set out.]
+
+And they reach very far. In October 2026, astronomers reported in Science that a burst called FRB 20240304B, caught by the MeerKAT telescope in South Africa, came from a tiny, star-forming galaxy seen when the universe was only about three billion years old. Its light had been travelling for most of the history of the cosmos.
+
+[atmos: A faint, distant galaxy among countless others in deep space]
+
+Meanwhile, in January 2026, a team using China's giant FAST telescope reported in Science that one repeater, FRB 220529A, about two and a half billion light-years away, showed a sudden twenty-fold jump in a measure of the magnetised gas in front of it, which faded over about two weeks. Their best explanation: a cloud of gas thrown out by a companion star passed across our line of sight. That points to at least some repeaters living in pairs, a magnetar with a partner star.
+
+[chapter: The Verdict]
+
+So, what are fast radio bursts?
+
+Here is what is proven. They are real, and they come from deep space, far beyond our galaxy, except for the one magnetar burst inside it. They are extremely energetic and extremely short, which means they come from small, compact objects. Thousands reach Earth every day. Some repeat, and at least one repeats on a regular cycle. And at least some come from magnetars, or from very close to spinning neutron stars.
+
+[list: What we know | Real, from beyond our galaxy ; Thousands every day ; Some repeat, one on a 16-day cycle ; At least some come from magnetars ; Some come from old, dead galaxies |]
+
+Here is what is still a theory. Whether all of them come from magnetars. Whether repeaters and one-off bursts are the same thing. How magnetars could live in old star clusters and dead galaxies. And what, exactly, happens in that fraction of a second to unleash so much energy.
+
+The tools to answer those questions are arriving fast. More telescopes can now pinpoint bursts to a single galaxy, and sometimes to one corner of it. Each new address is another clue. Each strange home is another rule that has to bend.
+
+As for aliens, there is no evidence that any fast radio burst is artificial. The bursts come from many directions, from many kinds of galaxies, and nature has now been caught making them. The alien idea was always a hypothesis to test, and so far nature explains what we see.
+
+[atmos: A radio dish silhouetted against the night, turning slowly]
+
+[title]
+
+My own verdict is this. Fast radio bursts are not one mystery but several, sharing one name. Most likely, magnetars and other neutron stars are behind most of them, some living alone, some with a partner star, some born in ways we do not yet understand. But the brightest burst ever seen never came back, and the strangest ones come from places where our theories say they should not exist. Before 2007, nobody knew these flashes were there. Now we catch them every day. The answer is out there, arriving at the speed of light, a few thousandths of a second at a time.
+
+What do you think? Are fast radio bursts all made by magnetars, or is something stranger hiding among them? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

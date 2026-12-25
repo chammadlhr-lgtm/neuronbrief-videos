@@ -1,0 +1,50 @@
+In 2007, a student searching old data from an Australian radio telescope found a single flash of radio waves that lasted less than five thousandths of a second and seemed to come from far outside our galaxy. For years, many astronomers thought it was a glitch. Today we know thousands of these flashes reach Earth every day. Some repeat. One keeps a sixteen-day rhythm. And nobody can fully explain them. This is the full story of fast radio bursts, including the newest discoveries.
+
+Chapters:
+0:00 Intro
+1:42 The Burst in the Archive
+3:41 Reading the Delay
+5:46 The Lonely Burst
+7:32 The Microwave in the Kitchen
+10:17 Four More, and a Name
+11:29 The One That Came Back
+14:05 The Flood
+15:43 A Sixteen-Day Clock
+17:08 As Many Theories as Bursts
+18:43 The Smoking Gun Next Door
+20:41 Twinkle
+22:20 The Bursts That Don't Fit
+23:54 The Brightest Flash of All Time
+26:08 A Ruler Across the Universe
+28:09 The Verdict
+
+Sources and further reading:
+- D. R. Lorimer, M. Bailes, M. A. McLaughlin, D. J. Narkevic and F. Crawford (2007). A bright millisecond radio burst of extragalactic origin. Science 318, 777. arXiv:0709.4301.
+- D. R. Lorimer (2024). The discovery and significance of fast radio bursts. arXiv:2405.19106.
+- E. Petroff et al. (2015). Identifying the source of perytons at the Parkes radio telescope. MNRAS. arXiv:1504.02165.
+- National Geographic (2015). Rogue Microwave Ovens Are the Culprits Behind Mysterious Radio Signals (Nadia Drake).
+- The Planetary Society (2015). The Cosmic Microwave Oven Background.
+- NOIRLab / Gemini Observatory (2017). Astronomers pinpoint host galaxy of a repeating fast radio burst (announcement sci17041).
+- CHIME/FRB Collaboration (2020). Periodic activity from a fast radio burst source. Nature 582, 351-355. arXiv:2001.10275.
+- M. Lingam and A. Loeb (2017). Fast Radio Bursts from Extragalactic Light Sails. The Astrophysical Journal Letters 837, L23. arXiv:1701.01109.
+- E. Platts et al. (2019). A living theory catalogue for fast radio bursts. Physics Reports 821. arXiv:1810.05836.
+- NASA (2020). NASA Missions Help Pinpoint the Source of a Unique X-ray, Radio Burst (SGR 1935+2154).
+- MIT News (2025). MIT scientists pin down the origins of a fast radio burst (Nimmo et al., Nature, 1 January 2025).
+- Northwestern University (2025). First fast radio burst traced to old, dead, elliptical galaxy (FRB 20240209A).
+- NSF NRAO (2025). Brightest Ever Fast Radio Burst Allows Researchers To Identify Its Origin (FRB 20250316A).
+- University of Toronto (2025). Astronomers pinpoint the location of the brightest fast radio burst to date; ScienceDaily (2026).
+- Sky and Telescope (2026). Fast Radio Burst Shatters Distance Record (FRB 20240304B, Science).
+- Hong Kong Institute for Astronomy and Astrophysics, HKU (2026). FAST reveals binary origin of a repeating fast radio burst (FRB 220529A, Science).
+- Wikipedia. Fast radio burst; Peryton (astronomy) (overview only).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Photo: NASA/JPL-Caltech, Goldstone Deep Space Communications Complex, NASA image PIA26150
+- Photo: Carol M. Highsmith, Library of Congress (no known restrictions)
+- Illustration: NASA/JPL-Caltech, NASA image PIA26274
+- Image: NASA/JPL-Caltech/ESA/Harvard-Smithsonian CfA, NASA image PIA09579
+- Photo: NASA/JPL-Caltech, Goldstone, September 2025, NASA image PIA26716
+- Thumbnail: the 70-metre antenna DSS-14 at the Goldstone Deep Space Communications Complex, California, at night, 11 Jan 2012. Photo: NASA/JPL-Caltech (public domain), NASA image PIA17790
+
+#FastRadioBursts #Frb #SpaceMystery #RadioSignalFromSpace

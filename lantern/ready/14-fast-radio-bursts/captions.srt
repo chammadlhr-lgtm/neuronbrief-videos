@@ -1,0 +1,1875 @@
+1
+00:00:00,000 --> 00:00:02,836
+It lasts less time than a blink.
+
+2
+00:00:03,686 --> 00:00:04,720
+Far less.
+
+3
+00:00:05,570 --> 00:00:08,955
+A few thousandths of a second, and it is over.
+
+4
+00:00:09,955 --> 00:00:11,993
+In that instant, a wave of
+
+5
+00:00:11,993 --> 00:00:14,894
+radio energy washes across the Earth.
+
+6
+00:00:15,344 --> 00:00:17,987
+It has been travelling for hundreds of
+
+7
+00:00:17,987 --> 00:00:20,907
+millions of years, sometimes for billions.
+
+8
+00:00:21,357 --> 00:00:24,865
+It passes through you right now, and you feel nothing.
+
+9
+00:00:25,315 --> 00:00:27,129
+No eye can see it.
+
+10
+00:00:27,979 --> 00:00:29,828
+No ear can hear it.
+
+11
+00:00:30,678 --> 00:00:33,960
+Only a radio telescope, listening at the right
+
+12
+00:00:33,960 --> 00:00:37,171
+moment, in the right direction, can catch it.
+
+13
+00:00:38,171 --> 00:00:42,512
+Astronomers call these flashes fast radio bursts.
+
+14
+00:00:43,362 --> 00:00:46,125
+The first one was found by accident,
+
+15
+00:00:46,125 --> 00:00:48,120
+in old data, by a student.
+
+16
+00:00:48,570 --> 00:00:52,359
+For years, many experts suspected it was not real.
+
+17
+00:00:53,359 --> 00:00:56,747
+Today we know that thousands of them reach Earth
+
+18
+00:00:56,747 --> 00:00:59,924
+every single day, from every part of the sky.
+
+19
+00:01:00,374 --> 00:01:03,278
+Some flash once and never again.
+
+20
+00:01:04,128 --> 00:01:05,452
+Some repeat.
+
+21
+00:01:06,302 --> 00:01:09,103
+One keeps time like a clock, switching
+
+22
+00:01:09,103 --> 00:01:11,314
+on and off every sixteen days.
+
+23
+00:01:12,314 --> 00:01:15,173
+We know roughly where some of them come from.
+
+24
+00:01:15,623 --> 00:01:17,641
+We have a leading suspect.
+
+25
+00:01:18,491 --> 00:01:22,055
+But we still cannot say, for certain, what makes them.
+
+26
+00:01:22,505 --> 00:01:25,972
+And every time astronomers think they are close, the
+
+27
+00:01:25,972 --> 00:01:29,373
+universe sends another burst that breaks the rules.
+
+28
+00:01:30,373 --> 00:01:33,840
+This is the story of the fast radio burst.
+
+29
+00:01:34,290 --> 00:01:37,984
+The signal that was almost dismissed as a mistake, and
+
+30
+00:01:37,984 --> 00:01:41,882
+turned into one of the great puzzles of modern astronomy.
+
+31
+00:01:48,682 --> 00:01:51,984
+Our story begins with a huge metal dish in
+
+32
+00:01:51,984 --> 00:01:55,914
+a field of farmland in New South Wales, Australia.
+
+33
+00:01:56,364 --> 00:02:00,561
+The Parkes radio telescope, sixty-four metres across, has
+
+34
+00:02:00,561 --> 00:02:03,359
+been listening to the sky for decades.
+
+35
+00:02:04,359 --> 00:02:08,268
+Like every big telescope, it produces far more data
+
+36
+00:02:08,268 --> 00:02:11,258
+than anyone can look at as it comes in.
+
+37
+00:02:11,708 --> 00:02:14,193
+Much of it is stored, and searched
+
+38
+00:02:14,193 --> 00:02:17,264
+later, by computer programs and by people.
+
+39
+00:02:18,264 --> 00:02:23,911
+In 2007, an undergraduate student at West Virginia University,
+
+40
+00:02:23,911 --> 00:02:29,467
+Ash Narkevic, was working with the astronomer Duncan Lorimer.
+
+41
+00:02:29,917 --> 00:02:33,295
+His job was to search through archived Parkes
+
+42
+00:02:33,295 --> 00:02:36,598
+data from a survey of the Magellanic Clouds,
+
+43
+00:02:36,598 --> 00:02:39,450
+two small galaxies that orbit our own.
+
+44
+00:02:39,900 --> 00:02:44,600
+The survey was looking for pulsars, the spinning remains of dead
+
+45
+00:02:44,600 --> 00:02:49,594
+stars that sweep beams of radio waves across space like lighthouses.
+
+46
+00:02:50,594 --> 00:02:53,972
+What Narkevic found was not a pulsar.
+
+47
+00:02:54,822 --> 00:02:58,776
+It was a single, extremely bright pulse of radio waves,
+
+48
+00:02:58,776 --> 00:03:02,659
+picked up in several of the telescope's beams at once.
+
+49
+00:03:03,109 --> 00:03:06,613
+It lasted less than five milliseconds.
+
+50
+00:03:07,463 --> 00:03:08,675
+Then nothing.
+
+51
+00:03:09,825 --> 00:03:12,625
+The team looked again and again.
+
+52
+00:03:13,475 --> 00:03:16,448
+They pointed the telescope back at the same
+
+53
+00:03:16,448 --> 00:03:18,867
+patch of sky for ninety more hours.
+
+54
+00:03:19,317 --> 00:03:20,301
+Nothing.
+
+55
+00:03:21,151 --> 00:03:24,114
+Whatever it was, it had happened once.
+
+56
+00:03:25,264 --> 00:03:28,113
+In late 2007, the team published
+
+57
+00:03:28,113 --> 00:03:31,141
+their find in the journal Science.
+
+58
+00:03:31,591 --> 00:03:37,084
+They called it a bright millisecond radio burst of extragalactic origin.
+
+59
+00:03:37,534 --> 00:03:40,706
+It soon got a nickname: the Lorimer burst.
+
+60
+00:03:43,506 --> 00:03:46,562
+How could anyone tell, from one short blip,
+
+61
+00:03:46,562 --> 00:03:49,191
+that it came from outside our galaxy?
+
+62
+00:03:49,941 --> 00:03:54,175
+The answer is one of the most beautiful tricks in astronomy.
+
+63
+00:03:55,175 --> 00:03:57,947
+Space is not completely empty.
+
+64
+00:03:58,797 --> 00:04:02,350
+Between the stars and between the galaxies there
+
+65
+00:04:02,350 --> 00:04:04,793
+is a thin haze of free electrons.
+
+66
+00:04:05,243 --> 00:04:08,081
+When a radio pulse passes through that haze,
+
+67
+00:04:08,081 --> 00:04:11,821
+its different frequencies are slowed by different amounts.
+
+68
+00:04:12,271 --> 00:04:15,381
+The higher frequencies arrive first.
+
+69
+00:04:16,231 --> 00:04:19,365
+The lower frequencies drag behind.
+
+70
+00:04:20,515 --> 00:04:24,163
+So a pulse that left its source as one sharp crack
+
+71
+00:04:24,163 --> 00:04:28,249
+arrives at Earth as a sweep, high notes first, low notes
+
+72
+00:04:28,249 --> 00:04:31,533
+last, like a chord played from top to bottom.
+
+73
+00:04:32,533 --> 00:04:37,621
+Astronomers measure that delay with a number called the dispersion measure.
+
+74
+00:04:38,071 --> 00:04:41,303
+The more electrons along the path, the larger the
+
+75
+00:04:41,303 --> 00:04:45,062
+number, and the farther the pulse has probably travelled.
+
+76
+00:04:46,062 --> 00:04:51,451
+For the Lorimer burst, the dispersion measure was 375.
+
+77
+00:04:51,901 --> 00:04:54,748
+That was about ten times more than our
+
+78
+00:04:54,748 --> 00:04:57,969
+own galaxy could produce in that direction.
+
+79
+00:04:58,419 --> 00:05:01,600
+Most of the delay must have built up somewhere
+
+80
+00:05:01,600 --> 00:05:05,196
+beyond the Milky Way, in the space between galaxies.
+
+81
+00:05:06,196 --> 00:05:08,892
+The team estimated that the source lay
+
+82
+00:05:08,892 --> 00:05:12,369
+perhaps a billion light-years away, perhaps more.
+
+83
+00:05:12,819 --> 00:05:15,396
+And if it was that far away and still
+
+84
+00:05:15,396 --> 00:05:18,879
+that bright, it had released an enormous amount of
+
+85
+00:05:18,879 --> 00:05:22,780
+energy, roughly ten to the power of thirty-three joules,
+
+86
+00:05:22,780 --> 00:05:25,079
+in a few thousandths of a second.
+
+87
+00:05:25,529 --> 00:05:27,843
+That is about as much energy as
+
+88
+00:05:27,843 --> 00:05:30,007
+our Sun gives out in a month.
+
+89
+00:05:31,007 --> 00:05:33,966
+And the size of the region it came from?
+
+90
+00:05:34,716 --> 00:05:37,921
+Because the burst was so short, the source could
+
+91
+00:05:37,921 --> 00:05:41,728
+not be much larger than about fifteen hundred kilometres.
+
+92
+00:05:42,178 --> 00:05:45,612
+Something small, and incredibly violent.
+
+93
+00:05:48,562 --> 00:05:51,970
+A discovery like that should have opened a floodgate.
+
+94
+00:05:52,420 --> 00:05:54,505
+Instead, there was silence.
+
+95
+00:05:55,655 --> 00:05:58,746
+For more than five years, nobody found another
+
+96
+00:05:58,746 --> 00:06:01,232
+burst like it from beyond our galaxy.
+
+97
+00:06:01,682 --> 00:06:04,301
+The Lorimer burst stood alone.
+
+98
+00:06:05,151 --> 00:06:07,709
+And in science, a result that cannot
+
+99
+00:06:07,709 --> 00:06:10,410
+be repeated starts to look suspicious.
+
+100
+00:06:11,410 --> 00:06:16,339
+Some astronomers wondered whether it was a strange kind of interference.
+
+101
+00:06:16,789 --> 00:06:19,413
+Perhaps a fault in the equipment.
+
+102
+00:06:20,263 --> 00:06:22,955
+Perhaps something on Earth that happened
+
+103
+00:06:22,955 --> 00:06:24,907
+to mimic a signal from space.
+
+104
+00:06:25,357 --> 00:06:28,977
+The Parkes telescope sits among farms and towns,
+
+105
+00:06:28,977 --> 00:06:32,068
+and the modern world is noisy with radio.
+
+106
+00:06:33,068 --> 00:06:37,665
+It did not help that, in 2011, astronomers reported
+
+107
+00:06:37,665 --> 00:06:41,721
+a second family of strange signals at Parkes.
+
+108
+00:06:42,171 --> 00:06:45,976
+These ones also swept from high to low frequency.
+
+109
+00:06:46,426 --> 00:06:49,680
+Some even had a dispersion measure
+
+110
+00:06:49,680 --> 00:06:52,838
+close to the Lorimer burst's 375.
+
+111
+00:06:53,288 --> 00:06:55,747
+But they had a crucial difference.
+
+112
+00:06:56,597 --> 00:06:59,632
+They appeared in all of the telescope's beams
+
+113
+00:06:59,632 --> 00:07:02,263
+at the same time, which meant they were
+
+114
+00:07:02,263 --> 00:07:04,758
+not coming from one point in the sky.
+
+115
+00:07:05,208 --> 00:07:07,991
+They were coming from somewhere close by.
+
+116
+00:07:09,141 --> 00:07:14,363
+These local signals were named perytons, after a mythical creature, part
+
+117
+00:07:14,363 --> 00:07:18,063
+deer and part bird, that casts the shadow of a man.
+
+118
+00:07:18,513 --> 00:07:20,882
+They looked like signals from space, but
+
+119
+00:07:20,882 --> 00:07:22,719
+they were not what they seemed.
+
+120
+00:07:23,719 --> 00:07:27,589
+If perytons were local, and if perytons could look like
+
+121
+00:07:27,589 --> 00:07:31,741
+the Lorimer burst, perhaps the Lorimer burst was local too.
+
+122
+00:07:34,541 --> 00:07:39,104
+The peryton puzzle was finally cracked in 2015 by
+
+123
+00:07:39,104 --> 00:07:43,109
+a team led by the astronomer Emily Petroff.
+
+124
+00:07:44,109 --> 00:07:48,438
+Perytons had been reported for years, dozens of
+
+125
+00:07:48,438 --> 00:07:51,754
+them, some dating back to the 1990s.
+
+126
+00:07:52,204 --> 00:07:55,902
+In January 2015, the telescope picked up
+
+127
+00:07:55,902 --> 00:07:58,860
+three new ones in a single week.
+
+128
+00:07:59,310 --> 00:08:03,215
+This time, the team had installed a new monitor that
+
+129
+00:08:03,215 --> 00:08:07,497
+recorded radio interference around the site in real time.
+
+130
+00:08:07,947 --> 00:08:12,219
+And at the moment each peryton appeared, the monitor caught
+
+131
+00:08:12,219 --> 00:08:15,840
+something else: a burst of radio at 2.4 gigahertz.
+
+132
+00:08:16,840 --> 00:08:20,401
+That is the frequency of a microwave oven.
+
+133
+00:08:21,401 --> 00:08:24,573
+The team looked at twenty-five perytons.
+
+134
+00:08:25,423 --> 00:08:29,549
+They noticed that most of them happened around lunchtime.
+
+135
+00:08:29,999 --> 00:08:32,069
+So they did an experiment.
+
+136
+00:08:32,919 --> 00:08:35,519
+They went to the ovens on site, in the
+
+137
+00:08:35,519 --> 00:08:39,214
+staff kitchen and the visitors' centre, and opened the
+
+138
+00:08:39,214 --> 00:08:41,951
+oven door before the timer had finished.
+
+139
+00:08:42,951 --> 00:08:46,555
+In that moment, the oven's magnetron, the part that
+
+140
+00:08:46,555 --> 00:08:49,806
+makes the microwaves, has not fully shut down.
+
+141
+00:08:50,256 --> 00:08:53,525
+It lets out a brief burst of radio, and some of
+
+142
+00:08:53,525 --> 00:08:57,142
+it falls in the band the telescope was listening to.
+
+143
+00:08:57,592 --> 00:09:01,147
+In the experiment, opening the door early produced
+
+144
+00:09:01,147 --> 00:09:03,493
+a peryton about half of the time.
+
+145
+00:09:04,493 --> 00:09:08,640
+The mystery signals at one of the world's great observatories
+
+146
+00:09:08,640 --> 00:09:12,310
+had come from impatient people heating up their lunch.
+
+147
+00:09:13,310 --> 00:09:15,844
+But here is the important part.
+
+148
+00:09:16,694 --> 00:09:20,127
+The same study checked whether microwave ovens
+
+149
+00:09:20,127 --> 00:09:23,112
+could explain the fast radio bursts too.
+
+150
+00:09:23,562 --> 00:09:24,808
+They could not.
+
+151
+00:09:25,659 --> 00:09:28,840
+The bursts did not cluster at lunchtime.
+
+152
+00:09:29,690 --> 00:09:32,892
+They did not appear in all the beams at once.
+
+153
+00:09:33,342 --> 00:09:35,794
+They behaved like signals from a
+
+154
+00:09:35,794 --> 00:09:38,093
+single point far out in space.
+
+155
+00:09:38,543 --> 00:09:41,417
+Clearing away the perytons made the real
+
+156
+00:09:41,417 --> 00:09:43,716
+bursts look more real, not less.
+
+157
+00:09:44,716 --> 00:09:47,523
+It is a small story, and a funny one.
+
+158
+00:09:47,973 --> 00:09:49,813
+But it is also a lesson in
+
+159
+00:09:49,813 --> 00:09:52,078
+how science is supposed to work.
+
+160
+00:09:52,528 --> 00:09:54,888
+A strange signal turns up.
+
+161
+00:09:55,738 --> 00:10:00,605
+Instead of announcing a discovery, or giving up, people keep testing,
+
+162
+00:10:00,605 --> 00:10:05,402
+keep ruling things out, until only one explanation is left standing.
+
+163
+00:10:05,852 --> 00:10:09,130
+Sometimes the answer is a new kind of star.
+
+164
+00:10:09,580 --> 00:10:12,730
+Sometimes it is a kitchen appliance.
+
+165
+00:10:13,580 --> 00:10:16,113
+You only find out by checking.
+
+166
+00:10:19,063 --> 00:10:22,580
+In fact, by then the doubt was already fading.
+
+167
+00:10:23,030 --> 00:10:26,490
+In 2013, a team searching new Parkes
+
+168
+00:10:26,490 --> 00:10:30,141
+survey data reported four more bursts.
+
+169
+00:10:30,591 --> 00:10:33,568
+One of them was extremely strong, with a
+
+170
+00:10:33,568 --> 00:10:37,439
+dispersion measure near 1,000, from a direction well
+
+171
+00:10:37,439 --> 00:10:40,565
+away from the crowded plane of our galaxy.
+
+172
+00:10:41,565 --> 00:10:43,709
+The pattern was clear.
+
+173
+00:10:44,559 --> 00:10:47,829
+The Lorimer burst was not a one-off glitch.
+
+174
+00:10:48,279 --> 00:10:50,746
+It was the first member of a whole
+
+175
+00:10:50,746 --> 00:10:54,156
+population of events, scattered across the sky.
+
+176
+00:10:54,606 --> 00:10:57,784
+The 2013 paper gave them the name
+
+177
+00:10:57,784 --> 00:11:01,733
+they still have today: fast radio bursts.
+
+178
+00:11:02,733 --> 00:11:04,727
+There was just one problem.
+
+179
+00:11:05,577 --> 00:11:09,244
+Every burst seen so far had flashed once and vanished.
+
+180
+00:11:09,694 --> 00:11:11,700
+You cannot point a telescope at
+
+181
+00:11:11,700 --> 00:11:14,225
+something that will never happen again.
+
+182
+00:11:14,675 --> 00:11:17,970
+Without knowing exactly where the bursts came from,
+
+183
+00:11:17,970 --> 00:11:20,942
+nobody could look for their home galaxies, and
+
+184
+00:11:20,942 --> 00:11:23,462
+nobody could tell what was making them.
+
+185
+00:11:24,462 --> 00:11:28,072
+What astronomers needed was a burst that came back.
+
+186
+00:11:34,872 --> 00:11:38,231
+They got one from Arecibo, the giant radio
+
+187
+00:11:38,231 --> 00:11:41,430
+dish built into a valley in Puerto Rico.
+
+188
+00:11:41,880 --> 00:11:46,543
+In archived Arecibo data, astronomers found a burst
+
+189
+00:11:46,543 --> 00:11:50,291
+recorded on the second of November, 2012.
+
+190
+00:11:50,741 --> 00:11:56,992
+It was named FRB 121102, after its date.
+
+191
+00:11:57,992 --> 00:12:02,097
+That is how these bursts get their names: the letters FRB,
+
+192
+00:12:02,097 --> 00:12:05,991
+then the year, the month and the day the burst arrived.
+
+193
+00:12:06,441 --> 00:12:11,714
+Twelve, eleven, oh-two: the second of November, 2012.
+
+194
+00:12:12,164 --> 00:12:15,870
+Today, so many are found that newer names carry the
+
+195
+00:12:15,870 --> 00:12:18,922
+full year and a letter at the end, so that
+
+196
+00:12:18,922 --> 00:12:22,556
+bursts arriving on the same day can be told apart.
+
+197
+00:12:23,556 --> 00:12:28,899
+Then, in 2015, something nobody had seen before happened.
+
+198
+00:12:29,349 --> 00:12:33,167
+More bursts arrived from the same spot in the sky.
+
+199
+00:12:33,617 --> 00:12:39,749
+FRB 121102 was repeating.
+
+200
+00:12:40,899 --> 00:12:43,170
+This changed everything.
+
+201
+00:12:44,020 --> 00:12:46,476
+A source that repeats cannot be a
+
+202
+00:12:46,476 --> 00:12:50,271
+single catastrophic explosion that destroys itself.
+
+203
+00:12:50,721 --> 00:12:56,130
+Whatever was behind FRB 121102 had survived
+
+204
+00:12:56,130 --> 00:13:00,407
+its own outbursts, and kept going.
+
+205
+00:13:01,407 --> 00:13:05,256
+It also meant that astronomers could finally catch it in
+
+206
+00:13:05,256 --> 00:13:08,555
+the act with a telescope that could pinpoint it.
+
+207
+00:13:09,005 --> 00:13:13,182
+Using the Very Large Array in New Mexico, a team located
+
+208
+00:13:13,182 --> 00:13:17,807
+the bursts precisely enough to find the galaxy they came from.
+
+209
+00:13:18,257 --> 00:13:23,337
+Then the Gemini North telescope in Hawaii studied that galaxy.
+
+210
+00:13:24,337 --> 00:13:29,336
+In January 2017, they announced the result.
+
+211
+00:13:30,186 --> 00:13:34,970
+FRB 121102 lives in a small, faint dwarf galaxy,
+
+212
+00:13:34,970 --> 00:13:39,156
+with only about one percent of the mass of
+
+213
+00:13:39,156 --> 00:13:44,338
+the Milky Way, about three billion light-years away.
+
+214
+00:13:44,788 --> 00:13:48,456
+A dwarf galaxy busy making new stars.
+
+215
+00:13:49,606 --> 00:13:52,647
+For the first time, the bursts had an address.
+
+216
+00:13:53,097 --> 00:13:55,221
+And it was very far away, which
+
+217
+00:13:55,221 --> 00:13:58,715
+confirmed that they really were extremely powerful.
+
+218
+00:13:59,165 --> 00:14:01,766
+But it still did not say what, inside
+
+219
+00:14:01,766 --> 00:14:04,789
+that little galaxy, was doing the shouting.
+
+220
+00:14:11,589 --> 00:14:14,233
+The next leap came from Canada.
+
+221
+00:14:15,083 --> 00:14:21,519
+A radio telescope called CHIME, the Canadian Hydrogen Intensity Mapping Experiment,
+
+222
+00:14:21,519 --> 00:14:26,947
+in British Columbia, was designed to map hydrogen across the universe.
+
+223
+00:14:27,397 --> 00:14:29,125
+But it turned out to be
+
+224
+00:14:29,125 --> 00:14:31,904
+superb at catching fast radio bursts.
+
+225
+00:14:32,904 --> 00:14:36,359
+Before CHIME, the bursts were rare finds.
+
+226
+00:14:37,209 --> 00:14:39,837
+With CHIME, they became a stream.
+
+227
+00:14:40,687 --> 00:14:43,625
+It picks up about three a day on average.
+
+228
+00:14:44,075 --> 00:14:47,483
+Its first catalogue, released in 2021,
+
+229
+00:14:47,483 --> 00:14:50,621
+held more than five hundred bursts.
+
+230
+00:14:51,071 --> 00:14:53,493
+Thousands more have followed.
+
+231
+00:14:54,643 --> 00:14:58,051
+From that flood came a startling estimate.
+
+232
+00:14:58,901 --> 00:15:02,158
+If you could watch the entire sky at once, you
+
+233
+00:15:02,158 --> 00:15:05,912
+would see a few thousand fast radio bursts every day.
+
+234
+00:15:06,362 --> 00:15:08,226
+They are not rare at all.
+
+235
+00:15:09,076 --> 00:15:11,660
+They are happening all the time.
+
+236
+00:15:12,510 --> 00:15:14,375
+We just could not see them.
+
+237
+00:15:15,525 --> 00:15:17,883
+The numbers also showed that most
+
+238
+00:15:17,883 --> 00:15:19,956
+bursts do not seem to repeat.
+
+239
+00:15:20,406 --> 00:15:24,515
+About ten percent of the known sources have repeated, and the
+
+240
+00:15:24,515 --> 00:15:28,421
+true share in the universe may be closer to three percent.
+
+241
+00:15:28,871 --> 00:15:31,234
+That raised a hard question.
+
+242
+00:15:32,084 --> 00:15:36,078
+Are repeaters and one-off bursts the same kind of thing?
+
+243
+00:15:36,828 --> 00:15:39,402
+Or are there two, or more, completely
+
+244
+00:15:39,402 --> 00:15:42,116
+different causes hiding under one name?
+
+245
+00:15:44,916 --> 00:15:48,471
+Then CHIME found a source that was stranger still.
+
+246
+00:15:49,471 --> 00:15:54,296
+A repeating burst called FRB 180916
+
+247
+00:15:54,296 --> 00:15:58,432
+was traced to a spiral galaxy.
+
+248
+00:15:58,882 --> 00:16:03,245
+CHIME recorded thirty-eight bursts from it
+
+249
+00:16:03,245 --> 00:16:07,504
+between September 2018 and February 2020.
+
+250
+00:16:07,954 --> 00:16:10,311
+When the team laid those bursts out
+
+251
+00:16:10,311 --> 00:16:12,736
+on a calendar, a pattern jumped out.
+
+252
+00:16:13,736 --> 00:16:16,791
+The source was not bursting at random.
+
+253
+00:16:17,641 --> 00:16:22,172
+It followed a cycle of about sixteen point three five days.
+
+254
+00:16:22,622 --> 00:16:26,003
+All of its bursts arrived inside a window of
+
+255
+00:16:26,003 --> 00:16:29,230
+about five days in each cycle, and half of
+
+256
+00:16:29,230 --> 00:16:32,304
+them inside a window of less than a day.
+
+257
+00:16:32,754 --> 00:16:36,371
+Then it went quiet, until the window opened again.
+
+258
+00:16:37,371 --> 00:16:40,359
+A rhythm like that is a powerful clue.
+
+259
+00:16:40,809 --> 00:16:45,399
+It suggests something that moves: a source orbiting a companion
+
+260
+00:16:45,399 --> 00:16:49,115
+star, or a source that wobbles like a spinning top,
+
+261
+00:16:49,115 --> 00:16:52,831
+sweeping its beam towards us only part of the time.
+
+262
+00:16:53,831 --> 00:16:56,155
+It is also exactly the kind of
+
+263
+00:16:56,155 --> 00:16:59,873
+thing that makes people's imaginations run wild.
+
+264
+00:17:00,323 --> 00:17:03,288
+A regular signal from deep space.
+
+265
+00:17:04,138 --> 00:17:07,086
+Could it be someone, rather than something?
+
+266
+00:17:09,886 --> 00:17:12,838
+By 2019, the ideas had piled up so
+
+267
+00:17:12,838 --> 00:17:16,399
+fast that a group of scientists started a
+
+268
+00:17:16,399 --> 00:17:20,219
+living catalogue just to keep track of them.
+
+269
+00:17:20,669 --> 00:17:24,231
+As they put it, there were almost as many theories
+
+270
+00:17:24,231 --> 00:17:28,433
+to explain fast radio bursts as there were bursts observed.
+
+271
+00:17:29,433 --> 00:17:34,336
+The list included mergers of dead stars, collapsing neutron stars,
+
+272
+00:17:34,336 --> 00:17:38,867
+giant flares from magnetars, active black holes in the hearts
+
+273
+00:17:38,867 --> 00:17:44,066
+of galaxies, close encounters and collisions, and even cosmic strings.
+
+274
+00:17:44,516 --> 00:17:47,513
+And yes, one idea was aliens.
+
+275
+00:17:48,663 --> 00:17:53,690
+In 2017, two Harvard astrophysicists, Manasvi Lingam and Avi
+
+276
+00:17:53,690 --> 00:17:58,382
+Loeb, published a paper asking whether fast radio bursts
+
+277
+00:17:58,382 --> 00:18:02,990
+could be leakage from giant transmitters built by other
+
+278
+00:18:02,990 --> 00:18:07,180
+civilisations to push spacecraft with light sails.
+
+279
+00:18:07,630 --> 00:18:11,308
+They calculated that the transmitter would need to be
+
+280
+00:18:11,308 --> 00:18:14,570
+about twice the diameter of the Earth, and that
+
+281
+00:18:14,570 --> 00:18:17,763
+the best frequency for powering such a sail is
+
+282
+00:18:17,763 --> 00:18:21,025
+close to the frequencies where bursts are seen.
+
+283
+00:18:22,025 --> 00:18:25,888
+The authors described their idea as speculative,
+
+284
+00:18:25,888 --> 00:18:28,624
+a hypothesis to test, not a claim.
+
+285
+00:18:29,074 --> 00:18:31,331
+And it has a serious problem.
+
+286
+00:18:32,181 --> 00:18:35,062
+As we will see, nature turned out to have a
+
+287
+00:18:35,062 --> 00:18:39,015
+very good way of making these bursts without anyone's help.
+
+288
+00:18:44,815 --> 00:18:50,736
+On the twenty-seventh of April, 2020, X-ray telescopes in space
+
+289
+00:18:50,736 --> 00:18:54,213
+saw a star in our own galaxy go wild.
+
+290
+00:18:54,663 --> 00:19:00,860
+NASA's Swift, Fermi and NICER instruments tracked a storm of rapid
+
+291
+00:19:00,860 --> 00:19:07,433
+X-ray bursts from an object called SGR 1935+2154, in the constellation
+
+292
+00:19:07,433 --> 00:19:15,603
+Vulpecula, somewhere between fourteen thousand and forty-one thousand light-years away.
+
+293
+00:19:16,603 --> 00:19:21,504
+SGR 1935 is a magnetar.
+
+294
+00:19:22,354 --> 00:19:26,139
+A magnetar is a neutron star, the collapsed core
+
+295
+00:19:26,139 --> 00:19:28,979
+of a giant star, about the size of a
+
+296
+00:19:28,979 --> 00:19:32,843
+city, with an unbelievably strong magnetic field.
+
+297
+00:19:33,293 --> 00:19:36,345
+NASA describes it as about ten trillion
+
+298
+00:19:36,345 --> 00:19:39,631
+times stronger than a refrigerator magnet.
+
+299
+00:19:40,631 --> 00:19:44,448
+On the twenty-eighth of April, CHIME in Canada, and
+
+300
+00:19:44,448 --> 00:19:48,715
+a small NASA-funded array called STARE2 in California and
+
+301
+00:19:48,715 --> 00:19:52,532
+Utah, caught a radio burst from that very magnetar.
+
+302
+00:19:52,982 --> 00:19:56,243
+It lasted about a thousandth of a second.
+
+303
+00:19:56,693 --> 00:19:59,620
+And at the same moment, satellites recorded
+
+304
+00:19:59,620 --> 00:20:01,933
+an X-ray burst from the same star.
+
+305
+00:20:02,933 --> 00:20:06,181
+It was the first fast radio burst ever seen
+
+306
+00:20:06,181 --> 00:20:09,581
+from inside the Milky Way, and the first with
+
+307
+00:20:09,581 --> 00:20:12,149
+an X-ray flash at the same moment.
+
+308
+00:20:12,599 --> 00:20:15,701
+It was thousands of times brighter than any
+
+309
+00:20:15,701 --> 00:20:18,587
+radio flash seen from a magnetar before.
+
+310
+00:20:19,037 --> 00:20:22,492
+It was still weaker than the bursts that arrive from
+
+311
+00:20:22,492 --> 00:20:25,549
+other galaxies, but it was in the same family.
+
+312
+00:20:26,549 --> 00:20:30,026
+For many astronomers, this was the smoking gun.
+
+313
+00:20:30,476 --> 00:20:33,989
+Magnetars can make fast radio bursts.
+
+314
+00:20:34,839 --> 00:20:37,612
+The question shifted from what makes them
+
+315
+00:20:37,612 --> 00:20:40,181
+to whether magnetars make all of them.
+
+316
+00:20:42,981 --> 00:20:45,451
+If magnetars are the source, where
+
+317
+00:20:45,451 --> 00:20:47,848
+exactly does the burst come from?
+
+318
+00:20:48,598 --> 00:20:53,025
+From close to the star itself, inside its magnetic field?
+
+319
+00:20:53,775 --> 00:20:56,939
+Or from a shock wave far out in space, where
+
+320
+00:20:56,939 --> 00:21:01,326
+material blasted out by the star slams into its surroundings?
+
+321
+00:21:02,326 --> 00:21:07,079
+In January 2025, a team led by Kenzie Nimmo at MIT
+
+322
+00:21:07,079 --> 00:21:12,498
+published an answer for one burst, in the journal Nature.
+
+323
+00:21:12,948 --> 00:21:17,469
+The burst, FRB 20221022A, came from a
+
+324
+00:21:17,469 --> 00:21:23,578
+galaxy about two hundred million light-years away.
+
+325
+00:21:24,578 --> 00:21:26,621
+The trick was twinkling.
+
+326
+00:21:27,471 --> 00:21:31,897
+Stars twinkle because their light passes through our turbulent air.
+
+327
+00:21:32,347 --> 00:21:34,621
+In the same way, a radio burst
+
+328
+00:21:34,621 --> 00:21:37,424
+can twinkle as it passes through gas.
+
+329
+00:21:37,874 --> 00:21:40,912
+And just as stars twinkle while planets do
+
+330
+00:21:40,912 --> 00:21:44,383
+not, only a very small source twinkles strongly.
+
+331
+00:21:44,833 --> 00:21:48,025
+By measuring how much the burst twinkled, the team
+
+332
+00:21:48,025 --> 00:21:50,833
+could work out how small its source must be.
+
+333
+00:21:51,833 --> 00:21:56,208
+The answer: the burst came from a region within about ten
+
+334
+00:21:56,208 --> 00:22:01,888
+thousand kilometres of a spinning neutron star, inside its magnetic field.
+
+335
+00:22:02,338 --> 00:22:06,185
+One of the team compared the precision to measuring the
+
+336
+00:22:06,185 --> 00:22:09,122
+width of a strand of DNA on the surface of
+
+337
+00:22:09,122 --> 00:22:12,759
+the Moon, from two hundred million light-years away.
+
+338
+00:22:13,759 --> 00:22:16,534
+For that burst, at least, the engine was
+
+339
+00:22:16,534 --> 00:22:19,310
+right on the doorstep of a neutron star.
+
+340
+00:22:22,110 --> 00:22:26,103
+And just when the magnetar story seemed to be settling, the
+
+341
+00:22:26,103 --> 00:22:30,774
+universe sent bursts from places where young magnetars should not be.
+
+342
+00:22:31,774 --> 00:22:37,002
+Magnetars are thought to be born when massive, short-lived stars explode.
+
+343
+00:22:37,452 --> 00:22:39,808
+So you would expect to find them
+
+344
+00:22:39,808 --> 00:22:42,165
+in galaxies full of young stars.
+
+345
+00:22:42,615 --> 00:22:46,718
+But in 2022, a repeating burst was traced to
+
+346
+00:22:46,718 --> 00:22:50,822
+a globular cluster on the edge of the spiral
+
+347
+00:22:50,822 --> 00:22:55,485
+galaxy M81, about twelve million light-years away.
+
+348
+00:22:55,935 --> 00:22:59,892
+Globular clusters are ancient balls of old stars.
+
+349
+00:23:00,892 --> 00:23:11,823
+Then, in February 2024, CHIME caught a burst called FRB 20240209A.
+
+350
+00:23:12,273 --> 00:23:15,271
+Twenty-one more pulses followed from the
+
+351
+00:23:15,271 --> 00:23:17,895
+same source, from February to July.
+
+352
+00:23:18,345 --> 00:23:22,045
+When astronomers tracked it down, they found it in the
+
+353
+00:23:22,045 --> 00:23:26,773
+outskirts of an elliptical galaxy about two billion light-years away.
+
+354
+00:23:27,223 --> 00:23:31,164
+A galaxy about eleven point three billion years old,
+
+355
+00:23:31,164 --> 00:23:33,816
+with no sign of young stars at all.
+
+356
+00:23:34,266 --> 00:23:38,930
+In January 2025, the researchers called it the first
+
+357
+00:23:38,930 --> 00:23:43,145
+fast radio burst traced to an old, dead galaxy.
+
+358
+00:23:44,145 --> 00:23:48,680
+So either some magnetars form in other ways, perhaps when old
+
+359
+00:23:48,680 --> 00:23:53,660
+dead stars merge, or something else entirely can make these bursts.
+
+360
+00:23:56,460 --> 00:24:01,066
+On the sixteenth of March, 2025, CHIME recorded the
+
+361
+00:24:01,066 --> 00:24:05,039
+brightest fast radio burst it had ever seen.
+
+362
+00:24:05,489 --> 00:24:13,637
+Its official name is FRB 20250316A.
+
+363
+00:24:14,487 --> 00:24:17,268
+The team nicknamed it RBFLOAT: the
+
+364
+00:24:17,268 --> 00:24:20,048
+Radio Brightest Flash Of All Time.
+
+365
+00:24:21,048 --> 00:24:23,683
+This time, CHIME was ready.
+
+366
+00:24:24,533 --> 00:24:29,842
+It now had outrigger telescopes, smaller versions of itself, in British
+
+367
+00:24:29,842 --> 00:24:35,001
+Columbia, in Northern California, and at Green Bank in West Virginia.
+
+368
+00:24:35,451 --> 00:24:39,266
+All three had come online shortly before the burst.
+
+369
+00:24:39,716 --> 00:24:45,333
+Working together as one giant instrument, they pinned the burst down
+
+370
+00:24:45,333 --> 00:24:50,619
+to a patch of space only about forty-five light-years across, in
+
+371
+00:24:50,619 --> 00:24:55,574
+the outskirts of the spiral galaxy NGC 4141, about a hundred
+
+372
+00:24:55,574 --> 00:25:01,273
+and thirty million light-years away, in the constellation Ursa Major.
+
+373
+00:25:02,273 --> 00:25:04,683
+There was even a stroke of luck.
+
+374
+00:25:05,533 --> 00:25:07,888
+A few hours after the burst, one
+
+375
+00:25:07,888 --> 00:25:10,390
+of the outrigger sites lost power.
+
+376
+00:25:10,840 --> 00:25:14,002
+According to the team, that outage ended up
+
+377
+00:25:14,002 --> 00:25:17,017
+playing a key part in locating the burst.
+
+378
+00:25:17,467 --> 00:25:20,693
+Sometimes discovery depends on things going
+
+379
+00:25:20,693 --> 00:25:23,019
+wrong at just the right moment.
+
+380
+00:25:24,019 --> 00:25:28,577
+The James Webb Space Telescope then looked at that exact spot.
+
+381
+00:25:29,027 --> 00:25:31,968
+It found a faint infrared source.
+
+382
+00:25:32,818 --> 00:25:35,251
+It might be a red giant star, or
+
+383
+00:25:35,251 --> 00:25:37,988
+a fading glow from the event itself.
+
+384
+00:25:38,438 --> 00:25:41,679
+Researchers are still working out which.
+
+385
+00:25:42,829 --> 00:25:44,820
+And here is the twist.
+
+386
+00:25:45,670 --> 00:25:49,166
+Astronomers went back through hundreds of hours of
+
+387
+00:25:49,166 --> 00:25:51,963
+CHIME data covering more than six years.
+
+388
+00:25:52,413 --> 00:25:54,695
+That spot had never burst before,
+
+389
+00:25:54,695 --> 00:25:56,563
+and it has not burst since.
+
+390
+00:25:57,013 --> 00:26:00,072
+The brightest burst ever seen may be a true
+
+391
+00:26:00,072 --> 00:26:03,985
+one-off, and that challenges the idea that every source
+
+392
+00:26:03,985 --> 00:26:07,115
+would repeat if we only watched long enough.
+
+393
+00:26:09,915 --> 00:26:12,949
+Fast radio bursts are a mystery.
+
+394
+00:26:13,799 --> 00:26:18,357
+But they are also becoming one of astronomy's most useful tools.
+
+395
+00:26:19,357 --> 00:26:22,754
+Remember the dispersion measure, the delay built
+
+396
+00:26:22,754 --> 00:26:24,877
+up by electrons along the way.
+
+397
+00:26:25,327 --> 00:26:27,915
+Most of the ordinary matter in the
+
+398
+00:26:27,915 --> 00:26:30,654
+universe is not in stars or planets.
+
+399
+00:26:31,104 --> 00:26:33,819
+It is spread thin between the galaxies,
+
+400
+00:26:33,819 --> 00:26:35,907
+and it is very hard to detect.
+
+401
+00:26:36,357 --> 00:26:40,993
+In 2020, a team led by Jean-Pierre Macquart, using bursts
+
+402
+00:26:40,993 --> 00:26:46,117
+pinpointed by the ASKAP telescope in Australia, showed that the
+
+403
+00:26:46,117 --> 00:26:50,752
+farther away a burst's home galaxy, the bigger its delay.
+
+404
+00:26:51,202 --> 00:26:53,718
+Fast radio bursts had become a way
+
+405
+00:26:53,718 --> 00:26:56,529
+to weigh the gas between the galaxies.
+
+406
+00:26:57,529 --> 00:26:59,772
+And they reach very far.
+
+407
+00:27:00,622 --> 00:27:06,611
+In October 2026, astronomers reported in Science that a burst
+
+408
+00:27:06,611 --> 00:27:12,698
+called FRB 20240304B, caught by the MeerKAT telescope in South
+
+409
+00:27:12,698 --> 00:27:18,490
+Africa, came from a tiny, star-forming galaxy seen when the
+
+410
+00:27:18,490 --> 00:27:23,203
+universe was only about three billion years old.
+
+411
+00:27:23,653 --> 00:27:26,260
+Its light had been travelling for most
+
+412
+00:27:26,260 --> 00:27:28,250
+of the history of the cosmos.
+
+413
+00:27:29,250 --> 00:27:34,462
+Meanwhile, in January 2026, a team using China's giant FAST
+
+414
+00:27:34,462 --> 00:27:40,380
+telescope reported in Science that one repeater, FRB 220529A, about
+
+415
+00:27:40,380 --> 00:27:45,327
+two and a half billion light-years away, showed a sudden
+
+416
+00:27:45,327 --> 00:27:50,097
+twenty-fold jump in a measure of the magnetised gas in
+
+417
+00:27:50,097 --> 00:27:54,161
+front of it, which faded over about two weeks.
+
+418
+00:27:54,611 --> 00:27:58,352
+Their best explanation: a cloud of gas thrown out by
+
+419
+00:27:58,352 --> 00:28:01,877
+a companion star passed across our line of sight.
+
+420
+00:28:02,327 --> 00:28:05,493
+That points to at least some repeaters living
+
+421
+00:28:05,493 --> 00:28:08,378
+in pairs, a magnetar with a partner star.
+
+422
+00:28:11,178 --> 00:28:13,737
+So, what are fast radio bursts?
+
+423
+00:28:14,737 --> 00:28:16,925
+Here is what is proven.
+
+424
+00:28:17,775 --> 00:28:21,697
+They are real, and they come from deep space, far beyond
+
+425
+00:28:21,697 --> 00:28:25,618
+our galaxy, except for the one magnetar burst inside it.
+
+426
+00:28:26,068 --> 00:28:30,061
+They are extremely energetic and extremely short, which
+
+427
+00:28:30,061 --> 00:28:33,255
+means they come from small, compact objects.
+
+428
+00:28:33,705 --> 00:28:36,602
+Thousands reach Earth every day.
+
+429
+00:28:37,452 --> 00:28:41,569
+Some repeat, and at least one repeats on a regular cycle.
+
+430
+00:28:42,019 --> 00:28:44,736
+And at least some come from magnetars, or
+
+431
+00:28:44,736 --> 00:28:47,519
+from very close to spinning neutron stars.
+
+432
+00:28:48,519 --> 00:28:50,930
+Here is what is still a theory.
+
+433
+00:28:51,780 --> 00:28:54,940
+Whether all of them come from magnetars.
+
+434
+00:28:55,790 --> 00:28:59,718
+Whether repeaters and one-off bursts are the same thing.
+
+435
+00:29:00,168 --> 00:29:05,121
+How magnetars could live in old star clusters and dead galaxies.
+
+436
+00:29:05,571 --> 00:29:09,147
+And what, exactly, happens in that fraction of
+
+437
+00:29:09,147 --> 00:29:11,867
+a second to unleash so much energy.
+
+438
+00:29:12,867 --> 00:29:17,098
+The tools to answer those questions are arriving fast.
+
+439
+00:29:17,548 --> 00:29:21,535
+More telescopes can now pinpoint bursts to a single
+
+440
+00:29:21,535 --> 00:29:24,818
+galaxy, and sometimes to one corner of it.
+
+441
+00:29:25,268 --> 00:29:28,176
+Each new address is another clue.
+
+442
+00:29:29,026 --> 00:29:32,867
+Each strange home is another rule that has to bend.
+
+443
+00:29:33,867 --> 00:29:36,766
+As for aliens, there is no evidence
+
+444
+00:29:36,766 --> 00:29:40,079
+that any fast radio burst is artificial.
+
+445
+00:29:40,529 --> 00:29:44,419
+The bursts come from many directions, from many kinds of
+
+446
+00:29:44,419 --> 00:29:48,100
+galaxies, and nature has now been caught making them.
+
+447
+00:29:48,550 --> 00:29:52,560
+The alien idea was always a hypothesis to test,
+
+448
+00:29:52,560 --> 00:29:55,887
+and so far nature explains what we see.
+
+449
+00:30:01,687 --> 00:30:03,983
+My own verdict is this.
+
+450
+00:30:04,833 --> 00:30:07,035
+Fast radio bursts are not one
+
+451
+00:30:07,035 --> 00:30:09,920
+mystery but several, sharing one name.
+
+452
+00:30:10,370 --> 00:30:15,028
+Most likely, magnetars and other neutron stars are behind most
+
+453
+00:30:15,028 --> 00:30:19,010
+of them, some living alone, some with a partner star,
+
+454
+00:30:19,010 --> 00:30:22,240
+some born in ways we do not yet understand.
+
+455
+00:30:22,690 --> 00:30:25,698
+But the brightest burst ever seen never came
+
+456
+00:30:25,698 --> 00:30:28,773
+back, and the strangest ones come from places
+
+457
+00:30:28,773 --> 00:30:31,849
+where our theories say they should not exist.
+
+458
+00:30:32,299 --> 00:30:36,759
+Before 2007, nobody knew these flashes were there.
+
+459
+00:30:37,209 --> 00:30:39,868
+Now we catch them every day.
+
+460
+00:30:40,718 --> 00:30:44,021
+The answer is out there, arriving at the speed of
+
+461
+00:30:44,021 --> 00:30:47,189
+light, a few thousandths of a second at a time.
+
+462
+00:30:48,189 --> 00:30:49,444
+What do you think?
+
+463
+00:30:50,194 --> 00:30:53,528
+Are fast radio bursts all made by magnetars,
+
+464
+00:30:53,528 --> 00:30:56,786
+or is something stranger hiding among them?
+
+465
+00:30:57,536 --> 00:30:59,384
+Tell me in the comments.
+
+466
+00:31:02,334 --> 00:31:06,750
+If you want the next case, subscribe and turn on notifications.
+
+467
+00:31:07,200 --> 00:31:10,662
+A new file opens on this channel every day.
+
+468
+00:31:11,112 --> 00:31:14,019
+Until then, keep a lantern burning.
+
+469
+00:31:14,869 --> 00:31:17,927
+This has been The Lantern Files.
