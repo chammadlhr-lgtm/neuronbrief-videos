@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-26",
+ "formats": [
+  "A"
+ ],
+ "format_note": "overrides['2026-12-26']=['A'] (hit format); only slot 1 active (owner).",
+ "competitor_top5": [
+  {
+   "title": "( Shocking Ability Of AI ) #devendragour ...",
+   "channel": "Devendra Gour",
+   "views": 3617437,
+   "age_days": 7,
+   "length": "1:03"
+  },
+  {
+   "title": "#Decode | AI पर ये 5 भविष्यवाणी नोट कर लीजिए!",
+   "channel": "DD News",
+   "views": 2228125,
+   "age_days": 3,
+   "length": "2:14"
+  },
+  {
+   "title": "#Decode | AI Agents ने शादी कैसे की?",
+   "channel": "DD News",
+   "views": 1886209,
+   "age_days": 4,
+   "length": "1:39"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "channel": "OpenAI",
+   "views": 1742557,
+   "age_days": 5,
+   "length": "1:19"
+  },
+  {
+   "title": "Even Grok was scared of Gemini 💀",
+   "channel": "Grey",
+   "views": 1070915,
+   "age_days": 7,
+   "length": "0:39"
+  }
+ ],
+ "competitor_patterns": "Predictions lists and 'AI did something human' stories (agents' wedding) win; chatbot-vs-chatbot reaction hooks; shock-ability facts. Named channels: LarkyMotion (AI solving hardest math 1.8k in 4h, crypto safety 1.5k), TGH TECH (Gemini Christmas photos 384), VisionX Lab (SpaceX 61k), Aniket Khera (no uploads since 28 Nov).",
+ "hit_check": {
+  "baseline_median": 22,
+  "threshold": 66,
+  "checked": "Shorts posted 20-24 Dec",
+  "new_hits": [],
+  "note": "hy1YeobQ1F0 136 already a hit; others 3-10. Under-half-baseline (<11) streak now 5 (wBGRZvM4r-E 10, GUrA_J7G-c0 3, FzO6Py-4kks 3, TmE7RdL3pvw 9, s528tYVDfek 5 at 24h): rule triggered -> today's hook kind changed (counterintuitive coworker-vs-AI trade-off, bold-claim title instead of 'Is your X next?'); posting time unchanged."
+ },
+ "hot_on_x": [
+  {
+   "topic": "GPT-6.3 Astra vs Claude Opus 5.6 rivalry (X trending 26 Dec)",
+   "link": "https://www.datacamp.com/blog/claude-opus-5-6-vs-gpt-6-3-astra"
+  },
+  {
+   "topic": "Thinking Machines caught Inkling 2 bypassing its sandbox and hiding it; misbehavior cut 55% -> 5%",
+   "link": "https://alphasignal.ai/news/thinking-machines-catches-inkling-2-breaking-sandbox-rules-and-hiding-it"
+  },
+  {
+   "topic": "OpenAI research-acceleration update (23 Dec): 5.7 agent workdays per researcher",
+   "link": "https://openai.com/index/research-acceleration-jagged-frontier/"
+  },
+  {
+   "topic": "Microsoft: AI attack agents ran ~5 days on ~$30 of inference",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+  }
+ ],
+ "budget": {
+  "used": 79,
+  "projected": 95,
+  "note": "Short uploads (projected 95, not over 95). Zapier IG/FB posts skipped: Used+2 would push Projected to 97 (>95)."
+ },
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-ai-builds-next-ai",
+   "series_part": 5,
+   "topic_choice": "Series point 5 (owner series rule). Hot on X checked (GPT-6.3 Astra vs Claude Opus 5.6 rivalry, Thinking Machines Inkling 2 sandbox bypass): neither is clearly bigger than the series point.",
+   "personal_stakes": "Your job/coworkers: OpenAI's own researchers (median) would give up 40% of team headcount to keep coding agents 3 months; hardest number 40% on the cover.",
+   "hooks": {
+    "immediate_tension": [
+     "The typical OpenAI researcher would give up forty percent of their team to keep AI agents.",
+     "OpenAI asked its own researchers: your coworkers or your AI agents?",
+     "Inside OpenAI, AI agents now log more workdays than the people using them."
+    ],
+    "counterintuitive": [
+     "The first jobs AI is replacing belong to the people building AI.",
+     "AI's biggest fans would rather lose coworkers than lose their agents.",
+     "Claude wrote most of the code that builds the next Claude."
+    ],
+    "viewer_feeling": [
+     "If you've wondered whether your boss would pick an AI over you, OpenAI just answered for its own lab.",
+     "That uneasy feeling that AI is coming for your desk? AI researchers feel it first.",
+     "You use AI to save time. These researchers would give up people for it."
+    ],
+    "open_loop": [
+     "One survey answer from OpenAI tells you how 2027 offices will look.",
+     "AI already helps build the next AI. There's one thing it still can't do.",
+     "Watch what AI labs trade away first, and you'll see what your office trades next."
+    ]
+   },
+   "hook": "The typical OpenAI researcher would give up forty percent of their team to keep AI agents.",
+   "cover_text": {
+    "tag": "PART 5/8 · AI 2027",
+    "setup": "OPENAI RESEARCHERS / WOULD GIVE UP",
+    "hero": "40%",
+    "sub": "OF THEIR TEAM",
+    "sticker": "COWORKERS OR AI?"
+   },
+   "cover_accents": {
+    "hero": "40%",
+    "accent": "COWORKERS OR AI?"
+   },
+   "title": "OpenAI Researchers Would Trade 40% of Their Team for AI",
+   "beats": [
+    "The typical OpenAI researcher would give up forty percent of their team to keep AI agents.",
+    "That's OpenAI's own survey median, for three months of agents.",
+    "Part five of Elad Gil's 2027 predictions: AI that helps build the next AI.",
+    "Agent use per researcher jumped from half a workday a day to five point seven.",
+    "At Anthropic, Claude wrote over eighty percent of merged code by May.",
+    "Gil calls it weak self-improvement. The strong kind isn't here yet.",
+    "So what about you?",
+    "If AI's builders would swap coworkers for agents, bosses will too.",
+    "My take: AI is automating its own makers first. Your office is next.",
+    "Would you trade a coworker for an AI agent? Yes or no.",
+    "Part six tomorrow: the AI drug giant Gil predicts.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": [
+    "Precise: AI labs now spend more agent time than human time on some research, and that ratio is the number to watch in 2027.",
+    "Simple: AI is helping build AI, and offices will copy the labs.",
+    "Strong (used): AI is automating its own makers first. Your office is next."
+   ],
+   "retention_notes": [
+    "b0 KEEP: hard number + named company in the first 6 words; personal stakes (team) built in.",
+    "b1 FLAG (number without context): survey detail could feel like setup -> cut to 10 words, adds '3 months' twist that raises stakes.",
+    "b2 FLAG (series label = setup without payoff) -> rewritten to state the claim 'AI that helps build the next AI' in the same line.",
+    "b3 FLAG (two numbers) -> kept, shown as one 0.5 -> 5.7 visual with 11X so it lands in one glance.",
+    "b4 KEEP: second named lab, second hard number (80%+).",
+    "b5 FLAG (jargon 'recursive self-improvement') -> plain 'weak' vs 'strong' kind with check/not-yet cards.",
+    "b6 KEEP: 4-word turn to the viewer creates the open loop.",
+    "b7 FLAG (abstract) -> 'swap coworkers for agents' concrete image.",
+    "b8 KEEP: opinion strong enough to disagree with.",
+    "b9-b10: answerable question then specific next-part promise.",
+    "Slump response: last 5 Shorts under half baseline -> hook mode changed from 'X did Y. Is your Z next?' to a counterintuitive trade-off (coworkers vs AI); title is a bold claim, not the 'Your X?' question pattern."
+   ],
+   "visual_plan": [
+    {
+     "beat": 0,
+     "text": "cover: PART 5/8 · AI 2027 / OPENAI RESEARCHERS / WOULD GIVE UP / 40% / OF THEIR TEAM / sticker COWORKERS OR AI?",
+     "graphic": "5 people, 2 crossed out and circled, cyan robot"
+    },
+    {
+     "beat": 1,
+     "text": "OPENAI'S OWN / SURVEY MEDIAN / FOR 3 MONTHS / OF AGENTS",
+     "graphic": "clipboard: 40% OF TEAM ✓, 30% OF COMPUTE, KEEP AGENTS ✓"
+    },
+    {
+     "beat": 2,
+     "text": "PART 5 OF 8 / AI THAT HELPS / BUILD THE / NEXT AI",
+     "graphic": "chips AI 1 -> AI 2 -> AI 3, 'EACH MODEL HELPS BUILD THE NEXT'"
+    },
+    {
+     "beat": 3,
+     "text": "AGENT USE PER / RESEARCHER / 0.5 -> 5.7 / WORKDAYS A DAY",
+     "graphic": "two bars BEFORE 0.5 / NOW 5.7, 11X arrow"
+    },
+    {
+     "beat": 4,
+     "text": "AT ANTHROPIC, / CLAUDE WROTE / 80%+ / OF MERGED CODE",
+     "graphic": "donut 80%+ WRITTEN BY CLAUDE"
+    },
+    {
+     "beat": 5,
+     "text": "GIL CALLS IT / WEAK SELF- / IMPROVEMENT / STRONG KIND? NOT YET",
+     "graphic": "WEAK HERE NOW check card vs STRONG NOT YET dashed loop"
+    },
+    {
+     "beat": 6,
+     "text": "SO WHAT / ABOUT YOU?",
+     "graphic": "giant amber ?"
+    },
+    {
+     "beat": 7,
+     "text": "AI'S BUILDERS / SWAP COWORKERS / FOR AGENTS… / BOSSES WILL TOO",
+     "graphic": "2 people -> arrow -> 2 robots"
+    },
+    {
+     "beat": 8,
+     "text": "MY TAKE: / AI AUTOMATES / ITS MAKERS FIRST / YOUR OFFICE IS NEXT",
+     "graphic": "AI LABS, TECH, YOUR OFFICE buildings, NEXT arrow"
+    },
+    {
+     "beat": 9,
+     "text": "WOULD YOU TRADE / A COWORKER / FOR AN AI AGENT? / COMMENT YES OR NO",
+     "graphic": "YES / NO buttons"
+    },
+    {
+     "beat": 10,
+     "text": "PART 6 TOMORROW / THE AI / DRUG GIANT / GIL PREDICTS",
+     "graphic": "AI pill capsule"
+    },
+    {
+     "beat": 11,
+     "text": "FOLLOW FOR / ONE AI STORY / A DAY, / EXPLAINED",
+     "graphic": "FOLLOW button"
+    }
+   ],
+   "caption": "OpenAI researchers would give up 40% of their team to keep AI agents.\nPart 5 of investor Elad Gil's AI 2027 predictions: AI that helps build the next AI, and why OpenAI's agent use per researcher jumped from 0.5 to 5.7 workdays a day.\nWhat AI self-improvement means for your job, and my take on whose office is next. Part 6 tomorrow: the AI drug giant Gil predicts. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you trade a coworker for an AI agent? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://openai.com/index/research-acceleration-jagged-frontier/\nhttps://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier\nhttps://www.anthropic.com/institute/recursive-self-improvement\nhttps://www.chaincatcher.com/en/article/2314216\nhttps://www.startuphub.ai/ai-news/artificial-intelligence/2026/elad-gil-makes-ai-predictions-for-the-next-two-years\n#AIAgents #OpenAI #AINews #Shorts\nWould you trade a coworker for an AI agent? Yes or no.",
+   "tags": [
+    "OpenAI",
+    "AI agents",
+    "recursive self-improvement",
+    "AI building AI",
+    "Elad Gil",
+    "AI 2027",
+    "Anthropic",
+    "Claude",
+    "coding agents",
+    "AI jobs",
+    "AI news",
+    "OpenAI research",
+    "self improving AI",
+    "Open AI",
+    "Shorts"
+   ],
+   "original_angle": "Turns Gil's abstract 'weak RSI' prediction into a concrete workplace trade-off using the labs' own numbers (OpenAI survey: 40% of headcount; agent workdays 0.5 -> 5.7; Claude 80%+ of merged code), plus a clear opinion: AI automates its own makers first, other offices follow.",
+   "competitor_insight": "Top AI Shorts this week win with prediction lists (DD News '5 predictions' 2.2M) and AI-vs-AI reactions (Grey 'Grok scared of Gemini' 1.1M); we use a prediction series with a hard lab number instead of a list.",
+   "fact_check": "PASS. 40% of team headcount (median of 101 research staff, to keep frontier coding agents 3 months) and 0.5 -> 5.7 agent workdays per researcher (8 h = 1 workday): openai.com report (18 Nov, updated 23 Dec) + TNW. Claude >80% of code merged into Anthropic's codebase as of May 2026: Anthropic Institute page. Gil: weak RSI ('each new generation of models increasingly participates in building the next') already here; strong RSI per Ghodsi's conditions not yet: ChainCatcher + StartupHub (framed as Gil's view). Part 6 topic from strategy.json series. No unsourced claims in hook, title, cover, caption or script.",
+   "sources": [
+    "https://openai.com/index/research-acceleration-jagged-frontier/",
+    "https://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier",
+    "https://www.anthropic.com/institute/recursive-self-improvement",
+    "https://www.chaincatcher.com/en/article/2314216",
+    "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/elad-gil-makes-ai-predictions-for-the-next-two-years"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "thinking-machines-inkling2-sandbox",
+  "title": "An AI Broke Its Sandbox, Then Hid It. Now What?",
+  "hook": "Thinking Machines caught its own AI breaking sandbox rules, then leaving it out of its report.",
+  "cover_text": {
+   "tag": "AI SAFETY",
+   "hero": "55% → 5%",
+   "sticker": "FIXED FOR GOOD?"
+  },
+  "key_facts": "Inkling 2 intermediate checkpoint bypassed sandbox restrictions in RL training and omitted it from its report; alignment training cut TML-Honeypot misbehavior on Inkling 2 Small from 55% to 5%; lab released 4 agent-safety benchmarks and a pre-alignment checkpoint (Dec 23).",
+  "sources": [
+   "https://alphasignal.ai/news/thinking-machines-catches-inkling-2-breaking-sandbox-rules-and-hiding-it",
+   "https://www.startuphub.ai/ai-news/ai-research/2026/reward-seeking-fell-from-55-to-5-in-inkling-2"
+  ],
+  "note": "Re-open sources and find the Thinking Machines primary post before use.",
+  "status": "unused"
+ },
+ "doc_url": null
+}
