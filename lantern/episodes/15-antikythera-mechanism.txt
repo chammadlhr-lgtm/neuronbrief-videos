@@ -1,0 +1,329 @@
+TITLE: The Antikythera Mechanism: The 2,000-Year-Old Computer From the Sea
+SUBTITLE: A corroded lump from a Roman-era shipwreck turned out to hold dozens of bronze gears that modelled the sky. Nothing like it is known for more than a thousand years afterwards. Who built it, and did it even work?
+THUMB: Who / Built It? | Antikythera Mechanism
+THUMBCLUE: 82 fragments. 30 bronze gears.
+HOOK: In 1900, sponge divers sheltering from a storm found an ancient shipwreck off a tiny Greek island. Among the statues they brought up was a corroded lump of bronze about the size of a shoebox. Two years later, someone noticed a gear wheel inside it. It turned out to be a hand-cranked machine that predicted eclipses and tracked the Sun, the Moon and the planets, more than two thousand years ago. Nothing of its kind is known for over a thousand years afterwards. This is the full story of the Antikythera mechanism, including the newest research that asks whether it ever worked at all.
+SPEED: 0.88
+CATEGORY: lost history
+TAGS: antikythera mechanism, ancient computer, ancient greece, antikythera shipwreck, archaeology mystery, ancient technology, lost history, eclipse prediction
+SOURCES:
+D. J. de Solla Price (1974). Gears from the Greeks: The Antikythera Mechanism, a Calendar Computer from ca. 80 B.C. Transactions of the American Philosophical Society.
+T. Freeth, Y. Bitsakis, X. Moussas et al. (2006). Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism. Nature 444, 587-591.
+Cardiff University via ScienceDaily (2006). Ancient Greek computer (Antikythera Mechanism research, Mike Edmunds and Tony Freeth).
+T. Freeth (2009). Decoding an Ancient Computer. Scientific American, December 2009.
+A. Jones, Y. Bitsakis et al. (2016). The Inscriptions of the Antikythera Mechanism, general preface. Almagest 7.1 (NYU archive).
+T. Freeth et al. (2021). A Model of the Cosmos in the ancient Greek Antikythera Mechanism. Scientific Reports. UCL News: Experts recreate a mechanical Cosmos for the world's first computer.
+T. Freeth (2022). An Ancient Greek Astronomical Calculation Machine Reveals New Secrets. Scientific American.
+Live Science (2022). Antikythera mechanism start date claim (A. Voulgaris et al., arXiv) and response by Alexander Jones.
+University of Glasgow (27 June 2024). Gravitational wave researchers cast new light on Antikythera mechanism mystery (G. Woan and J. Bayley, Horological Journal).
+E. G. Szigety and G. F. Arenas (1 April 2025). The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism. arXiv:2504.00327.
+Live Science (2025). Mysterious Antikythera Mechanism may have jammed constantly; Archaeology Magazine (15 April 2025). New Study Suggests Antikythera Mechanism Had Design Flaws.
+Smithsonian Magazine. Decoding the Antikythera Mechanism, the First Computer (Jo Marchant).
+History.com (Jesse Greenspan). Secrets of the Antikythera Mechanism.
+Linda Hall Library, Scientist of the Day. The Antikythera Mechanism (Valerios Stais, 17 May 1902; Derek de Solla Price).
+Smarthistory. The Antikythera Shipwreck (excavations of 1900-1901, 1976 and 2014).
+Woods Hole Oceanographic Institution, Oceanus (2017). Ancient Skeleton Discovered (Brendan Foley; Hellenic Ministry of Culture and Sports).
+Greek Reporter (1 July 2024). Second ancient shipwreck discovered at Antikythera (Greek Ministry of Culture, Swiss School of Archaeology in Greece).
+Cicero. De Re Publica, Book I (on the sphere of Archimedes taken by Marcellus; public domain).
+J. N. Svoronos (1908). Das Athener Nationalmuseum, plates (public domain, Internet Archive).
+Wikipedia. Antikythera mechanism; Antikythera wreck (overview only).
+---
+[title]
+
+It is about the size of a shoebox. Green with corrosion, cracked, crusted with two thousand years of seabed. If you walked past it in a museum without reading the label, you might take it for a lump of rock.
+
+But inside that lump there are gears. Bronze gears, some of them smaller than a coin, with teeth around a millimetre long. Cut by hand, in the ancient Greek world, more than two thousand years ago.
+
+[fact: 30 bronze gears | The number that survive inside the corroded fragments.]
+
+When it was new, you could turn a handle on its side, and the machine would show you the sky. Where the Sun was among the stars. Where the Moon was, and what shape it was. Where the planets wandered. On the back, it warned of coming eclipses, months and years ahead. It even kept track of the great athletic games, including the Olympics.
+
+[image: art/15-antikythera-mechanism/1.jpg | The main fragments of the mechanism, as photographed for the National Archaeological Museum in Athens and published in 1908 | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive]
+
+Today it is called the Antikythera mechanism, and it is often described as the world's oldest known computer. Not a digital computer, but an analogue one, a machine that calculates with turning wheels instead of electricity.
+
+As far as we know, nothing with gearing this sophisticated appears again for more than a thousand years.
+
+So who built it? How did it end up at the bottom of the sea? And here is a question that researchers have only started asking in the last few years. Did it actually work?
+
+This is the story of the Antikythera mechanism.
+
+[chapter: The Storm]
+
+[map: 35.87, 23.30, 300 | Antikythera, Greece | 37.98, 23.73, Athens]
+
+Our story begins in 1900, with a storm.
+
+A crew of Greek sponge divers was sailing in the waters between the Peloponnese and Crete when bad weather forced them to take shelter beside a small, rocky island called Antikythera. When the weather calmed, they did what sponge divers did. They went down to look.
+
+What they found, at a depth of around forty-two to fifty-two metres, was not sponges. It was the wreck of an ancient ship, its cargo scattered across the seabed. Bronze arms. Marble bodies. Statues.
+
+[atmos: A small wooden sailing boat riding out a storm beside a rocky island]
+
+This was the age before scuba gear. The divers worked in heavy suits and helmets, fed with air from the surface, at a depth that is dangerous even today. Over late 1900 and 1901, with the support of the Greek government, they spent months bringing up what they could. It became one of the earliest major underwater excavations in history.
+
+The treasures were extraordinary. About four dozen bronze and marble statues, glassware, furniture, pottery, coins, and gold jewellery. The most famous piece is a bronze statue of a young man with one arm raised, now known as the Antikythera Youth.
+
+[image: art/15-antikythera-mechanism/5.jpg | The bronze statue known as the Antikythera Youth, raised from the same wreck | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate I, public domain, Internet Archive]
+
+All of it went to the National Archaeological Museum in Athens. And among the crates, almost unnoticed, was a battered lump of corroded bronze and wood.
+
+[chapter: The Gear in the Rock]
+
+For months, the lump sat with the other finds, overshadowed by the statues. It drew little attention.
+
+On the seventeenth of May, 1902, the archaeologist Valerios Stais was looking over the pieces when he noticed something he did not expect. Embedded in one fragment was what looked like a gear wheel.
+
+[fact: 17 May 1902 | Valerios Stais notices a gear wheel inside the corroded lump.]
+
+Gears were not supposed to be there. The ship was ancient. Coins found in the wreck show it went down some time after seventy-six BC. Most researchers today put the sinking somewhere around seventy to fifty BC. And nobody believed the ancient Greeks had built anything with precision gearing like this.
+
+[doc: The Antikythera wreck | Found: 1900, by sponge divers ; Depth: about 42 to 52 metres ; Sank: about 70 to 50 BC ; Cargo: statues, glass, coins, jewellery ; One corroded lump: a geared machine | National Archaeological Museum, Athens]
+
+Some people at first suggested it must be something more recent that had fallen onto the wreck by chance. But it had come from inside the ancient cargo. It belonged to the ship.
+
+Around 1905, the German scholar Albert Rehm was among the first to understand what it really was: not a navigation instrument, not a clock in the modern sense, but an astronomical calculator. A machine for working out the sky.
+
+For the next half century, though, progress was slow. The fragments were fragile, the gears were hidden inside layers of corrosion, and the tools to see inside them did not exist yet.
+
+[chapter: The Man Who Counted Teeth]
+
+[image: art/15-antikythera-mechanism/2.jpg | Fragment A, the largest piece, with the outline of its great four-spoked wheel | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive]
+
+The person who changed that was a British physicist turned historian of science, Derek de Solla Price.
+
+Price began studying the mechanism in the 1950s. In 1959 he wrote about it in Scientific American, calling it an ancient Greek computer. Then he spent around twenty years working on it, with help from the Greek radiographer Charalambos Karakalos, who made X-ray images of the fragments. For the first time, researchers could see gears inside the stone-like crust and count their teeth.
+
+In 1974, Price published his conclusions in a long study called Gears from the Greeks. He described twenty-seven gears in the main fragment alone, and he argued that the machine was a calendar computer that modelled the movements of the Sun and Moon.
+
+[fact: Gears from the Greeks | Derek de Solla Price's 1974 study of the mechanism.]
+
+Later research corrected parts of his reconstruction. But he proved the central point beyond doubt. This was a geared astronomical machine, made in the ancient world.
+
+After him came Michael Wright, a curator at the Science Museum in London, who worked with the computer scientist Allan Bromley. They made the first three-dimensional X-ray images of the fragments and spent years building working models. Wright, more than anyone, kept the study alive through the decades when few others were looking.
+
+[chapter: Seeing Inside the Stone]
+
+Then, in 2005, technology finally caught up with the mystery.
+
+A group called the Antikythera Mechanism Research Project, working with the museum in Athens, brought two remarkable machines to the fragments. A team from Hewlett-Packard used a technique called polynomial texture mapping, which photographs a surface lit from many angles, to bring out faint lettering on the fragments' surfaces. And a company called X-Tek Systems brought in a powerful X-ray computed tomography scanner, the same idea as a hospital CT scan, but able to see far finer detail through corroded metal.
+
+[atmos: A dark laboratory, a heavy X-ray scanner glowing softly around a fragment of bronze]
+
+What they found was astonishing.
+
+There were now eighty-two known fragments, up from about twenty in earlier studies. Thirty surviving gears. And text. Thousands of tiny Greek letters, hidden inside the fragments, that nobody had been able to read for two thousand years. The X-rays revealed about two thousand new characters.
+
+[fact: 82 fragments | About a third of the original machine is thought to survive.]
+
+In 2006, the team, led by the astronomer Mike Edmunds and the mathematician Tony Freeth, published their findings in the journal Nature.
+
+[quote: the only thing of its kind | Mike Edmunds, Cardiff University, 2006]
+
+The hidden text turned out to describe what the machine showed and how to read its dials. Researchers today have identified a few thousand characters. Tony Freeth has estimated that the original texts may have held around fifteen thousand. The rest is lost, rusted away, or still at the bottom of the sea.
+
+[chapter: The Hidden Words]
+
+The writing on the mechanism had been noticed from the very start. Within days of the discovery in 1902, people at the museum in Athens were already trying to read the faint Greek letters on the surfaces of the fragments. By early 1903, two Greek scholars, Periklis Rediadis and Ioannis Svoronos, had given the four largest pieces the names they still carry today: fragments A, B, C and D.
+
+[image: art/15-antikythera-mechanism/1.jpg | Fragments A, B, C and D, with the letters still used to name them today | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive]
+
+But most of the text was out of reach. Some letters were worn almost flat. Others were on surfaces that now lie inside the fragments, covered by other layers of corroded bronze, where no camera could see.
+
+The X-ray scans of 2005 changed that. They let researchers look at each hidden layer, one thin slice at a time, and read letters that had been sealed inside the lumps since the ship went down. Combined with the surface images made under shifting light, they added several thousand characters to the known text.
+
+[doc: Where the words are | The front dials ; A calendar of star risings and settings ; The back dials ; The back plate ; The front cover ; The back cover | Inscriptions of the Antikythera mechanism]
+
+In 2016, Alexander Jones, Yanis Bitsakis and their colleagues published the full set of readings in a special issue of the journal Almagest. They grouped the text by where it sat on the machine. Labels on the dials. A star calendar, which listed when certain stars and constellations rise and set through the year. Small notes on the eclipse spiral. And long descriptions on the cover plates, explaining what the displays showed.
+
+It is not literature. It is closer to the labels and the instruction panel of a scientific instrument. But for researchers, those dry words are priceless. They describe parts of the machine whose gears have vanished completely. Without them, nobody could be sure the mechanism showed the planets at all.
+
+The words, in other words, are a blueprint written by the makers themselves, telling us what the machine was meant to do, even where the bronze is gone.
+
+[chapter: A Universe in a Box]
+
+So what did the Antikythera mechanism actually do?
+
+Picture a wooden case, about the size of a large book or a small mantel clock, with bronze dials on the front and back. On the side, a handle or knob. As you turn it, a large four-spoked wheel inside goes round once for every year. From that wheel, train after train of gears carries the motion to the dials.
+
+[list: The front dial | The Sun's place among the stars ; The Moon, and its phase ; The five planets known to the Greeks ; The calendar of the year | 2]
+
+On the front, a dial showed the zodiac and the days of the year. Pointers marked the Sun and the Moon. A small ball, half light and half dark, turned to show the phase of the Moon. And, according to the inscriptions, the front also showed the five planets visible to the naked eye: Mercury, Venus, Mars, Jupiter and Saturn.
+
+The gearing for the Moon is a little masterpiece. The Moon does not move across the sky at a steady speed. It speeds up and slows down as it travels around its tilted, oval path. Ancient astronomers knew this, and the Greek astronomer Hipparchus had described it with a model of circles moving on circles.
+
+[atmos: Small bronze gears turning slowly, one pin sliding in a slot]
+
+The mechanism builds that idea in metal. Two small gears are mounted with their centres just over a millimetre apart, joined by a pin that slides in a slot. As they turn, the Moon's pointer speeds up and slows down, just like the real Moon. And that whole assembly is carried round on a larger gear, so that the pattern itself shifts slowly over the years, as the real Moon's orbit does.
+
+This kind of gearing, wheels riding on other wheels, is called epicyclic gearing. Nobody expected to find it in the ancient world.
+
+[chapter: The Eclipse Machine]
+
+[image: art/15-antikythera-mechanism/7.jpg | A total solar eclipse. The mechanism's back dial warned of eclipses months and years ahead | Photo: NASA/Carla Thomas, NASA image AFRC2017-0233-006]
+
+On the back of the machine were two big spiral dials, one above the other.
+
+The upper spiral was a calendar, based on a cycle of two hundred and thirty-five lunar months. That is almost exactly nineteen years, the period after which the phases of the Moon fall on the same dates of the year again. Ancient Greek calendars used this cycle to keep their months in step with the seasons.
+
+The lower spiral was for eclipses. It followed another cycle, called the saros, two hundred and twenty-three lunar months long, about eighteen years. Babylonian astronomers had discovered that eclipses tend to repeat after this interval. On the mechanism, the dial spirals round four times, divided into two hundred and twenty-three sections, one for every month. Where an eclipse was expected, that month's box carried a mark for it.
+
+[doc: The back dials | Upper spiral: 235 lunar months, about 19 years ; Lower spiral: the saros, 223 months ; Eclipse warnings, month by month ; Small dial: the cycle of the great games | Antikythera mechanism]
+
+There was even a correction. After each saros cycle, eclipses happen about eight hours later in the day. A small extra dial kept track of that, so that the predicted times stayed right.
+
+And then there was the dial that surprises people most. A small dial, following a four-year cycle, named the great games of the Greek world: the Isthmian games, the Pythian games, the Nemean games, the Olympic games, and a smaller festival called the Naa, held at Dodona in north-western Greece.
+
+[list: The games dial | Isthmia ; Pythia ; Nemea ; Olympia ; Naa, at Dodona | 4]
+
+A machine that tells you when the next eclipse is coming, and when the next Olympics start. Science and everyday life, side by side.
+
+[chapter: Clues in the Calendar]
+
+Every machine carries the fingerprints of the people who made it. For the Antikythera mechanism, one of the strongest clues is in the calendar.
+
+The months named on the upper back dial are not the months of Athens. Researchers have shown that they match calendars used in the Corinthian world, Corinth and the cities it founded. Among Corinth's colonies were places in north-western Greece and, most famously, Syracuse in Sicily.
+
+[map: 37.08, 15.29, 600 | Syracuse, Sicily | 37.94, 22.93, Corinth]
+
+Syracuse was the home of Archimedes, the greatest engineer of the ancient world. He died in 212 BC, when Roman forces under the general Marcellus captured the city.
+
+Centuries later, the Roman writer Cicero described a remarkable object. He wrote that Marcellus took only one thing for himself from the plunder of Syracuse: a sphere made by Archimedes that showed the motions of the Sun, the Moon and the planets.
+
+[atmos: An ancient Greek workshop by lamplight, scrolls and bronze tools on a table]
+
+Could the Antikythera mechanism be connected to Archimedes? Some researchers, including Tony Freeth, think the idea for such machines may well go back to him. Others, including the historian of astronomy Alexander Jones, are not convinced, and argue that the story in Cicero cannot simply be read as a description of this device. Even researchers who favour a link to Archimedes do not think this is the very sphere that Marcellus took.
+
+There is another candidate: the island of Rhodes. In the second and first centuries BC, Rhodes was a centre of astronomy. Hipparchus worked there, and later the philosopher Posidonius ran a school there. The inscriptions also name a festival called the Halieia, which was celebrated on Rhodes.
+
+So the truth may be a mix: a design tradition that began in one part of the Greek world, and a machine made somewhere else. We do not know.
+
+[chapter: How Old Is It?]
+
+[image: art/15-antikythera-mechanism/3.jpg | Fragment A seen from the other side, crusted with corrosion | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive]
+
+If the ship sank around seventy to fifty BC, the mechanism must be older than that. But how much older?
+
+The eclipse dial offers a clue. The pattern of eclipses on the spiral only fits the real sky for a particular stretch of time. In 2014, researchers studying that pattern concluded that the eclipse sequence began in the late third century BC. The historian of astronomy James Evans and his colleagues placed the start in 205 BC. Alexander Jones and others put it at the twelfth of May, 204 BC.
+
+[timeline: 212 BC - Archimedes dies at Syracuse ; 205 to 204 BC - Proposed start of the eclipse dial ; About 70 to 50 BC - The ship sinks ; 1900 - Sponge divers find the wreck ; 1902 - A gear is noticed]
+
+That does not necessarily mean the machine was built then. The eclipse cycle could have been calculated from older records. Estimates for when the machine itself was made range from about 200 BC to the middle of the second century BC.
+
+In 2022, a team led by Aristeidis Voulgaris proposed a very specific start date, the twenty-second of December, 178 BC, pointing to an unusual cluster of events around that day, including an eclipse and the winter solstice. The paper was posted online before peer review, and other experts were sharply critical. Alexander Jones noted that this date would put one of the calendar's months, linked to the grape harvest, in February.
+
+[quote: not a particularly good month for ripe grapes | Alexander Jones, quoted by Live Science, 2022]
+
+The age of the machine remains open. But every serious estimate puts it more than two thousand years ago.
+
+[chapter: A Model of the Cosmos]
+
+[image: art/15-antikythera-mechanism/4.jpg | Fragment C, with the remains of a round dial | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive]
+
+One great puzzle remained. The inscriptions say the front of the machine showed the planets. But almost all of the gearing for the planets is missing. So how did it work?
+
+In March 2021, a team at University College London led by Tony Freeth published a new reconstruction in the journal Scientific Reports. They used clues from every source they could find: the surviving gears, the X-ray scans, and the text on the back cover, which describes the cosmos display in detail, with the planets shown by marker beads on rings.
+
+Two numbers inscribed on the front cover were vital. One was four hundred and sixty-two years, a cycle for Venus. The other was four hundred and forty-two years, a cycle for Saturn. In four hundred and sixty-two years, Venus completes almost exactly two hundred and eighty-nine of its cycles as seen from Earth. In four hundred and forty-two years, Saturn completes four hundred and twenty-seven. These are remarkably accurate cycles, and nobody knows exactly how the Greeks worked them out.
+
+[fact: 462 and 442 years | Cycles for Venus and Saturn, inscribed on the mechanism's front cover.]
+
+Using those numbers, and a method of calculation known from ancient Greek mathematics, the team designed compact gear trains for every planet that would fit inside the space available in the real fragments.
+
+[quote: Ours is the first model that conforms to all the physical evidence | Tony Freeth, UCL News, 2021]
+
+But the team was honest about what they did not know. Could their design actually be built with ancient techniques? Some parts, such as a set of nested tubes carrying the outputs to the front dial, would be a real challenge. Their model is a strong reconstruction, not a photograph of the past.
+
+[chapter: Three Hundred and Fifty-Four Holes]
+
+The research has not stopped. In June 2024, two astronomers at the University of Glasgow brought an unexpected tool to the mechanism: the statistics they use to search for gravitational waves, the ripples in space-time detected by LIGO.
+
+Their target was a broken ring on the front of the machine, the calendar ring, which had small holes drilled around it. Only part of the ring survives, so nobody knew how many holes it had in total. An earlier study by Chris Budiselic and colleagues in 2020 had suggested somewhere between three hundred and forty-seven and three hundred and sixty-seven.
+
+[atmos: A ring of tiny drilled holes in corroded bronze, lit from the side]
+
+Graham Woan and Joseph Bayley analysed the precise positions of the surviving holes. Their conclusion: the ring most likely had three hundred and fifty-four holes. That is the number of days in a lunar year, twelve months of the Moon. They found it hundreds of times more probable than a ring of three hundred and sixty holes, and far more likely than three hundred and sixty-five, the Egyptian calendar's year.
+
+[fact: 354 holes | Glasgow's 2024 estimate: a lunar calendar, not a solar one.]
+
+Their work also showed just how carefully the holes had been made. The ring's radius was about seventy-seven millimetres, and the holes were placed with an average radial variation of only about three hundredths of a millimetre. Someone, two thousand years ago, was working to a precision that would impress a modern watchmaker.
+
+[chapter: Did It Even Work?]
+
+And yet, in 2025, a very different question was raised.
+
+On the first of April 2025, two researchers from Argentina, Esteban Guillermo Szigety and Gustavo Francisco Arenas, posted a study online. The mechanism's gear teeth are triangular, not the carefully curved shapes used in modern gears. The researchers built a computer simulation to test how the machine would behave.
+
+They found that the triangular shape on its own caused only small errors. The bigger problem was the manufacturing errors that earlier researchers had measured: gears that were not perfectly round, teeth that were not perfectly spaced. With errors that large, their simulation suggested the gears would tend to jam or slip out of mesh. According to reports on the study, the machine could be cranked only about four months into the future before it stuck.
+
+[doc: The 2025 simulation | Triangular teeth alone: small errors ; Measured manufacturing errors: too large ; Result: frequent jamming in the model ; About four months of cranking before it stuck | arXiv, April 2025]
+
+Was it, then, a beautiful machine that never worked?
+
+The authors themselves warn against that conclusion. They describe their results as speculative. The measurements of the gears come from CT scans of corroded, distorted fragments that have spent two thousand years under the sea, and the scans can only show so much detail. Their conclusion is an either-or: either the mechanism never worked properly, or the real errors were smaller than the measurements suggest.
+
+The Glasgow study points the other way. A maker who could space holes to within a few hundredths of a millimetre may well have cut better gears than the corroded remains now show. The question is open, and it is one of the most interesting in the whole story.
+
+[chapter: The Wreck Is Still Talking]
+
+[image: art/15-antikythera-mechanism/6.jpg | Bronze arms and feet from broken statues, raised from the Antikythera wreck | Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate V, public domain, Internet Archive]
+
+Meanwhile, the sea floor at Antikythera keeps giving up its secrets.
+
+In 1976, Jacques-Yves Cousteau's ship Calypso returned to the wreck, using a vacuum pipe and a small submersible to recover more objects. From 2014, new expeditions with modern diving technology began mapping the site and excavating again.
+
+In August 2016, archaeologists from the Hellenic Ministry of Culture and Sports and the Woods Hole Oceanographic Institution recovered human remains from the wreck: a skull, a jaw with teeth, and bones from the arms, legs and ribs, most likely of a young man. He had lain there for more than two thousand years.
+
+[quote: We think he was trapped in the ship when it went down. | Brendan Foley, Woods Hole Oceanographic Institution, 2017]
+
+He is a reminder that this was not only a cargo of treasures. It was a ship with a crew, lost in a storm, very much like the one that would bring the sponge divers to the same island almost two thousand years later.
+
+And in 2024, the Greek Ministry of Culture announced that divers working with the Swiss School of Archaeology in Greece had found the remains of a second ancient shipwreck, about two hundred metres from the first. In the same season, they raised a larger than life-size marble head of a bearded man, identified as Hercules, which may belong to a headless statue found by the sponge divers in 1900.
+
+[list: The wreck since 1900 | 1976: Cousteau's Calypso ; 2014: new excavations begin ; 2016: human remains recovered ; 2024: a second wreck nearby |]
+
+About two thirds of the mechanism is still missing. Somewhere, perhaps under the sand, perhaps dissolved into the sea long ago, are the rest of its gears and the rest of its words.
+
+[chapter: A Thousand Years of Silence]
+
+Here is the strangest part of the whole story. After the Antikythera mechanism, the trail goes cold.
+
+Ancient writers mention devices that modelled the heavens. Cicero's account of the sphere of Archimedes is one. But no other ancient machine with gearing like this has ever been found. Not one.
+
+[atmos: An empty museum hall at night, a single glass case lit in the dark]
+
+The next geared astronomical device we know of comes from the Byzantine world, around AD 600: a sundial with a small set of gears. It is far simpler. After that, you have to wait until medieval Europe, and the great astronomical clocks of the fourteenth century, to find machines that start to compare.
+
+[timeline: About 200 to 100 BC - The Antikythera mechanism is made ; About AD 600 - A simpler Byzantine geared sundial ; 1300s - Astronomical clocks in medieval Europe ; 1902 - The mechanism is recognised]
+
+Why would such a skill disappear? One likely reason is that bronze was valuable. Old, broken instruments could be melted down and the metal used again. Knowledge lived in workshops, passed from master to apprentice, and when a workshop closed, the knowledge could close with it. Most ancient books were lost too. We have the names of many Greek engineers, and very few of their writings.
+
+The only reason this machine survived is that it sank. The sea that destroyed it also kept it, locked inside a crust of corrosion, out of reach of anyone who might have melted it down.
+
+It is a sobering thought. If one ship had not been caught in a storm, we would have no idea that machines like this ever existed. How much else did the ancient world know, that left no wreck behind?
+
+[chapter: The Verdict]
+
+So what do we really know about the Antikythera mechanism?
+
+Here is what is proven. It is real, and it is ancient. It came from a ship that sank around seventy to fifty BC. It was a hand-cranked geared machine that modelled the movement of the Sun and the Moon, showed the Moon's phase, predicted eclipses on an eighteen-year cycle, tracked a nineteen-year calendar and the four-year cycle of the great games. Its inscriptions say it also showed the five known planets. And its makers used gearing that, as far as we know, does not appear again for more than a thousand years.
+
+[list: What we know | Ancient, from a wreck of about 70 to 50 BC ; Predicted eclipses and Moon phases ; Tracked the Sun, Moon and planets ; Followed a lunar calendar ; Nothing comparable for a thousand years |]
+
+Here is what is still uncertain. Who built it, and where: Syracuse, Rhodes, or somewhere else. When it was made. Exactly how its planetary display was geared. And whether it worked smoothly, or jammed every few months.
+
+[quote: Nothing of comparable technological sophistication is known anywhere in the world | Tony Freeth, Scientific American, 2009]
+
+That last part is the real mystery. Not that it is impossible. It is not. The mechanism was built by people with the mathematics, the astronomy and the craftsmanship of their time. The mystery is that it is alone. A machine this refined cannot have been the first of its kind. There must have been earlier versions, a tradition, workshops, apprentices. Almost all of it has vanished.
+
+[atmos: A single bronze gear resting on dark sand under shallow water]
+
+[title]
+
+My own verdict is this. The Antikythera mechanism was not a one-off miracle. It was the surviving tip of a lost tradition of Greek engineering, most likely rooted in the Corinthian world and the ideas of Archimedes, and built to be shown, taught from and admired. Did it keep perfect time? Probably not. Neither did the first mechanical clocks. But someone, more than two thousand years ago, looked at the sky, turned it into numbers, and turned those numbers into bronze. The only reason we know is that a storm sank one ship, and another storm, two thousand years later, sent a crew of sponge divers to find it.
+
+What do you think? Was the Antikythera mechanism a working instrument, a teaching model, or a beautiful object that never quite worked? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

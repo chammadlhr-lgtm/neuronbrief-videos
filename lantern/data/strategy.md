@@ -57,6 +57,25 @@ Score = 60% x (views/day / best views/day) + 40% x (avg view % / best). Views: Y
 
 Channel median views/day (48h+ episodes): 2.78. Channel: 0 subscribers, 291 total views.
 
+## Scoreboard, 2026-12-26 17:47 UTC (episodes at least 48 h old; 13 and 14 too new)
+
+Score = 60% x (median views/day / best) + 40% x (avg view % / best). Views: YouTube Data API. Avg view %: YouTube Analytics 13-26 Dec.
+
+| Category | Eps | Views/day (median) | Avg view % | Score |
+|---|---|---|---|---|
+| space signal | 08 | 4.4 | 37.46 | 0.83 |
+| lost history | 09 | 5.0 | 17.31 | 0.74 |
+| unbreakable code | 07,11,12 | 3.5 | 17.31 | 0.56 |
+| serial killer true crime | 10 | 2.4 | 31.65 | 0.54 |
+| expedition disaster | 01 | 2.1 | 24.97 | 0.45 |
+| aviation disappearance | 02 | 2.2 | 21.13 | 0.43 |
+| heist / outlaw | 06 | 0.2 | 50.08 | 0.42 |
+| unidentified person | 05 | 0.2 | 50.29 | 0.42 |
+| isolated vanishing | 03 | 0.8 | 34.01 | 0.37 |
+| ghost ship | 04 | 0.2 | 1.88 | 0.04 |
+
+Channel median views/day (48h+ episodes): 2.15. 07 Voynich 21.5/day (10x median, streak already used for eps 11-13). Channel: 0 subscribers, 345 total views.
+
 ## Decision log
 - 2026-12-22: STREAK (CLAUDE.md growth rule): 07 Voynich >= 3x median views/day. Next 3 new episodes = 'unbreakable code' (new cases). Ep 11 = Kryptos (CIA sculpture K4; 2025 archive find, $962,500 auction, Paradigm 2026). Streak episodes left after 11: 2 (eps 12, 13).
 - Next signals for rotation after the streak: space signal (08), lost history (09), expedition disaster (01).
@@ -65,3 +84,4 @@ Channel median views/day (48h+ episodes): 2.78. Channel: 0 subscribers, 291 tota
 - 2026-12-24: Ep 13 uploaded (vjM0IDccPLI), thumbnail set. Teaser skipped today: Zapier budget (Used 76 + 2 would push Projected over 95).
 - 2026-12-25: Rotation (window to 28 Dec). Ep 14 = Fast radio bursts (space signal, second-best score; Lorimer 2007, perytons/microwave ovens 2015, FRB 121102, CHIME, 16.35-day FRB 180916, SGR 1935 2020, dead-galaxy FRB 2025, RBFLOAT 2025, FRB 20240304B and FAST binary 2026). Next (ep 15): lost history or unbreakable code; from 28 Dec unbreakable code about 2 of every 3 days. Teaser skipped: Zapier budget (Used 77 + 2 would push Projected over 95).
 - 2026-12-25: Ep 14 uploaded (PNsDjmGjJNE) after one 429 throttle and a 30-minute wait; processed, 31:23; thumbnail set.
+- 2026-12-26: Rotation (window to 28 Dec). Ep 15 = Antikythera mechanism (lost history, second-best score after space signal, which ep 14 just covered; 1900 sponge divers, Stais 1902, Price 1974, 2005 CT, Nature 2006, UCL 2021 cosmos model, Glasgow 2024 354-hole ring, 2025 jamming simulation, 2016 skeleton and 2024 second wreck). Next (ep 16): unbreakable code or space signal; from 28 Dec best category about 2 of every 3 days. Teaser skipped: Zapier budget (Used 80 + 2 would push Projected over 95).

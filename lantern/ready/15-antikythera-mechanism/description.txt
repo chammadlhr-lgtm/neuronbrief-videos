@@ -1,0 +1,52 @@
+In 1900, sponge divers sheltering from a storm found an ancient shipwreck off a tiny Greek island. Among the statues they brought up was a corroded lump of bronze about the size of a shoebox. Two years later, someone noticed a gear wheel inside it. It turned out to be a hand-cranked machine that predicted eclipses and tracked the Sun, the Moon and the planets, more than two thousand years ago. Nothing of its kind is known for over a thousand years afterwards. This is the full story of the Antikythera mechanism, including the newest research that asks whether it ever worked at all.
+
+Chapters:
+0:00 Intro
+1:30 The Storm
+3:09 The Gear in the Rock
+4:37 The Man Who Counted Teeth
+6:10 Seeing Inside the Stone
+7:50 The Hidden Words
+10:00 A Universe in a Box
+11:48 The Eclipse Machine
+13:32 Clues in the Calendar
+15:34 How Old Is It?
+17:16 A Model of the Cosmos
+19:07 Three Hundred and Fifty-Four Holes
+20:40 Did It Even Work?
+22:31 The Wreck Is Still Talking
+24:20 A Thousand Years of Silence
+25:59 The Verdict
+
+Sources and further reading:
+- D. J. de Solla Price (1974). Gears from the Greeks: The Antikythera Mechanism, a Calendar Computer from ca. 80 B.C. Transactions of the American Philosophical Society.
+- T. Freeth, Y. Bitsakis, X. Moussas et al. (2006). Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism. Nature 444, 587-591.
+- Cardiff University via ScienceDaily (2006). Ancient Greek computer (Antikythera Mechanism research, Mike Edmunds and Tony Freeth).
+- T. Freeth (2009). Decoding an Ancient Computer. Scientific American, December 2009.
+- A. Jones, Y. Bitsakis et al. (2016). The Inscriptions of the Antikythera Mechanism, general preface. Almagest 7.1 (NYU archive).
+- T. Freeth et al. (2021). A Model of the Cosmos in the ancient Greek Antikythera Mechanism. Scientific Reports. UCL News: Experts recreate a mechanical Cosmos for the world's first computer.
+- T. Freeth (2022). An Ancient Greek Astronomical Calculation Machine Reveals New Secrets. Scientific American.
+- Live Science (2022). Antikythera mechanism start date claim (A. Voulgaris et al., arXiv) and response by Alexander Jones.
+- University of Glasgow (27 June 2024). Gravitational wave researchers cast new light on Antikythera mechanism mystery (G. Woan and J. Bayley, Horological Journal).
+- E. G. Szigety and G. F. Arenas (1 April 2025). The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism. arXiv:2504.00327.
+- Live Science (2025). Mysterious Antikythera Mechanism may have jammed constantly; Archaeology Magazine (15 April 2025). New Study Suggests Antikythera Mechanism Had Design Flaws.
+- Smithsonian Magazine. Decoding the Antikythera Mechanism, the First Computer (Jo Marchant).
+- History.com (Jesse Greenspan). Secrets of the Antikythera Mechanism.
+- Linda Hall Library, Scientist of the Day. The Antikythera Mechanism (Valerios Stais, 17 May 1902; Derek de Solla Price).
+- Smarthistory. The Antikythera Shipwreck (excavations of 1900-1901, 1976 and 2014).
+- Woods Hole Oceanographic Institution, Oceanus (2017). Ancient Skeleton Discovered (Brendan Foley; Hellenic Ministry of Culture and Sports).
+- Greek Reporter (1 July 2024). Second ancient shipwreck discovered at Antikythera (Greek Ministry of Culture, Swiss School of Archaeology in Greece).
+- Cicero. De Re Publica, Book I (on the sphere of Archimedes taken by Marcellus; public domain).
+- J. N. Svoronos (1908). Das Athener Nationalmuseum, plates (public domain, Internet Archive).
+- Wikipedia. Antikythera mechanism; Antikythera wreck (overview only).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate X, public domain, Internet Archive
+- Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate I, public domain, Internet Archive
+- Photo: NASA/Carla Thomas, NASA image AFRC2017-0233-006
+- Photo: J. N. Svoronos, Das Athener Nationalmuseum (1908), plate V, public domain, Internet Archive
+- Thumbnail: fragment A of the Antikythera mechanism, from J. N. Svoronos, Das Athener Nationalmuseum (Athens, 1908), plate X (photograph of the National Archaeological Museum fragments). Public domain, Internet Archive: archive.org/details/SVORONOSN.DASATHENERARCHAEOLOGICALMUSEUMA1908PLATESPdf
+
+#AntikytheraMechanism #AncientComputer #AncientGreece #AntikytheraShipwreck
