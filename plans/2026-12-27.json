@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-27",
+ "formats": [
+  "A"
+ ],
+ "format_note": "override A (strategy.json); series part 6 told with the Vaibhav reel pattern; slots 2-3 off (growth rules)",
+ "competitor_top5": [
+  {
+   "title": "This Indian Dev Built \"TrainRadar\" in ONE Night Using GPT-6.3 Astra! 👀",
+   "channel": "Vaibhav Sisinty",
+   "age": "<1 day",
+   "note": "person-built tool pattern"
+  },
+  {
+   "title": "This Electric Comb Regrew 98% of Hair in 28 Days! (The Catch Is Huge) 🚨",
+   "channel": "Vaibhav Sisinty",
+   "age": "3 days",
+   "note": "object + number + catch"
+  },
+  {
+   "title": "OpenAI Caught Their AIs Getting Married",
+   "channel": "AstroKobi",
+   "age": "6 days",
+   "note": "agents-wedding story, covered by many"
+  },
+  {
+   "title": "How I Made This Game Using Only AI",
+   "channel": "Dhruv Rathee Shorts",
+   "age": "5 days",
+   "note": "build-with-AI"
+  },
+  {
+   "title": "Someone Just Recreated ChatGPT Skydive… FOR FREE!",
+   "channel": "Vaibhav Sisinty",
+   "age": "2 days",
+   "note": "feature + free twist"
+  }
+ ],
+ "competitor_patterns": "Winners: a named builder/person + concrete outcome, a free twist, '(The Catch Is Huge)'; viral weird story (AI agents wedding) copied across languages. View counts not pulled this run (search ordered by viewCount, last 7 days).",
+ "hit_check": {
+  "baseline_median": "~16 (last 18 Shorts >=48h old: 2..769)",
+  "threshold": "~48",
+  "checked": "Shorts posted 21-25 Dec (12,3,5,9,8 views)",
+  "new_hits": [],
+  "note": "No new hit. Under-half-baseline streak continues (21-26 Dec): topic/hook kind changed today to the owner's 27 Dec real-person reel pattern; posting time unchanged."
+ },
+ "story_finds": [
+  {
+   "line": "North Korean 'FaceStealer' ring used ChatGPT, Claude, Gemini and Grok; FBI ties it to $400M+ and 1,400+ victims (WSJ, 26 Dec)",
+   "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft"
+  },
+  {
+   "line": "BBVA will bar customers from sharing passwords with AI agents from 24 Feb 2027",
+   "url": "https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents"
+  },
+  {
+   "line": "Vaibhav: Indian dev built 'TrainRadar' in one night (already covered by him; skip same angle)",
+   "url": "https://www.youtube.com/watch?v=yarv85T58oU"
+  }
+ ],
+ "budget": {
+  "used": 82,
+  "projected": 95,
+  "note": "Short uploads (95 not over 95). Zapier IG/FB posts skipped: Used+2 would push Projected to 97 (>95); free Cross-post Action request written."
+ },
+ "packages": [
+  {
+   "slot": 1,
+   "format": "A",
+   "topic_slug": "elad-ai-drug-giant",
+   "series_part": 6,
+   "topic_choice": "Series part 6 (strategy.json series), told with the Vaibhav reel pattern (owner 27 Dec): lead with a real person (GitLab co-founder Sid Sijbrandij using AI on his own cancer), then Gil's prediction.",
+   "personal_stakes": "Your family's cancer care and your own medical data: could AI + your data be normal care, or only for the rich? Hard number 30 TB (his public data) on the cover.",
+   "hooks": {
+    "tension": [
+     "His doctor had nothing left to recommend. So GitLab's co-founder turned AI on his own cancer.",
+     "Out of options, a tech founder made his cancer a data project.",
+     "The cancer came back after surgery, radiation and chemo. Then he opened ChatGPT."
+    ],
+    "counterintuitive": [
+     "The best cancer tool in this story wasn't a new drug. It was his own data.",
+     "A software founder ran his cancer like a startup, and it may have worked.",
+     "He didn't wait for a trial. He built his own lab."
+    ],
+    "feeling": [
+     "If you've ever felt doctors gave up too early, watch this.",
+     "You know that helpless feeling when the options run out? He refused it.",
+     "Ever wished you could see your own medical data? He published thirty terabytes of it."
+    ],
+    "open_loop": [
+     "Thirty terabytes of data, one AI, and a result he still won't call a cure.",
+     "He tried a ladder of experimental treatments. Wait for what he says now.",
+     "There's a catch at the end of this cancer story, and it's huge."
+    ]
+   },
+   "hook": "His doctor had nothing left to recommend. So GitLab's co-founder turned AI on his own cancer.",
+   "cover_text": {
+    "tag": "PART 6/8 · AI 2027",
+    "setup": "OUT OF OPTIONS, GITLAB / FOUNDER FED AI",
+    "hero": "30 TB",
+    "sub": "OF HIS OWN CANCER DATA",
+    "sticker": "DID IT WORK?"
+   },
+   "cover_accents": {
+    "hero": "30 TB",
+    "accent": "DID IT WORK?"
+   },
+   "title": "GitLab Founder Used ChatGPT on His Own Cancer (The Catch) 🤯",
+   "beats": [
+    "His doctor had nothing left to recommend. So GitLab's co-founder turned AI on his own cancer.",
+    "Sid Sijbrandij had osteosarcoma, a rare bone cancer, in his spine.",
+    "Surgery, radiation, chemo. Then it came back.",
+    "So he ran it like a startup. Step one: test everything.",
+    "DNA, RNA, single-cell sequencing, blood tests every month.",
+    "Over thirty terabytes of his own data. And he made it public.",
+    "Step two: ChatGPT helped clean the data and connect the dots. Experts checked every idea.",
+    "Step three: pick the next treatment, measure, repeat.",
+    "The result? He reports no evidence of disease for over a year.",
+    "The catch: he says he's not cured. And he calls it very expensive.",
+    "Part six of Elad Gil's 2027 predictions: the biggest drug company in ten years will be a full-stack AI company.",
+    "My take: this playbook should be normal care, not a perk for the rich.",
+    "Would you give your medical data to an AI? Yes or no.",
+    "Part seven tomorrow: startups hitting a billion dollars in two years.",
+    "Follow for one AI story a day, explained."
+   ],
+   "pov_drafts": {
+    "precise": "My take: the data loop, not one magic drug, is the part worth copying.",
+    "confident": "My take: this is where cancer care is heading.",
+    "strong": "My take: this playbook should be normal care, not a perk for the rich."
+   },
+   "retention_notes": [
+    "B1 hook: who + stakes + AI in one line; keep.",
+    "B2 risk: name + disease is setup with no payoff; cut to 'rare bone cancer, in his spine' to keep stakes.",
+    "B3 'Then it came back' = tension; kept short.",
+    "B4 'ran it like a startup' = twist promise pulls to steps.",
+    "B5 list could drag: kept to 4 quick items with on-screen icons.",
+    "B6 number with stakes: 30 TB + 'made it public' twist.",
+    "B7 risk: sounds like AI replaced doctors; added 'Real experts checked every idea' (true and honest).",
+    "B8 short loop beat to keep pace.",
+    "B9 payoff of the open loop ('The result?').",
+    "B10 catch lands right after the payoff to avoid a soft middle.",
+    "B11 risk: series context mid-video can feel like filler; tied to drug-company prediction = bigger stakes.",
+    "B12 opinion strong enough to disagree with.",
+    "B13 answerable yes/no.",
+    "B14 specific next-part promise."
+   ],
+   "word_count": 178,
+   "visual_plan": [
+    {
+     "beat": 0,
+     "text": "cover: PART 6/8 · AI 2027 / OUT OF OPTIONS, GITLAB FOUNDER FED AI / 30 TB / OF HIS OWN CANCER DATA / sticker DID IT WORK?",
+     "graphic": "glowing data drive stack labelled 30 TB with DNA helix, arrow"
+    },
+    {
+     "beat": 1,
+     "text": "RARE BONE CANCER / IN HIS SPINE",
+     "graphic": "spine column with one red glowing vertebra circled"
+    },
+    {
+     "beat": 2,
+     "text": "SURGERY / RADIATION / CHEMO / THEN IT CAME BACK",
+     "graphic": "3 green checks then red warning triangle"
+    },
+    {
+     "beat": 3,
+     "text": "RUN IT LIKE / A STARTUP / STEP 1: TEST EVERYTHING",
+     "graphic": "step 1 badge + flask"
+    },
+    {
+     "beat": 4,
+     "text": "DNA · RNA / SINGLE-CELL / MONTHLY BLOOD TESTS",
+     "graphic": "4 icon tiles"
+    },
+    {
+     "beat": 5,
+     "text": "30+ TB / OF HIS OWN DATA / MADE PUBLIC",
+     "graphic": "drive stack with open padlock"
+    },
+    {
+     "beat": 6,
+     "text": "STEP 2: AI CLEANS / + CONNECTS DOTS / EXPERTS CHECK",
+     "graphic": "chat bubble -> dots network -> checklist"
+    },
+    {
+     "beat": 7,
+     "text": "STEP 3: PICK / MEASURE / REPEAT",
+     "graphic": "circular loop arrows"
+    },
+    {
+     "beat": 8,
+     "text": "THE RESULT? / NO EVIDENCE / OF DISEASE / 1+ YEAR",
+     "graphic": "big green check"
+    },
+    {
+     "beat": 9,
+     "text": "THE CATCH: / NOT 'CURED' / VERY EXPENSIVE",
+     "graphic": "red price tag $$$"
+    },
+    {
+     "beat": 10,
+     "text": "GIL PREDICTS: / BIGGEST DRUG CO. / IN 10 YEARS = / FULL-STACK AI",
+     "graphic": "pill + chip, rising bar"
+    },
+    {
+     "beat": 11,
+     "text": "MY TAKE: / NORMAL CARE, / NOT A PERK / FOR THE RICH",
+     "graphic": "balance scale"
+    },
+    {
+     "beat": 12,
+     "text": "YOUR MEDICAL DATA / TO AN AI? / YES OR NO",
+     "graphic": "YES / NO buttons"
+    },
+    {
+     "beat": 13,
+     "text": "PART 7 TOMORROW / $1B IN 2 YEARS",
+     "graphic": "rocket bar to $1B"
+    },
+    {
+     "beat": 14,
+     "text": "FOLLOW / ONE AI STORY A DAY",
+     "graphic": "follow button"
+    }
+   ],
+   "caption": "GitLab's co-founder used ChatGPT and 30+ TB of his own data to fight his cancer.\nPart 6 of investor Elad Gil's AI 2027 predictions: how Sid Sijbrandij ran his cancer like a startup, the 3-step AI loop, and the catch.\nGil predicts the biggest drug company in 10 years will be a full-stack AI company. My take on who gets this kind of care. Part 7 tomorrow: startups hitting $1B in two years. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you give your medical data to an AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://cancerletter.com/?p=89867\nhttps://academy.openai.com/public/blogs/sid-sijbrandij-chatgpt-cancer-research\nhttps://registry.opendata.aws/sid-osteosarc/\nhttps://www.chaincatcher.com/en/article/2314216\n#AIHealthcare #ChatGPT #AINews #Shorts\nWould you give your medical data to an AI? Yes or no.",
+   "tags": [
+    "Sid Sijbrandij",
+    "GitLab founder",
+    "ChatGPT cancer",
+    "AI cancer treatment",
+    "osteosarcoma",
+    "AI healthcare",
+    "Elad Gil",
+    "AI 2027",
+    "AI drug discovery",
+    "personalized medicine",
+    "ChatGPT",
+    "Chat GPT",
+    "AI news",
+    "Gitlab",
+    "Shorts"
+   ],
+   "original_angle": "Not a news read: explains the 3-step loop (test everything, AI-assisted synthesis with expert review, pick-measure-repeat), adds the honest catch (not cured, very expensive) and an opinion that this should be normal care; ties it to Gil's full-stack AI pharma prediction.",
+   "competitor_insight": "Vaibhav Sisinty's top Shorts lead with a real person + concrete outcome + '(The Catch Is Huge)'; competitors this week ride OpenAI agents-wedding and Skydive; nobody in the check covered Sijbrandij.",
+   "fact_check": "PASS. Doctor 'nothing left he could recommend', osteosarcoma of thoracic spine, >30 TB public data, 'no evidence of disease for over a year', 'I do not say I am cured', 'very expensive endeavor' = Sijbrandij's own Cancer Letter essay. Surgery/radiation/chemo then recurrence, ChatGPT helped normalize data + glue code + synthesis, expert review loop, monthly blood tests, DNA/RNA/single-cell = OpenAI Academy (6 Aug 2026). Dataset contents = AWS Open Data registry. Gil prediction (largest biopharma by market value in 10 yrs = full-stack AI pharma) + Sijbrandij mention = ChainCatcher write-up; framed as Gil's prediction. 'Turned AI on his own cancer' = ChainCatcher/OpenAI Academy. Part 7 topic from strategy.json series.",
+   "sources": [
+    "https://cancerletter.com/?p=89867",
+    "https://academy.openai.com/public/blogs/sid-sijbrandij-chatgpt-cancer-research",
+    "https://registry.opendata.aws/sid-osteosarc/",
+    "https://www.chaincatcher.com/en/article/2314216"
+   ],
+   "status": "planned"
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "north-korea-facestealer-4-chatbots",
+  "title": "North Korea Used 4 AI Chatbots to Steal $400M?",
+  "hook": "North Korean hackers used four US chatbots in a ring the FBI ties to over 400 million dollars.",
+  "cover_text": {
+   "tag": "AI NEWS",
+   "hero": "$400M",
+   "sticker": "YOUR WALLET NEXT?"
+  },
+  "key_facts": "Per WSJ via aiweekly 26 Dec: FaceStealer ring used ChatGPT, Claude, Gemini, Grok; FBI ties >$400M, >1,400 victims. Needs primary/WSJ confirmation before use.",
+  "sources": [
+   "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft"
+  ],
+  "status": "backup_unverified"
+ },
+ "doc_url": null
+}
