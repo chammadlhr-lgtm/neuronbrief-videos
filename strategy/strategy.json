@@ -64,14 +64,14 @@
   "uploads_paused_until": null,
   "monthly_upload_cap": 90,
   "learnings": [
-    "Still a small sample: 12 videos are 48h+ old (A 8, C 2, B 1, legacy 1; D and E untested). Scores A 75, C 40, B 35, but B and C rest on 1-2 videos each. 0 subscribers from 1,212 lifetime views.",
-    "Stakes questions (A) lead reach: median 30.5 views vs 12 (B) and 8 (C). The best A Shorts put a hard number from a named test on the cover (1 in 17 = 200 views, 30 in 100 = 54).",
-    "A hook without a number at frame 0 flops even in format A: Tetris ('Can Tetris stop an AI hacker?') got 10 views and 25% average view; B's opener kept only 11%.",
-    "Pending breakout: 'Can AI Read Your PIN From Your Thumb? It Got 4 of 5' reached 763 views in ~32h, about 35x the 22-view median. Personal-device stakes (your phone, your PIN) plus an 'X of Y' hero beat abstract lab tests; slot 1 should log it as a hit once it is 48h old.",
-    "Series start looks healthy: Elad Gil Part 1/8 got 96 views in ~8h, above any non-hit Short at that age.",
-    "Watching is not the problem, following is: average view 25-85% (one 203% loop) but 0 subscribers gained on any video. Every ending must promise a specific next part."
+    "Sample (28 Dec): 18 Shorts are 48h+ old: A 15, C 2, B 1 (+1 legacy); D and E still untested because only slot 1 runs. Scores A 75, C 40, B 35, but B and C rest on 1-2 videos. 0 subscribers from 1,398 lifetime views.",
+    "Format A leads reach (median 23 views vs 14 B, 9 C) but its spread is huge: 3 to 769 views. The topic, not the format, decides the result.",
+    "Distribution stalled after 20 Dec: the 6 Shorts from 21-26 Dec got 3-12 views each (median 8) vs 137 and 769 for the two before. Abstract predictions and 'is your X next?' questions (Elad parts 2-5, wedding agents, SSN) all flopped; this backs the owner's 27 Dec switch to concrete person/object stories.",
+    "What the 3 winners share: a personal device or a hard test result shown as a ratio on the cover ('4 OF 5' PINs 769, '1 in 17' unsafe code 200, '99%' users 137). Weak first second kills even good topics: the wedding Short kept 14% average view (6 s) and got 3 views.",
+    "89% of views (1,250 of 1,398 in 90 days) come from the Shorts feed; search adds 85. Feed tests decide everything, so frame 0 and the first line matter more than titles.",
+    "Watching is not the problem, following is: average view 45-55% on most Shorts and 0 subscribers on any video. Endings now promise a specific next part; keep testing that and a pinned comment question."
   ],
-  "last_review": "2026-12-21",
+  "last_review": "2026-12-28",
   "zapier_free_until": "2027-01-05T17:00:00Z",
   "monthly_task_budget": 95,
   "competitor_notes": [],
