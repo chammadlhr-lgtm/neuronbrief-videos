@@ -249,7 +249,9 @@
     "https://registry.opendata.aws/sid-osteosarc/",
     "https://www.chaincatcher.com/en/article/2314216"
    ],
-   "status": "planned"
+   "status": "ready_not_posted",
+   "video_path": "videos/2026-12-27-s1-elad-ai-drug-giant.mp4",
+   "upload_error": "Zapier YouTube upload_video returned 429 Too Many Requests 4 times (12:27-12:41 ET); no video created (uploads playlist checked); billingTasksUsed 0. Not a task/plan limit, so uploads_paused_until not set. Retry scheduled ~13:15 ET in this session."
   }
  ],
  "backup": {
@@ -268,5 +270,5 @@
   ],
   "status": "backup_unverified"
  },
- "doc_url": null
+ "doc_url": "https://claude.ai/artifact/CsgdRhfU2SoE2AVtUfgYyN"
 }
