@@ -1,5 +1,24 @@
 # The Lantern Files: strategy
 
+## Scoreboard, 2026-12-27 17:46 UTC (episodes at least 48 h old; 14 at 46.6 h and 15 too new)
+
+Score = 60% x (median views/day / best) + 40% x (avg view % / best). Views: YouTube Data API. Avg view %: YouTube Analytics 13-27 Dec.
+
+| Category | Eps | Views/day (median) | Avg view % | Score |
+|---|---|---|---|---|
+| space signal | 08 | 3.9 | 36.38 | 0.85 |
+| lost history | 09 | 4.1 | 17.31 | 0.74 |
+| unbreakable code | 07,11,12,13 | 3.6 | 20.73 | 0.69 |
+| serial killer true crime | 10 | 2.0 | 25.60 | 0.49 |
+| expedition disaster | 01 | 1.9 | 24.97 | 0.48 |
+| aviation disappearance | 02 | 2.0 | 21.13 | 0.46 |
+| heist / outlaw | 06 | 0.2 | 50.08 | 0.43 |
+| unidentified person | 05 | 0.2 | 50.29 | 0.43 |
+| isolated vanishing | 03 | 0.8 | 34.01 | 0.38 |
+| ghost ship | 04 | 0.2 | 1.88 | 0.04 |
+
+Channel median views/day (48h+ episodes): 2.01. 14 Fast radio bursts: 114 views in 1.94 days (58.8/day, about 29x median; reaches 48 h at 19:12 UTC today). Channel: 0 subscribers, 444 total views, 15 videos.
+
 ## Scoreboard, 2026-12-25 18:00 UTC (episodes at least 48 h old; 12 Beale just at 48 h, 13 Phaistos too new)
 
 Score = 60% x (median views/day / best) + 40% x (avg view % / best). Views: YouTube Data API today. Avg view %: YouTube Analytics 13-24 Dec (carried over from the 24 Dec board).
@@ -87,3 +106,4 @@ Channel median views/day (48h+ episodes): 2.15. 07 Voynich 21.5/day (10x median,
 - 2026-12-26: Rotation (window to 28 Dec). Ep 15 = Antikythera mechanism (lost history, second-best score after space signal, which ep 14 just covered; 1900 sponge divers, Stais 1902, Price 1974, 2005 CT, Nature 2006, UCL 2021 cosmos model, Glasgow 2024 354-hole ring, 2025 jamming simulation, 2016 skeleton and 2024 second wreck). Next (ep 16): unbreakable code or space signal; from 28 Dec best category about 2 of every 3 days. Teaser skipped: Zapier budget (Used 80 + 2 would push Projected over 95).
 - 2026-12-26: Ep 15 built (28:00, 67.7 MB), pushed and ready (videos/15-antikythera-mechanism.mp4, ready/15-antikythera-mechanism/), NOT uploaded: Zapier upload_video returned 429 Too Many Requests at about 18:46 and again at 19:15 UTC after a 30-minute wait; channel checked both times, still 14 videos. NEXT RUN: upload ep 15 first (it is ready, do not make ep 16 in the same run; one upload per run). Thumbnail for ep 15 not set yet.
 - 2026-12-27: Ep 15 uploaded on owner request at 11:07 UTC (UxrEOf3aHCU) after yesterday's two 429s; processed, public, 27:59; thumbnail set. This counts as the Lantern upload for 27 Dec: the 27 Dec scheduled run should not upload another episode (one upload a day).
+- 2026-12-27 (scheduled run): no upload (ep 15 already went up today at 11:07 UTC; one upload a day). Ep 16 = 3I/ATLAS (space signal: best score 0.85 and ep 14's early surge; interstellar visitors 'Oumuamua, Borisov, 3I/ATLAS; Loeb claims vs. Webb CO2, VLT nickel, Breakthrough Listen silence, Juice, ALMA heavy water May 2026, VLT age Jul 2026, Bolin Nov 2026, CSIC Dec 2026). Built and pushed READY, not uploaded. NEXT RUN (28 Dec): upload ep 16 first (it is ready; do not make ep 17 in the same run). Teaser skipped: Zapier budget (Used 82 + 2 would push Projected over 95). Cleanup: 09 video.

@@ -1,0 +1,55 @@
+On the first of July 2025, a survey telescope in Chile spotted a faint smudge moving through the stars at about 137,000 miles an hour. It was not bound to the Sun. It had come from another star system, and it was only the third object of its kind ever seen. Within weeks a Harvard astronomer was asking whether it might be alien technology, NASA went quiet during a government shutdown, and the internet filled the silence. This is the full story of 3I/ATLAS, from the first detection to the newest results of 2026, and what it really was.
+
+Chapters:
+0:00 Intro
+1:51 A Dot That Would Not Go Round
+3:38 The Messenger From Afar
+5:42 The Light Sail
+8:07 The Second Visitor
+9:36 Older Than the Sun
+11:51 A Paper Called a Thought Experiment
+13:35 Nine Anomalies
+15:28 Made of Something Else
+17:48 The Silence
+20:02 Listening for a Signal
+21:39 A Camera That Could Not Phone Home
+23:06 Strange Water
+24:28 A Fingerprint From an Ancient Star
+26:25 What Was Proven, and What Was Not
+28:03 The Next Visitor
+
+Sources and further reading:
+- NASA Science. Quick Facts about 3I/ATLAS; Comet 3I/ATLAS mission and image pages (discovery 1 July 2025, ATLAS Rio Hurtado; speeds; Hubble size limits; perihelion 30 Oct 2025; 1.8 AU from Earth; image credits).
+- Associated Press via PBS NewsHour (20 Nov 2025). NASA releases close-up pictures of interstellar comet 3I/Atlas.
+- Live Science (Nov 2025). '3I/ATLAS is a comet': NASA finally releases new 3I/ATLAS images and addresses alien rumors.
+- Live Science (July 2025). Controversial paper questions whether interstellar visitor 3I/ATLAS is possibly hostile alien tech in disguise (A. Loeb et al., arXiv preprint; responses from D. Seligman, S. Lawler, C. Lintott).
+- Futurism (31 Oct 2025). Avi Loeb's nine anomalies of 3I/ATLAS (with responses quoted from The Guardian and C. Lisse).
+- University of Oxford, Department of Physics (11 July 2025). Third-ever detection of an interstellar object (M. J. Hopkins et al., Otautahi-Oxford model). Science News (11 July 2025). A newly discovered interstellar object might predate the solar system.
+- M. A. Cordiner et al. (2025). JWST detection of a carbon dioxide dominated gas coma surrounding interstellar object 3I/ATLAS. arXiv:2508.18209, ApJ Letters.
+- R. Rahatgaonkar, D. Z. Seligman et al. (2025). Nickel detection in 3I/ATLAS, VLT (ApJ Letters 995, L34); Space.com Expert Voices; NPR (30 Oct 2025). Why an interstellar comet has scientists excited.
+- Breakthrough Listen, Berkeley SETI Research Center. Observations of interstellar object 3I/ATLAS (ATA, Parkes, MeerKAT, Green Bank). Space.com. Interstellar comet 3I/ATLAS isn't an alien spacecraft, astronomers confirm (B. Jacobson-Bell et al., arXiv:2512.19763).
+- ESA Operations (2026). A rare encounter: how Juice came to observe 3I/ATLAS. DLR (7 April 2026). Chance encounter in space: JANUS camera captures interstellar comet 3I/ATLAS.
+- ScienceDaily / University of Michigan (8 May 2026). Interstellar comet 3I/ATLAS contains strange water never seen in our solar system (L. Salazar Manzano, T. Paneque-Carreño et al., Nature Astronomy).
+- BBC Sky at Night Magazine (July 2026). VLT chemical fingerprints of 3I/ATLAS (C. Opitom et al., Nature Astronomy, 6 July 2026).
+- T. T. Frincke and D. Z. Seligman (2026). Assessment of the mass loss and radius change of 3I/ATLAS based on observed production rates. arXiv:2606.01377, MNRAS (Astrobiology.com summary, 22 Oct 2026).
+- Sci.News (2 Dec 2026). Interstellar comet 3I/ATLAS has dark nucleus, Webb data suggest (B. T. Bolin and M. Delbo, MNRAS 553).
+- EurekAlert / CSIC (10 Dec 2026). 3I/ATLAS reflects light like primitive meteorites (J. M. Trigo-Rodriguez et al., Frontiers in Astronomy and Space Sciences).
+- Space.com (2026). Interstellar comet 3I/ATLAS survived its flyby of the sun (P. M. Sutter).
+- ESO (20 Nov 2017). eso1737: First known interstellar object is unlike anything seen before (K. Meech et al.).
+- NASA Science. 'Oumuamua (discovery 19 Oct 2017, Pan-STARRS1; size, shape, speed).
+- Harvard Gazette (Nov 2018). Harvard researchers see alien potential in mysterious object (A. Loeb and S. Bialy, ApJ Letters). Physics World (2018). Is interstellar object 'Oumuamua an alien space probe? (M. Micheli et al.; R. Rafikov).
+- University of Chicago News (2023). A surprisingly simple explanation for interstellar visitor 'Oumuamua's weird orbit (J. Bergner and D. Seligman, Nature, 22 March 2023).
+- NASA Goddard Scientific Visualization Studio (20 April 2020). NASA reveals alien composition of 2I/Borisov, first interstellar comet (M. Cordiner, S. Milam).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Image: NASA, ESA, David Jewitt (UCLA); processing: Joseph DePasquale (STScI)
+- Image: ATLAS/University of Hawaii/NASA
+- Image: ESO/M. Kornmesser, CC BY 4.0
+- Image: NASA, ESA and D. Jewitt (UCLA), CC BY 4.0, ESA/Hubble
+- Image: NASA/JPL
+- Image: NASA/JPL-Caltech, PIA26720
+- Thumbnail: interstellar comet 3I/ATLAS seen by the Hubble Space Telescope, 21 July 2025. Image: NASA, ESA, David Jewitt (UCLA); Image Processing: Joseph DePasquale (STScI). NASA (science.nasa.gov/solar-system/comets/3i-atlas).
+
+#3IAtlas #InterstellarComet #Oumuamua #InterstellarObject

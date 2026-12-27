@@ -1,0 +1,333 @@
+TITLE: 3I/ATLAS: Comet or Alien Probe? The Visitor From Another Star
+SUBTITLE: In July 2025 a telescope in Chile caught an object falling into our solar system from interstellar space. It was fast, strange and possibly older than the Sun. A Harvard astronomer asked if it was built. Here is what the telescopes really found.
+THUMB: Older Than / The Sun? | 3I/ATLAS
+THUMBCLUE: 137,000 mph. From another star.
+THUMBGLOW: 0.54,0.48
+HOOK: On the first of July 2025, a survey telescope in Chile spotted a faint smudge moving through the stars at about 137,000 miles an hour. It was not bound to the Sun. It had come from another star system, and it was only the third object of its kind ever seen. Within weeks a Harvard astronomer was asking whether it might be alien technology, NASA went quiet during a government shutdown, and the internet filled the silence. This is the full story of 3I/ATLAS, from the first detection to the newest results of 2026, and what it really was.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: 3i atlas, interstellar comet, oumuamua, interstellar object, avi loeb, alien probe, space mystery, nasa, breakthrough listen
+SOURCES:
+NASA Science. Quick Facts about 3I/ATLAS; Comet 3I/ATLAS mission and image pages (discovery 1 July 2025, ATLAS Rio Hurtado; speeds; Hubble size limits; perihelion 30 Oct 2025; 1.8 AU from Earth; image credits).
+Associated Press via PBS NewsHour (20 Nov 2025). NASA releases close-up pictures of interstellar comet 3I/Atlas.
+Live Science (Nov 2025). '3I/ATLAS is a comet': NASA finally releases new 3I/ATLAS images and addresses alien rumors.
+Live Science (July 2025). Controversial paper questions whether interstellar visitor 3I/ATLAS is possibly hostile alien tech in disguise (A. Loeb et al., arXiv preprint; responses from D. Seligman, S. Lawler, C. Lintott).
+Futurism (31 Oct 2025). Avi Loeb's nine anomalies of 3I/ATLAS (with responses quoted from The Guardian and C. Lisse).
+University of Oxford, Department of Physics (11 July 2025). Third-ever detection of an interstellar object (M. J. Hopkins et al., Otautahi-Oxford model). Science News (11 July 2025). A newly discovered interstellar object might predate the solar system.
+M. A. Cordiner et al. (2025). JWST detection of a carbon dioxide dominated gas coma surrounding interstellar object 3I/ATLAS. arXiv:2508.18209, ApJ Letters.
+R. Rahatgaonkar, D. Z. Seligman et al. (2025). Nickel detection in 3I/ATLAS, VLT (ApJ Letters 995, L34); Space.com Expert Voices; NPR (30 Oct 2025). Why an interstellar comet has scientists excited.
+Breakthrough Listen, Berkeley SETI Research Center. Observations of interstellar object 3I/ATLAS (ATA, Parkes, MeerKAT, Green Bank). Space.com. Interstellar comet 3I/ATLAS isn't an alien spacecraft, astronomers confirm (B. Jacobson-Bell et al., arXiv:2512.19763).
+ESA Operations (2026). A rare encounter: how Juice came to observe 3I/ATLAS. DLR (7 April 2026). Chance encounter in space: JANUS camera captures interstellar comet 3I/ATLAS.
+ScienceDaily / University of Michigan (8 May 2026). Interstellar comet 3I/ATLAS contains strange water never seen in our solar system (L. Salazar Manzano, T. Paneque-Carreño et al., Nature Astronomy).
+BBC Sky at Night Magazine (July 2026). VLT chemical fingerprints of 3I/ATLAS (C. Opitom et al., Nature Astronomy, 6 July 2026).
+T. T. Frincke and D. Z. Seligman (2026). Assessment of the mass loss and radius change of 3I/ATLAS based on observed production rates. arXiv:2606.01377, MNRAS (Astrobiology.com summary, 22 Oct 2026).
+Sci.News (2 Dec 2026). Interstellar comet 3I/ATLAS has dark nucleus, Webb data suggest (B. T. Bolin and M. Delbo, MNRAS 553).
+EurekAlert / CSIC (10 Dec 2026). 3I/ATLAS reflects light like primitive meteorites (J. M. Trigo-Rodriguez et al., Frontiers in Astronomy and Space Sciences).
+Space.com (2026). Interstellar comet 3I/ATLAS survived its flyby of the sun (P. M. Sutter).
+ESO (20 Nov 2017). eso1737: First known interstellar object is unlike anything seen before (K. Meech et al.).
+NASA Science. 'Oumuamua (discovery 19 Oct 2017, Pan-STARRS1; size, shape, speed).
+Harvard Gazette (Nov 2018). Harvard researchers see alien potential in mysterious object (A. Loeb and S. Bialy, ApJ Letters). Physics World (2018). Is interstellar object 'Oumuamua an alien space probe? (M. Micheli et al.; R. Rafikov).
+University of Chicago News (2023). A surprisingly simple explanation for interstellar visitor 'Oumuamua's weird orbit (J. Bergner and D. Seligman, Nature, 22 March 2023).
+NASA Goddard Scientific Visualization Studio (20 April 2020). NASA reveals alien composition of 2I/Borisov, first interstellar comet (M. Cordiner, S. Milam).
+---
+[title]
+
+On the first of July 2025, a small robotic telescope in the hills of northern Chile was doing what it does every clear night. Sweeping the sky, looking for anything that moves. Most of what it finds are ordinary asteroids. Some are rocks worth keeping an eye on, in case they ever come close to Earth.
+
+That night it caught something else. A faint, fuzzy dot, moving against the stars. When astronomers worked out its path, they found that it was not going around the Sun at all. It was falling through our solar system on a one-way trip, at about 137,000 miles an hour.
+
+[fact: 137,000 mph | The speed of 3I/ATLAS when it was discovered, according to NASA.]
+
+It had come from another star.
+
+[image: art/16-3i-atlas/1.jpg | Comet 3I/ATLAS seen by the Hubble Space Telescope on 21 July 2025 | Image: NASA, ESA, David Jewitt (UCLA); processing: Joseph DePasquale (STScI)]
+
+It was given the name 3I/ATLAS. The third interstellar object ever found. Within weeks, a Harvard astronomer would ask in a paper whether it might be a piece of alien technology. NASA would go quiet for six weeks during a government shutdown. And millions of people online would fill that silence with their own theories.
+
+Meanwhile, some of the most powerful telescopes ever built, on Earth, in orbit and even around Mars, turned to look at it. What they found was stranger in some ways than the rumours, and much older.
+
+So what was 3I/ATLAS? A comet? A probe? Or something that tells us our own solar system is not the template we thought it was?
+
+This is the story of 3I/ATLAS.
+
+[atmos: A faint comet drifting across a dense field of stars, seen through a telescope]
+
+[chapter: A Dot That Would Not Go Round]
+
+The telescope that found it belongs to a survey called ATLAS, the Asteroid Terrestrial-impact Last Alert System. It is funded by NASA, and its job is simple. Scan the whole sky again and again, and warn us about any rock heading our way.
+
+[map: -30.47, -70.76, 60 | ATLAS telescope, Rio Hurtado, Chile | -29.90, -71.25, La Serena]
+
+The Chilean unit sits in Rio Hurtado, in the dry country east of the coast. On the first of July 2025, its observations of a new moving object were reported to the Minor Planet Center, the clearing house where every new asteroid and comet in the world is logged.
+
+[image: art/16-3i-atlas/2.jpg | The ATLAS survey's observation of the comet. The inset marks the tiny dot that was 3I/ATLAS | Image: ATLAS/University of Hawaii/NASA]
+
+At first it looked like any other faint object. But as more observations came in, the orbit did not close. Objects that belong to the Sun travel on ellipses, loops that bring them back again. This one was on a hyperbola, an open curve. It was moving far too fast for the Sun to hold it. It had come in from interstellar space and it was going to leave again, forever.
+
+When it was found, it was about four and a half times farther from the Sun than Earth is, out near the orbit of Jupiter. That was lucky. It meant astronomers had months to watch it before it swung past the Sun.
+
+The name tells the story. The letter I stands for interstellar. The number three means it was the third such object ever confirmed. And ATLAS is the survey that found it.
+
+To understand why that number three caused so much excitement, we have to go back to the first one.
+
+[chapter: The Messenger From Afar]
+
+On the nineteenth of October 2017, the Pan-STARRS1 telescope in Hawaii picked up a faint point of light moving quickly across the sky.
+
+[map: 20.71, -156.25, 40 | Pan-STARRS1 telescope, Maui, Hawaii | 20.89, -156.47, Kahului]
+
+It had already passed the Sun, on the ninth of September, at a speed of about 196,000 miles an hour. It was on its way out. It was the first object ever seen in our solar system that had definitely come from another star, apart from tiny grains of dust.
+
+It was named 'Oumuamua. In Hawaiian, NASA says, that means a messenger from afar arriving first.
+
+[image: art/16-3i-atlas/4.jpg | An artist's impression of 'Oumuamua. No close-up photograph of it exists; it was only ever a point of light | Image: ESO/M. Kornmesser, CC BY 4.0]
+
+And it was strange. Its brightness changed by a factor of about ten every 7.3 hours as it tumbled. The best way to explain that was a very elongated shape, perhaps ten times longer than it was wide, and roughly 400 metres long. It was dark and reddish. Karen Meech, who led the European Southern Observatory study, said its colour was similar to objects in the outer solar system.
+
+[doc: 1I/'Oumuamua | Found: 19 October 2017, Pan-STARRS1, Hawaii ; Length: roughly 400 metres ; Shape: perhaps ten times longer than wide ; Spin: once every 7.3 hours ; Tail or coma: none seen | NASA; ESO]
+
+But it had no visible tail. No cloud of gas or dust around it, the fuzzy coma that marks a comet. So at first it was classed as an asteroid.
+
+Then, in June 2018, a team led by Marco Micheli of the European Space Agency published a careful study of its path. Gravity from the Sun and the planets could not fully explain it. 'Oumuamua had been pushed, very slightly, as it moved away from the Sun. That is what comets do. Ice turns to gas, the gas jets off, and the jets act like tiny rockets.
+
+But where was the gas? No one had seen any.
+
+[chapter: The Light Sail]
+
+In November 2018, two Harvard astronomers offered an answer that went around the world.
+
+Avi Loeb, then chair of Harvard's astronomy department, and his postdoctoral fellow Shmuel Bialy published a paper in The Astrophysical Journal Letters. They asked whether 'Oumuamua could be pushed not by gas, but by sunlight itself. Light carries a tiny pressure. For that pressure to produce the push that was measured, they calculated, the object would have to be extraordinarily thin, less than a millimetre thick.
+
+Nothing natural is known to look like that. But a light sail would. A sheet of material built to ride on starlight.
+
+[atmos: A thin, shining sheet drifting edge-on through starlight]
+
+Loeb and Bialy suggested two possibilities. Debris from a broken piece of alien equipment, drifting through the galaxy. Or a probe, deliberately sent. They called it an exotic scenario. Loeb also said it might well be a natural object.
+
+Other astronomers pushed back hard. Some argued that natural ices could explain the push. Roman Rafikov of Cambridge argued that 'Oumuamua was too stable in its spin to have had comet-like jets at all, which only deepened the puzzle.
+
+The question hung there for years. Then, in March 2023, the chemist Jennifer Bergner and the astronomer Darryl Seligman published a simple idea in the journal Nature.
+
+For millions of years in interstellar space, cosmic rays would have struck the water ice in a small icy body. That radiation breaks some water apart and produces hydrogen gas, which gets trapped inside the ice. When the object warmed near the Sun, that hydrogen would leak out. It would be invisible to telescopes, but for an object as small as 'Oumuamua, the push would be enough.
+
+[quote: it's exactly what should happen to interstellar comets | Darryl Seligman, University of Chicago News, 2023]
+
+Not everyone accepts it as the final word. But it showed that 'Oumuamua's strange push did not require anyone to have built it.
+
+[chapter: The Second Visitor]
+
+Two years after 'Oumuamua, the second interstellar object arrived. And this time it was found by an amateur.
+
+On the thirtieth of August 2019, the amateur astronomer Gennady Borisov spotted a comet with his own telescope. It was soon confirmed to be on an interstellar path. It became 2I/Borisov.
+
+[image: art/16-3i-atlas/5.jpg | Comet 2I/Borisov photographed by Hubble in late 2019, with a distant galaxy behind it | Image: NASA, ESA and D. Jewitt (UCLA), CC BY 4.0, ESA/Hubble]
+
+Unlike 'Oumuamua, Borisov looked exactly like a comet. It had a coma and a tail. But when a NASA Goddard team led by Martin Cordiner and Stefanie Milam measured its gas, they found something odd. It was releasing more carbon monoxide than any comet ever measured at a similar distance from the Sun. They estimated the concentration at nine to twenty-six times that of an average comet in our solar system.
+
+[fact: 9 to 26 times | How much more carbon monoxide 2I/Borisov carried than an average solar system comet.]
+
+That was a hint that comets from other stars may be made from a different recipe. NASA's write-up said the result raised more questions than it answered, until more interstellar comets could be studied.
+
+So by 2025 astronomers had two examples. One that looked like nothing they knew. One that looked like a comet, but with alien chemistry. They needed a third.
+
+[chapter: Older Than the Sun]
+
+Just ten days after it was reported, 3I/ATLAS made a headline that no one expected.
+
+On the eleventh of July 2025, at the Royal Astronomical Society's national meeting in England, a team led by Matthew Hopkins of the University of Oxford presented a study of where it came from. They had built a model of the whole population of interstellar objects in our galaxy, with co-authors in New Zealand and Finland, called the Otautahi-Oxford model.
+
+[timeline: 19 October 2017 - 'Oumuamua is found ; 30 August 2019 - 2I/Borisov is found ; 1 July 2025 - 3I/ATLAS is reported ; 11 July 2025 - Oxford team suggests it is older than the Sun]
+
+From its speed and its direction, they argued that 3I/ATLAS most likely came from the Milky Way's thick disk. That is an older population of stars that moves partly above and below the flat plane of the galaxy.
+
+If so, it was probably very old. Oxford's announcement said the model predicted it was likely older than seven and a half billion years. Science News reported a two-thirds chance that it was over seven billion years old, about three billion years older than the Sun.
+
+[fact: 7.5 billion years | Oxford's 2025 model: 3I/ATLAS is likely older than this.]
+
+Think about what that means. Before the Sun formed, before the Earth existed, this object may already have been drifting between the stars. The co-author Chris Lintott told Science News that interstellar objects do not come with a label you can just read. But if the model was right, 3I/ATLAS could be the oldest comet humans had ever seen.
+
+And it was big. On the twentieth of August 2025, Hubble images limited the size of its solid core, the nucleus, to somewhere between 440 metres and 5.6 kilometres across. Even the low end was larger than 'Oumuamua. Its coma was already glowing, so it was clearly active. It was a comet.
+
+At least, that is what most astronomers said.
+
+[chapter: A Paper Called a Thought Experiment]
+
+On the sixteenth of July 2025, Avi Loeb and two co-authors connected with the Initiative for Interstellar Studies uploaded a paper to arXiv, the online server where scientists share work before peer review.
+
+It asked whether 3I/ATLAS might be alien technology, and even whether it could be hostile. The authors themselves called it a pedagogical exercise, a thought experiment. Loeb acknowledged that a natural comet was by far the most likely answer.
+
+But the points it raised spread quickly. Its high speed would make it hard to intercept. Its path would carry it near Venus, Mars and Jupiter. And at its closest approach to the Sun, it would be on the far side of the Sun from Earth, hard to watch, which the paper suggested could be intentional.
+
+[list: The claims in the July 2025 preprint | Faster than both earlier visitors ; Passes near Venus, Mars and Jupiter ; Hidden behind the Sun at closest approach ; No comet gases identified yet |]
+
+Other scientists were blunt. Darryl Seligman of Michigan State University said the telescope observations showed classical signatures of cometary activity, and that comet gases were not expected to show up yet at that distance from the Sun. Samantha Lawler of the University of Regina said all the evidence pointed to an ordinary comet. Chris Lintott of Oxford went further.
+
+[quote: nonsense on stilts | Chris Lintott, University of Oxford, quoted by Live Science, 2025]
+
+The argument did not end there. Over the next months, Loeb kept a running list of what he called anomalies. By the end of October 2025 there were nine.
+
+[chapter: Nine Anomalies]
+
+Some of the nine were about geometry. 3I/ATLAS was travelling within about five degrees of the plane in which the planets orbit. Loeb estimated the chance of that at about 0.2 per cent. It would pass relatively close to Mars and to Jupiter, which he called a remarkable fine-tuning.
+
+One claim reached straight back into this channel's own files. Loeb pointed out that the object had come from within nine degrees of the direction of the Wow! signal, the famous 72-second radio signal recorded in Ohio in 1977. He put the chance of that at about 0.6 per cent.
+
+[doc: Loeb's anomalies, October 2025 | Path within 5 degrees of the planets' plane ; Close passes by Mars and Jupiter ; A tail pointing towards the Sun ; A huge nucleus ; Nickel far above iron ; A gas cloud mostly carbon dioxide ; Arrived from near the Wow! signal's direction | Futurism, 31 October 2025]
+
+Others were about the object itself. Images showed a so-called anti-tail, a feature pointing towards the Sun instead of away from it. Astronomers replied that other comets show this too, as an effect of the angle from which we see them.
+
+Loeb also argued that its nucleus might be more than five kilometres wide and weigh more than thirty billion tons, which would make it unusually large for an interstellar object.
+
+These are real numbers, and they are worth taking seriously. But coincidences in the sky are easy to find after the fact. There are a great many directions and a great many planes. And none of these points described something a natural comet could not do.
+
+The stronger arguments were the chemical ones. Because, as the comet warmed up, the telescopes started to see what it was made of.
+
+[chapter: Made of Something Else]
+
+In late August 2025, astronomers reported what the James Webb Space Telescope had seen when it looked at 3I/ATLAS with its near-infrared spectrograph. The team, led by Martin Cordiner of NASA Goddard, the same scientist who had studied Borisov, found a coma dominated by carbon dioxide.
+
+[fact: 7.6 to 1 | The ratio of carbon dioxide to water in the coma measured by Webb in 2025.]
+
+For every molecule of water there were about seven and a half of carbon dioxide. That is one of the highest ratios ever seen in any comet. Comets in our own solar system usually give off mostly water.
+
+Then came the metal. A team at the Pontifical Catholic University of Chile, using the Very Large Telescope, found atomic nickel vapour coming off the comet in July 2025, when it was still nearly four times farther from the Sun than Earth is. At that distance it should be far too cold for metal to boil off.
+
+[quote: It was pretty clear that it was nickel. | Thomas Puzia, quoted by NPR, 2025]
+
+At first they did not see iron alongside it, and the nickel kept rising as the comet came closer. In our solar system, iron and nickel usually travel together. Loeb pointed at that ratio and raised the possibility of industrial nickel alloys.
+
+The scientists who found it proposed something less dramatic. The nickel, they suggested, might be locked inside molecules, for example bound to carbon monoxide or to organic compounds. Sunlight would break those molecules apart and set the nickel free, even in the cold. Later observations tracked both nickel and iron coming off the comet, before and after it passed the Sun.
+
+[atmos: Pale green gas streaming from a glowing comet against black space]
+
+So the comet was odd. Lots of carbon dioxide, very little water, metal escaping in the cold. But odd is not the same as artificial. A comet built from a different star's ices would be expected to look a little different. The question was how different, and why.
+
+[chapter: The Silence]
+
+Then the comet went behind the Sun. And, at almost the same moment, NASA went silent.
+
+On the first of October 2025, the United States government shut down. It lasted until the twelfth of November. During those weeks NASA stayed mostly quiet about 3I/ATLAS, and could not answer the theories piling up online.
+
+The timing could hardly have been worse. In early October the comet passed Mars. NASA's Mars Reconnaissance Orbiter turned its HiRISE camera on it from about 19 million miles away, closer than any telescope on Earth could get. But those pictures sat unreleased.
+
+[image: art/16-3i-atlas/3.jpg | The path of 3I/ATLAS through the solar system, passing inside the orbit of Mars and out past Jupiter | Image: NASA/JPL]
+
+On the thirtieth of October the comet reached perihelion, its closest point to the Sun, about 1.4 times Earth's distance from it, just outside the orbit of Mars. From Earth it was lost in the glare. Some people asked whether that was why. Others asked what NASA was hiding.
+
+[timeline: 1 October 2025 - Government shutdown begins ; Early October - The comet passes Mars ; 30 October - Closest approach to the Sun ; 12 November - Shutdown ends ; 19 November - NASA releases its images]
+
+On the nineteenth of November, NASA finally held a briefing and released images from a long list of its spacecraft. The Mars orbiter. MAVEN, which photographed it in ultraviolet light. The sun-watching STEREO and PUNCH missions. Even the Psyche and Lucy probes, on their way to asteroids.
+
+NASA's associate administrator, Amit Kshatriya, spoke directly to the rumours.
+
+[quote: This object is a comet | Amit Kshatriya, NASA, quoted by Live Science, 2025]
+
+Tom Statler, NASA's lead scientist for small bodies of the solar system, put it more simply in The Guardian.
+
+[quote: It does comet things. | Tom Statler, NASA, quoted in The Guardian, 2025]
+
+The comet came closest to Earth around the nineteenth of December 2025, and even then it never came closer than about 170 million miles, roughly 1.8 times the Earth's distance from the Sun. It was never any danger to us.
+
+[chapter: Listening for a Signal]
+
+There was one test that could settle the question directly, and it is the kind of test this channel knows well. If 3I/ATLAS were a machine, it might be transmitting.
+
+So the radio astronomers of Breakthrough Listen, the largest search for signs of technology beyond Earth, listened.
+
+[atmos: A giant radio dish turning slowly against a night sky full of stars]
+
+They started within days of the discovery, with the Allen Telescope Array in California, from one to nine gigahertz. Then the Parkes radio telescope in Australia, on three dates between July and October. In November, the MeerKAT array in South Africa. And on the eighteenth of December, the giant Green Bank Telescope in West Virginia, across a range from one to twelve gigahertz.
+
+[list: Breakthrough Listen's watch on 3I/ATLAS | Allen Telescope Array, July 2025 ; Parkes, July to October 2025 ; MeerKAT, November 2025 ; Green Bank, 18 December 2025 | 4]
+
+Green Bank could have heard a transmitter on the comet putting out about a tenth of a watt, less power than a mobile phone. It recorded nine events worth checking. Every one of them was traced to transmitters on Earth.
+
+MeerKAT did detect something from the comet. Hydroxyl, a molecule made when water breaks apart. A natural chemical fingerprint of a comet losing its water, and nothing else.
+
+[quote: In the end, there were no surprises. | Benjamin Jacobson-Bell, UC Berkeley, quoted by Space.com]
+
+No artificial signal at all. If 3I/ATLAS was a probe, it was a silent one, behaving in every measurable way like a comet.
+
+[chapter: A Camera That Could Not Phone Home]
+
+The comet had one more surprising witness.
+
+Europe's Juice spacecraft is on its way to Jupiter's icy moons. In November 2025 it happened to be well placed, and on the fourth of November it passed within about 0.4 astronomical units of the comet, around 60 million kilometres.
+
+[fact: 120 images, 7 filters | What Juice's JANUS camera took of 3I/ATLAS in November 2025.]
+
+There was a problem. After a flyby of Venus, Juice was using its large antenna as a heat shield, pointed at the Sun. It could not turn to Earth to send its data. So everything it recorded was stored on board, and the world had to wait.
+
+Only in February 2026, after the spacecraft had cooled and could turn around, did the data come home, over two long passes on the seventeenth and twentieth of February.
+
+When the German Aerospace Center released the camera images that April, they showed a classic active comet: a glowing coma, jets and streams of gas, and two tails. The tail pointing away from the Sun stretched about six million kilometres.
+
+The comet, by then, was already heading outward, past Jupiter in March 2026, and away.
+
+[chapter: Strange Water]
+
+It was gone. But the work on it was only beginning. And in 2026 the results started to arrive, one after another.
+
+In May 2026, a University of Michigan team led by the doctoral student Luis Salazar Manzano and the astronomer Teresa Paneque-Carreno published a study in Nature Astronomy. They had used ALMA, a vast array of radio dishes in the Chilean desert, to measure the comet's water.
+
+Some water contains deuterium, a heavier form of hydrogen. The share of heavy water is like a thermometer for the place where ice formed.
+
+[fact: About 30 times | How much richer in heavy water 3I/ATLAS was than comets in our solar system.]
+
+3I/ATLAS had about thirty times more heavy water than solar system comets, and about forty times more than Earth's oceans. Its ice, the team concluded, formed somewhere colder and with less radiation than the place where our own solar system was born.
+
+[quote: are not ubiquitous throughout space | Teresa Paneque-Carreno, on our solar system's conditions, ScienceDaily, 2026]
+
+In other words, the conditions that made our Sun and its planets are not the only way to build a planetary system. Here was a sample from somewhere else, and it was measurably different.
+
+[chapter: A Fingerprint From an Ancient Star]
+
+In July 2026, a second study in Nature Astronomy went further. A team led by Cyrielle Opitom of the University of Edinburgh had used the Very Large Telescope in January and February 2026, as the comet moved away.
+
+[image: art/16-3i-atlas/6.jpg | NASA's SPHEREx maps dust, water, organic molecules and carbon dioxide around 3I/ATLAS, December 2025 | Image: NASA/JPL-Caltech, PIA26720]
+
+They measured the ratios of different forms of carbon and nitrogen in the cyanide gas coming off the comet. Those ratios were unusually high. The best explanation, they said, was that 3I/ATLAS formed in the outskirts of an old star system, around a star poor in the heavier elements that later generations of stars contain.
+
+That fits the Oxford model. The team suggested the comet is more than twice as old as the Sun, and could be up to about twelve billion years old. Opitom admitted that the field is so new that astronomers do not really know what to expect.
+
+[fact: Up to 12 billion years | One 2026 estimate for the age of 3I/ATLAS.]
+
+Other studies filled in the picture. In late 2026, Webb's mid-infrared data gave the nucleus a width of about 2.2 kilometres, with a very dark surface reflecting only about five per cent of the light that hits it. Another study estimated that the Sun had stripped at least a few metres from its surface, and perhaps more than ten. And in December 2026, a Spanish-led team compared its colours with meteorites in NASA's Antarctic collection. It looked most like primitive, carbon-rich meteorites, with grains of iron-nickel metal, which could offer a natural source for that puzzling nickel.
+
+[quote: The nature of 3I/ATLAS is clearly cometary. | Josep M. Trigo-Rodriguez, CSIC, 2026]
+
+[chapter: What Was Proven, and What Was Not]
+
+So let us sort it out.
+
+Here is what is proven. 3I/ATLAS came from outside our solar system. It was only the third such object ever seen. It had a solid nucleus about two kilometres across, a coma and tails, and it lost gas and dust exactly as comets do. It gave off carbon dioxide, water, carbon monoxide, cyanide and hydroxyl. Every radio telescope that listened heard nothing artificial.
+
+[list: What the telescopes found | A nucleus about 2.2 kilometres wide ; A coma rich in carbon dioxide ; Heavy water, 30 times the usual share ; Nickel vapour far from the Sun ; No artificial radio signal |]
+
+Here is what is very likely, but not certain. That it is older than the Sun, perhaps much older, and that it formed around an ancient star in the Milky Way's thick disk.
+
+Here is what is still open. Exactly how the nickel escaped so far from the Sun. Why its ice holds so much carbon dioxide and so much heavy water. And whether 'Oumuamua, with its missing tail and its invisible push, was a hydrogen-filled comet or something else we have not yet thought of.
+
+And here is what was never supported by the evidence. That 3I/ATLAS was a probe, a ship, or a weapon. Every one of the anomalies has a natural explanation, or turned out to be shared with ordinary comets. Raising the question was not foolish. Science should ask. But the answer came back clearly.
+
+[chapter: The Next Visitor]
+
+There is one more reason this story matters, and it points forward.
+
+[atmos: A huge observatory dome opening at dusk on a mountain ridge]
+
+The Vera C. Rubin Observatory in Chile is built to survey the whole southern sky again and again, deeper than any survey before it. The Oxford team's model predicts that Rubin will find somewhere between five and fifty interstellar objects. Some may be found far enough out that a spacecraft could be sent to meet one.
+
+[fact: 5 to 50 | Interstellar objects the Oxford model expects the Rubin Observatory to discover.]
+
+Three visitors in eight years. A long, tumbling mystery. A comet full of carbon monoxide. And a comet full of carbon dioxide, heavy water and metal, possibly older than the Sun. Each one has been different. Each one has told us that other planetary systems build their comets from different ingredients, under different skies.
+
+[title]
+
+My own verdict is this. 3I/ATLAS was a comet. Not a ship, not a probe, and not a message. But it was not an ordinary comet either. It was a piece of another star system, possibly formed billions of years before our Sun, that drifted through the dark between the stars and happened to fall through our neighbourhood just as we finally had the telescopes to read it. The real mystery was never whether someone built it. It was where it was born, and what that tells us about how common worlds like ours really are. And the next visitor is probably already on its way.
+
+What do you think? Was the alien question worth asking, or did it drown out the science? And if we can catch the next interstellar visitor, should we send a spacecraft to meet it? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.
