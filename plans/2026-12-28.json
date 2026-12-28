@@ -280,39 +280,132 @@
    "topic_slug": "ai-gcc-old-amd-cpus-6x",
    "topic_choice": "Vaibhav pattern 2 (object + hard number + catch) as Myth vs Fact: 'AI made decade-old AMD CPUs 6.5x faster'.",
    "personal_stakes": "Your old PC: can AI make it faster for free? Answer: only for software rebuilt for those chips; hero number 6.5X on the cover.",
-   "hook": "Headlines say AI made ten-year-old AMD chips six and a half times faster. That's half true.",
+   "hook": "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
    "cover_text": {
     "tag": "MYTH?",
-    "setup": "AI MADE OLD AMD CPUs",
+    "setup": "AI MADE OLD AMD CHIPS",
     "hero": "6.5X",
     "sub": "FASTER",
-    "sticker": "THE CATCH IS HUGE…"
+    "sticker": "THE CATCH IS HUGE…",
+    "graphic": "glowing FX chip, red circle + arrow labelled ONE LOOP"
    },
    "cover_accents": {
     "hero": "6.5X",
     "accent": "THE CATCH IS HUGE…"
    },
-   "title": "AI Made 10-Year-Old AMD CPUs 6.5x Faster? (The Catch) 👀",
-   "beats_draft": [
-    "Headlines say AI made decade-old AMD chips six and a half times faster. That's half true.",
-    "A developer, Laurent Wandrebeck, runs old AMD FX-era chips in his home lab.",
-    "He used an AI assistant to hunt for code the GCC compiler handles badly on them.",
-    "Result: four patches, timed on real hardware.",
-    "Fact: one test loop on an FX-8370E dropped from 4.76 seconds to 0.73. That's the 6.5x.",
-    "Myth: your whole PC gets 6.5x faster. Across a full test suite, the average gain was about 1.5 percent, and three loops got slower.",
+   "title": "AI Made Old AMD Chips 6.5x Faster? (The Catch Is Huge) 👀",
+   "sources": [
+    "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/",
+    "https://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+    "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
+   ],
+   "fact_check": "Slot 2 re-opened 28 Dec: Hardware Busters 24 Dec (Wandrebeck, home lab, FX-8370E Piledriver + A10-8770E Excavator, 4 patches, AI assistant found poorly compiled code, each change timed on real hardware; vif loop 4.76->0.73 s = 6.5x; masked-store patch TSVC geomean ~1.5% at -O3; 3 loops ~3x slower; needs -march=bdver2/bdver4 rebuild; under review, not merged). Phoronix 23 Dec (4 patches, AI assistant, pending review, maybe GCC 17.1). TechPowerUp 24 Dec (Piledriver 2012, Excavator 2015 -> 'decade-old' true). gcc-patches post not reachable this run; facts confirmed by two outlets. Pass.",
+   "status": "rendered",
+   "hooks": {
+    "tension": [
+     "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
+     "An AI found speed hiding in chips AMD stopped selling years ago.",
+     "Your old AMD PC might have speed nobody unlocked. Here's the catch."
+    ],
+    "counterintuitive": [
+     "The 6.5x AMD headline is real, and it still won't speed up your PC.",
+     "AI didn't upgrade the chip. It fixed the compiler.",
+     "One loop got 6.5x faster. The average? About one and a half percent."
+    ],
+    "feeling": [
+     "Ever feel like your old PC got slow for no reason? AI found one reason.",
+     "If you still run an old AMD FX chip, this headline sounds like Christmas.",
+     "You saw '6.5x faster' and thought: free upgrade? Not quite."
+    ],
+    "open_loop": [
+     "One number in this story is 6.5x. Another one ruins it.",
+     "An AI hunted bugs in code nobody had tuned in years. What it found is half the story.",
+     "Remember the number 0.73. It's the whole trick."
+    ]
+   },
+   "beats": [
+    "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
+    "Developer Laurent Wandrebeck keeps old AMD FX chips running in his home lab.",
+    "He had an AI assistant hunt for code the GCC compiler builds badly for them.",
+    "Then he timed every fix on real hardware. Four patches.",
+    "Fact: one test loop on an FX-8370E fell from 4.76 seconds to 0.73.",
+    "That's the six-and-a-half-x headline.",
+    "Myth: your whole PC gets that boost.",
+    "Across the full loop test suite, that patch's average gain was about one and a half percent.",
+    "And three loops got about three times slower.",
     "The catch: only software rebuilt for these exact chips benefits, and the patches aren't merged yet.",
-    "My take: AI as a tireless code reviewer for old hardware is the real story, not the headline number.",
-    "Would you rebuild your software for a 6.5x loop? Yes or no.",
-    "Tomorrow: <set by slot 2>.",
+    "My take: forget the 6.5x. An AI combing through code nobody has tuned in years is the real story, and newer chips are next.",
+    "Would you rebuild your software for one faster loop? Yes or no.",
+    "Next up: four hundred robots doing dishes around the clock.",
     "Follow for one AI story a day, explained."
    ],
-   "sources": [
-    "https://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-    "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/",
-    "https://gcc.gnu.org/pipermail/gcc-patches/2026-December/746177.html"
+   "beat_starts": [
+    0,
+    5.768,
+    10.715,
+    15.628,
+    18.968,
+    27.28,
+    28.994,
+    30.915,
+    35.912,
+    37.98,
+    43.235,
+    52.008,
+    55.305,
+    58.633
    ],
-   "fact_check": "Opened by slot 1: Phoronix 23 Dec (Wandrebeck, 4 patches, AI assistant, Piledriver bdver2/Excavator bdver4, pending review, maybe GCC 17.1), Hardware Busters 24 Dec (vif loop 4.76->0.73 s on FX-8370E, TSVC avg ~1.5% at -O3, 3 loops ~3x slower, rebuild with -march=bdver2/4). Slot 2 must re-open, open the gcc-patches post, run the 12-hook/retention/POV steps and fill caption/tags/visual plan before rendering.",
-   "status": "planned"
+   "word_count": 173,
+   "pov_drafts": [
+    "Precise: AI as a patient reviewer of old compiler targets found real but narrow wins.",
+    "Simple: the 6.5x is one loop, not your PC.",
+    "Strong (used): forget the 6.5x; AI combing through code nobody has tuned in years is the real story, and newer chips are next."
+   ],
+   "retention_notes": [
+    "Beat 2 name-drop with no stakes -> paired with 'home lab' so the viewer pictures one guy at home.",
+    "Beat 4 '4 patches' alone is flat -> led with 'timed on real hardware' to build trust before the number.",
+    "Beat 5 long numbers -> on-screen before/after bars so the eye gets it before the ear.",
+    "Beat 8 '1.5%' could feel like a let-down -> framed as the myth payoff, followed immediately by the sharper 'three loops slower'.",
+    "Original 'Tomorrow: <set by slot 2>' replaced with the concrete next Short (slot 3: 400 robots doing dishes)."
+   ],
+   "next_promise": "Next up: four hundred robots doing dishes around the clock (slot 3 today).",
+   "visual_plan": [
+    "0 cover: MYTH? pill, AI MADE OLD AMD CHIPS, hero 6.5X amber, FASTER cyan, red tilted sticker THE CATCH IS HUGE…, glowing FX chip with red circle + arrow ONE LOOP",
+    "1 HOME LAB / OLD AMD FX CHIPS + three chips",
+    "2 AI ASSISTANT / HUNTS BAD CODE / IN GCC + magnifier over code, one red line",
+    "3 4 PATCHES / TIMED ON REAL HARDWARE + 4 checked patch cards + stopwatch",
+    "4 FACT: ONE LOOP / 4.76s -> 0.73s + before/after bars",
+    "5 THAT'S THE HEADLINE + 6.5X with green check",
+    "6 MYTH: YOUR WHOLE PC? + monitor 6.5X? red X",
+    "7 FULL TEST SUITE / AVERAGE GAIN / ~1.5% + bars 6.5X vs 1.015X",
+    "8 3 LOOPS GOT ~3X SLOWER + three loop cards with red down arrows",
+    "9 THE CATCH / ONLY REBUILT SOFTWARE / NOT MERGED YET + -march=bdver2/4 card + padlock NOT MERGED",
+    "10 MY TAKE: FORGET THE 6.5X / AI COMBING OLD CODE / = THE REAL STORY + chip under magnifier, arrow NEXT: NEWER",
+    "11 REBUILD FOR ONE FASTER LOOP? YES OR NO + YES/NO buttons",
+    "12 NEXT UP / 400 ROBOTS / DOING DISHES 24/7 + robot row",
+    "13 ONE AI STORY / A DAY, EXPLAINED + FOLLOW button"
+   ],
+   "caption": "AI helped make old AMD FX chips 6.5x faster in one test. The catch is huge.\nA developer used an AI assistant to find GCC compiler weak spots on AMD Piledriver and Excavator CPUs, then timed four patches on real hardware. We check the 6.5x claim against the full test results.\nMy take on why the headline number is not the real story. Next up: 400 robots doing dishes around the clock.\nWould you rebuild your software for one faster loop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/\nhttps://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches\nhttps://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains\n#AMD #GCC #AINews #Shorts\nWould you rebuild your software for one faster loop? Yes or no.",
+   "tags": [
+    "AMD",
+    "AMD FX",
+    "FX-8370E",
+    "Piledriver",
+    "Excavator",
+    "Bulldozer CPU",
+    "GCC",
+    "GCC compiler",
+    "AI coding assistant",
+    "AI optimization",
+    "old PC faster",
+    "AMD FX 8370",
+    "compiler optimization",
+    "AI news",
+    "tech news"
+   ],
+   "original_angle": "Myth vs fact check of the viral 6.5x headline: one loop vs the suite average and the loops that got slower, plus our opinion that AI as a reviewer of neglected code is the real story.",
+   "competitor_insight": "Vaibhav-pattern object + hard number + '(The Catch Is Huge)' twist; competitors repeat the 6.5x headline without the average.",
+   "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4"
   },
   {
    "slot": 3,
