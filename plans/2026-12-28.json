@@ -413,20 +413,19 @@
    "format": "A",
    "topic_slug": "figure-the-loop-400-robots-dishes",
    "topic_choice": "Vaibhav pattern 2 (weird physical AI use + hard number): Figure's 'The Loop', 400 humanoids loading dishwashers around the clock to learn.",
-   "personal_stakes": "Your kitchen and chores (and cleaning jobs): a robot fleet learning your dishes; hero number 400 on the cover.",
-   "hook": "Four hundred humanoid robots are loading dishwashers, day and night, in one building. Why?",
+   "personal_stakes": "Your kitchen and chores: a robot fleet training on the exact task you do every night.",
+   "hook": "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
    "cover_text": {
     "tag": "AI NEWS",
-    "setup": "HUMANOID ROBOTS DOING DISHES",
+    "setup": "HUMANOID ROBOTS / DOING DISHES 24/7",
     "hero": "400",
-    "sub": "AROUND THE CLOCK",
     "sticker": "YOUR KITCHEN NEXT?"
    },
    "cover_accents": {
     "hero": "400",
     "accent": "YOUR KITCHEN NEXT?"
    },
-   "title": "400 Robots Do Dishes Around the Clock. Why? 👀",
+   "title": "Figure Put 400 Robots on Dish Duty, 24/7 (The Catch) 👀",
    "beats_draft": [
     "Four hundred humanoid robots are loading dishwashers, day and night, in one building. Why?",
     "It's called The Loop, from robot maker Figure, unveiled December 22.",
@@ -442,11 +441,84 @@
    ],
    "sources": [
     "https://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/",
-    "https://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores",
-    "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    "https://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock",
+    "https://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores"
    ],
-   "fact_check": "Opened by slot 1: humanoid.guide 23 Dec (400 humanoids 'work around the clock', home-style stations, uploads every five minutes, no measured improvement reported), YourStory 23 Dec (unveiled 22 Dec, Helix, fleet updates over the air). Slot 3 must open Figure's own post (cited URL) before using, then do hooks/retention/POV, caption, tags, visual plan.",
-   "status": "planned"
+   "fact_check": "Slot 3 re-opened humanoid.guide (23 Dec) and Interesting Engineering (24 Dec): 400 Figure 03 humanoids, The Loop, unveiled 22 Dec, around the clock, home-style sink/dishwasher stations, uploads of successes and failures every 5 minutes, Helix, fine-tuned policies sent back over the air, no success rate published; IE: Sept Helix 2.5 chores in 30 unfamiliar Bay Area homes, 56% success. Figure's own page could not be opened from this run (fetch permission refused); two independent outlets agree. Hero/title/cover/caption all backed. PASS.",
+   "status": "ready_not_posted",
+   "hooks": {
+    "tension": [
+     "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
+     "One building. Four hundred robots. Nobody sleeps, and the dishes never stop.",
+     "Somewhere right now, 400 robots are failing at your chores on purpose."
+    ],
+    "counterintuitive": [
+     "The fastest way to build a home robot? Make 400 of them do dishes badly.",
+     "The robot that loads your dishwasher won't learn in your house. It learns in this one.",
+     "Dishes, not factories, are the hardest test a robot can take."
+    ],
+    "feeling": [
+     "Hate loading the dishwasher? 400 robots are training to take that job.",
+     "You've dreaded dish duty your whole life. Someone built a building for it.",
+     "That pile in your sink is exactly what these 400 robots are studying."
+    ],
+    "open_loop": [
+     "400 robots, one sink each, and a number Figure still won't share.",
+     "Every five minutes, 400 robots do one thing. Here's why it matters for your kitchen.",
+     "There's a catch in Figure's 400-robot kitchen, and it's in the last ten seconds."
+    ]
+   },
+   "beats": [
+    "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
+    "It's called The Loop. Robot maker Figure revealed it on December twenty-second.",
+    "Why dishes? Figure wants these robots in real homes, and your kitchen is messier than any factory line.",
+    "Here's how it works. Each robot practices at its own home-style sink and dishwasher.",
+    "Every five minutes, all four hundred upload what they tried. Wins and fails.",
+    "Figure trains its Helix AI on that pile of data, then sends the update back to the whole fleet, over the air.",
+    "So one robot's mistake can teach all four hundred.",
+    "The catch? Figure hasn't published a single success rate from The Loop.",
+    "And in September, its robots finished chores in unfamiliar homes only fifty-six percent of the time.",
+    "My take: robots won't get good by being clever. They'll get good by failing at chores faster than any human, together.",
+    "Would you let a robot load your dishwasher? Yes or no.",
+    "Tomorrow: why free AI models are only months behind the best.",
+    "Follow for one AI story a day, explained."
+   ],
+   "caption": "Figure just put 400 humanoid robots on dish duty, around the clock, in one building called The Loop.\nHow it works in 3 steps: every robot uploads its wins and fails every 5 minutes, Figure's Helix AI learns from all of it, and the update goes back to the whole fleet over the air.\nThe catch: no success rate yet, and my take on why robots will learn your chores by failing together.\nWould you let a robot load your dishwasher? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/\nhttps://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock\nhttps://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores\n#FigureAI #HumanoidRobots #AINews #Shorts\nWould you let a robot load your dishwasher? Yes or no.",
+   "my_take_drafts": [
+    "Precise: fleet data sharing, not one smart robot, is Figure's real bet for home chores.",
+    "Simple: robots learn faster in a crowd.",
+    "Strong (used): robots won't get good by being clever. They'll get good by failing at chores faster than any human, together."
+   ],
+   "retention_notes": [
+    "Hook: original ended 'Why?' (cheap) -> the scene alone carries it; the cover sticker asks the question.",
+    "Beat 2 name+date is setup -> kept to 4 s and paired with a building + DEC 22 badge.",
+    "Beat 3 added the 'why dishes' payoff: homes are messier than factories (personal stakes).",
+    "Beat 5 '5 minutes' alone is a number with no stakes -> 'wins and fails' makes it the learning engine.",
+    "Beat 7 one-line payoff after the long Helix line so the swipe-risk dip recovers.",
+    "Beats 8-9: the catch is two concrete facts (no rate published; 56% in Sept) instead of vague doubt.",
+    "Ending: question, then a specific next promise (free AI vs the best), then follow line."
+   ],
+   "visual_plan": "Cover (400 hero, robot+dishwasher, red sticker) held to 4.9 s; then 12 scenes: The Loop building+DEC 22, factory vs your kitchen, sink+dishwasher station, 5-MIN upload arrows, Helix AI -> fleet OTA, 1 red robot among 40 green, SUCCESS RATE ???, 56% bar (30 new homes, Sept 2026), FAIL->SHARE->LEARN, YES/NO, BEST AI vs FREE AI GAP?, FOLLOW @neuronbrief.",
+   "tags": [
+    "Figure AI",
+    "Figure robot",
+    "humanoid robots",
+    "The Loop",
+    "Figure 03",
+    "Helix AI",
+    "robot dishwasher",
+    "home robots",
+    "robots doing chores",
+    "reinforcement learning",
+    "AI robots",
+    "figure ai robot",
+    "humanoid robot news",
+    "AI news"
+   ],
+   "original_angle": "Explains the fleet-learning mechanism in 3 steps and adds the missing number (no published success rate; 56% in unfamiliar homes in Sept) with an opinion on why shared failure is the real bet.",
+   "competitor_insight": "Vaibhav pattern 2: a strange physical AI use with a hard number (400) and a catch.",
+   "next_promise": "Tomorrow: why free AI models are only months behind the best (Elad Gil part 8).",
+   "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4"
   }
  ],
  "backup": {
