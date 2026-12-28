@@ -5,6 +5,14 @@ These rules apply to every scheduled run here: the Neuron Brief Shorts slots, th
 - "Growth rules" below were set by the owner on 14 Dec 2026. Where they differ from a task prompt, they win.
 - "Token efficiency" rules only change HOW the work is done. The task prompt always wins on quality and fact-checking: never skip a required check or step to save tokens.
 
+## Three Shorts a day + Instagram and Facebook (owner, 28 Dec 2026; wins over every older line below or above that says otherwise)
+- The owner asked for three Neuron Brief Shorts a day, each also posted to Instagram and Facebook. Slots 1, 2 and 3 are all active. Ignore "one Short a day" and "slots 2 and 3 are switched off". Slot 1 may write the day's packages as its task prompt says; slot 3 does the cleanup and the daily summary.
+- Zapier MCP tool calls use no tasks until 5 Jan 2027, 12:00 ET (checked on help.zapier.com, 28 Dec 2026). Until then the Zapier budget, monthly_task_budget and monthly_upload_cap do not block any Neuron Brief upload or social post, nor Lantern ones.
+- Until then, post every Short to Instagram and Facebook through Zapier as in "Neuron Brief on Instagram + Facebook" (this also covers 1-5 Jan). Use request and log files for your own slot number (-s1, -s2, -s3), not only s1.
+- From 5 Jan 2027, 12:00 ET: each successful MCP call uses 1 task. 100 free tasks a month cannot carry three Shorts a day; follow the budget rules again and tell the owner what did not go out.
+- Do NOT switch YouTube uploads to the ytupload route, even if YT_* secrets appear: the owner's Google project is unaudited, so YouTube would lock those uploads as private. Use it only after the owner confirms the YouTube API audit is approved.
+- YouTube throttled Zapier uploads on 25-27 Dec; follow the throttling rules below.
+
 # Growth rules (owner, 14 Dec 2026)
 
 ## Priority
