@@ -270,7 +270,9 @@
     "https://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html",
     "https://www.chaincatcher.com/en/article/2314216"
    ],
-   "status": "planned"
+   "status": "planned",
+   "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
+   "upload_error": "12:4x ET: Zapier upload_video 429 Too Many Requests; retry after 30 min"
   },
   {
    "slot": 2,
@@ -364,5 +366,5 @@
   "key_facts": "Per Digital Trends digest line (24 Dec): Claude mobile update lets users prompt AI-built widgets onto lock screen and Control Center. NOT yet opened: the slot that uses this must open the article and Anthropic's page before writing.",
   "status": "unused"
  },
- "doc_url": null
+ "doc_url": "https://claude.ai/artifact/4zndf5Vq2eqHEe1TqaHH3Q"
 }
