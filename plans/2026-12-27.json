@@ -249,9 +249,14 @@
     "https://registry.opendata.aws/sid-osteosarc/",
     "https://www.chaincatcher.com/en/article/2314216"
    ],
-   "status": "ready_not_posted",
+   "status": "posted",
    "video_path": "videos/2026-12-27-s1-elad-ai-drug-giant.mp4",
-   "upload_error": "Zapier YouTube upload_video: 429 Too Many Requests 4 times (12:22-12:28 ET), then 'This action has been throttled without retry' on the 12:59 ET retry. No video created (uploads playlist checked); billingTasksUsed 0. Not a task/plan limit, so uploads_paused_until not set. MP4 ready in videos/; a later run can upload it as-is. Owner asked to retry (~14:55 ET): upload_video (both MCP routes), a direct resumable-upload API request (429), and a temporary Zapier workflow run (system_throttled_error after 5 attempts; workflow deleted) all refused. Zapier is throttling every YouTube write for this account; reads still work."
+   "upload_error": "Zapier YouTube upload_video: 429 Too Many Requests 4 times (12:22-12:28 ET), then 'This action has been throttled without retry' on the 12:59 ET retry. No video created (uploads playlist checked); billingTasksUsed 0. Not a task/plan limit, so uploads_paused_until not set. MP4 ready in videos/; a later run can upload it as-is. Owner asked to retry (~14:55 ET): upload_video (both MCP routes), a direct resumable-upload API request (429), and a temporary Zapier workflow run (system_throttled_error after 5 attempts; workflow deleted) all refused. Zapier is throttling every YouTube write for this account; reads still work. Posted on 28 Dec ~05:25 ET (throttle had cleared overnight).",
+   "video_id": "ivXRMh_CsLA",
+   "url": "https://www.youtube.com/watch?v=ivXRMh_CsLA",
+   "posted_at_utc": "2026-12-28T10:24:27Z",
+   "playlist_item": "UExDUzhCN1ZHczZlYy4xMkVGQjNCMUM1N0RFNEUx",
+   "social": "Zapier IG/FB skipped to keep Zapier capacity for today's Lantern ep 16 and 28 Dec slot-1 uploads after the throttling; free Cross-post Action request written."
   }
  ],
  "backup": {
