@@ -270,9 +270,9 @@
     "https://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html",
     "https://www.chaincatcher.com/en/article/2314216"
    ],
-   "status": "planned",
+   "status": "ready_not_posted",
    "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
-   "upload_error": "12:4x ET: Zapier upload_video 429 Too Many Requests; retry after 30 min"
+   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first)."
   },
   {
    "slot": 2,
