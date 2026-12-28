@@ -99,9 +99,9 @@ def handle(path):
     if prev.get("status") == "uploaded" and not FORCE:
         print(path, "already uploaded", prev.get("video_id"))
         return True
-    if req.get("dry_run_only") and not DRY:
-        print(path, "dry_run_only request: skipped (run it with dry_run ticked)")
-        return True
+    global DRY
+    if req.get("dry_run_only"):
+        DRY = True  # a check request: verify credentials and channel, never upload
     refresh = TOKENS.get(req.get("account", "neuronbrief"), "")
     if not (CID and SECRET and refresh):
         req["results"] = {"status": "skipped_no_credentials", "at": now()}
