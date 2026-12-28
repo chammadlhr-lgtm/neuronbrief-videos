@@ -300,7 +300,7 @@
     "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
    ],
    "fact_check": "Slot 2 re-opened 28 Dec: Hardware Busters 24 Dec (Wandrebeck, home lab, FX-8370E Piledriver + A10-8770E Excavator, 4 patches, AI assistant found poorly compiled code, each change timed on real hardware; vif loop 4.76->0.73 s = 6.5x; masked-store patch TSVC geomean ~1.5% at -O3; 3 loops ~3x slower; needs -march=bdver2/bdver4 rebuild; under review, not merged). Phoronix 23 Dec (4 patches, AI assistant, pending review, maybe GCC 17.1). TechPowerUp 24 Dec (Piledriver 2012, Excavator 2015 -> 'decade-old' true). gcc-patches post not reachable this run; facts confirmed by two outlets. Pass.",
-   "status": "rendered",
+   "status": "ready_not_posted",
    "hooks": {
     "tension": [
      "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
@@ -405,7 +405,8 @@
    ],
    "original_angle": "Myth vs fact check of the viral 6.5x headline: one loop vs the suite average and the loops that got slower, plus our opinion that AI as a reviewer of neglected code is the real story.",
    "competitor_insight": "Vaibhav-pattern object + hard number + '(The Catch Is Huge)' twist; competitors repeat the 6.5x headline without the average.",
-   "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4"
+   "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4",
+   "upload_error": "Zapier upload_video 'throttled without retry' at ~16:07 ET (on the slot 1 backlog attempt) and again on the 30-min retry (~17:05 ET); slot 2 video not on the channel (uploads playlist checked). One more retry scheduled in this session ~3.5 h later (backlog s1 first, then s2, playlist check first). The next Neuron Brief run uploads ready_not_posted videos first (oldest first)."
   },
   {
    "slot": 3,
