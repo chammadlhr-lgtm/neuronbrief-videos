@@ -1,0 +1,67 @@
+name: YouTube upload
+
+on:
+  push:
+    branches: [main]
+    paths: ["ytupload/*.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Request file, e.g. ytupload/2026-12-29-s1.json"
+        required: true
+      dry_run:
+        description: "Only check credentials and channel; upload nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ytupload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests==2.32.3
+      - name: Find request files
+        id: files
+        run: |
+          if [ -n "${{ github.event.inputs.file }}" ]; then
+            echo "list=${{ github.event.inputs.file }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "list=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'ytupload/*.json' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload
+        if: steps.files.outputs.list != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_NB: ${{ secrets.YT_REFRESH_TOKEN_NB }}
+          YT_REFRESH_TOKEN_LANTERN: ${{ secrets.YT_REFRESH_TOKEN_LANTERN }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+          FORCE: "false"
+        run: python .github/scripts/ytupload.py ${{ steps.files.outputs.list }}
+      - name: Save results
+        if: always() && steps.files.outputs.list != ''
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add ytupload/
+          git diff --cached --quiet && exit 0
+          git commit -m "YouTube upload results"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
