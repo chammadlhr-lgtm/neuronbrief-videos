@@ -1,400 +1,469 @@
 {
- "date": "2026-12-29",
- "formats": [
-  "B",
-  "C",
-  "D"
- ],
- "format_note": "explore rotation: d=17 since 2026-12-12 -> slot1 formats[51%5]=B, slot2 C, slot3 D. Slot 1 = Elad Gil series part 8 (final) told as AI vs AI through Epoch AI's laptop-model study.",
- "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again. | Slot 2 (29 Dec): 28 Dec s2 backlog throttled ~15:57 and 16:28 ET; own 29 Dec s2 throttled 16:28 ET; one retry scheduled ~20:00 ET.",
- "competitor_top5": [
-  {
-   "title": "#Decode | AI Agents ने शादी कैसे की? | #Shorts",
-   "channel": "DD News",
-   "views": 1919244,
-   "age_days": 7,
-   "length_s": 99
-  },
-  {
-   "title": "Czy Ai naciśnie ten przycisk?👀",
-   "channel": "Anegdotek",
-   "views": 696297,
-   "age_days": 4,
-   "length_s": 52
-  },
-  {
-   "title": "\"I Made This Truck Game With AI 🤯\"",
-   "channel": "Alvish Thakur",
-   "views": 595456,
-   "age_days": 0.5,
-   "length_s": 45
-  },
-  {
-   "title": "7 Things OpenAI's GPT-Ada Can Already Do",
-   "channel": "Whogo",
-   "views": 519454,
-   "age_days": 6,
-   "length_s": 117
-  },
-  {
-   "title": "Anthropic Just Dropped Claude 3D Builds (Explained)",
-   "channel": "Bart Slodyczka",
-   "views": 267163,
-   "age_days": 7,
-   "length_s": 56
-  }
- ],
- "competitor_patterns": "Winners: (1) AI vs AI staged dilemmas (Anegdotek 696K/166K, Facundo Barreda 237K, GuessThe 116K); (2) 'I made X with AI' builds (Alvish Thakur 595K in 11 h, Dhruv Rathee 205K, Vaibhav TrainRadar 166K); (3) one new feature explained (Claude 3D Builds 267K, GPT-Ada 519K). LarkyMotion: curiosity questions + one emoji; TGH TECH: Muse how-tos with 🤯🔥; VisionX: 'Bro just cooked...' Musk clips; Aniket Khera inactive since 27 Nov.",
- "story_finds": [
-  {
-   "line": "Epoch AI: free models that fit a 48GB MacBook Pro trail the best AI by ~11 months, and the gap is widening",
-   "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/"
-  },
-  {
-   "line": "Claude 3D Builds: describe or photograph an object, get a printable design plus a stress test (a 484 g bracket passed strength checks)",
-   "url": "https://thenewstack.io/claude-3d-builds-cad/"
-  },
-  {
-   "line": "Nvidia did 139 startup deals in 2026 (PitchBook), incl. a reported $20B Groq deal, while its stock fell ~40% from October",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
-  }
- ],
- "budget": {
-  "note": "Zapier MCP calls use no tasks until 2027-01-05 17:00 UTC (CLAUDE.md, 28 Dec): budget does not block uploads or IG/FB posts."
- },
- "packages": [
-  {
-   "slot": 1,
-   "format": "B",
-   "topic_slug": "elad-open-source-gap",
-   "series_part": 8,
-   "topic_choice": "Series part 8 (open models 2-3 quarters behind; regulation risk 2027) told as AI vs AI through a concrete object: free open models that fit on a 48GB MacBook Pro vs the best paid AI, from Epoch AI's 22 Dec 2026 data insight. Format B = today's explore rotation for slot 1 (d=17 -> formats[51%5]=B).",
-   "personal_stakes": "Your money and privacy: a free model on your own laptop, offline, vs a monthly AI subscription; hero number 11 MONTHS on the cover.",
-   "hooks": {
-    "tension": [
-     "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
-     "A free AI you can download just reached where the top AI stood last winter.",
-     "Researchers raced free laptop AI against the best paid AI. Here's the gap."
-    ],
-    "counterintuitive": [
-     "Free laptop AI is catching up and falling behind at the same time.",
-     "The gap between free and paid AI isn't shrinking. It's growing.",
-     "Your AI subscription mostly buys you a head start measured in months."
-    ],
-    "feeling": [
-     "Tired of paying every month for AI? Here's how far free gets you.",
-     "Nervous about sending private files to an AI cloud? Watch this.",
-     "If you think good AI needs a subscription, this test says: almost not."
-    ],
-    "open_loop": [
-     "There's one number that tells you how far behind free AI is. And a catch.",
-     "Epoch AI measured the gap between laptop AI and the best AI. Wait for the twist.",
-     "By mid-2027 a laptop model could match a top model of today, if one trend holds."
-    ]
-   },
-   "hook": "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
-   "cover_text": {
-    "tag": "PART 8/8 · AI vs AI",
-    "setup": "FREE LAPTOP AI IS",
-    "hero": "11 MONTHS",
-    "sub": "BEHIND THE BEST",
-    "sticker": "THE GAP IS GROWING…"
-   },
-   "cover_accents": {
-    "hero": "11 MONTHS",
-    "accent": "THE GAP IS GROWING…"
-   },
-   "cover_choice": "2 variants drawn (sticker 'THE GAP IS GROWING…' vs 'AND IT KEEPS GROWING…'); v1 reads faster at 200 px.",
-   "title": "Free AI on Your Laptop Is 11 Months Behind the Best 🤯",
-   "beats": [
-    "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
-    "That's from a new Epoch AI study.",
-    "They took the best free models that fit on a forty-eight gig MacBook Pro,",
-    "and raced them against the best paid AI on one capability score.",
-    "Verdict: laptop models hit the same score about eleven months later.",
-    "Today's laptop champ: Meta's Muse Glimmer one point five, out December eighteenth.",
-    "In Epoch's test, the top three finished an hour-long coding job, offline.",
-    "The catch: the best AI improves faster, seventeen points a year versus thirteen and a half.",
-    "So the gap is growing, not shrinking.",
-    "Investor Elad Gil predicts open models stay two to three quarters behind, with regulation a risk in twenty twenty-seven.",
-    "My take: most of us pay every month for an eleven-month head start we barely use.",
-    "Would you run AI on your own laptop? Yes or no.",
-    "That ends our 2027 series. Next: Claude now designs objects you can 3D print.",
-    "Follow for one AI story a day, explained."
-   ],
-   "beat_starts": [
-    0,
-    6.437,
-    8.203,
-    12.054,
-    15.861,
-    19.714,
-    24.494,
-    28.513,
-    33.916,
-    35.805,
-    43.101,
-    47.536,
-    50.226,
-    56.626
-   ],
-   "visual_plan": [
-    "0 cover: tag PART 8/8 · AI vs AI; FREE LAPTOP AI IS / 11 MONTHS (hero) / BEHIND THE BEST; red sticker THE GAP IS GROWING…; laptop $0 vs crowned cloud with VS bolt, circle on laptop",
-    "1 A NEW STUDY BY / EPOCH AI + chart document",
-    "2 BEST FREE MODELS / THAT FIT ON A / 48GB MACBOOK + laptop 48 GB, UNDER 40B PARAMETERS",
-    "3 VS THE BEST / PAID AI / ON ONE CAPABILITY SCORE + laptop vs cloud",
-    "4 VERDICT: / ~11 MONTHS / LATER + timeline cloud -> laptop",
-    "5 LAPTOP CHAMP / MUSE GLIMMER 1.5 / META · OUT DEC 18 + trophy #1",
-    "6 TOP 3 FINISHED A / 1-HOUR / CODING JOB, OFFLINE + laptop code + check, NO WI-FI",
-    "7 THE CATCH / THE BEST AI / IMPROVES FASTER + bars +17.2 vs +13.5",
-    "8 THE GAP IS / GROWING + diverging lines",
-    "9 ELAD GIL PREDICTS / 2-3 QUARTERS / BEHIND + Q1-Q3 blocks, 2027: REGULATION RISK",
-    "10 MY TAKE: / WE PAY MONTHLY / FOR AN 11-MONTH / HEAD START + card + 11",
-    "11 WOULD YOU RUN AI / ON YOUR OWN / LAPTOP? + YES/NO buttons",
-    "12 SERIES DONE: 8/8 / NEXT: / CLAUDE DESIGNS / 3D-PRINTABLE THINGS + 3D printer",
-    "13 FOLLOW FOR / ONE AI STORY / A DAY, EXPLAINED + FOLLOW button"
-   ],
-   "retention_notes": [
-    "Beat 2 'That's from a new Epoch AI study' = setup without payoff; kept to 5 words and moved straight to the race in beat 3-4.",
-    "Beat 4 'one capability score' risked jargon (ECI); simplified so the verdict number lands in beat 5.",
-    "Beat 6 model name alone has no stakes; paired with beat 7 (hour-long coding job offline) so the viewer sees what it can do.",
-    "Beat 8 numbers 17 vs 13.5 have no stakes alone; beat 9 'gap is growing' pays it off immediately.",
-    "Beat 10 Gil prediction could feel like a recap; shortened and framed as his prediction with the 2027 risk.",
-    "Cut 20 words from the first draft (200 -> 180)."
-   ],
-   "pov_drafts": [
-    "Precise: for drafting and summarising, an 11-month-old level of AI covers most everyday tasks.",
-    "Simple: free laptop AI is good enough for most people.",
-    "Strong (used): most of us pay every month for an 11-month head start we barely use."
-   ],
-   "word_count": 180,
-   "caption": "Free AI that runs on your laptop is about 11 months behind the best paid AI, says Epoch AI.\nPart 8 of investor Elad Gil's AI 2027 predictions, as AI vs AI: the best free models that fit a MacBook vs the top cloud AI, Meta's Muse Glimmer 1.5, and the catch: the gap is growing.\nMy take on whether your AI subscription is worth it. Next: Claude now designs objects you can 3D print. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you run AI on your own laptop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://epoch.ai/data-insights/laptop-open-models-eci-gap\nhttps://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/\nhttps://letsdatascience.com/news/epoch-ai-laptop-sized-open-models-trail-frontier-capability-2ca2f3d2\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\n#OpenSourceAI #LocalAI #AINews #Shorts\nWould you run AI on your own laptop? Yes or no.",
-   "tags": [
-    "open source AI",
-    "local AI",
-    "laptop AI",
-    "Epoch AI",
-    "Muse Glimmer",
-    "Meta AI",
-    "open weight models",
-    "Elad Gil",
-    "AI 2027",
-    "MacBook AI",
-    "run AI offline",
-    "free AI",
-    "opensource AI",
-    "AI news",
-    "tech news"
-   ],
-   "original_angle": "Not a news read: turns Epoch's benchmark into a head-to-head verdict for the viewer (free laptop vs paid cloud), explains the widening-gap catch, ties it to Gil's prediction and gives a clear opinion on subscriptions.",
-   "competitor_insight": "Head-to-head AI Shorts are winning this week (Anegdotek 'Czy Ai naciśnie ten przycisk?' 696K, Facundo Barreda ChatGPT/Claude/Gemini sim 237K, GuessThe 'ChatGPT vs Claude vs Gemini' 116K) but all are staged scenarios; none covers free laptop AI vs paid AI with a published measurement.",
-   "fact_check": "PASS. 11 months / 11.2 average lag for open-weight models under 40B that fit a 48GB MacBook Pro on Epoch's ECI: Epoch topic page (Dec 22, Avery Yen) + unite.ai + letsdatascience. Muse Glimmer 1.5 by Meta, released Dec 18, record laptop model: unite.ai + letsdatascience. Top three completed ~1-hour coding-agent task on MacBook: unite.ai (letsdatascience confirms the test ran, not the result). 17.2 vs 13.5 ECI points/year (gap growing): unite.ai + letsdatascience. Gil: open models 'roughly two to three quarters behind'; 'regulatory risks surrounding OSS ... will persist' in 2027: techflowpost. 'Free' = downloadable open weights. 'best in the world about eleven months ago' = paraphrase of the average lag (stated 'about').",
-   "sources": [
-    "https://epoch.ai/topics/open-models",
-    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-    "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
-    "https://letsdatascience.com/news/epoch-ai-laptop-sized-open-models-trail-frontier-capability-2ca2f3d2",
-    "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027"
-   ],
-   "next_promise": "Next: Claude now designs objects you can 3D print (slot 2 today).",
-   "status": "ready_not_posted",
-   "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4",
-   "upload_error": "12:11 + 12:42 ET: 429 on the 28 Dec backlog. 14:10 ET (owner asked): backlog uploaded as vy7DIVXQLvc; this video right after: 'This action has been throttled without retry'. Still ready_not_posted; retry scheduled 16:30 ET. | 16:30 ET scheduled retry: 'throttled without retry' again; not on channel. Next Neuron Brief run uploads it first."
-  },
-  {
-   "slot": 2,
-   "format": "C",
-   "topic_slug": "claude-3d-builds-stress-test",
-   "topic_choice": "Vaibhav pattern 3 (one new feature, one jaw-drop ability) as a tool how-to: Claude 3D Builds (beta, 21 Dec) designs a printable object from a photo or sketch and runs a stress test before you print.",
-   "personal_stakes": "Your snapped hook or missing bracket: describe it and get a printable file without learning CAD; the catch costs you: paid plans only, uses more of your limit, and stress tests are one-part estimates, so test anything that holds weight.",
-   "hook": "Claude can now design a real object you can 3D print, and stress-test it first.",
-   "cover_text": {
-    "tag": "NEW TOOL",
-    "setup": "CLAUDE NOW DESIGNS",
-    "hero": "3D PARTS",
-    "sticker": "…THEN STRESS-TESTS THEM?"
-   },
-   "cover_accents": {
-    "hero": "3D PARTS",
-    "accent": "STRESS-TESTS"
-   },
-   "title": "Claude Just Designs Things You Can 3D Print (The Catch) 👀",
-   "beats_outline": [
-    "Hook: designs a printable object and stress-tests it",
-    "Problem: a broken bracket or a custom part needs CAD skills",
-    "Step 1 open 3D Builds from the artifacts menu or ask Claude",
-    "Step 2 describe it, add a photo/sketch/CAD file and measurements",
-    "Step 3 refine in chat or comment on the model, revert versions",
-    "Step 4 physics simulation + stress test shows where it may bend or break",
-    "Step 5 download parts list, instructions, files for your 3D printing or CAD software",
-    "Proof: a gear-driven unicorn toy whose legs trot and wings flap; a 484-gram bracket that passed strength checks (The New Stack)",
-    "Catch: Pro/Max/Ultra only (beta), uses more of your limit, stress tests are early estimates: test anything that holds weight",
-    "My take",
-    "Question: What would you print first? One word.",
-    "Next-video promise (slot 3 topic: Nvidia's 139 startup bets)",
-    "Follow line"
-   ],
-   "caption_draft": "Write in slot 2 from the beats (reach-caption rules).",
-   "original_angle": "Hands-on how-to in 5 steps plus the honest catch (paid, estimates only); Bart Slodyczka's 267K 'Claude 3D Builds (Explained)' covered the launch, so we lead with the stress-test ability and the 484 g bracket.",
-   "competitor_insight": "Bart Slodyczka 'Anthropic Just Dropped Claude 3D Builds (Explained)' 267K in 7 days: demand proven; our angle = stress test + catch.",
-   "fact_check": "Re-opened 29 Dec (slot 2): claude.com/blog/claude-3d-builds (21 Dec, beta, Pro/Max/Ultra, ask Claude to use 3D Builds or artifacts menu, measurements + photo/sketch/CAD, Try it physics e.g. pushing a wheeled toy, stress test = early estimate of where a part might bend or break, test anything holding weight, download for 3D printing or CAD software, winged unicorn toy whose gears move legs and flap wings when pushed, each design uses more than a typical chat); support.claude.com 19151300 (STL/3MF/STEP export, stress tests check one part at a time, not joints/tipping/sudden impacts); thenewstack.io (beta on paid plans; 484 g bracket was Opus 5.6 not 3D Builds: dropped). Topic not in data/log.csv or the channel. Passed.",
-   "sources": [
-    "https://claude.com/blog/claude-3d-builds",
-    "https://support.claude.com/en/articles/19151300",
-    "https://thenewstack.io/claude-3d-builds-cad/"
-   ],
-   "status": "ready_not_posted",
-   "hooks": {
-    "tension": [
-     "Claude can now design a real object you can 3D print, and stress-test it first.",
-     "Your broken part has a new fix, and it is not a store.",
-     "Before you print it, Claude tries to break it."
-    ],
-    "counterintuitive": [
-     "The hardest part of 3D printing was never the printer.",
-     "You no longer need to learn CAD to make a custom part.",
-     "An AI that designs things is less useful than one that tests them."
-    ],
-    "feeling": [
-     "That snapped hook you keep meaning to replace?",
-     "Ever stared at a 3D printer with nothing to print?",
-     "You know that part that fits nothing you can buy?"
-    ],
-    "open_loop": [
-     "One feature in Claude's new tool matters more than the design.",
-     "There is a catch in Claude 3D Builds, and it is not the price.",
-     "Anthropic showed a toy unicorn that walks. Here is how."
-    ]
-   },
-   "beats": [
-    "Claude can now design a real object you can 3D print, and stress-test it first.",
-    "A snapped hook or missing bracket? That usually means learning CAD.",
-    "Anthropic's new 3D Builds skips that.",
-    "Step one: ask Claude for 3D Builds.",
-    "Step two: describe the part with measurements, or add a photo or sketch.",
-    "Step three: hit Try it. It runs real physics on your design.",
-    "Then a stress test estimates where it might bend or break.",
-    "Step four: export it for your 3D printer or CAD app.",
-    "Anthropic even showed a unicorn toy that walks and flaps its wings when you push it.",
-    "The catch: it's a beta, paid plans only, and each design eats more of your usage limit than a chat.",
-    "And the stress test checks one part at a time. Not joints, not sudden impacts.",
-    "My take: it turns 'I wish I had that part' into a printable file. Anything that holds weight? Test it yourself.",
-    "What would you print first? One word.",
-    "Tonight: why Nvidia made 139 AI startup bets.",
-    "Follow for one AI story a day, explained."
-   ],
-   "beat_starts": [
-    0,
-    4.913,
-    8.623,
-    10.808,
-    13.002,
-    16.759,
-    20.093,
-    22.872,
-    26.367,
-    31.074,
-    36.556,
-    40.975,
-    47.224,
-    48.974,
-    53.028
-   ],
-   "word_count": 181,
-   "pov_drafts": [
-    "Precise: 3D Builds removes the CAD barrier for simple household parts, but its stress test is a single-part estimate.",
-    "Simple: it turns 'I wish I had that part' into a printable file.",
-    "Strong: it turns 'I wish I had that part' into a printable file, but anything that holds weight still has to be tested by you, not trusted to an AI estimate."
-   ],
-   "retention_notes": [
-    "Beat 2 (CAD problem) was setup without payoff: cut to one line and paid off at once by beat 3.",
-    "Steps 1-4 risk a list feeling: each step gets one visual verb (ask, describe, try, export) and the stress test is its own beat as the jaw-drop.",
-    "Original draft read export formats aloud (number with no stakes): moved formats to the screen only.",
-    "Unicorn toy beat moved after the steps as proof, so the 'how' payoff lands before the wow.",
-    "Catch split in two short beats (paid/limit, one-part-only) so neither runs long.",
-    "Dropped The New Stack 484-gram bracket: that was Opus 5.6 itself, not the 3D Builds artifact."
-   ],
-   "next_promise": "Tonight: why Nvidia made 139 AI startup bets.",
-   "visual_plan": "Cover: NEW TOOL pill, CLAUDE NOW DESIGNS, hero 3D PARTS amber, red tilted sticker …THEN STRESS-TESTS THEM?, L-bracket with heat-map hotspot circled + arrow, PRINT IT chip. Beats 1-14 on-screen text per render.py TX; graphics: cracked bracket+CAD?, cube+NO CAD, chat UI mock, measurement ruler+PHOTO/SKETCH, wheeled toy+push arrow, bracket heat map BEND?/BREAK?, STL/3MF/STEP files, gears+wing WALKS + FLAPS, padlock $ + usage meter + BETA, OK/X/X parts JOINTS IMPACTS, KG weight + warning, giant ?, bars + 139, follow +.",
-   "caption": "Claude 3D Builds can design a part you can 3D print, then stress-test it before you print.\nHow to use Anthropic's new 3D Builds in 4 steps: describe it, try it in a physics sim, stress-test it, export it for your 3D printer or CAD app.\nMy take on where this AI CAD tool helps and the catch nobody should skip. Tonight: why Nvidia made 139 AI startup bets.\nWhat would you print first? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://claude.com/blog/claude-3d-builds\nhttps://support.claude.com/en/articles/19151300\nhttps://thenewstack.io/claude-3d-builds-cad/\n#Claude3DBuilds #3DPrinting #AI #Shorts\nWhat would you print first? One word.",
-   "tags": [
-    "Claude 3D Builds",
-    "Claude",
-    "Anthropic",
-    "3D printing",
-    "3D print",
-    "AI CAD",
-    "AI 3D design",
-    "STL",
-    "3MF",
-    "Claude AI",
-    "3D builds",
-    "Antropic",
-    "AI tool",
-    "new AI tool",
-    "AI news"
-   ],
-   "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4",
-   "upload_error": "Zapier upload_video 'throttled without retry' at 16:28 ET (after the 28 Dec s2 backlog was throttled at ~15:57 and again on its 30-min retry at 16:28). Retry scheduled in this session ~20:00 ET (backlog first, uploads playlist checked first)."
-  },
-  {
-   "slot": 3,
-   "format": "D",
-   "topic_slug": "nvidia-139-startup-bets-2026",
-   "topic_choice": "Money/rivalry: Nvidia made 139 startup investment deals in 2026 (PitchBook, via TechCrunch 29 Dec), including a reported $20B Groq licensing deal and buying Hugging Face for $12.93B, while its stock fell ~40% from its October peak.",
-   "personal_stakes": "Your 401(k) / index fund likely holds Nvidia: it is funding its own customers (circular deals).",
-   "hook": "Nvidia made 139 bets on AI startups this year. Many of them buy Nvidia chips.",
-   "cover_text": {
-    "tag": "AI MONEY",
-    "setup": "NVIDIA MADE",
-    "hero": "139",
-    "sub": "AI STARTUP BETS",
-    "sticker": "WHO PAYS WHO?"
-   },
-   "cover_accents": {
-    "hero": "139",
-    "accent": "WHO PAYS WHO?"
-   },
-   "title": "Nvidia Made 139 AI Startup Bets. Its Stock Fell 40% 👀",
-   "beats_outline": [
-    "Hook 139 deals",
-    "Up from 54 in 2024 and 67 in 2025 (PitchBook)",
-    "Biggest: Groq licensing reportedly $20B; Hugging Face $12.93B",
-    "OpenAI up to $100B; Anthropic up to $10B",
-    "Circular angle: Anthropic deal tied to buying Nvidia systems",
-    "Twist: stock ~40% below October peak, still ~$3.4T",
-    "Robots: Figure, Skild AI",
-    "My take",
-    "Question: Would you buy Nvidia stock now? Yes or no.",
-    "Next promise (tomorrow's slot 1 topic)",
-    "Follow line"
-   ],
-   "original_angle": "Explain why a chip maker funds its own customers and what it means for ordinary investors; not a funding list.",
-   "competitor_insight": "Money/build stories keep winning (Vaibhav 'People Are Using AI to Get Paid' / TrainRadar 166K); no competitor Short on Nvidia's 2026 deal count.",
-   "fact_check": "Opened: techcrunch.com/2026/12/29/nvidias-ai-empire... (139 deals 2026 per PitchBook, Groq ~$20B reported, Hugging Face $12.93B Sept 2026, stock ~40% off Oct peak, ~$3.4T). Slot 3 MUST confirm the 139 count and the stock drop on a second reputable outlet (or drop them) before posting; not financial advice.",
-   "sources": [
-    "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
-   ],
-   "status": "planned"
-  }
- ],
- "backup": {
-  "format": "C",
-  "topic_slug": "claude-lock-screen-widgets",
-  "title": "Claude Can Now Build a Widget for Your Lock Screen 👀",
-  "hook": "You can now ask an AI to build a widget for your phone's lock screen.",
-  "sources": [
-   "https://www.digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update/"
+  "date": "2026-12-29",
+  "formats": [
+    "B",
+    "C",
+    "D"
   ],
-  "key_facts": "Per Digital Trends digest line (24 Dec): Claude mobile update lets users prompt AI-built widgets onto lock screen and Control Center. NOT yet opened: the slot that uses this must open the article and Anthropic's page before writing.",
-  "status": "unused",
-  "note": "Carried over unused from 2026-12-28; re-verify sources before use."
- },
- "doc_url": "https://claude.ai/artifact/1JWcwoq7qoiAShWJMUHkma",
- "hit_check": {
-  "checked": "Shorts posted 23-27 Dec: FzO6Py-4kks 6, TmE7RdL3pvw 12, s528tYVDfek 9, lL1XaDqVwsU 4, ivXRMh_CsLA 7 views",
-  "baseline_median": "~16 (unchanged)",
-  "new_hits": [],
-  "note": "No new hit; under-half streak continues (7 in a row since 22 Dec). Topic kind already switched; today tests AI vs AI with a published measurement (B), a feature how-to (C) and money (D)."
- }
+  "format_note": "explore rotation: d=17 since 2026-12-12 -> slot1 formats[51%5]=B, slot2 C, slot3 D. Slot 1 = Elad Gil series part 8 (final) told as AI vs AI through Epoch AI's laptop-model study.",
+  "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again. | Slot 2 (29 Dec): 28 Dec s2 backlog throttled ~15:57 and 16:28 ET; own 29 Dec s2 throttled 16:28 ET; one retry scheduled ~20:00 ET.",
+  "competitor_top5": [
+    {
+      "title": "#Decode | AI Agents ने शादी कैसे की? | #Shorts",
+      "channel": "DD News",
+      "views": 1919244,
+      "age_days": 7,
+      "length_s": 99
+    },
+    {
+      "title": "Czy Ai naciśnie ten przycisk?👀",
+      "channel": "Anegdotek",
+      "views": 696297,
+      "age_days": 4,
+      "length_s": 52
+    },
+    {
+      "title": "\"I Made This Truck Game With AI 🤯\"",
+      "channel": "Alvish Thakur",
+      "views": 595456,
+      "age_days": 0.5,
+      "length_s": 45
+    },
+    {
+      "title": "7 Things OpenAI's GPT-Ada Can Already Do",
+      "channel": "Whogo",
+      "views": 519454,
+      "age_days": 6,
+      "length_s": 117
+    },
+    {
+      "title": "Anthropic Just Dropped Claude 3D Builds (Explained)",
+      "channel": "Bart Slodyczka",
+      "views": 267163,
+      "age_days": 7,
+      "length_s": 56
+    }
+  ],
+  "competitor_patterns": "Winners: (1) AI vs AI staged dilemmas (Anegdotek 696K/166K, Facundo Barreda 237K, GuessThe 116K); (2) 'I made X with AI' builds (Alvish Thakur 595K in 11 h, Dhruv Rathee 205K, Vaibhav TrainRadar 166K); (3) one new feature explained (Claude 3D Builds 267K, GPT-Ada 519K). LarkyMotion: curiosity questions + one emoji; TGH TECH: Muse how-tos with 🤯🔥; VisionX: 'Bro just cooked...' Musk clips; Aniket Khera inactive since 27 Nov.",
+  "story_finds": [
+    {
+      "line": "Epoch AI: free models that fit a 48GB MacBook Pro trail the best AI by ~11 months, and the gap is widening",
+      "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/"
+    },
+    {
+      "line": "Claude 3D Builds: describe or photograph an object, get a printable design plus a stress test (a 484 g bracket passed strength checks)",
+      "url": "https://thenewstack.io/claude-3d-builds-cad/"
+    },
+    {
+      "line": "Nvidia did 139 startup deals in 2026 (PitchBook), incl. a reported $20B Groq deal, while its stock fell ~40% from October",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+    }
+  ],
+  "budget": {
+    "note": "Zapier MCP calls use no tasks until 2027-01-05 17:00 UTC (CLAUDE.md, 28 Dec): budget does not block uploads or IG/FB posts."
+  },
+  "packages": [
+    {
+      "slot": 1,
+      "format": "B",
+      "topic_slug": "elad-open-source-gap",
+      "series_part": 8,
+      "topic_choice": "Series part 8 (open models 2-3 quarters behind; regulation risk 2027) told as AI vs AI through a concrete object: free open models that fit on a 48GB MacBook Pro vs the best paid AI, from Epoch AI's 22 Dec 2026 data insight. Format B = today's explore rotation for slot 1 (d=17 -> formats[51%5]=B).",
+      "personal_stakes": "Your money and privacy: a free model on your own laptop, offline, vs a monthly AI subscription; hero number 11 MONTHS on the cover.",
+      "hooks": {
+        "tension": [
+          "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
+          "A free AI you can download just reached where the top AI stood last winter.",
+          "Researchers raced free laptop AI against the best paid AI. Here's the gap."
+        ],
+        "counterintuitive": [
+          "Free laptop AI is catching up and falling behind at the same time.",
+          "The gap between free and paid AI isn't shrinking. It's growing.",
+          "Your AI subscription mostly buys you a head start measured in months."
+        ],
+        "feeling": [
+          "Tired of paying every month for AI? Here's how far free gets you.",
+          "Nervous about sending private files to an AI cloud? Watch this.",
+          "If you think good AI needs a subscription, this test says: almost not."
+        ],
+        "open_loop": [
+          "There's one number that tells you how far behind free AI is. And a catch.",
+          "Epoch AI measured the gap between laptop AI and the best AI. Wait for the twist.",
+          "By mid-2027 a laptop model could match a top model of today, if one trend holds."
+        ]
+      },
+      "hook": "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
+      "cover_text": {
+        "tag": "PART 8/8 · AI vs AI",
+        "setup": "FREE LAPTOP AI IS",
+        "hero": "11 MONTHS",
+        "sub": "BEHIND THE BEST",
+        "sticker": "THE GAP IS GROWING…"
+      },
+      "cover_accents": {
+        "hero": "11 MONTHS",
+        "accent": "THE GAP IS GROWING…"
+      },
+      "cover_choice": "2 variants drawn (sticker 'THE GAP IS GROWING…' vs 'AND IT KEEPS GROWING…'); v1 reads faster at 200 px.",
+      "title": "Free AI on Your Laptop Is 11 Months Behind the Best 🤯",
+      "beats": [
+        "Your laptop can now run an AI that was the best in the world about eleven months ago. Free, and offline.",
+        "That's from a new Epoch AI study.",
+        "They took the best free models that fit on a forty-eight gig MacBook Pro,",
+        "and raced them against the best paid AI on one capability score.",
+        "Verdict: laptop models hit the same score about eleven months later.",
+        "Today's laptop champ: Meta's Muse Glimmer one point five, out December eighteenth.",
+        "In Epoch's test, the top three finished an hour-long coding job, offline.",
+        "The catch: the best AI improves faster, seventeen points a year versus thirteen and a half.",
+        "So the gap is growing, not shrinking.",
+        "Investor Elad Gil predicts open models stay two to three quarters behind, with regulation a risk in twenty twenty-seven.",
+        "My take: most of us pay every month for an eleven-month head start we barely use.",
+        "Would you run AI on your own laptop? Yes or no.",
+        "That ends our 2027 series. Next: Claude now designs objects you can 3D print.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        6.437,
+        8.203,
+        12.054,
+        15.861,
+        19.714,
+        24.494,
+        28.513,
+        33.916,
+        35.805,
+        43.101,
+        47.536,
+        50.226,
+        56.626
+      ],
+      "visual_plan": [
+        "0 cover: tag PART 8/8 · AI vs AI; FREE LAPTOP AI IS / 11 MONTHS (hero) / BEHIND THE BEST; red sticker THE GAP IS GROWING…; laptop $0 vs crowned cloud with VS bolt, circle on laptop",
+        "1 A NEW STUDY BY / EPOCH AI + chart document",
+        "2 BEST FREE MODELS / THAT FIT ON A / 48GB MACBOOK + laptop 48 GB, UNDER 40B PARAMETERS",
+        "3 VS THE BEST / PAID AI / ON ONE CAPABILITY SCORE + laptop vs cloud",
+        "4 VERDICT: / ~11 MONTHS / LATER + timeline cloud -> laptop",
+        "5 LAPTOP CHAMP / MUSE GLIMMER 1.5 / META · OUT DEC 18 + trophy #1",
+        "6 TOP 3 FINISHED A / 1-HOUR / CODING JOB, OFFLINE + laptop code + check, NO WI-FI",
+        "7 THE CATCH / THE BEST AI / IMPROVES FASTER + bars +17.2 vs +13.5",
+        "8 THE GAP IS / GROWING + diverging lines",
+        "9 ELAD GIL PREDICTS / 2-3 QUARTERS / BEHIND + Q1-Q3 blocks, 2027: REGULATION RISK",
+        "10 MY TAKE: / WE PAY MONTHLY / FOR AN 11-MONTH / HEAD START + card + 11",
+        "11 WOULD YOU RUN AI / ON YOUR OWN / LAPTOP? + YES/NO buttons",
+        "12 SERIES DONE: 8/8 / NEXT: / CLAUDE DESIGNS / 3D-PRINTABLE THINGS + 3D printer",
+        "13 FOLLOW FOR / ONE AI STORY / A DAY, EXPLAINED + FOLLOW button"
+      ],
+      "retention_notes": [
+        "Beat 2 'That's from a new Epoch AI study' = setup without payoff; kept to 5 words and moved straight to the race in beat 3-4.",
+        "Beat 4 'one capability score' risked jargon (ECI); simplified so the verdict number lands in beat 5.",
+        "Beat 6 model name alone has no stakes; paired with beat 7 (hour-long coding job offline) so the viewer sees what it can do.",
+        "Beat 8 numbers 17 vs 13.5 have no stakes alone; beat 9 'gap is growing' pays it off immediately.",
+        "Beat 10 Gil prediction could feel like a recap; shortened and framed as his prediction with the 2027 risk.",
+        "Cut 20 words from the first draft (200 -> 180)."
+      ],
+      "pov_drafts": [
+        "Precise: for drafting and summarising, an 11-month-old level of AI covers most everyday tasks.",
+        "Simple: free laptop AI is good enough for most people.",
+        "Strong (used): most of us pay every month for an 11-month head start we barely use."
+      ],
+      "word_count": 180,
+      "caption": "Free AI that runs on your laptop is about 11 months behind the best paid AI, says Epoch AI.\nPart 8 of investor Elad Gil's AI 2027 predictions, as AI vs AI: the best free models that fit a MacBook vs the top cloud AI, Meta's Muse Glimmer 1.5, and the catch: the gap is growing.\nMy take on whether your AI subscription is worth it. Next: Claude now designs objects you can 3D print. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you run AI on your own laptop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://epoch.ai/data-insights/laptop-open-models-eci-gap\nhttps://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/\nhttps://letsdatascience.com/news/epoch-ai-laptop-sized-open-models-trail-frontier-capability-2ca2f3d2\nhttps://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027\n#OpenSourceAI #LocalAI #AINews #Shorts\nWould you run AI on your own laptop? Yes or no.",
+      "tags": [
+        "open source AI",
+        "local AI",
+        "laptop AI",
+        "Epoch AI",
+        "Muse Glimmer",
+        "Meta AI",
+        "open weight models",
+        "Elad Gil",
+        "AI 2027",
+        "MacBook AI",
+        "run AI offline",
+        "free AI",
+        "opensource AI",
+        "AI news",
+        "tech news"
+      ],
+      "original_angle": "Not a news read: turns Epoch's benchmark into a head-to-head verdict for the viewer (free laptop vs paid cloud), explains the widening-gap catch, ties it to Gil's prediction and gives a clear opinion on subscriptions.",
+      "competitor_insight": "Head-to-head AI Shorts are winning this week (Anegdotek 'Czy Ai naciśnie ten przycisk?' 696K, Facundo Barreda ChatGPT/Claude/Gemini sim 237K, GuessThe 'ChatGPT vs Claude vs Gemini' 116K) but all are staged scenarios; none covers free laptop AI vs paid AI with a published measurement.",
+      "fact_check": "PASS. 11 months / 11.2 average lag for open-weight models under 40B that fit a 48GB MacBook Pro on Epoch's ECI: Epoch topic page (Dec 22, Avery Yen) + unite.ai + letsdatascience. Muse Glimmer 1.5 by Meta, released Dec 18, record laptop model: unite.ai + letsdatascience. Top three completed ~1-hour coding-agent task on MacBook: unite.ai (letsdatascience confirms the test ran, not the result). 17.2 vs 13.5 ECI points/year (gap growing): unite.ai + letsdatascience. Gil: open models 'roughly two to three quarters behind'; 'regulatory risks surrounding OSS ... will persist' in 2027: techflowpost. 'Free' = downloadable open weights. 'best in the world about eleven months ago' = paraphrase of the average lag (stated 'about').",
+      "sources": [
+        "https://epoch.ai/topics/open-models",
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
+        "https://letsdatascience.com/news/epoch-ai-laptop-sized-open-models-trail-frontier-capability-2ca2f3d2",
+        "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027"
+      ],
+      "next_promise": "Next: Claude now designs objects you can 3D print (slot 2 today).",
+      "status": "ready_not_posted",
+      "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4",
+      "upload_error": "12:11 + 12:42 ET: 429 on the 28 Dec backlog. 14:10 ET (owner asked): backlog uploaded as vy7DIVXQLvc; this video right after: 'This action has been throttled without retry'. Still ready_not_posted; retry scheduled 16:30 ET. | 16:30 ET scheduled retry: 'throttled without retry' again; not on channel. Next Neuron Brief run uploads it first."
+    },
+    {
+      "slot": 2,
+      "format": "C",
+      "topic_slug": "claude-3d-builds-stress-test",
+      "topic_choice": "Vaibhav pattern 3 (one new feature, one jaw-drop ability) as a tool how-to: Claude 3D Builds (beta, 21 Dec) designs a printable object from a photo or sketch and runs a stress test before you print.",
+      "personal_stakes": "Your snapped hook or missing bracket: describe it and get a printable file without learning CAD; the catch costs you: paid plans only, uses more of your limit, and stress tests are one-part estimates, so test anything that holds weight.",
+      "hook": "Claude can now design a real object you can 3D print, and stress-test it first.",
+      "cover_text": {
+        "tag": "NEW TOOL",
+        "setup": "CLAUDE NOW DESIGNS",
+        "hero": "3D PARTS",
+        "sticker": "…THEN STRESS-TESTS THEM?"
+      },
+      "cover_accents": {
+        "hero": "3D PARTS",
+        "accent": "STRESS-TESTS"
+      },
+      "title": "Claude Just Designs Things You Can 3D Print (The Catch) 👀",
+      "beats_outline": [
+        "Hook: designs a printable object and stress-tests it",
+        "Problem: a broken bracket or a custom part needs CAD skills",
+        "Step 1 open 3D Builds from the artifacts menu or ask Claude",
+        "Step 2 describe it, add a photo/sketch/CAD file and measurements",
+        "Step 3 refine in chat or comment on the model, revert versions",
+        "Step 4 physics simulation + stress test shows where it may bend or break",
+        "Step 5 download parts list, instructions, files for your 3D printing or CAD software",
+        "Proof: a gear-driven unicorn toy whose legs trot and wings flap; a 484-gram bracket that passed strength checks (The New Stack)",
+        "Catch: Pro/Max/Ultra only (beta), uses more of your limit, stress tests are early estimates: test anything that holds weight",
+        "My take",
+        "Question: What would you print first? One word.",
+        "Next-video promise (slot 3 topic: Nvidia's 139 startup bets)",
+        "Follow line"
+      ],
+      "caption_draft": "Write in slot 2 from the beats (reach-caption rules).",
+      "original_angle": "Hands-on how-to in 5 steps plus the honest catch (paid, estimates only); Bart Slodyczka's 267K 'Claude 3D Builds (Explained)' covered the launch, so we lead with the stress-test ability and the 484 g bracket.",
+      "competitor_insight": "Bart Slodyczka 'Anthropic Just Dropped Claude 3D Builds (Explained)' 267K in 7 days: demand proven; our angle = stress test + catch.",
+      "fact_check": "Re-opened 29 Dec (slot 2): claude.com/blog/claude-3d-builds (21 Dec, beta, Pro/Max/Ultra, ask Claude to use 3D Builds or artifacts menu, measurements + photo/sketch/CAD, Try it physics e.g. pushing a wheeled toy, stress test = early estimate of where a part might bend or break, test anything holding weight, download for 3D printing or CAD software, winged unicorn toy whose gears move legs and flap wings when pushed, each design uses more than a typical chat); support.claude.com 19151300 (STL/3MF/STEP export, stress tests check one part at a time, not joints/tipping/sudden impacts); thenewstack.io (beta on paid plans; 484 g bracket was Opus 5.6 not 3D Builds: dropped). Topic not in data/log.csv or the channel. Passed.",
+      "sources": [
+        "https://claude.com/blog/claude-3d-builds",
+        "https://support.claude.com/en/articles/19151300",
+        "https://thenewstack.io/claude-3d-builds-cad/"
+      ],
+      "status": "ready_not_posted",
+      "hooks": {
+        "tension": [
+          "Claude can now design a real object you can 3D print, and stress-test it first.",
+          "Your broken part has a new fix, and it is not a store.",
+          "Before you print it, Claude tries to break it."
+        ],
+        "counterintuitive": [
+          "The hardest part of 3D printing was never the printer.",
+          "You no longer need to learn CAD to make a custom part.",
+          "An AI that designs things is less useful than one that tests them."
+        ],
+        "feeling": [
+          "That snapped hook you keep meaning to replace?",
+          "Ever stared at a 3D printer with nothing to print?",
+          "You know that part that fits nothing you can buy?"
+        ],
+        "open_loop": [
+          "One feature in Claude's new tool matters more than the design.",
+          "There is a catch in Claude 3D Builds, and it is not the price.",
+          "Anthropic showed a toy unicorn that walks. Here is how."
+        ]
+      },
+      "beats": [
+        "Claude can now design a real object you can 3D print, and stress-test it first.",
+        "A snapped hook or missing bracket? That usually means learning CAD.",
+        "Anthropic's new 3D Builds skips that.",
+        "Step one: ask Claude for 3D Builds.",
+        "Step two: describe the part with measurements, or add a photo or sketch.",
+        "Step three: hit Try it. It runs real physics on your design.",
+        "Then a stress test estimates where it might bend or break.",
+        "Step four: export it for your 3D printer or CAD app.",
+        "Anthropic even showed a unicorn toy that walks and flaps its wings when you push it.",
+        "The catch: it's a beta, paid plans only, and each design eats more of your usage limit than a chat.",
+        "And the stress test checks one part at a time. Not joints, not sudden impacts.",
+        "My take: it turns 'I wish I had that part' into a printable file. Anything that holds weight? Test it yourself.",
+        "What would you print first? One word.",
+        "Tonight: why Nvidia made 139 AI startup bets.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        4.913,
+        8.623,
+        10.808,
+        13.002,
+        16.759,
+        20.093,
+        22.872,
+        26.367,
+        31.074,
+        36.556,
+        40.975,
+        47.224,
+        48.974,
+        53.028
+      ],
+      "word_count": 181,
+      "pov_drafts": [
+        "Precise: 3D Builds removes the CAD barrier for simple household parts, but its stress test is a single-part estimate.",
+        "Simple: it turns 'I wish I had that part' into a printable file.",
+        "Strong: it turns 'I wish I had that part' into a printable file, but anything that holds weight still has to be tested by you, not trusted to an AI estimate."
+      ],
+      "retention_notes": [
+        "Beat 2 (CAD problem) was setup without payoff: cut to one line and paid off at once by beat 3.",
+        "Steps 1-4 risk a list feeling: each step gets one visual verb (ask, describe, try, export) and the stress test is its own beat as the jaw-drop.",
+        "Original draft read export formats aloud (number with no stakes): moved formats to the screen only.",
+        "Unicorn toy beat moved after the steps as proof, so the 'how' payoff lands before the wow.",
+        "Catch split in two short beats (paid/limit, one-part-only) so neither runs long.",
+        "Dropped The New Stack 484-gram bracket: that was Opus 5.6 itself, not the 3D Builds artifact."
+      ],
+      "next_promise": "Tonight: why Nvidia made 139 AI startup bets.",
+      "visual_plan": "Cover: NEW TOOL pill, CLAUDE NOW DESIGNS, hero 3D PARTS amber, red tilted sticker …THEN STRESS-TESTS THEM?, L-bracket with heat-map hotspot circled + arrow, PRINT IT chip. Beats 1-14 on-screen text per render.py TX; graphics: cracked bracket+CAD?, cube+NO CAD, chat UI mock, measurement ruler+PHOTO/SKETCH, wheeled toy+push arrow, bracket heat map BEND?/BREAK?, STL/3MF/STEP files, gears+wing WALKS + FLAPS, padlock $ + usage meter + BETA, OK/X/X parts JOINTS IMPACTS, KG weight + warning, giant ?, bars + 139, follow +.",
+      "caption": "Claude 3D Builds can design a part you can 3D print, then stress-test it before you print.\nHow to use Anthropic's new 3D Builds in 4 steps: describe it, try it in a physics sim, stress-test it, export it for your 3D printer or CAD app.\nMy take on where this AI CAD tool helps and the catch nobody should skip. Tonight: why Nvidia made 139 AI startup bets.\nWhat would you print first? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://claude.com/blog/claude-3d-builds\nhttps://support.claude.com/en/articles/19151300\nhttps://thenewstack.io/claude-3d-builds-cad/\n#Claude3DBuilds #3DPrinting #AI #Shorts\nWhat would you print first? One word.",
+      "tags": [
+        "Claude 3D Builds",
+        "Claude",
+        "Anthropic",
+        "3D printing",
+        "3D print",
+        "AI CAD",
+        "AI 3D design",
+        "STL",
+        "3MF",
+        "Claude AI",
+        "3D builds",
+        "Antropic",
+        "AI tool",
+        "new AI tool",
+        "AI news"
+      ],
+      "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4",
+      "upload_error": "Zapier upload_video 'throttled without retry' at 16:28 ET (after the 28 Dec s2 backlog was throttled at ~15:57 and again on its 30-min retry at 16:28). Retry scheduled in this session ~20:00 ET (backlog first, uploads playlist checked first)."
+    },
+    {
+      "slot": 3,
+      "format": "D",
+      "topic_slug": "nvidia-70b-ai-bets-loop",
+      "topic_choice": "Money/rivalry: Nvidia made 139 startup investment deals in 2026 (PitchBook, via TechCrunch 29 Dec), including a reported $20B Groq licensing deal and buying Hugging Face for $12.93B, while its stock fell ~40% from its October peak.",
+      "personal_stakes": "If you own an index fund you likely own Nvidia; the money loop is your risk too.",
+      "hook": "Nvidia just poured over seventy billion dollars into AI companies in one year.",
+      "cover_text": {
+        "tag": "AI MONEY",
+        "setup": "NVIDIA BET",
+        "hero": "$70B",
+        "sub": "ON AI COMPANIES",
+        "sticker": "WHO PAYS WHO?"
+      },
+      "cover_accents": {
+        "hero": "$70B",
+        "accent": "WHO PAYS WHO?"
+      },
+      "title": "Nvidia Poured $70B Into AI Bets. Its Stock Fell 40% 👀",
+      "beats_outline": [
+        "Hook 139 deals",
+        "Up from 54 in 2024 and 67 in 2025 (PitchBook)",
+        "Biggest: Groq licensing reportedly $20B; Hugging Face $12.93B",
+        "OpenAI up to $100B; Anthropic up to $10B",
+        "Circular angle: Anthropic deal tied to buying Nvidia systems",
+        "Twist: stock ~40% below October peak, still ~$3.4T",
+        "Robots: Figure, Skild AI",
+        "My take",
+        "Question: Would you buy Nvidia stock now? Yes or no.",
+        "Next promise (tomorrow's slot 1 topic)",
+        "Follow line"
+      ],
+      "original_angle": "Explains the money loop (investments returning as chip orders) and what it means for an ordinary index-fund holder, with an opinion; not a deal list.",
+      "competitor_insight": "Money/build stories keep winning (Vaibhav 'People Are Using AI to Get Paid' / TrainRadar 166K); no competitor Short on Nvidia's 2026 deal count.",
+      "fact_check": "Opened 29 Dec: Dealroom news (24 Dec, citing CNBC 23 Dec): at least $70B in 2026, 148 rounds vs 97 in 2025, $58.1B equity purchases in 9 months to 25 Oct vs just under $5B, backed OpenAI $122B round, Anthropic $30B round, xAI $20B round; Futurum analyst Nick Patience: most investments return as orders. Crypto Briefing (23 Dec) confirms $70B, 148 vs 97, $58.1B vs $5B. FinanceFeeds (26 Dec): 24 Dec close $141.83, record close $239.24 on 6 Oct, 40.7% below. Stockanalysis (16 Dec) confirms the $239.24 record. 'Index fund likely owns Nvidia' = general S&P 500 membership. Passed.",
+      "sources": [
+        "https://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/",
+        "https://cryptobriefing.com/nvidia-invests-70-billion-ai-companies-2026/",
+        "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
+        "https://stockanalysis.com/news/nvidia-stock-halves-from-october-record/"
+      ],
+      "status": "ready",
+      "revision_note": "Slot 3 re-check 18:3x ET: the TechCrunch 139-deal count could not be re-opened and other trackers disagree (Crunchbase 121 by Nov, Dealroom 148), and the Groq $20B deal was Dec 2025, so both were dropped. Rebuilt on Dealroom/CNBC (148 rounds, $70B+, $58.1B equity in 9 months vs ~$5B) and the 24 Dec close $141.83 vs $239.24 record (40.7% below).",
+      "hooks": [
+        "Nvidia just poured over seventy billion dollars into AI companies in one year.",
+        "Nvidia is paying its own customers. Watch where the money goes.",
+        "Seventy billion dollars out. Most of it comes back as orders.",
+        "Nvidia invested more than ever this year. Its stock still fell forty percent.",
+        "The biggest AI investor of 2026 isn't a VC. It's a chip company.",
+        "Giving money away might be Nvidia's best sales trick.",
+        "If you own an index fund, this story is about your money.",
+        "Feel like the AI boom is one giant loop? You're not wrong.",
+        "You've heard AI is a bubble. Here's the part nobody shows you.",
+        "There's a loop inside the AI boom. By the end you'll see who pays whom.",
+        "Nvidia funded OpenAI, Anthropic and xAI. Now watch the money come back.",
+        "One number explains why Nvidia's stock is nervous. It's at the end."
+      ],
+      "cover_variants_checked": "A: $70B + money loop (used, reads instantly at 200 px); B: -40% + falling chart (label hidden behind sticker)",
+      "beats": [
+        "Nvidia just poured over seventy billion dollars into AI companies in one year.",
+        "And its own stock fell about forty percent from its October record.",
+        "Why should you care? If you own an index fund, you probably own Nvidia.",
+        "Here's the spree: one hundred forty-eight funding rounds this year, up from ninety-seven last year.",
+        "It backed OpenAI's hundred-and-twenty-two-billion-dollar round, Anthropic's thirty billion, and xAI's twenty billion.",
+        "Its filings show fifty-eight billion dollars of company stock bought in nine months. A year earlier? About five billion.",
+        "Now the twist.",
+        "One analyst says most of that money comes back to Nvidia as chip orders.",
+        "So Nvidia funds its customers, and its customers buy from Nvidia.",
+        "If the AI money slows down, both sides of that loop get hit at once.",
+        "My take: it's not a scam, it's a loop. When one company is the bank and the store, know who you're really betting on.",
+        "Would you buy Nvidia stock right now? Yes or no.",
+        "Tomorrow: a real person who built something useful with AI.",
+        "Follow for one AI story a day, explained."
+      ],
+      "retention_notes": [
+        "Beat 1 alone = big number without stakes -> beat 2 adds the paradox (stock fell) in 4 s.",
+        "Beat 4 '148 rounds' is a stat dump -> bar vs 97 last year gives the jump.",
+        "Beats 5-6 risk list fatigue -> kept to 3 names and one before/after pair, then 'Now the twist' as a 1 s reset.",
+        "Beat 9 'loop' could repeat beat 8 -> split into funds/buys, then beat 10 gives the consequence.",
+        "Cut a planned robots beat (Figure, Skild): setup without payoff."
+      ],
+      "my_take_drafts": [
+        "Nvidia's investments are mostly demand it buys for its own chips.",
+        "It's a loop, not magic: Nvidia funds buyers, buyers buy Nvidia.",
+        "My take: it's not a scam, it's a loop. When one company is the bank and the store, know who you're really betting on."
+      ],
+      "visual_plan": "Cover (0-4.8 s): AI MONEY pill, NVIDIA BET, $70B hero, red WHO PAYS WHO? sticker, NV chip -> $$$ -> startups -> chip orders loop. Then one scene per beat: falling stock line ($239 Oct record -> $142 Dec 24); index fund box with NV chip circled; bars 97 vs 148; round-size bars OpenAI $122B / Anthropic $30B / xAI $20B; bars ~$5B vs $58.1B; lightning TWIST; money loop x2; both-sides-hit arrows; BANK + STORE = SAME COMPANY; YES/NO buttons + 'Not financial advice'; TOMORROW card; FOLLOW card.",
+      "caption": "Nvidia poured at least $70B into AI companies in 2026, and its stock is down about 40% from its record.\nWhat Nvidia's AI investments really are: 148 funding rounds, backing OpenAI, Anthropic and xAI, and why much of that money comes back as Nvidia chip orders.\nMy take on the Nvidia money loop and what it means if you own an index fund. Not financial advice. Tomorrow: a real person who built something useful with AI.\nWould you buy Nvidia stock right now? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://dealroom.co/news/184649-nvidia-poured-70b-into-ai-across-148-rounds-in-2026/\nhttps://cryptobriefing.com/nvidia-invests-70-billion-ai-companies-2026/\nhttps://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/\n#Nvidia #AIStocks #AINews #Shorts\nWould you buy Nvidia stock right now? Yes or no.",
+      "tags": [
+        "Nvidia",
+        "Nvidia stock",
+        "NVDA",
+        "Nvidia investments",
+        "Nvidia AI startups",
+        "AI bubble",
+        "circular deals",
+        "OpenAI",
+        "Anthropic",
+        "xAI",
+        "AI stocks",
+        "nvidia stock news",
+        "Nvdia",
+        "AI news",
+        "tech stocks"
+      ],
+      "next_promise": "Tomorrow: a real person who built something useful with AI.",
+      "question": "Would you buy Nvidia stock right now? Yes or no.",
+      "video_path": "videos/2026-12-29-s3-nvidia-70b-ai-bets-loop.mp4"
+    }
+  ],
+  "backup": {
+    "format": "C",
+    "topic_slug": "claude-lock-screen-widgets",
+    "title": "Claude Can Now Build a Widget for Your Lock Screen 👀",
+    "hook": "You can now ask an AI to build a widget for your phone's lock screen.",
+    "sources": [
+      "https://www.digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update/"
+    ],
+    "key_facts": "Per Digital Trends digest line (24 Dec): Claude mobile update lets users prompt AI-built widgets onto lock screen and Control Center. NOT yet opened: the slot that uses this must open the article and Anthropic's page before writing.",
+    "status": "unused",
+    "note": "Carried over unused from 2026-12-28; re-verify sources before use."
+  },
+  "doc_url": "https://claude.ai/artifact/1JWcwoq7qoiAShWJMUHkma",
+  "hit_check": {
+    "checked": "Shorts posted 23-27 Dec: FzO6Py-4kks 6, TmE7RdL3pvw 12, s528tYVDfek 9, lL1XaDqVwsU 4, ivXRMh_CsLA 7 views",
+    "baseline_median": "~16 (unchanged)",
+    "new_hits": [],
+    "note": "No new hit; under-half streak continues (7 in a row since 22 Dec). Topic kind already switched; today tests AI vs AI with a published measurement (B), a feature how-to (C) and money (D)."
+  }
 }
