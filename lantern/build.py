@@ -391,6 +391,16 @@ def main(path, stage="all"):
         "", "Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; "
         "where the evidence is disputed, we say so.", ""] + pic_credits(slug, scenes) + [
         " ".join("#" + re.sub(r"\W", "", t.title()) for t in meta.get("tags", "").split(",")[:4] if t.strip())]
+    # YouTube rejects descriptions over 5,000 bytes: shorten long source notes, then drop sources from the end
+    srcs = [f"- {s}" for s in meta["sources"]]
+    i0 = desc.index("Sources and further reading:") + 1
+    def fit(d): return len("\n".join(d).encode("utf-8")) <= 4900
+    if not fit(desc):
+        srcs = [re.sub(r"\s+([.;,])", r"\1", re.sub(r"\s*\(([^()]*)\)",
+                lambda m: m.group(0) if len(m.group(1)) <= 14 else "", s)).replace("al..", "al.") for s in srcs]
+        desc[i0:i0 + len(meta["sources"])] = srcs
+    while not fit(desc) and len(srcs) > 3:
+        desc.pop(i0 + len(srcs) - 1); srcs.pop()
     open(f"{out}/description.txt", "w").write("\n".join(desc))
     json.dump({"title": meta["title"], "tags": [t.strip() for t in meta.get("tags", "").split(",") if t.strip()],
                "duration_min": round(dur / 60, 1)}, open(f"{out}/meta.json", "w"), indent=1)
