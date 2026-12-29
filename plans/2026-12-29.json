@@ -6,7 +6,7 @@
   "D"
  ],
  "format_note": "explore rotation: d=17 since 2026-12-12 -> slot1 formats[51%5]=B, slot2 C, slot3 D. Slot 1 = Elad Gil series part 8 (final) told as AI vs AI through Epoch AI's laptop-model study.",
- "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again.",
+ "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again.",
  "competitor_top5": [
   {
    "title": "#Decode | AI Agents ने शादी कैसे की? | #Shorts",
@@ -197,8 +197,9 @@
     "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027"
    ],
    "next_promise": "Next: Claude now designs objects you can 3D print (slot 2 today).",
-   "status": "planned",
-   "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4"
+   "status": "ready_not_posted",
+   "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4",
+   "upload_error": "Not attempted yet: the 28 Dec s1 backlog upload (oldest first) got Zapier/YouTube 429 Too Many Requests at 12:11 and 12:42 ET, so this new upload was held (one throttle = all upload routes). Retry scheduled ~16:30 ET in this session (backlog first). Next Neuron Brief run uploads ready_not_posted videos first; check the uploads playlist for the title before uploading."
   },
   {
    "slot": 2,
