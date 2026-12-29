@@ -518,7 +518,8 @@
    "original_angle": "Explains the fleet-learning mechanism in 3 steps and adds the missing number (no published success rate; 56% in unfamiliar homes in Sept) with an opinion on why shared failure is the real bet.",
    "competitor_insight": "Vaibhav pattern 2: a strange physical AI use with a hard number (400) and a catch.",
    "next_promise": "Tomorrow: why free AI models are only months behind the best (Elad Gil part 8).",
-   "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4"
+   "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4",
+   "upload_error": "Slot 3 tried the slot 1 backlog first (oldest first): Zapier upload_video 'throttled without retry' at ~18:31 ET and on the 30-min retry ~19:01 ET; nothing of today's 3 Shorts is on the channel (uploads playlist checked). Slot 3's own video not attempted (same throttle). One more retry scheduled in this session ~22:35 ET (playlist check first; s1, then s2, then s3, one at a time). Cleanup skipped (it runs only after slot 3's own upload)."
   }
  ],
  "backup": {
