@@ -272,7 +272,7 @@
    ],
    "status": "ready_not_posted",
    "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
-   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first."
+   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
   },
   {
    "slot": 2,
@@ -406,7 +406,7 @@
    "original_angle": "Myth vs fact check of the viral 6.5x headline: one loop vs the suite average and the loops that got slower, plus our opinion that AI as a reviewer of neglected code is the real story.",
    "competitor_insight": "Vaibhav-pattern object + hard number + '(The Catch Is Huge)' twist; competitors repeat the 6.5x headline without the average.",
    "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4",
-   "upload_error": "Zapier upload_video 'throttled without retry' at ~16:07 ET (on the slot 1 backlog attempt) and again on the 30-min retry (~17:05 ET); slot 2 video not on the channel (uploads playlist checked). One more retry scheduled in this session ~3.5 h later (backlog s1 first, then s2, playlist check first). The next Neuron Brief run uploads ready_not_posted videos first (oldest first). Scheduled retry at 20:16 ET (29 Dec 01:16Z): slot 1 backlog throttled again, so slot 2 was not attempted. Next Neuron Brief run uploads the backlog first."
+   "upload_error": "Zapier upload_video 'throttled without retry' at ~16:07 ET (on the slot 1 backlog attempt) and again on the 30-min retry (~17:05 ET); slot 2 video not on the channel (uploads playlist checked). One more retry scheduled in this session ~3.5 h later (backlog s1 first, then s2, playlist check first). The next Neuron Brief run uploads ready_not_posted videos first (oldest first). Scheduled retry at 20:16 ET (29 Dec 01:16Z): slot 1 backlog throttled again, so slot 2 was not attempted. Next Neuron Brief run uploads the backlog first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
   },
   {
    "slot": 3,
@@ -519,7 +519,7 @@
    "competitor_insight": "Vaibhav pattern 2: a strange physical AI use with a hard number (400) and a catch.",
    "next_promise": "Tomorrow: why free AI models are only months behind the best (Elad Gil part 8).",
    "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4",
-   "upload_error": "Slot 3 tried the slot 1 backlog first (oldest first): Zapier upload_video 'throttled without retry' at ~18:31 ET and on the 30-min retry ~19:01 ET; nothing of today's 3 Shorts is on the channel (uploads playlist checked). Slot 3's own video not attempted (same throttle). One more retry scheduled in this session ~22:35 ET (playlist check first; s1, then s2, then s3, one at a time). Cleanup skipped (it runs only after slot 3's own upload)."
+   "upload_error": "Slot 3 tried the slot 1 backlog first (oldest first): Zapier upload_video 'throttled without retry' at ~18:31 ET and on the 30-min retry ~19:01 ET; nothing of today's 3 Shorts is on the channel (uploads playlist checked). Slot 3's own video not attempted (same throttle). One more retry scheduled in this session ~22:35 ET (playlist check first; s1, then s2, then s3, one at a time). Cleanup skipped (it runs only after slot 3's own upload). | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
   }
  ],
  "backup": {
