@@ -199,7 +199,7 @@
    "next_promise": "Next: Claude now designs objects you can 3D print (slot 2 today).",
    "status": "ready_not_posted",
    "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4",
-   "upload_error": "Not attempted yet: the 28 Dec s1 backlog upload (oldest first) got Zapier/YouTube 429 Too Many Requests at 12:11 and 12:42 ET, so this new upload was held (one throttle = all upload routes). Retry scheduled ~16:30 ET in this session (backlog first). Next Neuron Brief run uploads ready_not_posted videos first; check the uploads playlist for the title before uploading."
+   "upload_error": "12:11 + 12:42 ET: 429 on the 28 Dec backlog. 14:10 ET (owner asked): backlog uploaded as vy7DIVXQLvc; this video right after: 'This action has been throttled without retry'. Still ready_not_posted; retry scheduled 16:30 ET."
   },
   {
    "slot": 2,

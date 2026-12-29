@@ -270,9 +270,10 @@
     "https://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html",
     "https://www.chaincatcher.com/en/article/2314216"
    ],
-   "status": "ready_not_posted",
+   "status": "posted",
    "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
-   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first). | 29 Dec slot-1 run: 12:11 ET and 12:42 ET retry (30 min later): 429 Too Many Requests again; not on channel. Retry scheduled ~16:30 ET in the 29 Dec slot-1 session."
+   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first). | 29 Dec slot-1 run: 12:11 ET and 12:42 ET retry (30 min later): 429 Too Many Requests again; not on channel. Retry scheduled ~16:30 ET in the 29 Dec slot-1 session. | Uploaded 2026-12-29T19:10:26Z (29 Dec, 14:10 ET retry) as vy7DIVXQLvc.",
+   "video_id": "vy7DIVXQLvc"
   },
   {
    "slot": 2,
