@@ -6,7 +6,7 @@
     "D"
   ],
   "format_note": "explore rotation: d=17 since 2026-12-12 -> slot1 formats[51%5]=B, slot2 C, slot3 D. Slot 1 = Elad Gil series part 8 (final) told as AI vs AI through Epoch AI's laptop-model study.",
-  "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again. | Slot 2 (29 Dec): 28 Dec s2 backlog throttled ~15:57 and 16:28 ET; own 29 Dec s2 throttled 16:28 ET; one retry scheduled ~20:00 ET.",
+  "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again. | Slot 2 (29 Dec): 28 Dec s2 backlog throttled ~15:57 and 16:28 ET; own 29 Dec s2 throttled 16:28 ET; one retry scheduled ~20:00 ET. | Slot 3 (29 Dec): 28 Dec s3 backlog throttled 18:24 and 18:55 ET; own 29 Dec s3 ready_not_posted; retry scheduled ~22:25 ET.",
   "competitor_top5": [
     {
       "title": "#Decode | AI Agents ने शादी कैसे की? | #Shorts",
@@ -378,7 +378,7 @@
         "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
         "https://stockanalysis.com/news/nvidia-stock-halves-from-october-record/"
       ],
-      "status": "ready",
+      "status": "ready_not_posted",
       "revision_note": "Slot 3 re-check 18:3x ET: the TechCrunch 139-deal count could not be re-opened and other trackers disagree (Crunchbase 121 by Nov, Dealroom 148), and the Groq $20B deal was Dec 2025, so both were dropped. Rebuilt on Dealroom/CNBC (148 rounds, $70B+, $58.1B equity in 9 months vs ~$5B) and the 24 Dec close $141.83 vs $239.24 record (40.7% below).",
       "hooks": [
         "Nvidia just poured over seventy billion dollars into AI companies in one year.",
@@ -444,7 +444,8 @@
       ],
       "next_promise": "Tomorrow: a real person who built something useful with AI.",
       "question": "Would you buy Nvidia stock right now? Yes or no.",
-      "video_path": "videos/2026-12-29-s3-nvidia-70b-ai-bets-loop.mp4"
+      "video_path": "videos/2026-12-29-s3-nvidia-70b-ai-bets-loop.mp4",
+      "upload_error": "Not uploaded: 28 Dec s3 backlog (Figure) went first per backlog rule and got Zapier 'throttled without retry' at 18:24 ET and again on the 30-min retry at 18:55 ET (not on the channel). Retry scheduled in this session ~22:25 ET (backlog first, uploads playlist checked first)."
     }
   ],
   "backup": {
