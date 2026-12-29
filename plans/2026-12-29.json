@@ -261,7 +261,7 @@
     "hero": "139",
     "accent": "WHO PAYS WHO?"
    },
-   "title": "Nvidia Made 139 AI Startup Bets in 2026. Then It Fell 40% 👀",
+   "title": "Nvidia Made 139 AI Startup Bets. Its Stock Fell 40% 👀",
    "beats_outline": [
     "Hook 139 deals",
     "Up from 54 in 2024 and 67 in 2025 (PitchBook)",
@@ -296,5 +296,11 @@
   "status": "unused",
   "note": "Carried over unused from 2026-12-28; re-verify sources before use."
  },
- "doc_url": null
+ "doc_url": "https://claude.ai/artifact/1JWcwoq7qoiAShWJMUHkma",
+ "hit_check": {
+  "checked": "Shorts posted 23-27 Dec: FzO6Py-4kks 6, TmE7RdL3pvw 12, s528tYVDfek 9, lL1XaDqVwsU 4, ivXRMh_CsLA 7 views",
+  "baseline_median": "~16 (unchanged)",
+  "new_hits": [],
+  "note": "No new hit; under-half streak continues (7 in a row since 22 Dec). Topic kind already switched; today tests AI vs AI with a published measurement (B), a feature how-to (C) and money (D)."
+ }
 }
