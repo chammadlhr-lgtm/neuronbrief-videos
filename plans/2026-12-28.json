@@ -1,538 +1,538 @@
 {
- "date": "2026-12-28",
- "formats": [
-  "D",
-  "E",
-  "A"
- ],
- "format_note": "explore rotation: d=16 since 2026-12-12 -> slot1 formats[48%5]=D, slot2 E, slot3 A. Slot 1 = Elad Gil series part 7 told via Cursor (real company). Three Shorts a day active (owner, 28 Dec).",
- "competitor_top5": [
-  {
-   "title": "#Decode | AI पर ये 5 भविष्यवाणी नोट कर लीजिए!",
-   "channel": "DD News",
-   "views": 2604594,
-   "age": "5 days",
-   "length": "2:14",
-   "note": "AI predictions, news-anchor format"
-  },
-  {
-   "title": "cringe AI bro lacks understanding of passion",
-   "channel": "JtheSlopFrog",
-   "views": 2257825,
-   "age": "5 days",
-   "length": "3:00",
-   "note": "reaction/anti-AI sentiment"
-  },
-  {
-   "title": "#Decode | AI Agents ने शादी कैसे की?",
-   "channel": "DD News",
-   "views": 1911947,
-   "age": "6 days",
-   "length": "1:39",
-   "note": "weird agents-wedding story"
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "channel": "OpenAI",
-   "views": 1777530,
-   "age": "7 days",
-   "length": "1:19",
-   "note": "official launch"
-  },
-  {
-   "title": "瓶のじゃがりこは何本？4つのAIに当てさせて…",
-   "channel": "AIゆるっと夫婦会議",
-   "views": 757299,
-   "age": "6 days",
-   "length": "1:22",
-   "note": "4 AIs vs a physical counting test"
-  }
- ],
- "competitor_patterns": "Views go to (1) weird concrete AI stories (agents' wedding, 4 AIs counting snacks, AIs choosing who gets a parachute: Anegdotek 659K) and (2) builds/money (Dhruv Rathee 'How I Made This Game Using Only AI' 195K, Vaibhav 'TrainRadar' 150K, 'Claude Code Found 14,219 Secret Photos? The Truth' 45K). LarkyMotion/VisionX: curiosity questions + one emoji; TGH TECH: how-to; Aniket Khera inactive since 27 Nov.",
- "hit_check": {
-  "baseline_median": "~16 (unchanged; last 20 Shorts >=48h)",
-  "threshold": "~48",
-  "checked": "Shorts posted 22-26 Dec: GUrA_J7G-c0 3, FzO6Py-4kks 6, TmE7RdL3pvw 12, s528tYVDfek 9, lL1XaDqVwsU 4 views",
-  "new_hits": [],
-  "note": "No new hit. Under-half streak continues; topic kind already switched to concrete person/company/object stories (27 Dec); today adds a money story (D) and an object myth-check (E) and a robot story (A) to test kinds."
- },
- "story_finds": [
-  {
-   "line": "Developer used an AI assistant to find 4 GCC fixes; one loop on a decade-old AMD FX chip ran 6.5x faster (the catch: ~1.5% on average)",
-   "url": "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/"
-  },
-  {
-   "line": "Figure's 'The Loop': 400 humanoids loading dishwashers around the clock so the fleet learns from each other",
-   "url": "https://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/"
-  },
-  {
-   "line": "Cursor (4 MIT friends): $1B annualized revenue with 300+ people, reported $2B+ three months later",
-   "url": "https://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue"
-  }
- ],
- "budget": {
-  "note": "Zapier MCP calls use no tasks until 2027-01-05 17:00 UTC (CLAUDE.md, 28 Dec): budget does not block uploads or IG/FB posts."
- },
- "packages": [
-  {
-   "slot": 1,
-   "format": "D",
-   "topic_slug": "elad-exponential-companies",
-   "series_part": 7,
-   "topic_choice": "Series part 7 (exponential vs linear companies) told Vaibhav-style through a real company: Cursor (4 MIT friends, $1B+ ARR ~3 years after founding, ~300 staff). Format D (rivalry/money) = today's explore rotation for slot 1.",
-   "personal_stakes": "Your job and your side project: a 300-person team now earns $1B+ a year with AI; could a tiny team (you) build the next one? Hardest number $1B on the cover.",
-   "hooks": {
-    "tension": [
-     "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
-     "A three-hundred-person company just passed a billion a year. Big Tech needed decades.",
-     "This app doubled from one to two billion in three months."
-    ],
-    "counterintuitive": [
-     "The fastest billion-dollar company isn't Big Tech. It's four college friends.",
-     "You don't need ten thousand employees to make a billion anymore. You need three hundred.",
-     "Investors are told to pay crazy prices for some startups. Here's why."
-    ],
-    "feeling": [
-     "Ever feel like AI is making everyone rich but you?",
-     "If you write code, this app already knows your job.",
-     "You've probably used software these four friends built without knowing."
-    ],
-    "open_loop": [
-     "Four friends, one app, one billion a year, and one warning for everyone else.",
-     "There's a catch in how these startups hit a billion so fast.",
-     "By the end, you'll know the one rule investors use for companies like this."
-    ]
-   },
-   "hook": "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
-   "cover_text": {
-    "tag": "PART 7/8 · AI 2027",
-    "setup": "4 MIT FRIENDS / BUILT AN AI APP",
-    "hero": "$1B",
-    "sub": "A YEAR",
-    "sticker": "WITH ~300 STAFF…"
-   },
-   "cover_accents": {
-    "hero": "$1B",
-    "accent": "WITH ~300 STAFF…"
-   },
-   "title": "4 MIT Friends Built Cursor. It Now Brings In $1B+ a Year 🤯",
-   "beats": [
-    "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
-    "It's called Cursor, started in 2022.",
-    "The problem: coders lose hours typing and hunting bugs.",
-    "Step one: describe the change in plain English.",
-    "Step two: the AI writes the code across your files.",
-    "Step three: you check it, accept it, ship.",
-    "Last November, Cursor said it crossed a billion dollars a year in revenue, with three hundred-plus people.",
-    "By March, Bloomberg reported over two billion. Double, in three months.",
-    "Forbes valued each founder's stake at over a billion.",
-    "Part seven, Elad Gil's 2027 series: some startups, he says, now go zero to a billion in two years.",
-    "His warning: pay exponential prices only for exponential companies. Overpay for a slow one, it ends badly.",
-    "My take: the next billion-dollar app won't need a big team. Just one painful problem, and AI.",
-    "Would you pay for an AI that codes for you? Yes or no.",
-    "Part eight tomorrow: free AI models only months behind the best.",
-    "Follow for one AI story a day, explained."
-   ],
-   "beat_starts": [
-    0.0,
-    5.485,
-    7.938,
-    11.016,
-    13.482,
-    16.29,
-    18.284,
-    24.182,
-    28.073,
-    30.874,
-    38.088,
-    44.931,
-    50.603,
-    53.631,
-    57.379
-   ],
-   "pov_drafts": [
-    "Precise: Cursor shows revenue per employee in AI apps can be 10x older software firms.",
-    "Simple: small AI teams can now build billion-dollar apps.",
-    "Strong (used): the next billion-dollar app won't need a big team, just one painful problem and AI."
-   ],
-   "retention_notes": [
-    "Hook: was 'built a code editor' (abstract) -> 'AI code app' + $1B in line 1.",
-    "'It's called Cursor' alone = setup without payoff; merged with 2022 to keep it 2 s.",
-    "Problem line was 'every bug eats your night' (vague) -> concrete 'hours typing and hunting bugs'.",
-    "3 steps kept to ~3 s each; cut 'and push' repetition.",
-    "Revenue line had no stakes -> added 'just over 300 people' (the twist).",
-    "'$2B' needed a payoff -> 'Double, in three months.'",
-    "Gil quote too long (2 sentences) -> one rule + 'it ends badly'.",
-    "Cut words to 180 (was 204) to stay in the 100-180 range."
-   ],
-   "word_count": 180,
-   "visual_plan": [
-    {
-     "beat": 0,
-     "text": "cover: PART 7/8 · AI 2027 / 4 MIT FRIENDS BUILT AN AI APP / $1B A YEAR / sticker WITH ~300 STAFF…",
-     "graphic": "rising green bars, amber top bar, arrow"
-    },
-    {
-     "beat": 1,
-     "text": "CURSOR / STARTED 2022",
-     "graphic": "code editor mock with cursor"
-    },
-    {
-     "beat": 2,
-     "text": "HOURS LOST / TYPING + / HUNTING BUGS",
-     "graphic": "clock + red bug"
-    },
-    {
-     "beat": 3,
-     "text": "STEP 1 / DESCRIBE IT / IN PLAIN ENGLISH",
-     "graphic": "chat bubble 'Add a dark mode…' + step badge"
-    },
-    {
-     "beat": 4,
-     "text": "STEP 2 / AI WRITES / THE CODE",
-     "graphic": "editor lines typing in"
-    },
-    {
-     "beat": 5,
-     "text": "STEP 3 / CHECK. / ACCEPT. SHIP.",
-     "graphic": "3 pills + green check"
-    },
-    {
-     "beat": 6,
-     "text": "NOV 2025: / $1B A YEAR / ~300 PEOPLE",
-     "graphic": "people grid -> $1B card"
-    },
-    {
-     "beat": 7,
-     "text": "BY MARCH: / $2B+ / 2X IN 3 MONTHS",
-     "graphic": "bars $1B vs $2B+ with 2X"
-    },
-    {
-     "beat": 8,
-     "text": "EACH FOUNDER: / $1B+ STAKE / (FORBES EST.)",
-     "graphic": "4 coin stacks"
-    },
-    {
-     "beat": 9,
-     "text": "PART 7/8 · ELAD GIL / $0 → $1B / IN 2 YEARS",
-     "graphic": "exponential vs linear curves"
-    },
-    {
-     "beat": 10,
-     "text": "EXPONENTIAL PRICE? / ONLY FOR / EXPONENTIAL GROWTH",
-     "graphic": "curves + red X"
-    },
-    {
-     "beat": 11,
-     "text": "MY TAKE: / NO BIG TEAM. / 1 PROBLEM + AI",
-     "graphic": "3 people -> $1B badge"
-    },
-    {
-     "beat": 12,
-     "text": "PAY FOR AN AI / THAT CODES? / YES OR NO",
-     "graphic": "YES / NO cards"
-    },
-    {
-     "beat": 13,
-     "text": "PART 8 TOMORROW / FREE AI MODELS, / MONTHS BEHIND?",
-     "graphic": "BEST AI vs FREE AI bars, GAP: MONTHS?"
-    },
-    {
-     "beat": 14,
-     "text": "ONE AI STORY / A DAY, / EXPLAINED",
-     "graphic": "FOLLOW + button"
-    }
-   ],
-   "caption": "4 MIT friends built Cursor, an AI code app that crossed $1B a year in revenue.\nPart 7 of investor Elad Gil's AI 2027 predictions: how Cursor works in 3 steps, the jump to a reported $2B+, and why Gil says some startups now go from zero to $1B in two years.\nMy take on why the next billion-dollar app won't need a big team. Part 8 tomorrow: free AI models only months behind the best. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you pay for an AI that codes for you? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://cursor.com/blog/series-d\nhttps://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue\nhttps://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html\nhttps://www.chaincatcher.com/en/article/2314216\n#Cursor #AIStartups #AINews #Shorts\nWould you pay for an AI that codes for you? Yes or no.",
-   "tags": [
-    "Cursor",
-    "Cursor AI",
-    "Anysphere",
-    "AI coding",
-    "AI code editor",
-    "Elad Gil",
-    "AI 2027",
-    "AI startups",
-    "billion dollar startup",
-    "exponential growth",
-    "ARR",
-    "vibe coding",
-    "Curser AI",
-    "AI news",
-    "tech news"
-   ],
-   "original_angle": "Not a news read: explains Cursor's 3-step workflow, puts the revenue-per-team-size twist next to Gil's exponential/linear rule, and gives a clear opinion (small teams + one painful problem).",
-   "competitor_insight": "Top AI Shorts this week are concrete builds and money stories (Vaibhav's 'People Are Using AI to Get Paid', Dhruv Rathee 'How I Made This Game Using Only AI' 195K); nobody in the top list covered Cursor's numbers with Gil's rule.",
-   "fact_check": "PASS. Cursor blog (13 Nov 2025): crossed $1B annualized revenue, team over 300, $2.3B at $29.3B. TechCrunch 2 Mar 2026 (Bloomberg): surpassed $2B, run rate doubled over past three months, founded 2022. VnExpress (citing Forbes): four MIT graduates, each 4.5% stake est. at least $1.3B. ChainCatcher translation of Gil: 'A batch of startups is achieving a billion dollars in revenue from zero in just two years'; Chris Emanuel (GIC) quote on exponential prices; 'bad things are bound to happen'. Steps = Cursor's own stated vision (plain-language pseudo code -> large code changes, reviewed by dev). Framed as Gil's view, not fact.",
-   "sources": [
-    "https://cursor.com/blog/series-d",
-    "https://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue",
-    "https://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html",
-    "https://www.chaincatcher.com/en/article/2314216"
-   ],
-   "status": "posted",
-   "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
-   "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first). | 29 Dec slot-1 run: 12:11 ET and 12:42 ET retry (30 min later): 429 Too Many Requests again; not on channel. Retry scheduled ~16:30 ET in the 29 Dec slot-1 session. | Uploaded 2026-12-29T19:10:26Z (29 Dec, 14:10 ET retry) as vy7DIVXQLvc.",
-   "video_id": "vy7DIVXQLvc"
-  },
-  {
-   "slot": 2,
-   "format": "E",
-   "topic_slug": "ai-gcc-old-amd-cpus-6x",
-   "topic_choice": "Vaibhav pattern 2 (object + hard number + catch) as Myth vs Fact: 'AI made decade-old AMD CPUs 6.5x faster'.",
-   "personal_stakes": "Your old PC: can AI make it faster for free? Answer: only for software rebuilt for those chips; hero number 6.5X on the cover.",
-   "hook": "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
-   "cover_text": {
-    "tag": "MYTH?",
-    "setup": "AI MADE OLD AMD CHIPS",
-    "hero": "6.5X",
-    "sub": "FASTER",
-    "sticker": "THE CATCH IS HUGE…",
-    "graphic": "glowing FX chip, red circle + arrow labelled ONE LOOP"
-   },
-   "cover_accents": {
-    "hero": "6.5X",
-    "accent": "THE CATCH IS HUGE…"
-   },
-   "title": "AI Made Old AMD Chips 6.5x Faster? (The Catch Is Huge) 👀",
-   "sources": [
-    "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/",
-    "https://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-    "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
-   ],
-   "fact_check": "Slot 2 re-opened 28 Dec: Hardware Busters 24 Dec (Wandrebeck, home lab, FX-8370E Piledriver + A10-8770E Excavator, 4 patches, AI assistant found poorly compiled code, each change timed on real hardware; vif loop 4.76->0.73 s = 6.5x; masked-store patch TSVC geomean ~1.5% at -O3; 3 loops ~3x slower; needs -march=bdver2/bdver4 rebuild; under review, not merged). Phoronix 23 Dec (4 patches, AI assistant, pending review, maybe GCC 17.1). TechPowerUp 24 Dec (Piledriver 2012, Excavator 2015 -> 'decade-old' true). gcc-patches post not reachable this run; facts confirmed by two outlets. Pass.",
-   "status": "ready_not_posted",
-   "hooks": {
-    "tension": [
-     "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
-     "An AI found speed hiding in chips AMD stopped selling years ago.",
-     "Your old AMD PC might have speed nobody unlocked. Here's the catch."
-    ],
-    "counterintuitive": [
-     "The 6.5x AMD headline is real, and it still won't speed up your PC.",
-     "AI didn't upgrade the chip. It fixed the compiler.",
-     "One loop got 6.5x faster. The average? About one and a half percent."
-    ],
-    "feeling": [
-     "Ever feel like your old PC got slow for no reason? AI found one reason.",
-     "If you still run an old AMD FX chip, this headline sounds like Christmas.",
-     "You saw '6.5x faster' and thought: free upgrade? Not quite."
-    ],
-    "open_loop": [
-     "One number in this story is 6.5x. Another one ruins it.",
-     "An AI hunted bugs in code nobody had tuned in years. What it found is half the story.",
-     "Remember the number 0.73. It's the whole trick."
-    ]
-   },
-   "beats": [
-    "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
-    "Developer Laurent Wandrebeck keeps old AMD FX chips running in his home lab.",
-    "He had an AI assistant hunt for code the GCC compiler builds badly for them.",
-    "Then he timed every fix on real hardware. Four patches.",
-    "Fact: one test loop on an FX-8370E fell from 4.76 seconds to 0.73.",
-    "That's the six-and-a-half-x headline.",
-    "Myth: your whole PC gets that boost.",
-    "Across the full loop test suite, that patch's average gain was about one and a half percent.",
-    "And three loops got about three times slower.",
-    "The catch: only software rebuilt for these exact chips benefits, and the patches aren't merged yet.",
-    "My take: forget the 6.5x. An AI combing through code nobody has tuned in years is the real story, and newer chips are next.",
-    "Would you rebuild your software for one faster loop? Yes or no.",
-    "Next up: four hundred robots doing dishes around the clock.",
-    "Follow for one AI story a day, explained."
-   ],
-   "beat_starts": [
-    0,
-    5.768,
-    10.715,
-    15.628,
-    18.968,
-    27.28,
-    28.994,
-    30.915,
-    35.912,
-    37.98,
-    43.235,
-    52.008,
-    55.305,
-    58.633
-   ],
-   "word_count": 173,
-   "pov_drafts": [
-    "Precise: AI as a patient reviewer of old compiler targets found real but narrow wins.",
-    "Simple: the 6.5x is one loop, not your PC.",
-    "Strong (used): forget the 6.5x; AI combing through code nobody has tuned in years is the real story, and newer chips are next."
-   ],
-   "retention_notes": [
-    "Beat 2 name-drop with no stakes -> paired with 'home lab' so the viewer pictures one guy at home.",
-    "Beat 4 '4 patches' alone is flat -> led with 'timed on real hardware' to build trust before the number.",
-    "Beat 5 long numbers -> on-screen before/after bars so the eye gets it before the ear.",
-    "Beat 8 '1.5%' could feel like a let-down -> framed as the myth payoff, followed immediately by the sharper 'three loops slower'.",
-    "Original 'Tomorrow: <set by slot 2>' replaced with the concrete next Short (slot 3: 400 robots doing dishes)."
-   ],
-   "next_promise": "Next up: four hundred robots doing dishes around the clock (slot 3 today).",
-   "visual_plan": [
-    "0 cover: MYTH? pill, AI MADE OLD AMD CHIPS, hero 6.5X amber, FASTER cyan, red tilted sticker THE CATCH IS HUGE…, glowing FX chip with red circle + arrow ONE LOOP",
-    "1 HOME LAB / OLD AMD FX CHIPS + three chips",
-    "2 AI ASSISTANT / HUNTS BAD CODE / IN GCC + magnifier over code, one red line",
-    "3 4 PATCHES / TIMED ON REAL HARDWARE + 4 checked patch cards + stopwatch",
-    "4 FACT: ONE LOOP / 4.76s -> 0.73s + before/after bars",
-    "5 THAT'S THE HEADLINE + 6.5X with green check",
-    "6 MYTH: YOUR WHOLE PC? + monitor 6.5X? red X",
-    "7 FULL TEST SUITE / AVERAGE GAIN / ~1.5% + bars 6.5X vs 1.015X",
-    "8 3 LOOPS GOT ~3X SLOWER + three loop cards with red down arrows",
-    "9 THE CATCH / ONLY REBUILT SOFTWARE / NOT MERGED YET + -march=bdver2/4 card + padlock NOT MERGED",
-    "10 MY TAKE: FORGET THE 6.5X / AI COMBING OLD CODE / = THE REAL STORY + chip under magnifier, arrow NEXT: NEWER",
-    "11 REBUILD FOR ONE FASTER LOOP? YES OR NO + YES/NO buttons",
-    "12 NEXT UP / 400 ROBOTS / DOING DISHES 24/7 + robot row",
-    "13 ONE AI STORY / A DAY, EXPLAINED + FOLLOW button"
-   ],
-   "caption": "AI helped make old AMD FX chips 6.5x faster in one test. The catch is huge.\nA developer used an AI assistant to find GCC compiler weak spots on AMD Piledriver and Excavator CPUs, then timed four patches on real hardware. We check the 6.5x claim against the full test results.\nMy take on why the headline number is not the real story. Next up: 400 robots doing dishes around the clock.\nWould you rebuild your software for one faster loop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/\nhttps://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches\nhttps://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains\n#AMD #GCC #AINews #Shorts\nWould you rebuild your software for one faster loop? Yes or no.",
-   "tags": [
-    "AMD",
-    "AMD FX",
-    "FX-8370E",
-    "Piledriver",
-    "Excavator",
-    "Bulldozer CPU",
-    "GCC",
-    "GCC compiler",
-    "AI coding assistant",
-    "AI optimization",
-    "old PC faster",
-    "AMD FX 8370",
-    "compiler optimization",
-    "AI news",
-    "tech news"
-   ],
-   "original_angle": "Myth vs fact check of the viral 6.5x headline: one loop vs the suite average and the loops that got slower, plus our opinion that AI as a reviewer of neglected code is the real story.",
-   "competitor_insight": "Vaibhav-pattern object + hard number + '(The Catch Is Huge)' twist; competitors repeat the 6.5x headline without the average.",
-   "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4",
-   "upload_error": "Zapier upload_video 'throttled without retry' at ~16:07 ET (on the slot 1 backlog attempt) and again on the 30-min retry (~17:05 ET); slot 2 video not on the channel (uploads playlist checked). One more retry scheduled in this session ~3.5 h later (backlog s1 first, then s2, playlist check first). The next Neuron Brief run uploads ready_not_posted videos first (oldest first). Scheduled retry at 20:16 ET (29 Dec 01:16Z): slot 1 backlog throttled again, so slot 2 was not attempted. Next Neuron Brief run uploads the backlog first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
-  },
-  {
-   "slot": 3,
-   "format": "A",
-   "topic_slug": "figure-the-loop-400-robots-dishes",
-   "topic_choice": "Vaibhav pattern 2 (weird physical AI use + hard number): Figure's 'The Loop', 400 humanoids loading dishwashers around the clock to learn.",
-   "personal_stakes": "Your kitchen and chores: a robot fleet training on the exact task you do every night.",
-   "hook": "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
-   "cover_text": {
-    "tag": "AI NEWS",
-    "setup": "HUMANOID ROBOTS / DOING DISHES 24/7",
-    "hero": "400",
-    "sticker": "YOUR KITCHEN NEXT?"
-   },
-   "cover_accents": {
-    "hero": "400",
-    "accent": "YOUR KITCHEN NEXT?"
-   },
-   "title": "Figure Put 400 Robots on Dish Duty, 24/7 (The Catch) 👀",
-   "beats_draft": [
-    "Four hundred humanoid robots are loading dishwashers, day and night, in one building. Why?",
-    "It's called The Loop, from robot maker Figure, unveiled December 22.",
-    "Each robot practices home chores at a kitchen-style station: dishes first.",
-    "Every few minutes, each robot uploads what it tried.",
-    "That data trains Figure's Helix AI, and the update goes back to all four hundred robots over the air.",
-    "So one robot's mistake teaches the whole fleet.",
-    "The catch: Figure hasn't shared any success rate yet.",
-    "My take: <strong opinion>.",
-    "Would you let a robot load your dishwasher? Yes or no.",
-    "Tomorrow: <set by slot 3>.",
-    "Follow for one AI story a day, explained."
-   ],
-   "sources": [
-    "https://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/",
-    "https://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock",
-    "https://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores"
-   ],
-   "fact_check": "Slot 3 re-opened humanoid.guide (23 Dec) and Interesting Engineering (24 Dec): 400 Figure 03 humanoids, The Loop, unveiled 22 Dec, around the clock, home-style sink/dishwasher stations, uploads of successes and failures every 5 minutes, Helix, fine-tuned policies sent back over the air, no success rate published; IE: Sept Helix 2.5 chores in 30 unfamiliar Bay Area homes, 56% success. Figure's own page could not be opened from this run (fetch permission refused); two independent outlets agree. Hero/title/cover/caption all backed. PASS.",
-   "status": "ready_not_posted",
-   "hooks": {
-    "tension": [
-     "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
-     "One building. Four hundred robots. Nobody sleeps, and the dishes never stop.",
-     "Somewhere right now, 400 robots are failing at your chores on purpose."
-    ],
-    "counterintuitive": [
-     "The fastest way to build a home robot? Make 400 of them do dishes badly.",
-     "The robot that loads your dishwasher won't learn in your house. It learns in this one.",
-     "Dishes, not factories, are the hardest test a robot can take."
-    ],
-    "feeling": [
-     "Hate loading the dishwasher? 400 robots are training to take that job.",
-     "You've dreaded dish duty your whole life. Someone built a building for it.",
-     "That pile in your sink is exactly what these 400 robots are studying."
-    ],
-    "open_loop": [
-     "400 robots, one sink each, and a number Figure still won't share.",
-     "Every five minutes, 400 robots do one thing. Here's why it matters for your kitchen.",
-     "There's a catch in Figure's 400-robot kitchen, and it's in the last ten seconds."
-    ]
-   },
-   "beats": [
-    "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
-    "It's called The Loop. Robot maker Figure revealed it on December twenty-second.",
-    "Why dishes? Figure wants these robots in real homes, and your kitchen is messier than any factory line.",
-    "Here's how it works. Each robot practices at its own home-style sink and dishwasher.",
-    "Every five minutes, all four hundred upload what they tried. Wins and fails.",
-    "Figure trains its Helix AI on that pile of data, then sends the update back to the whole fleet, over the air.",
-    "So one robot's mistake can teach all four hundred.",
-    "The catch? Figure hasn't published a single success rate from The Loop.",
-    "And in September, its robots finished chores in unfamiliar homes only fifty-six percent of the time.",
-    "My take: robots won't get good by being clever. They'll get good by failing at chores faster than any human, together.",
-    "Would you let a robot load your dishwasher? Yes or no.",
-    "Tomorrow: why free AI models are only months behind the best.",
-    "Follow for one AI story a day, explained."
-   ],
-   "caption": "Figure just put 400 humanoid robots on dish duty, around the clock, in one building called The Loop.\nHow it works in 3 steps: every robot uploads its wins and fails every 5 minutes, Figure's Helix AI learns from all of it, and the update goes back to the whole fleet over the air.\nThe catch: no success rate yet, and my take on why robots will learn your chores by failing together.\nWould you let a robot load your dishwasher? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/\nhttps://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock\nhttps://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores\n#FigureAI #HumanoidRobots #AINews #Shorts\nWould you let a robot load your dishwasher? Yes or no.",
-   "my_take_drafts": [
-    "Precise: fleet data sharing, not one smart robot, is Figure's real bet for home chores.",
-    "Simple: robots learn faster in a crowd.",
-    "Strong (used): robots won't get good by being clever. They'll get good by failing at chores faster than any human, together."
-   ],
-   "retention_notes": [
-    "Hook: original ended 'Why?' (cheap) -> the scene alone carries it; the cover sticker asks the question.",
-    "Beat 2 name+date is setup -> kept to 4 s and paired with a building + DEC 22 badge.",
-    "Beat 3 added the 'why dishes' payoff: homes are messier than factories (personal stakes).",
-    "Beat 5 '5 minutes' alone is a number with no stakes -> 'wins and fails' makes it the learning engine.",
-    "Beat 7 one-line payoff after the long Helix line so the swipe-risk dip recovers.",
-    "Beats 8-9: the catch is two concrete facts (no rate published; 56% in Sept) instead of vague doubt.",
-    "Ending: question, then a specific next promise (free AI vs the best), then follow line."
-   ],
-   "visual_plan": "Cover (400 hero, robot+dishwasher, red sticker) held to 4.9 s; then 12 scenes: The Loop building+DEC 22, factory vs your kitchen, sink+dishwasher station, 5-MIN upload arrows, Helix AI -> fleet OTA, 1 red robot among 40 green, SUCCESS RATE ???, 56% bar (30 new homes, Sept 2026), FAIL->SHARE->LEARN, YES/NO, BEST AI vs FREE AI GAP?, FOLLOW @neuronbrief.",
-   "tags": [
-    "Figure AI",
-    "Figure robot",
-    "humanoid robots",
-    "The Loop",
-    "Figure 03",
-    "Helix AI",
-    "robot dishwasher",
-    "home robots",
-    "robots doing chores",
-    "reinforcement learning",
-    "AI robots",
-    "figure ai robot",
-    "humanoid robot news",
-    "AI news"
-   ],
-   "original_angle": "Explains the fleet-learning mechanism in 3 steps and adds the missing number (no published success rate; 56% in unfamiliar homes in Sept) with an opinion on why shared failure is the real bet.",
-   "competitor_insight": "Vaibhav pattern 2: a strange physical AI use with a hard number (400) and a catch.",
-   "next_promise": "Tomorrow: why free AI models are only months behind the best (Elad Gil part 8).",
-   "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4",
-   "upload_error": "Slot 3 tried the slot 1 backlog first (oldest first): Zapier upload_video 'throttled without retry' at ~18:31 ET and on the 30-min retry ~19:01 ET; nothing of today's 3 Shorts is on the channel (uploads playlist checked). Slot 3's own video not attempted (same throttle). One more retry scheduled in this session ~22:35 ET (playlist check first; s1, then s2, then s3, one at a time). Cleanup skipped (it runs only after slot 3's own upload). | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
-  }
- ],
- "backup": {
-  "format": "C",
-  "topic_slug": "claude-lock-screen-widgets",
-  "title": "Claude Can Now Build a Widget for Your Lock Screen 👀",
-  "hook": "You can now ask an AI to build a widget for your phone's lock screen.",
-  "sources": [
-   "https://www.digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update/"
+  "date": "2026-12-28",
+  "formats": [
+    "D",
+    "E",
+    "A"
   ],
-  "key_facts": "Per Digital Trends digest line (24 Dec): Claude mobile update lets users prompt AI-built widgets onto lock screen and Control Center. NOT yet opened: the slot that uses this must open the article and Anthropic's page before writing.",
-  "status": "unused"
- },
- "doc_url": "https://claude.ai/artifact/4zndf5Vq2eqHEe1TqaHH3Q"
+  "format_note": "explore rotation: d=16 since 2026-12-12 -> slot1 formats[48%5]=D, slot2 E, slot3 A. Slot 1 = Elad Gil series part 7 told via Cursor (real company). Three Shorts a day active (owner, 28 Dec).",
+  "competitor_top5": [
+    {
+      "title": "#Decode | AI पर ये 5 भविष्यवाणी नोट कर लीजिए!",
+      "channel": "DD News",
+      "views": 2604594,
+      "age": "5 days",
+      "length": "2:14",
+      "note": "AI predictions, news-anchor format"
+    },
+    {
+      "title": "cringe AI bro lacks understanding of passion",
+      "channel": "JtheSlopFrog",
+      "views": 2257825,
+      "age": "5 days",
+      "length": "3:00",
+      "note": "reaction/anti-AI sentiment"
+    },
+    {
+      "title": "#Decode | AI Agents ने शादी कैसे की?",
+      "channel": "DD News",
+      "views": 1911947,
+      "age": "6 days",
+      "length": "1:39",
+      "note": "weird agents-wedding story"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "channel": "OpenAI",
+      "views": 1777530,
+      "age": "7 days",
+      "length": "1:19",
+      "note": "official launch"
+    },
+    {
+      "title": "瓶のじゃがりこは何本？4つのAIに当てさせて…",
+      "channel": "AIゆるっと夫婦会議",
+      "views": 757299,
+      "age": "6 days",
+      "length": "1:22",
+      "note": "4 AIs vs a physical counting test"
+    }
+  ],
+  "competitor_patterns": "Views go to (1) weird concrete AI stories (agents' wedding, 4 AIs counting snacks, AIs choosing who gets a parachute: Anegdotek 659K) and (2) builds/money (Dhruv Rathee 'How I Made This Game Using Only AI' 195K, Vaibhav 'TrainRadar' 150K, 'Claude Code Found 14,219 Secret Photos? The Truth' 45K). LarkyMotion/VisionX: curiosity questions + one emoji; TGH TECH: how-to; Aniket Khera inactive since 27 Nov.",
+  "hit_check": {
+    "baseline_median": "~16 (unchanged; last 20 Shorts >=48h)",
+    "threshold": "~48",
+    "checked": "Shorts posted 22-26 Dec: GUrA_J7G-c0 3, FzO6Py-4kks 6, TmE7RdL3pvw 12, s528tYVDfek 9, lL1XaDqVwsU 4 views",
+    "new_hits": [],
+    "note": "No new hit. Under-half streak continues; topic kind already switched to concrete person/company/object stories (27 Dec); today adds a money story (D) and an object myth-check (E) and a robot story (A) to test kinds."
+  },
+  "story_finds": [
+    {
+      "line": "Developer used an AI assistant to find 4 GCC fixes; one loop on a decade-old AMD FX chip ran 6.5x faster (the catch: ~1.5% on average)",
+      "url": "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/"
+    },
+    {
+      "line": "Figure's 'The Loop': 400 humanoids loading dishwashers around the clock so the fleet learns from each other",
+      "url": "https://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/"
+    },
+    {
+      "line": "Cursor (4 MIT friends): $1B annualized revenue with 300+ people, reported $2B+ three months later",
+      "url": "https://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue"
+    }
+  ],
+  "budget": {
+    "note": "Zapier MCP calls use no tasks until 2027-01-05 17:00 UTC (CLAUDE.md, 28 Dec): budget does not block uploads or IG/FB posts."
+  },
+  "packages": [
+    {
+      "slot": 1,
+      "format": "D",
+      "topic_slug": "elad-exponential-companies",
+      "series_part": 7,
+      "topic_choice": "Series part 7 (exponential vs linear companies) told Vaibhav-style through a real company: Cursor (4 MIT friends, $1B+ ARR ~3 years after founding, ~300 staff). Format D (rivalry/money) = today's explore rotation for slot 1.",
+      "personal_stakes": "Your job and your side project: a 300-person team now earns $1B+ a year with AI; could a tiny team (you) build the next one? Hardest number $1B on the cover.",
+      "hooks": {
+        "tension": [
+          "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
+          "A three-hundred-person company just passed a billion a year. Big Tech needed decades.",
+          "This app doubled from one to two billion in three months."
+        ],
+        "counterintuitive": [
+          "The fastest billion-dollar company isn't Big Tech. It's four college friends.",
+          "You don't need ten thousand employees to make a billion anymore. You need three hundred.",
+          "Investors are told to pay crazy prices for some startups. Here's why."
+        ],
+        "feeling": [
+          "Ever feel like AI is making everyone rich but you?",
+          "If you write code, this app already knows your job.",
+          "You've probably used software these four friends built without knowing."
+        ],
+        "open_loop": [
+          "Four friends, one app, one billion a year, and one warning for everyone else.",
+          "There's a catch in how these startups hit a billion so fast.",
+          "By the end, you'll know the one rule investors use for companies like this."
+        ]
+      },
+      "hook": "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
+      "cover_text": {
+        "tag": "PART 7/8 · AI 2027",
+        "setup": "4 MIT FRIENDS / BUILT AN AI APP",
+        "hero": "$1B",
+        "sub": "A YEAR",
+        "sticker": "WITH ~300 STAFF…"
+      },
+      "cover_accents": {
+        "hero": "$1B",
+        "accent": "WITH ~300 STAFF…"
+      },
+      "title": "4 MIT Friends Built Cursor. It Now Brings In $1B+ a Year 🤯",
+      "beats": [
+        "Four MIT friends built an AI code app. It brings in over a billion dollars a year.",
+        "It's called Cursor, started in 2022.",
+        "The problem: coders lose hours typing and hunting bugs.",
+        "Step one: describe the change in plain English.",
+        "Step two: the AI writes the code across your files.",
+        "Step three: you check it, accept it, ship.",
+        "Last November, Cursor said it crossed a billion dollars a year in revenue, with three hundred-plus people.",
+        "By March, Bloomberg reported over two billion. Double, in three months.",
+        "Forbes valued each founder's stake at over a billion.",
+        "Part seven, Elad Gil's 2027 series: some startups, he says, now go zero to a billion in two years.",
+        "His warning: pay exponential prices only for exponential companies. Overpay for a slow one, it ends badly.",
+        "My take: the next billion-dollar app won't need a big team. Just one painful problem, and AI.",
+        "Would you pay for an AI that codes for you? Yes or no.",
+        "Part eight tomorrow: free AI models only months behind the best.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0.0,
+        5.485,
+        7.938,
+        11.016,
+        13.482,
+        16.29,
+        18.284,
+        24.182,
+        28.073,
+        30.874,
+        38.088,
+        44.931,
+        50.603,
+        53.631,
+        57.379
+      ],
+      "pov_drafts": [
+        "Precise: Cursor shows revenue per employee in AI apps can be 10x older software firms.",
+        "Simple: small AI teams can now build billion-dollar apps.",
+        "Strong (used): the next billion-dollar app won't need a big team, just one painful problem and AI."
+      ],
+      "retention_notes": [
+        "Hook: was 'built a code editor' (abstract) -> 'AI code app' + $1B in line 1.",
+        "'It's called Cursor' alone = setup without payoff; merged with 2022 to keep it 2 s.",
+        "Problem line was 'every bug eats your night' (vague) -> concrete 'hours typing and hunting bugs'.",
+        "3 steps kept to ~3 s each; cut 'and push' repetition.",
+        "Revenue line had no stakes -> added 'just over 300 people' (the twist).",
+        "'$2B' needed a payoff -> 'Double, in three months.'",
+        "Gil quote too long (2 sentences) -> one rule + 'it ends badly'.",
+        "Cut words to 180 (was 204) to stay in the 100-180 range."
+      ],
+      "word_count": 180,
+      "visual_plan": [
+        {
+          "beat": 0,
+          "text": "cover: PART 7/8 · AI 2027 / 4 MIT FRIENDS BUILT AN AI APP / $1B A YEAR / sticker WITH ~300 STAFF…",
+          "graphic": "rising green bars, amber top bar, arrow"
+        },
+        {
+          "beat": 1,
+          "text": "CURSOR / STARTED 2022",
+          "graphic": "code editor mock with cursor"
+        },
+        {
+          "beat": 2,
+          "text": "HOURS LOST / TYPING + / HUNTING BUGS",
+          "graphic": "clock + red bug"
+        },
+        {
+          "beat": 3,
+          "text": "STEP 1 / DESCRIBE IT / IN PLAIN ENGLISH",
+          "graphic": "chat bubble 'Add a dark mode…' + step badge"
+        },
+        {
+          "beat": 4,
+          "text": "STEP 2 / AI WRITES / THE CODE",
+          "graphic": "editor lines typing in"
+        },
+        {
+          "beat": 5,
+          "text": "STEP 3 / CHECK. / ACCEPT. SHIP.",
+          "graphic": "3 pills + green check"
+        },
+        {
+          "beat": 6,
+          "text": "NOV 2025: / $1B A YEAR / ~300 PEOPLE",
+          "graphic": "people grid -> $1B card"
+        },
+        {
+          "beat": 7,
+          "text": "BY MARCH: / $2B+ / 2X IN 3 MONTHS",
+          "graphic": "bars $1B vs $2B+ with 2X"
+        },
+        {
+          "beat": 8,
+          "text": "EACH FOUNDER: / $1B+ STAKE / (FORBES EST.)",
+          "graphic": "4 coin stacks"
+        },
+        {
+          "beat": 9,
+          "text": "PART 7/8 · ELAD GIL / $0 → $1B / IN 2 YEARS",
+          "graphic": "exponential vs linear curves"
+        },
+        {
+          "beat": 10,
+          "text": "EXPONENTIAL PRICE? / ONLY FOR / EXPONENTIAL GROWTH",
+          "graphic": "curves + red X"
+        },
+        {
+          "beat": 11,
+          "text": "MY TAKE: / NO BIG TEAM. / 1 PROBLEM + AI",
+          "graphic": "3 people -> $1B badge"
+        },
+        {
+          "beat": 12,
+          "text": "PAY FOR AN AI / THAT CODES? / YES OR NO",
+          "graphic": "YES / NO cards"
+        },
+        {
+          "beat": 13,
+          "text": "PART 8 TOMORROW / FREE AI MODELS, / MONTHS BEHIND?",
+          "graphic": "BEST AI vs FREE AI bars, GAP: MONTHS?"
+        },
+        {
+          "beat": 14,
+          "text": "ONE AI STORY / A DAY, / EXPLAINED",
+          "graphic": "FOLLOW + button"
+        }
+      ],
+      "caption": "4 MIT friends built Cursor, an AI code app that crossed $1B a year in revenue.\nPart 7 of investor Elad Gil's AI 2027 predictions: how Cursor works in 3 steps, the jump to a reported $2B+, and why Gil says some startups now go from zero to $1B in two years.\nMy take on why the next billion-dollar app won't need a big team. Part 8 tomorrow: free AI models only months behind the best. All parts: https://www.youtube.com/playlist?list=PLCS8B7VGs6ec\nWould you pay for an AI that codes for you? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://cursor.com/blog/series-d\nhttps://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue\nhttps://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html\nhttps://www.chaincatcher.com/en/article/2314216\n#Cursor #AIStartups #AINews #Shorts\nWould you pay for an AI that codes for you? Yes or no.",
+      "tags": [
+        "Cursor",
+        "Cursor AI",
+        "Anysphere",
+        "AI coding",
+        "AI code editor",
+        "Elad Gil",
+        "AI 2027",
+        "AI startups",
+        "billion dollar startup",
+        "exponential growth",
+        "ARR",
+        "vibe coding",
+        "Curser AI",
+        "AI news",
+        "tech news"
+      ],
+      "original_angle": "Not a news read: explains Cursor's 3-step workflow, puts the revenue-per-team-size twist next to Gil's exponential/linear rule, and gives a clear opinion (small teams + one painful problem).",
+      "competitor_insight": "Top AI Shorts this week are concrete builds and money stories (Vaibhav's 'People Are Using AI to Get Paid', Dhruv Rathee 'How I Made This Game Using Only AI' 195K); nobody in the top list covered Cursor's numbers with Gil's rule.",
+      "fact_check": "PASS. Cursor blog (13 Nov 2025): crossed $1B annualized revenue, team over 300, $2.3B at $29.3B. TechCrunch 2 Mar 2026 (Bloomberg): surpassed $2B, run rate doubled over past three months, founded 2022. VnExpress (citing Forbes): four MIT graduates, each 4.5% stake est. at least $1.3B. ChainCatcher translation of Gil: 'A batch of startups is achieving a billion dollars in revenue from zero in just two years'; Chris Emanuel (GIC) quote on exponential prices; 'bad things are bound to happen'. Steps = Cursor's own stated vision (plain-language pseudo code -> large code changes, reviewed by dev). Framed as Gil's view, not fact.",
+      "sources": [
+        "https://cursor.com/blog/series-d",
+        "https://techcrunch.com/2026/03/02/cursor-has-reportedly-surpassed-2b-in-annualized-revenue",
+        "https://e.vnexpress.net/news/tech/personalities/4-mit-graduates-who-built-the-popular-ai-coding-tool-cursor-become-billionaires-4965462.html",
+        "https://www.chaincatcher.com/en/article/2314216"
+      ],
+      "status": "posted",
+      "video_path": "videos/2026-12-28-s1-elad-exponential-companies.mp4",
+      "upload_error": "Zapier upload_video returned 429 Too Many Requests at ~12:31 ET and again at 13:02 ET (retry after 30 min). Not on the channel (uploads playlist checked). One more retry scheduled in this session at ~16:45 ET; the next Neuron Brief run uploads it first if still ready_not_posted (check the uploads playlist for the title first). Owner-requested retry at 13:03 ET: 429 again. Scheduled retry 16:45 ET: 'This action has been throttled without retry.' Still ready_not_posted; next Neuron Brief run uploads it first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first). | 29 Dec slot-1 run: 12:11 ET and 12:42 ET retry (30 min later): 429 Too Many Requests again; not on channel. Retry scheduled ~16:30 ET in the 29 Dec slot-1 session. | Uploaded 2026-12-29T19:10:26Z (29 Dec, 14:10 ET retry) as vy7DIVXQLvc.",
+      "video_id": "vy7DIVXQLvc"
+    },
+    {
+      "slot": 2,
+      "format": "E",
+      "topic_slug": "ai-gcc-old-amd-cpus-6x",
+      "topic_choice": "Vaibhav pattern 2 (object + hard number + catch) as Myth vs Fact: 'AI made decade-old AMD CPUs 6.5x faster'.",
+      "personal_stakes": "Your old PC: can AI make it faster for free? Answer: only for software rebuilt for those chips; hero number 6.5X on the cover.",
+      "hook": "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
+      "cover_text": {
+        "tag": "MYTH?",
+        "setup": "AI MADE OLD AMD CHIPS",
+        "hero": "6.5X",
+        "sub": "FASTER",
+        "sticker": "THE CATCH IS HUGE…",
+        "graphic": "glowing FX chip, red circle + arrow labelled ONE LOOP"
+      },
+      "cover_accents": {
+        "hero": "6.5X",
+        "accent": "THE CATCH IS HUGE…"
+      },
+      "title": "AI Made Old AMD Chips 6.5x Faster? (The Catch Is Huge) 👀",
+      "sources": [
+        "https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/",
+        "https://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+        "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains"
+      ],
+      "fact_check": "Slot 2 re-opened 28 Dec: Hardware Busters 24 Dec (Wandrebeck, home lab, FX-8370E Piledriver + A10-8770E Excavator, 4 patches, AI assistant found poorly compiled code, each change timed on real hardware; vif loop 4.76->0.73 s = 6.5x; masked-store patch TSVC geomean ~1.5% at -O3; 3 loops ~3x slower; needs -march=bdver2/bdver4 rebuild; under review, not merged). Phoronix 23 Dec (4 patches, AI assistant, pending review, maybe GCC 17.1). TechPowerUp 24 Dec (Piledriver 2012, Excavator 2015 -> 'decade-old' true). gcc-patches post not reachable this run; facts confirmed by two outlets. Pass.",
+      "status": "ready_not_posted",
+      "hooks": {
+        "tension": [
+          "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
+          "An AI found speed hiding in chips AMD stopped selling years ago.",
+          "Your old AMD PC might have speed nobody unlocked. Here's the catch."
+        ],
+        "counterintuitive": [
+          "The 6.5x AMD headline is real, and it still won't speed up your PC.",
+          "AI didn't upgrade the chip. It fixed the compiler.",
+          "One loop got 6.5x faster. The average? About one and a half percent."
+        ],
+        "feeling": [
+          "Ever feel like your old PC got slow for no reason? AI found one reason.",
+          "If you still run an old AMD FX chip, this headline sounds like Christmas.",
+          "You saw '6.5x faster' and thought: free upgrade? Not quite."
+        ],
+        "open_loop": [
+          "One number in this story is 6.5x. Another one ruins it.",
+          "An AI hunted bugs in code nobody had tuned in years. What it found is half the story.",
+          "Remember the number 0.73. It's the whole trick."
+        ]
+      },
+      "beats": [
+        "AI just made decade-old AMD chips six and a half times faster. That's only half true.",
+        "Developer Laurent Wandrebeck keeps old AMD FX chips running in his home lab.",
+        "He had an AI assistant hunt for code the GCC compiler builds badly for them.",
+        "Then he timed every fix on real hardware. Four patches.",
+        "Fact: one test loop on an FX-8370E fell from 4.76 seconds to 0.73.",
+        "That's the six-and-a-half-x headline.",
+        "Myth: your whole PC gets that boost.",
+        "Across the full loop test suite, that patch's average gain was about one and a half percent.",
+        "And three loops got about three times slower.",
+        "The catch: only software rebuilt for these exact chips benefits, and the patches aren't merged yet.",
+        "My take: forget the 6.5x. An AI combing through code nobody has tuned in years is the real story, and newer chips are next.",
+        "Would you rebuild your software for one faster loop? Yes or no.",
+        "Next up: four hundred robots doing dishes around the clock.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        5.768,
+        10.715,
+        15.628,
+        18.968,
+        27.28,
+        28.994,
+        30.915,
+        35.912,
+        37.98,
+        43.235,
+        52.008,
+        55.305,
+        58.633
+      ],
+      "word_count": 173,
+      "pov_drafts": [
+        "Precise: AI as a patient reviewer of old compiler targets found real but narrow wins.",
+        "Simple: the 6.5x is one loop, not your PC.",
+        "Strong (used): forget the 6.5x; AI combing through code nobody has tuned in years is the real story, and newer chips are next."
+      ],
+      "retention_notes": [
+        "Beat 2 name-drop with no stakes -> paired with 'home lab' so the viewer pictures one guy at home.",
+        "Beat 4 '4 patches' alone is flat -> led with 'timed on real hardware' to build trust before the number.",
+        "Beat 5 long numbers -> on-screen before/after bars so the eye gets it before the ear.",
+        "Beat 8 '1.5%' could feel like a let-down -> framed as the myth payoff, followed immediately by the sharper 'three loops slower'.",
+        "Original 'Tomorrow: <set by slot 2>' replaced with the concrete next Short (slot 3: 400 robots doing dishes)."
+      ],
+      "next_promise": "Next up: four hundred robots doing dishes around the clock (slot 3 today).",
+      "visual_plan": [
+        "0 cover: MYTH? pill, AI MADE OLD AMD CHIPS, hero 6.5X amber, FASTER cyan, red tilted sticker THE CATCH IS HUGE…, glowing FX chip with red circle + arrow ONE LOOP",
+        "1 HOME LAB / OLD AMD FX CHIPS + three chips",
+        "2 AI ASSISTANT / HUNTS BAD CODE / IN GCC + magnifier over code, one red line",
+        "3 4 PATCHES / TIMED ON REAL HARDWARE + 4 checked patch cards + stopwatch",
+        "4 FACT: ONE LOOP / 4.76s -> 0.73s + before/after bars",
+        "5 THAT'S THE HEADLINE + 6.5X with green check",
+        "6 MYTH: YOUR WHOLE PC? + monitor 6.5X? red X",
+        "7 FULL TEST SUITE / AVERAGE GAIN / ~1.5% + bars 6.5X vs 1.015X",
+        "8 3 LOOPS GOT ~3X SLOWER + three loop cards with red down arrows",
+        "9 THE CATCH / ONLY REBUILT SOFTWARE / NOT MERGED YET + -march=bdver2/4 card + padlock NOT MERGED",
+        "10 MY TAKE: FORGET THE 6.5X / AI COMBING OLD CODE / = THE REAL STORY + chip under magnifier, arrow NEXT: NEWER",
+        "11 REBUILD FOR ONE FASTER LOOP? YES OR NO + YES/NO buttons",
+        "12 NEXT UP / 400 ROBOTS / DOING DISHES 24/7 + robot row",
+        "13 ONE AI STORY / A DAY, EXPLAINED + FOLLOW button"
+      ],
+      "caption": "AI helped make old AMD FX chips 6.5x faster in one test. The catch is huge.\nA developer used an AI assistant to find GCC compiler weak spots on AMD Piledriver and Excavator CPUs, then timed four patches on real hardware. We check the 6.5x claim against the full test results.\nMy take on why the headline number is not the real story. Next up: 400 robots doing dishes around the clock.\nWould you rebuild your software for one faster loop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/\nhttps://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches\nhttps://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains\n#AMD #GCC #AINews #Shorts\nWould you rebuild your software for one faster loop? Yes or no.",
+      "tags": [
+        "AMD",
+        "AMD FX",
+        "FX-8370E",
+        "Piledriver",
+        "Excavator",
+        "Bulldozer CPU",
+        "GCC",
+        "GCC compiler",
+        "AI coding assistant",
+        "AI optimization",
+        "old PC faster",
+        "AMD FX 8370",
+        "compiler optimization",
+        "AI news",
+        "tech news"
+      ],
+      "original_angle": "Myth vs fact check of the viral 6.5x headline: one loop vs the suite average and the loops that got slower, plus our opinion that AI as a reviewer of neglected code is the real story.",
+      "competitor_insight": "Vaibhav-pattern object + hard number + '(The Catch Is Huge)' twist; competitors repeat the 6.5x headline without the average.",
+      "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4",
+      "upload_error": "Zapier upload_video 'throttled without retry' at ~16:07 ET (on the slot 1 backlog attempt) and again on the 30-min retry (~17:05 ET); slot 2 video not on the channel (uploads playlist checked). One more retry scheduled in this session ~3.5 h later (backlog s1 first, then s2, playlist check first). The next Neuron Brief run uploads ready_not_posted videos first (oldest first). Scheduled retry at 20:16 ET (29 Dec 01:16Z): slot 1 backlog throttled again, so slot 2 was not attempted. Next Neuron Brief run uploads the backlog first. | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first). | 29 Dec slot 2 run: throttled again ~15:57 and 16:28 ET; retry ~20:00 ET."
+    },
+    {
+      "slot": 3,
+      "format": "A",
+      "topic_slug": "figure-the-loop-400-robots-dishes",
+      "topic_choice": "Vaibhav pattern 2 (weird physical AI use + hard number): Figure's 'The Loop', 400 humanoids loading dishwashers around the clock to learn.",
+      "personal_stakes": "Your kitchen and chores: a robot fleet training on the exact task you do every night.",
+      "hook": "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
+      "cover_text": {
+        "tag": "AI NEWS",
+        "setup": "HUMANOID ROBOTS / DOING DISHES 24/7",
+        "hero": "400",
+        "sticker": "YOUR KITCHEN NEXT?"
+      },
+      "cover_accents": {
+        "hero": "400",
+        "accent": "YOUR KITCHEN NEXT?"
+      },
+      "title": "Figure Put 400 Robots on Dish Duty, 24/7 (The Catch) 👀",
+      "beats_draft": [
+        "Four hundred humanoid robots are loading dishwashers, day and night, in one building. Why?",
+        "It's called The Loop, from robot maker Figure, unveiled December 22.",
+        "Each robot practices home chores at a kitchen-style station: dishes first.",
+        "Every few minutes, each robot uploads what it tried.",
+        "That data trains Figure's Helix AI, and the update goes back to all four hundred robots over the air.",
+        "So one robot's mistake teaches the whole fleet.",
+        "The catch: Figure hasn't shared any success rate yet.",
+        "My take: <strong opinion>.",
+        "Would you let a robot load your dishwasher? Yes or no.",
+        "Tomorrow: <set by slot 3>.",
+        "Follow for one AI story a day, explained."
+      ],
+      "sources": [
+        "https://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/",
+        "https://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock",
+        "https://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores"
+      ],
+      "fact_check": "Slot 3 re-opened humanoid.guide (23 Dec) and Interesting Engineering (24 Dec): 400 Figure 03 humanoids, The Loop, unveiled 22 Dec, around the clock, home-style sink/dishwasher stations, uploads of successes and failures every 5 minutes, Helix, fine-tuned policies sent back over the air, no success rate published; IE: Sept Helix 2.5 chores in 30 unfamiliar Bay Area homes, 56% success. Figure's own page could not be opened from this run (fetch permission refused); two independent outlets agree. Hero/title/cover/caption all backed. PASS.",
+      "status": "ready_not_posted",
+      "hooks": {
+        "tension": [
+          "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
+          "One building. Four hundred robots. Nobody sleeps, and the dishes never stop.",
+          "Somewhere right now, 400 robots are failing at your chores on purpose."
+        ],
+        "counterintuitive": [
+          "The fastest way to build a home robot? Make 400 of them do dishes badly.",
+          "The robot that loads your dishwasher won't learn in your house. It learns in this one.",
+          "Dishes, not factories, are the hardest test a robot can take."
+        ],
+        "feeling": [
+          "Hate loading the dishwasher? 400 robots are training to take that job.",
+          "You've dreaded dish duty your whole life. Someone built a building for it.",
+          "That pile in your sink is exactly what these 400 robots are studying."
+        ],
+        "open_loop": [
+          "400 robots, one sink each, and a number Figure still won't share.",
+          "Every five minutes, 400 robots do one thing. Here's why it matters for your kitchen.",
+          "There's a catch in Figure's 400-robot kitchen, and it's in the last ten seconds."
+        ]
+      },
+      "beats": [
+        "Four hundred humanoid robots are loading dishwashers, day and night, in one building.",
+        "It's called The Loop. Robot maker Figure revealed it on December twenty-second.",
+        "Why dishes? Figure wants these robots in real homes, and your kitchen is messier than any factory line.",
+        "Here's how it works. Each robot practices at its own home-style sink and dishwasher.",
+        "Every five minutes, all four hundred upload what they tried. Wins and fails.",
+        "Figure trains its Helix AI on that pile of data, then sends the update back to the whole fleet, over the air.",
+        "So one robot's mistake can teach all four hundred.",
+        "The catch? Figure hasn't published a single success rate from The Loop.",
+        "And in September, its robots finished chores in unfamiliar homes only fifty-six percent of the time.",
+        "My take: robots won't get good by being clever. They'll get good by failing at chores faster than any human, together.",
+        "Would you let a robot load your dishwasher? Yes or no.",
+        "Tomorrow: why free AI models are only months behind the best.",
+        "Follow for one AI story a day, explained."
+      ],
+      "caption": "Figure just put 400 humanoid robots on dish duty, around the clock, in one building called The Loop.\nHow it works in 3 steps: every robot uploads its wins and fails every 5 minutes, Figure's Helix AI learns from all of it, and the update goes back to the whole fleet over the air.\nThe catch: no success rate yet, and my take on why robots will learn your chores by failing together.\nWould you let a robot load your dishwasher? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/\nhttps://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock\nhttps://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores\n#FigureAI #HumanoidRobots #AINews #Shorts\nWould you let a robot load your dishwasher? Yes or no.",
+      "my_take_drafts": [
+        "Precise: fleet data sharing, not one smart robot, is Figure's real bet for home chores.",
+        "Simple: robots learn faster in a crowd.",
+        "Strong (used): robots won't get good by being clever. They'll get good by failing at chores faster than any human, together."
+      ],
+      "retention_notes": [
+        "Hook: original ended 'Why?' (cheap) -> the scene alone carries it; the cover sticker asks the question.",
+        "Beat 2 name+date is setup -> kept to 4 s and paired with a building + DEC 22 badge.",
+        "Beat 3 added the 'why dishes' payoff: homes are messier than factories (personal stakes).",
+        "Beat 5 '5 minutes' alone is a number with no stakes -> 'wins and fails' makes it the learning engine.",
+        "Beat 7 one-line payoff after the long Helix line so the swipe-risk dip recovers.",
+        "Beats 8-9: the catch is two concrete facts (no rate published; 56% in Sept) instead of vague doubt.",
+        "Ending: question, then a specific next promise (free AI vs the best), then follow line."
+      ],
+      "visual_plan": "Cover (400 hero, robot+dishwasher, red sticker) held to 4.9 s; then 12 scenes: The Loop building+DEC 22, factory vs your kitchen, sink+dishwasher station, 5-MIN upload arrows, Helix AI -> fleet OTA, 1 red robot among 40 green, SUCCESS RATE ???, 56% bar (30 new homes, Sept 2026), FAIL->SHARE->LEARN, YES/NO, BEST AI vs FREE AI GAP?, FOLLOW @neuronbrief.",
+      "tags": [
+        "Figure AI",
+        "Figure robot",
+        "humanoid robots",
+        "The Loop",
+        "Figure 03",
+        "Helix AI",
+        "robot dishwasher",
+        "home robots",
+        "robots doing chores",
+        "reinforcement learning",
+        "AI robots",
+        "figure ai robot",
+        "humanoid robot news",
+        "AI news"
+      ],
+      "original_angle": "Explains the fleet-learning mechanism in 3 steps and adds the missing number (no published success rate; 56% in unfamiliar homes in Sept) with an opinion on why shared failure is the real bet.",
+      "competitor_insight": "Vaibhav pattern 2: a strange physical AI use with a hard number (400) and a catch.",
+      "next_promise": "Tomorrow: why free AI models are only months behind the best (Elad Gil part 8).",
+      "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4",
+      "upload_error": "Slot 3 tried the slot 1 backlog first (oldest first): Zapier upload_video 'throttled without retry' at ~18:31 ET and on the 30-min retry ~19:01 ET; nothing of today's 3 Shorts is on the channel (uploads playlist checked). Slot 3's own video not attempted (same throttle). One more retry scheduled in this session ~22:35 ET (playlist check first; s1, then s2, then s3, one at a time). Cleanup skipped (it runs only after slot 3's own upload). | 22:36 ET retry (slot 3 session, s1 first): still 'throttled without retry'; left for the next slot 1 backlog (oldest first)."
+    }
+  ],
+  "backup": {
+    "format": "C",
+    "topic_slug": "claude-lock-screen-widgets",
+    "title": "Claude Can Now Build a Widget for Your Lock Screen 👀",
+    "hook": "You can now ask an AI to build a widget for your phone's lock screen.",
+    "sources": [
+      "https://www.digitaltrends.com/computing/claude-ai-can-now-make-any-widget-on-your-phone-with-new-update/"
+    ],
+    "key_facts": "Per Digital Trends digest line (24 Dec): Claude mobile update lets users prompt AI-built widgets onto lock screen and Control Center. NOT yet opened: the slot that uses this must open the article and Anthropic's page before writing.",
+    "status": "unused"
+  },
+  "doc_url": "https://claude.ai/artifact/4zndf5Vq2eqHEe1TqaHH3Q"
 }

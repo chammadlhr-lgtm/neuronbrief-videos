@@ -6,7 +6,7 @@
     "D"
   ],
   "format_note": "explore rotation: d=17 since 2026-12-12 -> slot1 formats[51%5]=B, slot2 C, slot3 D. Slot 1 = Elad Gil series part 8 (final) told as AI vs AI through Epoch AI's laptop-model study.",
-  "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again.",
+  "backlog_note": "28 Dec s1, s2, s3 are ready_not_posted (YouTube 429 throttle). Each slot today uploads its own 28 Dec backlog video first (oldest first), then its new one. 12:11 ET: 28 Dec s1 upload got 429 again. 12:42 ET retry: 429 again. | Slot 2 (29 Dec): 28 Dec s2 backlog throttled ~15:57 and 16:28 ET; own 29 Dec s2 throttled 16:28 ET; one retry scheduled ~20:00 ET.",
   "competitor_top5": [
     {
       "title": "#Decode | AI Agents ने शादी कैसे की? | #Shorts",
@@ -243,7 +243,7 @@
         "https://support.claude.com/en/articles/19151300",
         "https://thenewstack.io/claude-3d-builds-cad/"
       ],
-      "status": "ready",
+      "status": "ready_not_posted",
       "hooks": {
         "tension": [
           "Claude can now design a real object you can 3D print, and stress-test it first.",
@@ -334,7 +334,8 @@
         "new AI tool",
         "AI news"
       ],
-      "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4"
+      "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4",
+      "upload_error": "Zapier upload_video 'throttled without retry' at 16:28 ET (after the 28 Dec s2 backlog was throttled at ~15:57 and again on its 30-min retry at 16:28). Retry scheduled in this session ~20:00 ET (backlog first, uploads playlist checked first)."
     },
     {
       "slot": 3,
