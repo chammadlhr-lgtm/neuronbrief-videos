@@ -42,7 +42,7 @@ In 2015, after every simple explanation had been tried, one astronomer told a ma
 
 This is the full story. The volunteers who spotted it. The radio telescopes that listened. The hundred years of fading in old glass photographs. The strangers who paid for a telescope to watch it. And the newest evidence of 2026, which suggests something large may be hiding in its orbit. Along the way we will be careful to separate what has been proven from what is only an idea.
 
-[atmos: A single bright star glowing in a dense field of faint stars, slowly flickering]
+[atmos: A lone star flickering in a field of stars]
 
 [chapter: A Star Among 150,000]
 
@@ -68,7 +68,7 @@ Nothing about it looked special. Until people looked at its light curve.
 
 Planet Hunters was a citizen science project. Anyone with a web browser could log in and look at Kepler light curves, the graphs of a star's brightness over time. The idea was that human eyes might catch strange patterns that computer searches miss.
 
-[atmos: A glowing computer screen in a dark room, showing a wavy line graph]
+[atmos: A glowing screen showing a wavy light curve]
 
 Volunteers looking at KIC 8462852 saw something they had not seen before. The graph was mostly flat, as it should be. Then, around day 790 of the mission, in March 2011, it plunged by about 15 percent and climbed back over several days.
 
@@ -86,7 +86,7 @@ The first suspicion was obvious. Maybe the data were bad. Maybe the spacecraft h
 
 In September 2015 Boyajian and dozens of co-authors submitted a paper on the star. Among the co-authors were volunteers from Planet Hunters. In astronomy, flux means the amount of light arriving from a source. The paper's title asked a plain question: where's the flux? Many readers noticed that its initials spelled something else. It summed up the mood.
 
-[doc: Planet Hunters IX: Where's the Flux? | Submitted: 11 September 2015 ; Star: a normal F3 main-sequence star ; Dips: irregular, up to about 20 percent ; Each episode: 5 to 80 days ; Infrared glow from dust: none found | Boyajian et al., MNRAS 2016]
+[doc: Planet Hunters IX: Where's the Flux? | Submitted: 11 September 2015 ; Star: a normal F3 main-sequence star ; Dips: irregular, up to about 20 percent ; Each episode: 5 to 80 days ; Infrared glow from dust: none found | MNRAS, 2016]
 
 The team went through the possibilities one by one. Was the star itself unstable? Its spectrum said it was a normal, middle-aged star. Was there a disk of dust and debris around it, like the ones around very young stars? If there were, warm dust should glow in infrared light. They found no such glow.
 
@@ -94,7 +94,7 @@ Was it a planet colliding with another planet, throwing up a cloud of debris? A 
 
 Most explanations had a problem. The one that fitted best was this. A family of comets, or the broken fragments of one large body, swinging close to the star on long, stretched orbits. When the fragments passed in front, their dusty tails would block light in irregular, ragged shapes. The team estimated that the original body might have been more than a hundred kilometres across.
 
-[atmos: Icy fragments with long glowing tails sweeping across the face of a bright star]
+[atmos: Icy fragments sweeping across a bright star]
 
 It was a careful, cautious paper. It did not mention aliens. It ended by saying that more observations were needed. And it might have stayed a curiosity, known mostly to specialists, if not for one magazine article.
 
@@ -108,7 +108,7 @@ Wright studies the search for extraterrestrial intelligence. He had seen the dat
 
 The idea goes back to the physicist Freeman Dyson. A very advanced civilisation, he suggested, might need far more energy than one planet can provide. It might build vast collectors around its star to catch sunlight. These are often called Dyson spheres, although a realistic version would be a swarm of separate structures. From far away, such a swarm passing in front of its star might cause exactly what Kepler saw. Big, irregular dips. No neat schedule.
 
-[atmos: Vast dark panels drifting in orbit around a distant sun, catching its light]
+[atmos: Vast dark panels orbiting a distant sun]
 
 Wright was careful. His point was that natural explanations should be ruled out first, and that this star was a good target to test the idea, because the test was easy. If someone had built something that big, maybe they were also making noise.
 
@@ -158,7 +158,7 @@ What was needed was a measurement nobody could argue with. And it turned out to 
 
 Kepler was built to see the quick dips of planets, and its standard data processing removes slow changes, treating them as instrument drift. But two astronomers, Ben Montet and Joshua Simon, went back to a different set of Kepler data: the full frame images, pictures of the whole field taken for calibration.
 
-[atmos: Rows of faint stars on a dark detector grid, one star slowly fading]
+[atmos: Faint stars on a detector, one slowly fading]
 
 In August 2016 they reported what they found. Over roughly the first thousand days of Kepler's observations, the star had grown nearly one percent fainter. Then, in about two hundred days, it dropped by more than two percent. Then it stayed roughly level. They checked more than five hundred comparison stars. None of them showed that sudden drop.
 
@@ -172,7 +172,7 @@ The comet swarm idea was in trouble. And the public, which had already heard abo
 
 Kepler's original mission had ended in 2013, after two of its reaction wheels failed, the spinning wheels that held it steady. Nobody was watching the star continuously any more. If it dipped again, nobody would know.
 
-[atmos: A row of small robotic observatory domes opening under a starry sky]
+[atmos: Robotic observatory domes opening at night]
 
 So Boyajian did something unusual. She asked the public to pay for telescope time. More than 1,700 people gave over 100,000 dollars through a Kickstarter campaign. The money bought observations on the Las Cumbres Observatory network, a set of robotic telescopes around the world that can watch a star around the clock, as the Earth turns.
 
@@ -192,7 +192,7 @@ These dips were shallower than the great Kepler events, a few percent at most. B
 
 That turned out to be the key.
 
-[atmos: A spectrum of starlight spreading into bands of colour across a dark background]
+[atmos: Starlight spreading into bands of colour]
 
 [chapter: The Colour of the Shadow]
 
@@ -210,7 +210,7 @@ Meng's team suggested an uneven cloud of dust orbiting the star, with grains no 
 
 Then in January 2018 came the results from the Kickstarter observations. Boyajian and more than 200 co-authors reported that the 2017 dips, too, were much deeper in some colours than in others. Whatever blocked the light was not solid. It was most likely dust.
 
-[doc: What the 2017 dips showed | Observing: Las Cumbres network, March 2016 to December 2017 ; Dips: Elsie, Celeste, Skara Brae, Angkor ; Depth: changed with colour of light ; Blocker: not opaque, most likely dust ; Co-authors: more than 200 | Boyajian et al., ApJ Letters, 2018; Penn State News]
+[doc: What the 2017 dips showed | Observing: Las Cumbres network, March 2016 to December 2017 ; Dips: Elsie, Celeste, Skara Brae, Angkor ; Depth: changed with colour of light ; Blocker: not opaque, most likely dust ; Co-authors: more than 200 | ApJ Letters, 2018]
 
 Jason Wright, the astronomer who had first raised the megastructure idea, agreed. In his words, the latest research ruled out alien megastructures. It was a good example of how science is supposed to work. A bold idea, a clear test, and an honest answer.
 
@@ -220,7 +220,7 @@ But ruling out aliens did not explain the star. It only swapped one question for
 
 Over the next few years, astronomers proposed a series of natural explanations. Some suggested a planet with enormous rings and swarms of asteroids sharing its orbit. Some suggested the star might have swallowed a planet in the past, leaving it briefly brighter before it faded back. One of the most imaginative came in September 2019 from Columbia University.
 
-[atmos: A small icy moon breaking apart in orbit near a bright star, trailing debris]
+[atmos: An icy moon breaking apart near a star]
 
 Miguel Martinez, Nicholas Stone and Brian Metzger proposed that, long ago, a planet in the system fell too close to the star and was destroyed. Its moon survived, but it was pulled away and left on its own orbit around the star. A moon, now orphaned.
 
@@ -236,7 +236,7 @@ And Tabby's Star remained unique. Among roughly a million stars that Kepler watc
 
 In 2018 NASA launched a new planet hunter, the Transiting Exoplanet Survey Satellite, or TESS. Unlike Kepler, it sweeps most of the sky, watching each patch for weeks at a time. In the summer of 2019 it watched Tabby's Star.
 
-[atmos: A small satellite turning in orbit above the curve of the Earth, its cameras pointed at the stars]
+[atmos: A small satellite orbiting above the Earth]
 
 On the third of September 2019, TESS recorded a dip. It was small, only about one percent. But it was different from everything before. It was smooth and symmetrical, lasting about 21 hours. It looked like a planet.
 
@@ -248,7 +248,7 @@ Seven years later, in 2026, a team led by Cristina Madurga-Favieres at the Unive
 
 Their paper, accepted by the Monthly Notices of the Royal Astronomical Society in June 2026, reported evidence for a giant companion. Something about 9.4 times the mass of Jupiter and 1.7 times its width, circling the star at about 2.35 times the Earth's distance from the Sun. Its year would last at least about 1,030 days, possibly around 1,200.
 
-[doc: The proposed companion, 2026 | Mass: about 9.4 Jupiters, with a wide margin ; Size: about 1.7 times Jupiter ; Orbit: about 2.35 AU, slightly oval ; Year: at least about 1,030 days ; Temperature: about minus 5 Celsius ; Status: not confirmed | Madurga-Favieres et al., MNRAS 2026]
+[doc: The proposed companion, 2026 | Mass: about 9.4 Jupiters, with a wide margin ; Size: about 1.7 times Jupiter ; Orbit: about 2.35 AU, slightly oval ; Year: at least about 1,030 days ; Temperature: about minus 5 Celsius ; Status: not confirmed | MNRAS, 2026]
 
 That could make it a giant planet, or a brown dwarf, an object too small to shine as a star but heavier than most planets.
 
@@ -260,7 +260,7 @@ Not everyone was convinced. Jason Wright wrote on the social network Bluesky tha
 
 How do you settle it? The authors pointed to one machine. Gaia, the European Space Agency's star-mapping spacecraft.
 
-[atmos: A spacecraft with a wide sunshield turning slowly in deep space, scanning the stars]
+[atmos: A spacecraft scanning the stars in deep space]
 
 Gaia measures the positions of stars with extraordinary precision. If a star has a heavy companion, it does not sit still. It traces a tiny loop in the sky as the two circle each other. The 2026 paper predicted that if the companion is real, Gaia should see Tabby's Star wobble by about fifty millionths of an arcsecond. That is a tiny angle, roughly the width of a small coin seen from about 80,000 kilometres away. But they argued it should be detectable.
 

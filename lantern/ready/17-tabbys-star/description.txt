@@ -1,0 +1,47 @@
+Somewhere in the constellation Cygnus, about 1,470 light years away, there is a star slightly larger and hotter than our Sun. For four years NASA's Kepler telescope watched it, and every so often something passed in front of it and blocked up to 22 percent of its light. Not a planet. Planets block about one percent. Something huge, ragged and irregular. In 2015 an astronomer said the pattern looked like what you might expect from a swarm of alien megastructures. This is the story of Tabby's Star, from the citizen scientists who found it to the 2026 hunt for a hidden giant, and what the light is really telling us.
+
+Chapters:
+0:00 Intro
+2:07 A Star Among 150,000
+3:56 The Citizen Scientists
+6:10 Where's the Flux?
+7:54 The Word Nobody Wrote
+9:32 Listening for Builders
+11:23 A Century of Fading
+13:19 The Slow Slide
+14:36 Paid For by Strangers
+15:31 Elsie, Celeste, Skara Brae and Angkor
+16:30 The Colour of the Shadow
+18:41 A Moon Torn Apart
+20:18 A Shadow on Schedule
+22:57 The Gaia Test
+24:25 What Was Proven, and What Was Not
+
+Sources and further reading:
+- T. S. Boyajian et al. (2016). Planet Hunters IX. KIC 8462852 - Where's the Flux? MNRAS 457, 3988 (arXiv:1509.03622, submitted 11 Sept 2015).
+- Space.com (Oct 2015). Has the Kepler Space Telescope Discovered an Alien Megastructure? (dips D800 and D1500; T. Boyajian and J. Wright quoted from The Atlantic).
+- EarthSky (20 Oct 2015). Possible alien megastructure around KIC 8462852 (R. Andersen, The Atlantic, 13 Oct 2015; J. Wright).
+- Popular Science (6 Nov 2015). Allen Telescope Array hunted for alien megastructures and found nothing (S. Shostak, SETI Institute; J. Wright; A. Siemion). Space.com (Nov 2015). What the Flux? No Sign of Aliens Around Strange, Dimming Star (G. Harp).
+- NASA/JPL-Caltech (24 Nov 2015). Swarm of Comets Artist Concept, PIA20053 (Kepler and Spitzer observations of KIC 8462852).
+- B. E. Schaefer (2016). KIC 8462852 Faded at an Average Rate of 0.165 Magnitudes Per Century From 1890 To 1989. ApJ Letters (arXiv:1601.03256). Physics Today (19 Jan 2016). Star's unusual dimming has been observed for the past 100 years.
+- B. T. Montet and J. D. Simon (2016). KIC 8462852 faded throughout the Kepler mission (arXiv:1608.01316). Scientific American. Tabby's Star Keeps Getting Stranger.
+- NASA/JPL (4 Oct 2017). Mysterious dimming of Tabby's Star may be caused by dust (H. Meng, G. Rieke et al., The Astrophysical Journal; Swift, Spitzer, AstroLAB IRIS).
+- Penn State News (3 Jan 2018). Alien megastructure not cause behind most mysterious star in universe (T. Boyajian et al., ApJ Letters 2018; Kickstarter; Las Cumbres Observatory; dips Elsie, Celeste, Skara Brae, Angkor).
+- Columbia University (16 Sept 2019). Tabby's Star: exomoon's slow annihilation could explain the dimming (M. Martinez, N. Stone, B. Metzger, MNRAS). ScienceDaily (16 Sept 2019).
+- C. Madurga-Favieres, P. A. Strom, T. G. Wilson, N. Heidari, F. Kiefer (2026). Evidence for a giant companion orbiting Tabby's star. MNRAS (accepted 18 June 2026; arXiv:2607.20643).
+- EarthSky (2 Aug 2026). Giant planet orbiting Tabby's Star? (J. Wright's response on Bluesky). BBC Sky at Night Magazine (8 Oct 2026). Why is Tabby's Star so weird? (L. Dartnell).
+- Discover Magazine (19 Aug 2026). Tabby's Star keeps mysteriously dimming.
+- ESA Gaia news 2026 (Gaia Data Release 4 published 2 Dec 2026). Astrobiology.com (14 Dec 2026). Gaia Data Release 4: content and properties (66 months; about 2.8 billion sources).
+- NASA/JPL. Kepler field of view and spacecraft images (PIA11984, PIA11825). Library of Congress, Detroit Publishing Co. Observatory, Harvard College (ca. 1900).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Image: NASA/JPL-Caltech, PIA20053
+- Image: NASA/JPL-Caltech, PIA11825
+- Image: NASA/JPL-Caltech, PIA11984
+- Photo: Detroit Publishing Co., Library of Congress
+- Image: NASA/JPL-Caltech, PIA22081
+- Thumbnail: artist's illustration of a star seen behind a swarm of shattered comets, made for NASA's studies of KIC 8462852 (Tabby's Star), 24 Nov 2015. Image: NASA/JPL-Caltech (public domain), NASA image PIA20053
+
+#TabbySStar #BoyajianSStar #Kic8462852 #AlienMegastructure
