@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "slot": 3,
+  "youtube_url": "https://www.youtube.com/watch?v=6fXCaCYxof0",
+  "video_path": "videos/2026-12-28-s3-figure-the-loop-400-robots-dishes.mp4",
+  "caption": "Figure just put 400 humanoid robots on dish duty, around the clock, in one building called The Loop.\nHow it works in 3 steps: every robot uploads its wins and fails every 5 minutes, Figure's Helix AI learns from all of it, and the update goes back to the whole fleet over the air.\nThe catch: no success rate yet, and my take on why robots will learn your chores by failing together.\nWould you let a robot load your dishwasher? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://humanoid.guide/figure-unveils-the-loop-to-train-400-humanoids-on-dish-duty/\nhttps://interestingengineering.com/videos/why-figure-has-400-humanoid-robots-washing-dishes-around-the-clock\nhttps://yourstory.com/ai-story/figure-the-loop-400-humanoid-robots-household-chores\n#FigureAI #HumanoidRobots #AINews #Shorts\nWould you let a robot load your dishwasher? Yes or no.",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.instagram.com/reel/DhkYy94sCfO/"
+    },
+    "facebook": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.facebook.com/1559337967258649/videos/1561271452575895/"
+    }
+  }
+}
