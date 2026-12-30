@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "slot": 2,
+  "youtube_url": "https://www.youtube.com/watch?v=3GzREYdlGOQ",
+  "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4",
+  "caption": "Claude 3D Builds can design a part you can 3D print, then stress-test it before you print.\nHow to use Anthropic's new 3D Builds in 4 steps: describe it, try it in a physics sim, stress-test it, export it for your 3D printer or CAD app.\nMy take on where this AI CAD tool helps and the catch nobody should skip. Tonight: why Nvidia made 139 AI startup bets.\nWhat would you print first? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://claude.com/blog/claude-3d-builds\nhttps://support.claude.com/en/articles/19151300\nhttps://thenewstack.io/claude-3d-builds-cad/\n#Claude3DBuilds #3DPrinting #AI #Shorts\nWhat would you print first? One word.",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.instagram.com/reel/DhkW0P_NwLN/"
+    },
+    "facebook": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.facebook.com/1559337967258649/videos/2649831728774656/"
+    }
+  }
+}

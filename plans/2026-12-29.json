@@ -243,7 +243,7 @@
         "https://support.claude.com/en/articles/19151300",
         "https://thenewstack.io/claude-3d-builds-cad/"
       ],
-      "status": "ready_not_posted",
+      "status": "posted",
       "hooks": {
         "tension": [
           "Claude can now design a real object you can 3D print, and stress-test it first.",
@@ -335,7 +335,8 @@
         "AI news"
       ],
       "video_path": "videos/2026-12-29-s2-claude-3d-builds-stress-test.mp4",
-      "upload_error": "Zapier upload_video 'throttled without retry' at 16:28 ET (after the 28 Dec s2 backlog was throttled at ~15:57 and again on its 30-min retry at 16:28). Retry scheduled in this session ~20:00 ET (backlog first, uploads playlist checked first). | 20:05 ET retry: not attempted because the 28 Dec s2 backlog was throttled again; next run uploads backlog oldest first."
+      "upload_error": "Zapier upload_video 'throttled without retry' at 16:28 ET (after the 28 Dec s2 backlog was throttled at ~15:57 and again on its 30-min retry at 16:28). Retry scheduled in this session ~20:00 ET (backlog first, uploads playlist checked first). | 20:05 ET retry: not attempted because the 28 Dec s2 backlog was throttled again; next run uploads backlog oldest first. | Uploaded 30 Dec 04:42 ET as 3GzREYdlGOQ (15 min after the backlog upload).",
+      "video_id": "3GzREYdlGOQ"
     },
     {
       "slot": 3,
