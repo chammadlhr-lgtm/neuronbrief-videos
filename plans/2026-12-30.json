@@ -10,42 +10,42 @@
  "hit_check": "Baseline (median of last 20 Shorts 48h+ old) ~18 views; hit = 54+. Shorts posted 24-28 Dec: 12, 9, 4, 14, 2 views: no new hit. Watch: 3GzREYdlGOQ (Claude 3D Builds, C) at 192 views after ~7 h, check on 1 Jan.",
  "competitor_top5": [
   {
+   "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
+   "channel": "Tanishq Pruthi",
+   "views": 2948695,
+   "age_days": 1.2,
+   "length_s": 72
+  },
+  {
    "title": "I Made This Truck Game With AI 🤯",
    "channel": "Alvish Thakur",
-   "views": "595K (29 Dec plan)",
+   "views": 2390033,
    "age_days": 1.5,
    "length_s": 45
   },
   {
-   "title": "Czy Ai naciśnie ten przycisk?👀",
-   "channel": "Anegdotek",
-   "views": "696K (29 Dec plan)",
-   "age_days": 5,
-   "length_s": 52
-  },
-  {
-   "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
-   "channel": "Tanishq Pruthi",
-   "views": "n/a",
-   "age_days": 1,
-   "length_s": null
-  },
-  {
-   "title": "¡Les dieron ARMAS a ChatGPT, Claude y Gemini!",
-   "channel": "Facundo Barreda",
-   "views": "n/a",
-   "age_days": 2,
-   "length_s": null
-  },
-  {
    "title": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!",
    "channel": "Swastik",
-   "views": "n/a",
+   "views": 1110479,
    "age_days": 20,
-   "length_s": null
+   "length_s": 116
+  },
+  {
+   "title": "Claude Was Asked to Find Planet 9. It Found Something Else.",
+   "channel": "atareh | Make No Mistakes",
+   "views": 775133,
+   "age_days": 21,
+   "length_s": 94
+  },
+  {
+   "title": "Czy Ai naciśnie ten przycisk?👀",
+   "channel": "Anegdotek",
+   "views": 715623,
+   "age_days": 5,
+   "length_s": 52
   }
  ],
- "competitor_patterns": "Top AI Shorts this week: AI-vs-AI simulations (which AI presses the button / gets weapons), a person who 'made X with AI', and shock quotes from chatbots. Our dwarf-planet topic is crowded with 'found something else' titles, so we used a myth-vs-fact angle. Note: view counts not re-fetched today (time box); figures marked from the 29 Dec plan.",
+ "competitor_patterns": "Winning this week: shock chatbot quotes (Grok 2.9M), 'I made X with AI' (2.4M), AI-vs-AI choice simulations (Anegdotek 716K, Facundo Barreda 659K). The Claude dwarf-planet story already did 1.1M and 775K for others, which validates the topic; we took the myth-vs-fact angle instead of their 'found something else' wording. Lengths 45-116 s.",
  "story_finds": [
   "Nolan Koblischke + Claude: dwarf planet candidate 2010 WD81 in under 5 hours (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
   "Derik Kauffman's Blacklight Science: AI flagged ~500 papers incl. a Nobel laureate's (https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html)",
@@ -179,7 +179,9 @@
     "https://en.wikipedia.org/wiki/2010_WD81"
    ],
    "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
-   "status": "planned"
+   "status": "ready_not_posted",
+   "upload_error": "2026-12-30T17:31Z Zapier upload_video: 'This action has been throttled without retry.' (0 tasks). Uploads playlist checked: not on channel. One retry scheduled for 31 Dec 04:30 ET (trig_01DnJ4tJ22jxBSU4khgscD2a).",
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4"
   },
   {
    "slot": 2,
