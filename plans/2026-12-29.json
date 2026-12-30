@@ -445,7 +445,7 @@
       "next_promise": "Tomorrow: a real person who built something useful with AI.",
       "question": "Would you buy Nvidia stock right now? Yes or no.",
       "video_path": "videos/2026-12-29-s3-nvidia-70b-ai-bets-loop.mp4",
-      "upload_error": "Not uploaded: 28 Dec s3 backlog (Figure) went first per backlog rule and got Zapier 'throttled without retry' at 18:24 ET and again on the 30-min retry at 18:55 ET (not on the channel). Retry scheduled in this session ~22:25 ET (backlog first, uploads playlist checked first)."
+      "upload_error": "Not uploaded: 28 Dec s3 backlog (Figure) went first per backlog rule and got Zapier 'throttled without retry' at 18:24 ET and again on the 30-min retry at 18:55 ET (not on the channel). Retry scheduled in this session ~22:25 ET (backlog first, uploads playlist checked first). | 22:25 ET scheduled retry: 28 Dec s3 backlog 'throttled without retry' again; not on channel. Next slot 3 run uploads backlog first."
     }
   ],
   "backup": {
