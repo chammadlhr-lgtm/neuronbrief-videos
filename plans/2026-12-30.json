@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-30",
+ "formats": [
+  "E",
+  "A",
+  "B"
+ ],
+ "format_note": "explore phase, d=18 from rotation_start 2026-12-12: slot1 E, slot2 A, slot3 B. No override today. Elad Gil series finished (all 8 posted).",
+ "backlog_note": "No ready_not_posted videos; last upload 10:35 UTC (05:35 ET) today, so >15 min gap holds.",
+ "hit_check": "Baseline (median of last 20 Shorts 48h+ old) ~18 views; hit = 54+. Shorts posted 24-28 Dec: 12, 9, 4, 14, 2 views: no new hit. Watch: 3GzREYdlGOQ (Claude 3D Builds, C) at 192 views after ~7 h, check on 1 Jan.",
+ "competitor_top5": [
+  {
+   "title": "I Made This Truck Game With AI 🤯",
+   "channel": "Alvish Thakur",
+   "views": "595K (29 Dec plan)",
+   "age_days": 1.5,
+   "length_s": 45
+  },
+  {
+   "title": "Czy Ai naciśnie ten przycisk?👀",
+   "channel": "Anegdotek",
+   "views": "696K (29 Dec plan)",
+   "age_days": 5,
+   "length_s": 52
+  },
+  {
+   "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
+   "channel": "Tanishq Pruthi",
+   "views": "n/a",
+   "age_days": 1,
+   "length_s": null
+  },
+  {
+   "title": "¡Les dieron ARMAS a ChatGPT, Claude y Gemini!",
+   "channel": "Facundo Barreda",
+   "views": "n/a",
+   "age_days": 2,
+   "length_s": null
+  },
+  {
+   "title": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!",
+   "channel": "Swastik",
+   "views": "n/a",
+   "age_days": 20,
+   "length_s": null
+  }
+ ],
+ "competitor_patterns": "Top AI Shorts this week: AI-vs-AI simulations (which AI presses the button / gets weapons), a person who 'made X with AI', and shock quotes from chatbots. Our dwarf-planet topic is crowded with 'found something else' titles, so we used a myth-vs-fact angle. Note: view counts not re-fetched today (time box); figures marked from the 29 Dec plan.",
+ "story_finds": [
+  "Nolan Koblischke + Claude: dwarf planet candidate 2010 WD81 in under 5 hours (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
+  "Derik Kauffman's Blacklight Science: AI flagged ~500 papers incl. a Nobel laureate's (https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html)",
+  "Wolk, Farritor and DePue used Claude on Rubin data: 2 more dwarf planet candidates (https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/)"
+ ],
+ "budget": "Zapier MCP calls use no tasks until 5 Jan 2027 12:00 ET (CLAUDE.md), so the cap does not block.",
+ "packages": [
+  {
+   "slot": 1,
+   "format": "E",
+   "topic_slug": "claude-dwarf-planet-2-myths",
+   "topic_choice": "Vaibhav pattern (1)+(2): a named person (U of Toronto PhD student Nolan Koblischke) used AI on a physical thing (a dwarf planet candidate) with a hard number (under 5 hours). Fresh hook: CNN 24 Dec follow-up (3 more people, 2 more candidates, 'gold rush'). Competitors already ran 'asked to find Planet 9, found something else' titles (Swastik, atareh, Past the Blue, Charlie O'Brien), so our angle is MYTH vs FACT: not Planet Nine, not alone (human verification + MIT found it independently).",
+   "personal_stakes": "The data is free and public: the next planet may be found by anyone with a good prompt, not a new telescope.",
+   "hooks": [
+    "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+    "He typed one line and went about his day. Five hours later there was a new world on his screen.",
+    "An AI went looking for Planet Nine. What it found instead is the real story.",
+    "Everyone says AI found a new planet by itself. That's not what happened.",
+    "AI didn't discover a dwarf planet alone, and that's the good news.",
+    "The next planet won't come from a telescope. It's already in free data.",
+    "If you've ever felt space discoveries are only for NASA, this one's for you.",
+    "That feeling when the headline sounds too good? You're right, partly.",
+    "You've seen 'AI found a planet' everywhere. You haven't seen the catch.",
+    "Two myths are hiding in this AI planet story. Stay for the second one.",
+    "There's a twist at the end of this planet hunt nobody's talking about.",
+    "One prompt, five hours, one new world. Then three more people tried it."
+   ],
+   "hook": "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+   "cover_text": {
+    "tag": "MYTH vs FACT",
+    "setup": "AI FOUND A NEW WORLD IN",
+    "hero": "5 HOURS",
+    "sticker": "…NOT ALONE?"
+   },
+   "cover_accents": {
+    "hero": "5 HOURS",
+    "accent": "NOT ALONE"
+   },
+   "cover_variants": [
+    "…NOT ALONE? (chosen: bigger, reads at 200 px)",
+    "…BUT WAS IT ALONE? (smaller text)"
+   ],
+   "title": "Claude Found a Dwarf Planet in 5 Hours? 2 Myths 👀",
+   "beats": [
+    "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+    "A Toronto grad student, Nolan Koblischke, typed one line into Claude: Please find Planet Nine. Then he went about his day.",
+    "Claude wrote its own search code and dug through old NASA telescope data.",
+    "It tested up to twenty-five thousand possible paths in each patch of sky.",
+    "Myth one: AI found Planet Nine. Fact: it didn't.",
+    "It found a dwarf planet candidate, about a third the size of Pluto, now called twenty-ten W D eighty-one.",
+    "Myth two: the AI did it alone. Fact: Koblischke checked it in an older telescope image before he believed it.",
+    "And an MIT team found the same object on their own.",
+    "Here's the twist: three more people used Claude to find two more candidates.",
+    "One astronomer calls it a gold rush.",
+    "My take: the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt.",
+    "Would you go planet hunting with AI? Yes or no.",
+    "Next: the twenty-seven-year-old whose AI flagged five hundred science papers.",
+    "Follow for one AI story a day, explained."
+   ],
+   "beat_starts": [
+    0,
+    6.575,
+    14.095,
+    18.237,
+    22.443,
+    25.371,
+    31.958,
+    38.417,
+    41.534,
+    45.474,
+    47.434,
+    54.152,
+    56.772,
+    61.297
+   ],
+   "word_count": 196,
+   "pov_drafts": [
+    "Precise: archival surveys like TESS still hold undetected trans-Neptunian objects that AI-driven shift-and-stack searches can surface in hours.",
+    "Simple: AI is great at digging through old data, but humans still have to check it.",
+    "Strong (used): the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt."
+   ],
+   "retention_notes": [
+    "B0 hook: kept the '2 things wrong' open loop so the myth beats pay off.",
+    "B2/B3 risk of tech setup without payoff: cut to one line each, the 25,000 number gives stakes.",
+    "B5 size line: added 'a third the size of Pluto' so the name 2010 WD81 has meaning.",
+    "B7 MIT line: short, it is the payoff of myth two.",
+    "B9 'gold rush' is 1 line so the take lands fast; question then next-part promise."
+   ],
+   "next_promise": "Next: the 27-year-old whose AI flagged 500 science papers (slot 2, Blacklight Science).",
+   "visual_plan": [
+    "Cover (0-6.4 s): MYTH vs FACT pill, 'AI FOUND A NEW WORLD IN', hero '5 HOURS' amber, red tilted sticker '…NOT ALONE?', orbit with planet and circled small world + red arrow.",
+    "B1 ONE PROMPT: \"PLEASE FIND PLANET NINE\" / chat mock with cyan bubble, typing dots.",
+    "B2 CLAUDE WROTE ITS OWN SEARCH CODE / code panel typing.",
+    "B3 25,000 PATHS PER SKY PATCH / sky grid with many path lines, one amber hit.",
+    "B4 MYTH #1: IT FOUND PLANET NINE / red X card 'PLANET NINE FOUND?'.",
+    "B5 FACT: A DWARF PLANET ~1/3 PLUTO / Pluto vs 2010 WD81 size circles, green ring.",
+    "B6 MYTH #2: AI DID IT ALONE / FACT: A HUMAN CHECKED IT / red X 'AI, ALONE' then green check 'HUMAN CHECK'.",
+    "B7 MIT FOUND THE SAME OBJECT TOO / two arrows CLAUDE + MIT converging.",
+    "B8 TWIST: 2 MORE CANDIDATES / orbit with 3 dots, '3 CANDIDATES'.",
+    "B9 \"A GOLD RUSH\" / rising amber bars + arrow.",
+    "B10 MY TAKE: THE NEXT PLANET IS IN FREE PUBLIC DATA / database stack with circled world.",
+    "B11 PLANET HUNT WITH AI? YES OR NO / YES/NO buttons.",
+    "B12 NEXT: AI FLAGGED 500 PAPERS / paper stack with red flag (next-part card).",
+    "B13 FOLLOW FOR ONE AI STORY A DAY / red FOLLOW button."
+   ],
+   "caption": "Claude found a dwarf planet candidate in under 5 hours, but the viral version gets 2 things wrong.\nMyth vs fact: did AI find Planet Nine, and did it work alone? How one Toronto grad student's prompt turned up 2010 WD81 in old NASA telescope data.\nMy take on AI planet hunting in free public data. Next: the 27-year-old whose AI flagged 500 science papers.\nWould you go planet hunting with AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nhttps://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/\nhttps://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/\n#DwarfPlanet #Claude #AINews #Shorts\nWould you go planet hunting with AI? Yes or no.",
+   "tags": [
+    "dwarf planet",
+    "Claude",
+    "Claude AI",
+    "Anthropic",
+    "Planet Nine",
+    "Planet 9",
+    "2010 WD81",
+    "AI discovery",
+    "AI astronomy",
+    "TESS",
+    "NASA",
+    "new planet",
+    "Claude Fable",
+    "AI news",
+    "space news"
+   ],
+   "original_angle": "Myth-vs-fact check of a viral AI story with a clear opinion: AI did not find Planet Nine and did not work alone (human verification, MIT found it independently); the real shift is that free archives are now hunting grounds.",
+   "competitor_insight": "4+ Shorts already ran 'asked to find Planet 9, found something else' (up to Dec 27); we avoid that title and lead with the two myths plus the 24 Dec 'three more people, two more candidates' update.",
+   "fact_check": "PASS. Anthropic research page (8 Dec): Koblischke U of Toronto PhD student, prompt to find Planet 9 or a dwarf candidate, just under 5 hours, own shift-and-stack code, up to 25,000 paths per patch, TESS data from Dec 2019, ~1/3 Pluto's diameter, verified in a 2019 Subaru image, MIT (Te Han) found same object in parallel, candidate not Planet 9. CNN via CP24 (24 Dec): 'Please find Planet Nine', went about his day, Wolk/Farritor/DePue found 2 more candidates with Claude, Juric 'gold rush'. Smithsonian (15 Dec): 25,000 paths, Subaru check, candidate status. 'Past Neptune': perihelion ~34 AU (Wikipedia/MPC), MIT paper lists it among objects beyond Neptune.",
+   "sources": [
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/",
+    "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
+    "https://en.wikipedia.org/wiki/2010_WD81"
+   ],
+   "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
+   "status": "planned"
+  },
+  {
+   "slot": 2,
+   "format": "A",
+   "topic_slug": "blacklight-ai-flags-500-papers",
+   "topic_choice": "Named person built an AI tool for a real problem: Derik Kauffman, 27, one-person startup Blacklight Science, built a screener with Claude and other AI tools; 1M+ papers screened in 7 weeks, ~500 flagged with data that looks like random-number output (168 Nature Communications, 20 Nature, 12 Scientific Reports), incl. a Nobel laureate's (David Baker) lab paper; Baker apologised 12 Dec. Fresh follow-up 29-30 Dec (Vision Times; PublicPaper).",
+   "personal_stakes": "The studies behind your medicines, diets and news headlines may rest on numbers nobody checked; AI can now check them all.",
+   "hook": "A 27-year-old used AI to scan over a million science papers in seven weeks. About 500 got flagged, one from a Nobel winner's lab.",
+   "cover_text": {
+    "tag": "AI SLEUTH",
+    "setup": "ONE 27-YEAR-OLD FLAGGED",
+    "hero": "500 PAPERS",
+    "sticker": "EVEN A NOBEL WINNER'S?"
+   },
+   "title": "This 27-Year-Old's AI Flagged 500 Science Papers 🚨",
+   "beats_outline": [
+    "Hook: 27-year-old, 1M+ papers, 7 weeks, ~500 flagged, one from a Nobel winner's lab",
+    "Problem: fake-looking data hides in peer-reviewed papers; checking by hand is too slow",
+    "How: built with Claude and other tools; looks for numbers that behave like a random-number generator, not real measurements",
+    "168 in Nature Communications, 20 in Nature",
+    "Baker (2024 Chemistry Nobel) apologised to readers and the journal, 12 Dec; no evidence he personally fabricated data",
+    "Catch: a flag is not proof of fraud; random numbers have legit uses, some authors blame admin errors or illustrative data; critics warn of a witch hunt",
+    "He expects thousands more",
+    "My take (strong opinion)",
+    "Question: Would you trust a study an AI flagged? Yes or no.",
+    "Next promise (slot 3 topic)",
+    "Follow line"
+   ],
+   "original_angle": "Stakes question: what happens when AI can audit all of science at once, with the catch that a flag is not proof.",
+   "competitor_insight": "Competitors are winning with person-built-it-with-AI stories ('I made this truck game with AI' 595K); this is that pattern with a hard number.",
+   "fact_check": "Opened: Vision Times (30 Dec) and STAT (14 Dec, partial/paywalled) agree on 27, Blacklight Science, Claude, 7 weeks, ~500 papers, 168 Nature Communications, Baker Nature paper. Vision Times: 20 Nature, 12 Scientific Reports, 1M+ screened, Baker apology 12 Dec, no evidence Baker fabricated. Slot 2: re-open and add the IPD statement or Ars Technica before posting; drop '20 Nature' if not confirmed by a second source.",
+   "sources": [
+    "https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html",
+    "https://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+    "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
+   ],
+   "status": "planned",
+   "note": "Slot 1 promised this topic as 'Next'. Slot 2 writes the full script, 12 hooks, retention notes and caption to the craft rules."
+  },
+  {
+   "slot": 3,
+   "format": "B",
+   "topic_slug": null,
+   "status": "needs_research",
+   "note": "No reputable published head-to-head test found in slot 1's time box (only SEO comparison blogs). Slot 3: do focused research for format B (Arena leaderboard, Artificial Analysis, or a named outlet's hands-on test from the last 7 days); if none, use format A/C with a person/object story per the Vaibhav pattern."
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "mit-tess-11-hidden-worlds",
+  "status": "backup_unverified",
+  "idea": "MIT's Te Han team found 11 new bodies beyond Neptune in TESS data meant for exoplanets; AI helped analyse, humans drove the search. Needs the arXiv paper or MIT News opened before use."
+ },
+ "doc_url": null
+}
