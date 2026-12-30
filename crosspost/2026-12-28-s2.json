@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-28",
+  "slot": 2,
+  "youtube_url": "https://www.youtube.com/watch?v=8T0pQJrc0pU",
+  "video_path": "videos/2026-12-28-s2-ai-gcc-old-amd-cpus-6x.mp4",
+  "caption": "AI helped make old AMD FX chips 6.5x faster in one test. The catch is huge.\nA developer used an AI assistant to find GCC compiler weak spots on AMD Piledriver and Excavator CPUs, then timed four patches on real hardware. We check the 6.5x claim against the full test results.\nMy take on why the headline number is not the real story. Next up: 400 robots doing dishes around the clock.\nWould you rebuild your software for one faster loop? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software/\nhttps://phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches\nhttps://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains\n#AMD #GCC #AINews #Shorts\nWould you rebuild your software for one faster loop? Yes or no.",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.instagram.com/reel/DhkUygfumnr/"
+    },
+    "facebook": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.facebook.com/1559337967258649/videos/1070757699398280/"
+    }
+  }
+}
