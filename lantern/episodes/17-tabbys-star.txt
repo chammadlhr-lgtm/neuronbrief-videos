@@ -1,0 +1,297 @@
+TITLE: Tabby's Star: The Alien Megastructure Mystery That Won't Die
+SUBTITLE: In 2015 a faint star in Cygnus was caught losing up to 22 percent of its light, in a pattern nobody could explain. Astronomers whispered about alien megastructures, radio telescopes listened, and strangers paid for a telescope to watch it. Eleven years later, here is what the evidence really shows.
+THUMB: What's / Blocking It? | TABBY'S STAR
+THUMBCLUE: 22% of its light. Gone. Feb 2013.
+THUMBGLOW: 0.49,0.42
+HOOK: Somewhere in the constellation Cygnus, about 1,470 light years away, there is a star slightly larger and hotter than our Sun. For four years NASA's Kepler telescope watched it, and every so often something passed in front of it and blocked up to 22 percent of its light. Not a planet. Planets block about one percent. Something huge, ragged and irregular. In 2015 an astronomer said the pattern looked like what you might expect from a swarm of alien megastructures. This is the story of Tabby's Star, from the citizen scientists who found it to the 2026 hunt for a hidden giant, and what the light is really telling us.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: tabby's star, boyajian's star, kic 8462852, alien megastructure, dyson sphere, kepler space telescope, seti, space mystery, exocomets
+SOURCES:
+T. S. Boyajian et al. (2016). Planet Hunters IX. KIC 8462852 - Where's the Flux? MNRAS 457, 3988 (arXiv:1509.03622, submitted 11 Sept 2015).
+Space.com (Oct 2015). Has the Kepler Space Telescope Discovered an Alien Megastructure? (dips D800 and D1500; T. Boyajian and J. Wright quoted from The Atlantic).
+EarthSky (20 Oct 2015). Possible alien megastructure around KIC 8462852 (R. Andersen, The Atlantic, 13 Oct 2015; J. Wright).
+Popular Science (6 Nov 2015). Allen Telescope Array hunted for alien megastructures and found nothing (S. Shostak, SETI Institute; J. Wright; A. Siemion). Space.com (Nov 2015). What the Flux? No Sign of Aliens Around Strange, Dimming Star (G. Harp).
+NASA/JPL-Caltech (24 Nov 2015). Swarm of Comets Artist Concept, PIA20053 (Kepler and Spitzer observations of KIC 8462852).
+B. E. Schaefer (2016). KIC 8462852 Faded at an Average Rate of 0.165 Magnitudes Per Century From 1890 To 1989. ApJ Letters (arXiv:1601.03256). Physics Today (19 Jan 2016). Star's unusual dimming has been observed for the past 100 years.
+B. T. Montet and J. D. Simon (2016). KIC 8462852 faded throughout the Kepler mission (arXiv:1608.01316). Scientific American. Tabby's Star Keeps Getting Stranger.
+NASA/JPL (4 Oct 2017). Mysterious dimming of Tabby's Star may be caused by dust (H. Meng, G. Rieke et al., The Astrophysical Journal; Swift, Spitzer, AstroLAB IRIS).
+Penn State News (3 Jan 2018). Alien megastructure not cause behind most mysterious star in universe (T. Boyajian et al., ApJ Letters 2018; Kickstarter; Las Cumbres Observatory; dips Elsie, Celeste, Skara Brae, Angkor).
+Columbia University (16 Sept 2019). Tabby's Star: exomoon's slow annihilation could explain the dimming (M. Martinez, N. Stone, B. Metzger, MNRAS). ScienceDaily (16 Sept 2019).
+C. Madurga-Favieres, P. A. Strom, T. G. Wilson, N. Heidari, F. Kiefer (2026). Evidence for a giant companion orbiting Tabby's star. MNRAS (accepted 18 June 2026; arXiv:2607.20643).
+EarthSky (2 Aug 2026). Giant planet orbiting Tabby's Star? (J. Wright's response on Bluesky). BBC Sky at Night Magazine (8 Oct 2026). Why is Tabby's Star so weird? (L. Dartnell).
+Discover Magazine (19 Aug 2026). Tabby's Star keeps mysteriously dimming.
+ESA Gaia news 2026 (Gaia Data Release 4 published 2 Dec 2026). Astrobiology.com (14 Dec 2026). Gaia Data Release 4: content and properties (66 months; about 2.8 billion sources).
+NASA/JPL. Kepler field of view and spacecraft images (PIA11984, PIA11825). Library of Congress, Detroit Publishing Co. Observatory, Harvard College (ca. 1900).
+---
+[title]
+
+Imagine staring at a single candle in a dark field, night after night, for four years. Its light is steady. Then one evening, without warning, it fades by a fifth. A few days later it comes back. Two years after that, it fades again, but this time in a ragged series of flickers, one after another, for weeks.
+
+You would want to know what had walked in front of it.
+
+That is roughly what happened to a star with the unlovely name KIC 8462852. Between 2009 and 2013, NASA's Kepler space telescope measured its brightness again and again, thousands of times. And twice, something blocked an enormous share of its light. Once about 15 percent. Once up to 22 percent.
+
+[fact: Up to 22% | How much of the star's light disappeared during the deepest dip Kepler recorded, in 2013.]
+
+For comparison, a planet the size of Jupiter, passing in front of a star like this, blocks about one percent. Whatever crossed this star was far bigger than any planet. It was not round. And it did not come back on a neat schedule.
+
+[image: art/17-tabbys-star/4.jpg | An artist's idea of what might block the star: a swarm of shattered comets | Image: NASA/JPL-Caltech, PIA20053]
+
+In 2015, after every simple explanation had been tried, one astronomer told a magazine that the pattern looked like something you might expect from a swarm of alien megastructures. The story went around the world. The star became known as the most mysterious star in the galaxy, and later, after the astronomer who led its study, as Tabby's Star.
+
+This is the full story. The volunteers who spotted it. The radio telescopes that listened. The hundred years of fading in old glass photographs. The strangers who paid for a telescope to watch it. And the newest evidence of 2026, which suggests something large may be hiding in its orbit. Along the way we will be careful to separate what has been proven from what is only an idea.
+
+[atmos: A single bright star glowing in a dense field of faint stars, slowly flickering]
+
+[chapter: A Star Among 150,000]
+
+NASA launched the Kepler space telescope in 2009 with one job. Find planets around other stars. It did this by staring at the same patch of sky, in the constellations Cygnus and Lyra, and measuring the brightness of about 150,000 stars, over and over again, for four years.
+
+[image: art/17-tabbys-star/1.jpg | An artist's concept of NASA's Kepler space telescope, launched in 2009 | Image: NASA/JPL-Caltech, PIA11825]
+
+The method is simple to describe. When a planet passes between us and its star, it blocks a tiny fraction of the star's light. The star dims, very slightly, for a few hours. Then it brightens again. If the same dip comes back on a regular schedule, you have probably found a planet. Its depth tells you how big the planet is. Its rhythm tells you how long its year is.
+
+[image: art/17-tabbys-star/2.jpg | Kepler's full field of view: about 100 square degrees of sky in Cygnus and Lyra, split across its 42 detectors | Image: NASA/JPL-Caltech, PIA11984]
+
+Kepler was astonishingly good at this. It could see brightness changes far smaller than one percent. And because it watched so many stars, it collected a mountain of data. Computers searched it for the neat, repeating, box-shaped dips that planets make.
+
+But computers search for what they are told to find. A dip that does not look like a planet can slip right past them. That is where people came in.
+
+[fact: About 150,000 | The number of stars Kepler watched in its patch of sky, according to EarthSky.]
+
+The star in our story sits in Cygnus, the Swan, about 1,470 light years away. It is too faint to see without a telescope. It is a fairly ordinary star of a type astronomers call F3. It is about fifty percent larger than the Sun and around a thousand degrees hotter. It also has a distant companion, a small red dwarf star.
+
+Nothing about it looked special. Until people looked at its light curve.
+
+[chapter: The Citizen Scientists]
+
+Planet Hunters was a citizen science project. Anyone with a web browser could log in and look at Kepler light curves, the graphs of a star's brightness over time. The idea was that human eyes might catch strange patterns that computer searches miss.
+
+[atmos: A glowing computer screen in a dark room, showing a wavy line graph]
+
+Volunteers looking at KIC 8462852 saw something they had not seen before. The graph was mostly flat, as it should be. Then, around day 790 of the mission, in March 2011, it plunged by about 15 percent and climbed back over several days.
+
+Around day 1,500, in early 2013, came something even stranger. Not one dip, but a whole cluster of them, spread over weeks, of different shapes and depths. The deepest took away up to 22 percent of the star's light.
+
+It is worth pausing on how strange this was. A planet makes the same dip on every orbit, with the same depth and the same shape, like a clock ticking. Here, each dip had its own shape. Some were sharp, some lopsided. Some lasted a few days, others for weeks. And in between, for long stretches, the star was steady. Whatever caused the dips did not behave like one object on one orbit. It looked more like many things, of many sizes, crossing the star at different times.
+
+[timeline: 2009 - Kepler begins watching ; March 2011 - First deep dip, about 15 percent ; Early 2013 - A cluster of dips, up to 22 percent ; 2013 - Kepler's main mission ends]
+
+The volunteers flagged it to the scientists behind the project. One of them was Tabetha Boyajian, then a postdoctoral researcher at Yale University. She later said her team had never seen anything like this star.
+
+The first suspicion was obvious. Maybe the data were bad. Maybe the spacecraft had jittered, or a glitch in the software had created fake dips. Space telescopes do produce strange artifacts. So the team checked. And everything checked out. The dips were real. Something out there was genuinely blocking the light.
+
+[chapter: Where's the Flux?]
+
+In September 2015 Boyajian and dozens of co-authors submitted a paper on the star. Among the co-authors were volunteers from Planet Hunters. In astronomy, flux means the amount of light arriving from a source. The paper's title asked a plain question: where's the flux? Many readers noticed that its initials spelled something else. It summed up the mood.
+
+[doc: Planet Hunters IX: Where's the Flux? | Submitted: 11 September 2015 ; Star: a normal F3 main-sequence star ; Dips: irregular, up to about 20 percent ; Each episode: 5 to 80 days ; Infrared glow from dust: none found | Boyajian et al., MNRAS 2016]
+
+The team went through the possibilities one by one. Was the star itself unstable? Its spectrum said it was a normal, middle-aged star. Was there a disk of dust and debris around it, like the ones around very young stars? If there were, warm dust should glow in infrared light. They found no such glow.
+
+Was it a planet colliding with another planet, throwing up a cloud of debris? A big collision should also leave warm dust behind, and the infrared data showed none.
+
+Most explanations had a problem. The one that fitted best was this. A family of comets, or the broken fragments of one large body, swinging close to the star on long, stretched orbits. When the fragments passed in front, their dusty tails would block light in irregular, ragged shapes. The team estimated that the original body might have been more than a hundred kilometres across.
+
+[atmos: Icy fragments with long glowing tails sweeping across the face of a bright star]
+
+It was a careful, cautious paper. It did not mention aliens. It ended by saying that more observations were needed. And it might have stayed a curiosity, known mostly to specialists, if not for one magazine article.
+
+[chapter: The Word Nobody Wrote]
+
+On the thirteenth of October 2015, The Atlantic published a story by the journalist Ross Andersen. In it, the Penn State astronomer Jason Wright said something that changed the life of this star.
+
+Wright studies the search for extraterrestrial intelligence. He had seen the data, and he said he was fascinated by how strange it looked. He also said he and colleagues planned to write up an interpretation consistent with a swarm of megastructures.
+
+[quote: Aliens should always be the very last hypothesis you consider. | Jason Wright, to The Atlantic, quoted by Space.com, 2015]
+
+The idea goes back to the physicist Freeman Dyson. A very advanced civilisation, he suggested, might need far more energy than one planet can provide. It might build vast collectors around its star to catch sunlight. These are often called Dyson spheres, although a realistic version would be a swarm of separate structures. From far away, such a swarm passing in front of its star might cause exactly what Kepler saw. Big, irregular dips. No neat schedule.
+
+[atmos: Vast dark panels drifting in orbit around a distant sun, catching its light]
+
+Wright was careful. His point was that natural explanations should be ruled out first, and that this star was a good target to test the idea, because the test was easy. If someone had built something that big, maybe they were also making noise.
+
+But the headlines were not careful. Within days, newspapers around the world were asking whether aliens had been found. The star had a new nickname. The alien megastructure star.
+
+[chapter: Listening for Builders]
+
+The SETI Institute in California did not wait. It pointed its Allen Telescope Array, a field of 42 radio dishes in the mountains of northern California, at the star.
+
+[map: 40.82, -121.47, 40 | Allen Telescope Array, Hat Creek, California | 40.59, -122.39, Redding]
+
+For more than two weeks, the array listened between 1 and 10 gigahertz. It looked for two kinds of signal. Narrow-band signals, the kind a deliberate beacon might send. And broad-band signals, the kind that might leak from powerful machinery, such as a beam used to push spacecraft.
+
+[quote: it's only prudent to check such things out. | Seth Shostak, SETI Institute, Popular Science, 2015]
+
+The answer came in early November 2015. Nothing. No signal of any kind.
+
+That did not prove there was no one there. At that distance, the array could only have heard a very powerful transmitter, one using about a hundred times the total energy that humanity uses, for a narrow-band beacon. Other astronomers pointed out that bigger radio telescopes, such as the giant dish at Green Bank in West Virginia, could listen far more sensitively. Over the following years more searches were made. None found any sign of technology.
+
+[fact: Nothing | What the Allen Telescope Array heard from the star in more than two weeks of listening in 2015.]
+
+Meanwhile NASA's infrared telescope Spitzer had also looked. In November 2015 NASA said that observations with Kepler and Spitzer suggested the strange signals were most likely caused by dusty comet fragments, travelling around the star on a long, stretched orbit. NASA released an illustration of the idea. A bright star, half hidden behind the dusty wreckage of shattered comets.
+
+For a few months, that seemed like a tidy enough answer. Then a historian of the sky opened some very old photographs.
+
+[chapter: A Century of Fading]
+
+Bradley Schaefer, an astronomer at Louisiana State University, knew something most people do not. Harvard College Observatory had spent about a century photographing the night sky on glass plates, building one of the largest archives of starlight in the world. Many of those plates had been scanned and digitised.
+
+[image: art/17-tabbys-star/3.jpg | Harvard College Observatory around 1900, where much of the sky was recorded on glass photographic plates | Photo: Detroit Publishing Co., Library of Congress]
+
+[map: 42.38, -71.13, 40 | Harvard College Observatory, Cambridge, Massachusetts | 42.36, -71.06, Boston]
+
+Schaefer searched them for KIC 8462852. He found more than 1,500 images of it, with usable ones going back to 1890. Then he measured how bright the star looked in each.
+
+In January 2016 he reported something that made the comet idea much harder. Over the century from 1890 to 1989, the star seemed to have faded by about 0.165 magnitudes. That is roughly 14 percent.
+
+[fact: About 14% | How much the star seemed to fade between 1890 and 1989, in Schaefer's study of old Harvard plates.]
+
+This mattered because of scale. A few comet fragments might block a star now and then. But dimming an entire star, steadily, for a hundred years, would take an almost impossible number of comets. Schaefer argued that a comet swarm could not explain it.
+
+Not everyone agreed. Other astronomers re-analysed the same plates and argued that the apparent fading might be an artifact. Over a century, the telescopes, the photographic plates and the measuring methods had all changed, and differences in the instruments could fake a slow fade. The debate went back and forth.
+
+What was needed was a measurement nobody could argue with. And it turned out to have been sitting in the Kepler data all along.
+
+[chapter: The Slow Slide]
+
+Kepler was built to see the quick dips of planets, and its standard data processing removes slow changes, treating them as instrument drift. But two astronomers, Ben Montet and Joshua Simon, went back to a different set of Kepler data: the full frame images, pictures of the whole field taken for calibration.
+
+[atmos: Rows of faint stars on a dark detector grid, one star slowly fading]
+
+In August 2016 they reported what they found. Over roughly the first thousand days of Kepler's observations, the star had grown nearly one percent fainter. Then, in about two hundred days, it dropped by more than two percent. Then it stayed roughly level. They checked more than five hundred comparison stars. None of them showed that sudden drop.
+
+[quote: the star really is getting fainter with time. | Ben Montet, quoted by Scientific American, 2016]
+
+So now there were three mysteries, not one. Sudden, deep, irregular dips lasting days. A sharp decline over months. And, perhaps, a slow fade across a century. Any explanation would have to account for all of them, or explain why some were not real.
+
+The comet swarm idea was in trouble. And the public, which had already heard about alien megastructures, was paying attention.
+
+[chapter: Paid For by Strangers]
+
+Kepler's original mission had ended in 2013, after two of its reaction wheels failed, the spinning wheels that held it steady. Nobody was watching the star continuously any more. If it dipped again, nobody would know.
+
+[atmos: A row of small robotic observatory domes opening under a starry sky]
+
+So Boyajian did something unusual. She asked the public to pay for telescope time. More than 1,700 people gave over 100,000 dollars through a Kickstarter campaign. The money bought observations on the Las Cumbres Observatory network, a set of robotic telescopes around the world that can watch a star around the clock, as the Earth turns.
+
+[fact: Over $100,000 | Raised from more than 1,700 people on Kickstarter to keep a telescope network watching the star.]
+
+From March 2016 the network watched. For more than a year, nothing much happened. Then, in May 2017, the star began to dip again.
+
+[chapter: Elsie, Celeste, Skara Brae and Angkor]
+
+The first dip of 2017 came in May. Boyajian's team sent out an alert to astronomers around the world, and dozens of observatories, professional and amateur, turned to the star. The dips were given names.
+
+[list: The four dips of 2017 | Elsie ; Celeste ; Skara Brae ; Angkor | 4]
+
+The first two were called Elsie and Celeste. The last two were given the names of two famous ancient places, the Stone Age village of Skara Brae in Orkney and the lost city of Angkor in Cambodia. A small piece of human history, attached to a mystery 1,470 light years away.
+
+These dips were shallower than the great Kepler events, a few percent at most. But this time, unlike in Kepler's day, astronomers were ready. They watched not just in one colour of light, but in many at once.
+
+That turned out to be the key.
+
+[atmos: A spectrum of starlight spreading into bands of colour across a dark background]
+
+[chapter: The Colour of the Shadow]
+
+Here is the test. Imagine a solid object, like a huge panel, passing in front of a star. It blocks all colours of light equally. Red, blue, ultraviolet, infrared. The shadow has no colour.
+
+Now imagine a cloud of very fine dust. Tiny grains scatter short, blue wavelengths more than long, red ones. That is part of why sunsets turn red. So a dust cloud dims a star more in blue and ultraviolet light than in red and infrared.
+
+In October 2017, a team led by Huan Meng at the University of Arizona published observations made through 2016 with NASA's Swift telescope in ultraviolet, with Spitzer in infrared, and with a volunteer-run observatory in Belgium in visible light. The slow dimming was stronger in ultraviolet than in infrared.
+
+[quote: This pretty much rules out the alien megastructure theory | Huan Meng, University of Arizona, NASA/JPL, 2017]
+
+[image: art/17-tabbys-star/5.jpg | NASA's illustration of a hypothetical uneven ring of dust orbiting Tabby's Star | Image: NASA/JPL-Caltech, PIA22081]
+
+Meng's team suggested an uneven cloud of dust orbiting the star, with grains no more than a few micrometres across, perhaps on an orbit of roughly 700 days. That study did not explain the deep Kepler dips, only the slow fading.
+
+Then in January 2018 came the results from the Kickstarter observations. Boyajian and more than 200 co-authors reported that the 2017 dips, too, were much deeper in some colours than in others. Whatever blocked the light was not solid. It was most likely dust.
+
+[doc: What the 2017 dips showed | Observing: Las Cumbres network, March 2016 to December 2017 ; Dips: Elsie, Celeste, Skara Brae, Angkor ; Depth: changed with colour of light ; Blocker: not opaque, most likely dust ; Co-authors: more than 200 | Boyajian et al., ApJ Letters, 2018; Penn State News]
+
+Jason Wright, the astronomer who had first raised the megastructure idea, agreed. In his words, the latest research ruled out alien megastructures. It was a good example of how science is supposed to work. A bold idea, a clear test, and an honest answer.
+
+But ruling out aliens did not explain the star. It only swapped one question for another. Where does that much dust come from? And why does it come and go?
+
+[chapter: A Moon Torn Apart]
+
+Over the next few years, astronomers proposed a series of natural explanations. Some suggested a planet with enormous rings and swarms of asteroids sharing its orbit. Some suggested the star might have swallowed a planet in the past, leaving it briefly brighter before it faded back. One of the most imaginative came in September 2019 from Columbia University.
+
+[atmos: A small icy moon breaking apart in orbit near a bright star, trailing debris]
+
+Miguel Martinez, Nicholas Stone and Brian Metzger proposed that, long ago, a planet in the system fell too close to the star and was destroyed. Its moon survived, but it was pulled away and left on its own orbit around the star. A moon, now orphaned.
+
+Exposed to the star's heat, the moon would slowly evaporate. It would shed dust and ice, forming a disk of debris around the star. That disk could cause the long, slow fading. Clumps of material breaking off could cause the sudden dips. And because a large moon would take millions of years to evaporate, we would not need to be lucky to see it happening.
+
+[quote: No other previous model was able to put all these pieces together. | Miguel Martinez, Columbia University, 2019]
+
+It was a clever model. But even its authors were cautious. As Metzger pointed out, there was no firm evidence at the time that moons even existed outside our own solar system. The model was possible. It was not proven.
+
+And Tabby's Star remained unique. Among roughly a million stars that Kepler watched across its missions, it was the only one quite like it.
+
+[chapter: A Shadow on Schedule]
+
+In 2018 NASA launched a new planet hunter, the Transiting Exoplanet Survey Satellite, or TESS. Unlike Kepler, it sweeps most of the sky, watching each patch for weeks at a time. In the summer of 2019 it watched Tabby's Star.
+
+[atmos: A small satellite turning in orbit above the curve of the Earth, its cameras pointed at the stars]
+
+On the third of September 2019, TESS recorded a dip. It was small, only about one percent. But it was different from everything before. It was smooth and symmetrical, lasting about 21 hours. It looked like a planet.
+
+[fact: 21 hours | The length of the smooth, symmetrical dip TESS recorded on 3 September 2019.]
+
+Seven years later, in 2026, a team led by Cristina Madurga-Favieres at the University of Warwick took a close look at that one event. They combined it with radial velocity measurements, which look for the tiny wobble a star makes when a heavy companion tugs on it. Most of their data came from the SOPHIE instrument at the Haute-Provence Observatory in France.
+
+[map: 43.93, 5.71, 40 | Haute-Provence Observatory, France | 43.30, 5.37, Marseille]
+
+Their paper, accepted by the Monthly Notices of the Royal Astronomical Society in June 2026, reported evidence for a giant companion. Something about 9.4 times the mass of Jupiter and 1.7 times its width, circling the star at about 2.35 times the Earth's distance from the Sun. Its year would last at least about 1,030 days, possibly around 1,200.
+
+[doc: The proposed companion, 2026 | Mass: about 9.4 Jupiters, with a wide margin ; Size: about 1.7 times Jupiter ; Orbit: about 2.35 AU, slightly oval ; Year: at least about 1,030 days ; Temperature: about minus 5 Celsius ; Status: not confirmed | Madurga-Favieres et al., MNRAS 2026]
+
+That could make it a giant planet, or a brown dwarf, an object too small to shine as a star but heavier than most planets.
+
+Here we have to be careful, because the authors were careful. The wobble signal was weak, at a level scientists call 2.3 sigma. That is a hint, not a discovery. They said plainly that they could not yet confirm the companion. And they did not claim it causes the big dips. The strongest explanation for those, they said, is still a family of comets or broken fragments. But a heavy companion could explain one thing nobody else had. It could keep nudging icy bodies from the outer system onto paths that take them close to the star, where they break apart and spill dust.
+
+Not everyone was convinced. Jason Wright wrote on the social network Bluesky that one of the paper's own figures did not show any evidence of a giant planet or brown dwarf companion. The debate was back.
+
+[chapter: The Gaia Test]
+
+How do you settle it? The authors pointed to one machine. Gaia, the European Space Agency's star-mapping spacecraft.
+
+[atmos: A spacecraft with a wide sunshield turning slowly in deep space, scanning the stars]
+
+Gaia measures the positions of stars with extraordinary precision. If a star has a heavy companion, it does not sit still. It traces a tiny loop in the sky as the two circle each other. The 2026 paper predicted that if the companion is real, Gaia should see Tabby's Star wobble by about fifty millionths of an arcsecond. That is a tiny angle, roughly the width of a small coin seen from about 80,000 kilometres away. But they argued it should be detectable.
+
+On the second of December 2026, the Gaia team published its fourth data release. It is built from the first 66 months of the mission, with about 2.8 billion sources, and it includes time-series data and, its team says, thousands of potential exoplanets and substellar companions.
+
+[fact: 2 December 2026 | Gaia Data Release 4 is published, with the data that could test the proposed companion.]
+
+As this episode is made, at the end of December 2026, I could not find any published study testing Tabby's Star with the new Gaia data. That answer is now out there, in the catalogue, waiting for someone to read it. When it comes, it will either give the star a giant hidden partner, or take one away.
+
+[chapter: What Was Proven, and What Was Not]
+
+So where does that leave us, after eleven years? Let us sort the evidence.
+
+[list: What is well established | The deep dips were real, not data errors ; The 2017 dips changed with colour of light ; The blocker is not solid, it is most likely dust ; The star faded during the Kepler years ; No radio signal from technology was found |]
+
+What is proven. The dips are real. They are irregular. The star dimmed during the Kepler mission, independently of the dips. The dimming of 2016 and 2017 was stronger in blue and ultraviolet light than in red and infrared, which is what dust does and solid structures do not. No search has found any sign of technology.
+
+[list: What is still open | Whether the star really faded across the 20th century ; Where the dust comes from ; Broken comets, a destroyed moon, or something else ; Whether a giant companion really exists |]
+
+What is not proven. Whether the hundred-year fade in the old Harvard plates is real or an artifact is still disputed. Where the dust comes from is unknown. Comets, an evaporating moon and other ideas are all possible, and none has been confirmed. The giant companion is a 2.3 sigma hint, waiting for Gaia.
+
+[title]
+
+A faint star in Cygnus. A strange line on a graph, spotted by volunteers. A bold idea about alien builders. A radio telescope that heard nothing. Glass plates from the 1890s. A telescope paid for by strangers. And finally, the colour of a shadow.
+
+[title]
+
+My own verdict is this. Tabby's Star is not surrounded by alien megastructures. The colour of its dimming rules that out as clearly as astronomy can rule anything out. What is passing in front of it is dust, probably in huge, uneven clouds. The real mystery is where so much dust comes from, and why this one star, out of roughly a million that Kepler watched, behaves this way. My best guess is that something in the system, perhaps the giant companion proposed in 2026, keeps sending comets or fragments falling towards the star, where they break apart. But that is a guess. The next step is already in Gaia's data, and I would not be surprised if this star still has one more surprise left.
+
+What do you think? Was the alien megastructure idea worth raising, or did it distract from the science? And what do you think is really orbiting Tabby's Star? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.
