@@ -49,7 +49,8 @@
   "story_finds": [
     "Nolan Koblischke + Claude: dwarf planet candidate 2010 WD81 in under 5 hours (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
     "Derik Kauffman's Blacklight Science: AI flagged ~500 papers incl. a Nobel laureate's (https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html)",
-    "Wolk, Farritor and DePue used Claude on Rubin data: 2 more dwarf planet candidates (https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/)"
+    "Wolk, Farritor and DePue used Claude on Rubin data: 2 more dwarf planet candidates (https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/)",
+    "Nitarshan Rajkumar + Claude: possible 1968 Chinese H-bomb flash in Apollo 8 photos (https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/)"
   ],
   "budget": "Zapier MCP calls use no tasks until 5 Jan 2027 12:00 ET (CLAUDE.md), so the cap does not block.",
   "packages": [
@@ -318,10 +319,116 @@
     },
     {
       "slot": 3,
-      "format": "B",
-      "topic_slug": null,
-      "status": "needs_research",
-      "note": "No reputable published head-to-head test found in slot 1's time box (only SEO comparison blogs). Slot 3: do focused research for format B (Arena leaderboard, Artificial Analysis, or a named outlet's hands-on test from the last 7 days); if none, use format A/C with a person/object story per the Vaibhav pattern."
+      "format": "A",
+      "topic_slug": "claude-apollo8-hbomb-photo",
+      "topic_choice": "Format B (AI vs AI) dropped: no reputable published head-to-head from the last 7 days found (only SEO comparison blogs; Tom's Guide tests are months old). Per slot-1 note, used a Vaibhav pattern (2) story (strange AI use on a physical object + hard number + twist) as format A stakes question: what else is hiding in old archives?",
+      "personal_stakes": "NASA's photo archive is free and public: the next big find may come from anyone re-reading old files with AI, not from a new mission.",
+      "hooks": [
+        "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+        "A NASA photo hid an H-bomb for 58 years.",
+        "Apollo 8 may have photographed a nuclear blast, and nobody noticed.",
+        "Everyone thinks AI only writes emails. It just reread the Space Age.",
+        "The biggest find in this photo wasn't the Moon.",
+        "The scariest thing in Apollo 8's photos was on Earth.",
+        "You've seen these Earth photos and never spotted it.",
+        "If you love old space photos, this one will bug you.",
+        "That feeling when a photo you've seen forever hides a bomb.",
+        "Three frames, thirty seconds, one flash. Here's what it was.",
+        "There's a catch in NASA's own records, and it changes the story.",
+        "Watch the second frame closely. Something is fading."
+      ],
+      "hook": "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+      "cover_text": {
+        "tag": "AI FIND",
+        "setup": "AI FOUND AN",
+        "hero": "H-BOMB",
+        "sticker": "IN A 1968 NASA PHOTO?"
+      },
+      "cover_accents": {
+        "hero": "H-BOMB",
+        "accent": "1968"
+      },
+      "cover_variants": [
+        "AI FOUND AN / H-BOMB / IN A 1968 NASA PHOTO? (chosen: hero reads instantly at 200 px)",
+        "HIDDEN FOR / 58 YEARS / AN H-BOMB IN THIS PHOTO? (weaker: number without stakes)"
+      ],
+      "title": "Claude Found an H-Bomb in a 1968 NASA Photo? 🤯",
+      "beats": [
+        "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+        "Nobody had noticed it for fifty-eight years.",
+        "December twenty-seventh, 1968. Apollo 8 is flying home from the Moon.",
+        "The crew snaps three quick photos of Earth.",
+        "This month, an Anthropic researcher asked Claude to hunt public space photos for nuclear tests.",
+        "It flagged those three frames. A flash over western China. Fading. Then gone.",
+        "That same day, China set off a three-megaton hydrogen bomb at Lop Nur.",
+        "Then humans checked. A spaceflight historian found the flash in NASA's unedited files, matching the test site within one degree.",
+        "The catch? NASA's own flight records clash, and the exact shutter time was never logged.",
+        "One expert says almost certainly. Not proven. And the glow is the blast's light, not the fireball.",
+        "My take: the next big discovery won't need a new mission. It's already sitting in files we stopped looking at.",
+        "Would you trust a find like this? Yes or no.",
+        "Tomorrow: a free AI tool, and exactly how to use it.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        5.902,
+        8.085,
+        13.376,
+        15.435,
+        20.822,
+        25.285,
+        29.486,
+        36.94,
+        41.622,
+        47.289,
+        53.145,
+        55.448,
+        58.62
+      ],
+      "word_count": 182,
+      "retention_notes": [
+        "Beat 2 date line was setup only: kept short and paired with the Moon-return graphic.",
+        "'Asked Claude to hunt' needed a payoff fast: next beat is the three-frame flash/fade/gone.",
+        "Verification beat risked a swipe (dry): led with 'Then humans checked' and the hard 'within one degree' number.",
+        "Catch + 'almost certainly, not proven' keep it honest and give a twist instead of a flat ending."
+      ],
+      "pov_drafts": [
+        "Precise: public space archives now hold findable evidence that AI-assisted searches can surface and experts can verify.",
+        "Simple: AI is great at rereading old photos, but humans still have to check.",
+        "Strong (used): the next big discovery won't need a new mission; it's already in files we stopped looking at."
+      ],
+      "question": "Would you trust a find like this? Yes or no.",
+      "next_promise": "Tomorrow: a free AI tool, and exactly how to use it. (31 Dec slot 1 = format C)",
+      "visual_plan": "Cover: AI FIND pill, AI FOUND AN / H-BOMB (amber 290px) / red tilted sticker IN A 1968 NASA PHOTO?, big drawn Earth with circled flash + arrow. Beats: 58 YEARS card; Moon-to-Earth path DEC 27, 1968; 3 film frames; magnifier over photo stack; frames FLASH/FADING/GONE; 3 MEGATONS LOP NUR; green check <1°; TABLE A ≠ TABLE B warning; certainty gauge; archive folders + magnifier; YES/NO; TOMORROW FREE AI TOOL; + FOLLOW.",
+      "caption": "Claude flagged a 1968 Apollo 8 photo that may show China's H-bomb test from space.\nAn Anthropic researcher asked Claude to hunt public space photos for nuclear tests. Experts then checked NASA's files: here's what holds up, what doesn't, and why old archives are the next AI gold mine.\nWould you trust a find like this? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/\nhttps://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/\nhttps://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546\n#Apollo8 #AINews #Claude #Shorts",
+      "tags": [
+        "Apollo 8",
+        "Apollo 8 photo",
+        "nuclear test",
+        "H-bomb",
+        "hydrogen bomb",
+        "Claude",
+        "Claude Opus",
+        "Anthropic",
+        "AI discovery",
+        "NASA photo",
+        "Lop Nur",
+        "China nuclear test 1968",
+        "AI news",
+        "space history",
+        "Apolo 8"
+      ],
+      "original_angle": "Stakes/twist angle with opinion: the find is 'almost certainly, not proven' (NASA record conflicts, no shutter time, glow is the blast's light), and the bigger point is that old public archives are now AI hunting grounds.",
+      "competitor_insight": "Competitors win with 'AI found X hidden in Y' object stories (Claude dwarf planet 1.1M); this is the same pattern with a new, physical object and a twist.",
+      "fact_check": "Rajkumar (Anthropic researcher) asked Claude Opus 5.6 to search public space images for nuclear tests (ZME, PetaPixel, IFLScience). Frames AS08-16-2650/2651/2652, 27 Dec 1968, Apollo 8 returning from the Moon; flash, fades, nearly gone (PetaPixel, ZME). Same day China tested ~3-megaton H-bomb at Lop Nur (PetaPixel, ZME, IFLScience). McDowell found flash in NASA unedited files, location within one degree (ZME). NASA flight tables conflict; no record of exact shutter time (ZME, PetaPixel). Panda: 'almost certainly' (ZME). Glow is radiating light, not fireball (PetaPixel/Alberque, IFLScience). 58 years = 1968->2026. Passed.",
+      "sources": [
+        "https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/",
+        "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+        "https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546"
+      ],
+      "video_path": "videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
+      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
+      "status": "rendered"
     }
   ],
   "backup": {
