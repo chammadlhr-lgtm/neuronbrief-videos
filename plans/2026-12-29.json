@@ -197,9 +197,10 @@
         "https://techflowpost.com/en-US/article/36269/elad-gil-ai-10x-acceleration-in-2027"
       ],
       "next_promise": "Next: Claude now designs objects you can 3D print (slot 2 today).",
-      "status": "ready_not_posted",
+      "status": "posted",
       "video_path": "videos/2026-12-29-s1-elad-open-source-gap.mp4",
-      "upload_error": "12:11 + 12:42 ET: 429 on the 28 Dec backlog. 14:10 ET (owner asked): backlog uploaded as vy7DIVXQLvc; this video right after: 'This action has been throttled without retry'. Still ready_not_posted; retry scheduled 16:30 ET. | 16:30 ET scheduled retry: 'throttled without retry' again; not on channel. Next Neuron Brief run uploads it first."
+      "upload_error": "12:11 + 12:42 ET: 429 on the 28 Dec backlog. 14:10 ET (owner asked): backlog uploaded as vy7DIVXQLvc; this video right after: 'This action has been throttled without retry'. Still ready_not_posted; retry scheduled 16:30 ET. | 16:30 ET scheduled retry: 'throttled without retry' again; not on channel. Next Neuron Brief run uploads it first. | Uploaded 2026-12-30T10:18:40Z as MxpwRKLUZBQ (backlog, one at a time).",
+      "video_id": "MxpwRKLUZBQ"
     },
     {
       "slot": 2,
