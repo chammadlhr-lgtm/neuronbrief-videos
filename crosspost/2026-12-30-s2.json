@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-30",
+ "slot": 2,
+ "youtube_url": "https://www.youtube.com/watch?v=8WA_e9mRdKE",
+ "video_path": "videos/2026-12-30-s2-blacklight-ai-flags-500-papers.mp4",
+ "caption": "A 27-year-old's AI flagged 500 science papers, one from a Nobel winner's lab.\nHow Derik Kauffman used Claude and other AI tools to scan 1M+ papers for random-number data, and why a flag is not proof of fraud.\nMy take on AI auditing science: the studies behind your medicines just got a 24/7 checker.\nWould you trust a study an AI flagged? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html\nhttps://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/\nhttps://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\nhttps://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/\n#ScienceFraud #Claude #AINews #Shorts\nWould you trust a study an AI flagged? Yes or no.",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "results": {
+  "instagram": {
+   "status": "posted",
+   "via": "zapier",
+   "url": "https://www.instagram.com/reel/Dhm8TGsB2D1/",
+   "post_id": "17899882833438235"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "url": "https://www.facebook.com/1559337967258649/videos/1947401253080188/",
+   "post_id": "1947401253080188"
+  }
+ }
+}
