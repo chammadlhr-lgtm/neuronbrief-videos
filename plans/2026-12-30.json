@@ -1,442 +1,444 @@
 {
-  "date": "2026-12-30",
-  "formats": [
-    "E",
-    "A",
-    "B"
-  ],
-  "format_note": "explore phase, d=18 from rotation_start 2026-12-12: slot1 E, slot2 A, slot3 B. No override today. Elad Gil series finished (all 8 posted).",
-  "backlog_note": "No ready_not_posted videos; last upload 10:35 UTC (05:35 ET) today, so >15 min gap holds.",
-  "hit_check": "Baseline (median of last 20 Shorts 48h+ old) ~18 views; hit = 54+. Shorts posted 24-28 Dec: 12, 9, 4, 14, 2 views: no new hit. Watch: 3GzREYdlGOQ (Claude 3D Builds, C) at 192 views after ~7 h, check on 1 Jan.",
-  "competitor_top5": [
-    {
-      "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
-      "channel": "Tanishq Pruthi",
-      "views": 2948695,
-      "age_days": 1.2,
-      "length_s": 72
-    },
-    {
-      "title": "I Made This Truck Game With AI 🤯",
-      "channel": "Alvish Thakur",
-      "views": 2390033,
-      "age_days": 1.5,
-      "length_s": 45
-    },
-    {
-      "title": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!",
-      "channel": "Swastik",
-      "views": 1110479,
-      "age_days": 20,
-      "length_s": 116
-    },
-    {
-      "title": "Claude Was Asked to Find Planet 9. It Found Something Else.",
-      "channel": "atareh | Make No Mistakes",
-      "views": 775133,
-      "age_days": 21,
-      "length_s": 94
-    },
-    {
-      "title": "Czy Ai naciśnie ten przycisk?👀",
-      "channel": "Anegdotek",
-      "views": 715623,
-      "age_days": 5,
-      "length_s": 52
-    }
-  ],
-  "competitor_patterns": "Winning this week: shock chatbot quotes (Grok 2.9M), 'I made X with AI' (2.4M), AI-vs-AI choice simulations (Anegdotek 716K, Facundo Barreda 659K). The Claude dwarf-planet story already did 1.1M and 775K for others, which validates the topic; we took the myth-vs-fact angle instead of their 'found something else' wording. Lengths 45-116 s.",
-  "story_finds": [
-    "Nolan Koblischke + Claude: dwarf planet candidate 2010 WD81 in under 5 hours (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
-    "Derik Kauffman's Blacklight Science: AI flagged ~500 papers incl. a Nobel laureate's (https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html)",
-    "Wolk, Farritor and DePue used Claude on Rubin data: 2 more dwarf planet candidates (https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/)",
-    "Nitarshan Rajkumar + Claude: possible 1968 Chinese H-bomb flash in Apollo 8 photos (https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/)"
-  ],
-  "budget": "Zapier MCP calls use no tasks until 5 Jan 2027 12:00 ET (CLAUDE.md), so the cap does not block.",
-  "packages": [
-    {
-      "slot": 1,
-      "format": "E",
-      "topic_slug": "claude-dwarf-planet-2-myths",
-      "topic_choice": "Vaibhav pattern (1)+(2): a named person (U of Toronto PhD student Nolan Koblischke) used AI on a physical thing (a dwarf planet candidate) with a hard number (under 5 hours). Fresh hook: CNN 24 Dec follow-up (3 more people, 2 more candidates, 'gold rush'). Competitors already ran 'asked to find Planet 9, found something else' titles (Swastik, atareh, Past the Blue, Charlie O'Brien), so our angle is MYTH vs FACT: not Planet Nine, not alone (human verification + MIT found it independently).",
-      "personal_stakes": "The data is free and public: the next planet may be found by anyone with a good prompt, not a new telescope.",
-      "hooks": [
-        "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
-        "He typed one line and went about his day. Five hours later there was a new world on his screen.",
-        "An AI went looking for Planet Nine. What it found instead is the real story.",
-        "Everyone says AI found a new planet by itself. That's not what happened.",
-        "AI didn't discover a dwarf planet alone, and that's the good news.",
-        "The next planet won't come from a telescope. It's already in free data.",
-        "If you've ever felt space discoveries are only for NASA, this one's for you.",
-        "That feeling when the headline sounds too good? You're right, partly.",
-        "You've seen 'AI found a planet' everywhere. You haven't seen the catch.",
-        "Two myths are hiding in this AI planet story. Stay for the second one.",
-        "There's a twist at the end of this planet hunt nobody's talking about.",
-        "One prompt, five hours, one new world. Then three more people tried it."
-      ],
-      "hook": "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
-      "cover_text": {
-        "tag": "MYTH vs FACT",
-        "setup": "AI FOUND A NEW WORLD IN",
-        "hero": "5 HOURS",
-        "sticker": "…NOT ALONE?"
-      },
-      "cover_accents": {
-        "hero": "5 HOURS",
-        "accent": "NOT ALONE"
-      },
-      "cover_variants": [
-        "…NOT ALONE? (chosen: bigger, reads at 200 px)",
-        "…BUT WAS IT ALONE? (smaller text)"
-      ],
-      "title": "Claude Found a Dwarf Planet in 5 Hours? 2 Myths 👀",
-      "beats": [
-        "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
-        "A Toronto grad student, Nolan Koblischke, typed one line into Claude: Please find Planet Nine. Then he went about his day.",
-        "Claude wrote its own search code and dug through old NASA telescope data.",
-        "It tested up to twenty-five thousand possible paths in each patch of sky.",
-        "Myth one: AI found Planet Nine. Fact: it didn't.",
-        "It found a dwarf planet candidate, about a third the size of Pluto, now called twenty-ten W D eighty-one.",
-        "Myth two: the AI did it alone. Fact: Koblischke checked it in an older telescope image before he believed it.",
-        "And an MIT team found the same object on their own.",
-        "Here's the twist: three more people used Claude to find two more candidates.",
-        "One astronomer calls it a gold rush.",
-        "My take: the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt.",
-        "Would you go planet hunting with AI? Yes or no.",
-        "Next: the twenty-seven-year-old whose AI flagged five hundred science papers.",
-        "Follow for one AI story a day, explained."
-      ],
-      "beat_starts": [
-        0,
-        6.575,
-        14.095,
-        18.237,
-        22.443,
-        25.371,
-        31.958,
-        38.417,
-        41.534,
-        45.474,
-        47.434,
-        54.152,
-        56.772,
-        61.297
-      ],
-      "word_count": 196,
-      "pov_drafts": [
-        "Precise: archival surveys like TESS still hold undetected trans-Neptunian objects that AI-driven shift-and-stack searches can surface in hours.",
-        "Simple: AI is great at digging through old data, but humans still have to check it.",
-        "Strong (used): the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt."
-      ],
-      "retention_notes": [
-        "B0 hook: kept the '2 things wrong' open loop so the myth beats pay off.",
-        "B2/B3 risk of tech setup without payoff: cut to one line each, the 25,000 number gives stakes.",
-        "B5 size line: added 'a third the size of Pluto' so the name 2010 WD81 has meaning.",
-        "B7 MIT line: short, it is the payoff of myth two.",
-        "B9 'gold rush' is 1 line so the take lands fast; question then next-part promise."
-      ],
-      "next_promise": "Next: the 27-year-old whose AI flagged 500 science papers (slot 2, Blacklight Science).",
-      "visual_plan": [
-        "Cover (0-6.4 s): MYTH vs FACT pill, 'AI FOUND A NEW WORLD IN', hero '5 HOURS' amber, red tilted sticker '…NOT ALONE?', orbit with planet and circled small world + red arrow.",
-        "B1 ONE PROMPT: \"PLEASE FIND PLANET NINE\" / chat mock with cyan bubble, typing dots.",
-        "B2 CLAUDE WROTE ITS OWN SEARCH CODE / code panel typing.",
-        "B3 25,000 PATHS PER SKY PATCH / sky grid with many path lines, one amber hit.",
-        "B4 MYTH #1: IT FOUND PLANET NINE / red X card 'PLANET NINE FOUND?'.",
-        "B5 FACT: A DWARF PLANET ~1/3 PLUTO / Pluto vs 2010 WD81 size circles, green ring.",
-        "B6 MYTH #2: AI DID IT ALONE / FACT: A HUMAN CHECKED IT / red X 'AI, ALONE' then green check 'HUMAN CHECK'.",
-        "B7 MIT FOUND THE SAME OBJECT TOO / two arrows CLAUDE + MIT converging.",
-        "B8 TWIST: 2 MORE CANDIDATES / orbit with 3 dots, '3 CANDIDATES'.",
-        "B9 \"A GOLD RUSH\" / rising amber bars + arrow.",
-        "B10 MY TAKE: THE NEXT PLANET IS IN FREE PUBLIC DATA / database stack with circled world.",
-        "B11 PLANET HUNT WITH AI? YES OR NO / YES/NO buttons.",
-        "B12 NEXT: AI FLAGGED 500 PAPERS / paper stack with red flag (next-part card).",
-        "B13 FOLLOW FOR ONE AI STORY A DAY / red FOLLOW button."
-      ],
-      "caption": "Claude found a dwarf planet candidate in under 5 hours, but the viral version gets 2 things wrong.\nMyth vs fact: did AI find Planet Nine, and did it work alone? How one Toronto grad student's prompt turned up 2010 WD81 in old NASA telescope data.\nMy take on AI planet hunting in free public data. Next: the 27-year-old whose AI flagged 500 science papers.\nWould you go planet hunting with AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nhttps://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/\nhttps://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/\n#DwarfPlanet #Claude #AINews #Shorts\nWould you go planet hunting with AI? Yes or no.",
-      "tags": [
-        "dwarf planet",
-        "Claude",
-        "Claude AI",
-        "Anthropic",
-        "Planet Nine",
-        "Planet 9",
-        "2010 WD81",
-        "AI discovery",
-        "AI astronomy",
-        "TESS",
-        "NASA",
-        "new planet",
-        "Claude Fable",
-        "AI news",
-        "space news"
-      ],
-      "original_angle": "Myth-vs-fact check of a viral AI story with a clear opinion: AI did not find Planet Nine and did not work alone (human verification, MIT found it independently); the real shift is that free archives are now hunting grounds.",
-      "competitor_insight": "4+ Shorts already ran 'asked to find Planet 9, found something else' (up to Dec 27); we avoid that title and lead with the two myths plus the 24 Dec 'three more people, two more candidates' update.",
-      "fact_check": "PASS. Anthropic research page (8 Dec): Koblischke U of Toronto PhD student, prompt to find Planet 9 or a dwarf candidate, just under 5 hours, own shift-and-stack code, up to 25,000 paths per patch, TESS data from Dec 2019, ~1/3 Pluto's diameter, verified in a 2019 Subaru image, MIT (Te Han) found same object in parallel, candidate not Planet 9. CNN via CP24 (24 Dec): 'Please find Planet Nine', went about his day, Wolk/Farritor/DePue found 2 more candidates with Claude, Juric 'gold rush'. Smithsonian (15 Dec): 25,000 paths, Subaru check, candidate status. 'Past Neptune': perihelion ~34 AU (Wikipedia/MPC), MIT paper lists it among objects beyond Neptune.",
-      "sources": [
-        "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/",
-        "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
-        "https://en.wikipedia.org/wiki/2010_WD81"
-      ],
-      "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
-      "status": "ready_not_posted",
-      "upload_error": "2026-12-30T17:31Z Zapier upload_video: 'This action has been throttled without retry.' (0 tasks). Uploads playlist checked: not on channel. One retry scheduled for 31 Dec 04:30 ET (trig_01DnJ4tJ22jxBSU4khgscD2a). Slot 2 retry 2026-12-30 ~21:05Z also throttled (0 tasks).",
-      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4"
-    },
-    {
-      "slot": 2,
-      "format": "A",
-      "topic_slug": "blacklight-ai-flags-500-papers",
-      "topic_choice": "Named person built an AI tool for a real problem: Derik Kauffman, 27, one-person startup Blacklight Science, built a screener with Claude and other AI tools; 1M+ papers screened in 7 weeks, ~500 flagged with data that looks like random-number output (168 Nature Communications, 20 Nature, 12 Scientific Reports), incl. a Nobel laureate's (David Baker) lab paper; Baker apologised 12 Dec. Fresh follow-up 29-30 Dec (Vision Times; PublicPaper).",
-      "personal_stakes": "The studies behind your medicines, diets and news headlines may rest on numbers nobody checked; AI can now check them all.",
-      "hook": "A twenty-seven-year-old with no lab just used AI to flag five hundred published science papers.",
-      "cover_text": {
-        "tag": "AI SLEUTH",
-        "setup": "HIS AI FLAGGED",
-        "hero": "500",
-        "sub": "SCIENCE PAPERS",
-        "sticker": "EVEN A NOBEL WINNER'S?"
-      },
-      "title": "This 27-Year-Old's AI Flagged 500 Science Papers 🚨",
-      "beats_outline": [
-        "Hook: 27-year-old, 1M+ papers, 7 weeks, ~500 flagged, one from a Nobel winner's lab",
-        "Problem: fake-looking data hides in peer-reviewed papers; checking by hand is too slow",
-        "How: built with Claude and other tools; looks for numbers that behave like a random-number generator, not real measurements",
-        "168 in Nature Communications, 20 in Nature",
-        "Baker (2024 Chemistry Nobel) apologised to readers and the journal, 12 Dec; no evidence he personally fabricated data",
-        "Catch: a flag is not proof of fraud; random numbers have legit uses, some authors blame admin errors or illustrative data; critics warn of a witch hunt",
-        "He expects thousands more",
-        "My take (strong opinion)",
-        "Question: Would you trust a study an AI flagged? Yes or no.",
-        "Next promise (slot 3 topic)",
-        "Follow line"
-      ],
-      "original_angle": "Stakes question: what happens when AI can audit all of science at once, with the catch that a flag is not proof.",
-      "competitor_insight": "Competitors are winning with person-built-it-with-AI stories ('I made this truck game with AI' 595K); this is that pattern with a hard number.",
-      "fact_check": "Re-opened 30 Dec: Vision Times (27, Blacklight, Claude, 1M+, 7 weeks, 500, 168 Nat Comms, 20 Nature, Baker apology 12 Dec, no evidence Baker fabricated, legit uses/admin errors), STAT (27, Claude + other AI tools, 7 weeks, 500, 168 Nat Comms, 'expect thousands more'), wccftech (1M+, 500, 168, 20 Nature, placeholder data caveat), IPD statement (Baker apology to readers and journal, NumPy-generated values). Ars Technica blocked. Every script/cover/title claim backed by 2+ opened sources except 'thousands more' (Kauffman quote in STAT). PASS.",
-      "sources": [
-        "https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html",
-        "https://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
-        "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-        "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/"
-      ],
-      "status": "ready_not_posted",
-      "note": "Slot 1 promised this topic as 'Next'. Slot 2 writes the full script, 12 hooks, retention notes and caption to the craft rules.",
-      "hooks": [
-        "A 27-year-old with no lab just used AI to flag 500 published science papers.",
-        "One AI scan just put a Nobel winner's paper on the list.",
-        "Somewhere in your medicine cabinet is a study nobody double-checked.",
-        "Peer review missed it. A one-person startup's AI didn't.",
-        "The scariest numbers in science might be the random ones.",
-        "Nature, the most famous journal on Earth, has 20 papers on this list.",
-        "You assume someone checks the numbers in science papers. Mostly, nobody does.",
-        "That uneasy feeling that 'studies show' means nothing? Here's a reason, and a fix.",
-        "If you've ever trusted a headline that says 'scientists found', watch this.",
-        "500 papers, one Nobel lab, and a catch nobody's talking about.",
-        "One guy, seven weeks, a million papers. The last number is the twist.",
-        "He expects thousands more. Here's what he found first."
-      ],
-      "cover_accents": {
-        "hero": "500",
-        "accent": "NOBEL"
-      },
-      "cover_variants": [
-        "ONE 27-YEAR-OLD / 500 / PAPERS FLAGGED",
-        "HIS AI FLAGGED / 500 / SCIENCE PAPERS (chosen: reads as one sentence, hero 300 px reads at 200 px tall)"
-      ],
-      "beats": [
-        "A twenty-seven-year-old with no lab just used AI to flag five hundred published science papers.",
-        "One came from a Nobel Prize winner's lab.",
-        "The problem: papers report numbers as real measurements, and almost nobody re-checks them.",
-        "So Derik Kauffman built a checker with Claude and other AI tools, in seven weeks.",
-        "It scanned over a million papers for data that matches a computer's random-number generator.",
-        "Real measurements don't look like that.",
-        "The hits: one hundred sixty-eight in Nature Communications. Twenty in Nature itself.",
-        "Nobel winner David Baker apologized to readers. There's no evidence he faked anything himself.",
-        "The catch: a flag is not proof of fraud. Some authors blame mix-ups, or placeholder numbers left in by mistake.",
-        "And Kauffman expects thousands more.",
-        "My take: the studies behind your medicines just got an auditor that never sleeps. Any journal that skips these checks has explaining to do.",
-        "Would you trust a study an AI flagged? Yes or no.",
-        "Tonight: AI versus AI, head to head, with a clear winner.",
-        "Follow for one AI story a day, explained."
-      ],
-      "beat_starts": [
-        0,
-        5.931,
-        8.182,
-        13.258,
-        17.855,
-        22.913,
-        24.665,
-        29.574,
-        35.475,
-        42.098,
-        43.945,
-        51.815,
-        54.593,
-        57.824
-      ],
-      "word_count": 176,
-      "retention_notes": [
-        "Hook: lead with age + no lab + 500 (tension, number with stakes) instead of 'a startup released a tool'.",
-        "Beat 2 Nobel line kept short to pay off the cover sticker at 6 s.",
-        "Problem line cut from 2 sentences to 1 (setup without payoff).",
-        "Scan line: dropped 'hunting for data that...spits out' filler, kept 1M+ number.",
-        "'Real measurements don't look like that.' = 2 s punch before the numbers.",
-        "Journal counts paired with bars so 168/20 have a visual stake.",
-        "Catch moved before 'thousands more' so the twist builds, not deflates.",
-        "Take trimmed to one personal-stakes line + one opinion line."
-      ],
-      "pov_drafts": [
-        "Precise: automated RNG-fingerprint screening should be a standard journal check before publication.",
-        "Simple: AI can now check every paper's numbers, and that's good for everyone.",
-        "Strong (used): the studies behind your medicines just got an auditor that never sleeps; any journal that skips these checks has explaining to do."
-      ],
-      "next_promise": "Tonight: AI versus AI, head to head, with a clear winner (slot 3, format B).",
-      "question": "Would you trust a study an AI flagged? Yes or no.",
-      "caption": "A 27-year-old's AI flagged 500 science papers, one from a Nobel winner's lab.\nHow Derik Kauffman used Claude and other AI tools to scan 1M+ papers for random-number data, and why a flag is not proof of fraud.\nMy take on AI auditing science: the studies behind your medicines just got a 24/7 checker.\nWould you trust a study an AI flagged? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html\nhttps://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/\nhttps://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\nhttps://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/\n#ScienceFraud #Claude #AINews #Shorts\nWould you trust a study an AI flagged? Yes or no.",
-      "tags": [
-        "Derik Kauffman",
-        "Blacklight Science",
-        "Blacklight",
-        "Claude",
-        "Claude AI",
-        "Anthropic",
-        "AI fraud detection",
-        "science fraud",
-        "research integrity",
-        "David Baker",
-        "Nobel Prize",
-        "Nature Communications",
-        "random numbers",
-        "fake data",
-        "AI news"
-      ],
-      "video_path": "videos/2026-12-30-s2-blacklight-ai-flags-500-papers.mp4",
-      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s2-blacklight-ai-flags-500-papers.mp4",
-      "upload_error": "2026-12-30T21:0xZ slot 2 tried the slot-1 backlog upload first (3.5 h after the slot-1 throttle): 'This action has been throttled without retry.' (0 tasks). Per CLAUDE.md the throttle covers all uploads, so this video was not tried. The 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a) drains slot 1 then this one, 15 min apart."
-    },
-    {
-      "slot": 3,
-      "format": "A",
-      "topic_slug": "claude-apollo8-hbomb-photo",
-      "topic_choice": "Format B (AI vs AI) dropped: no reputable published head-to-head from the last 7 days found (only SEO comparison blogs; Tom's Guide tests are months old). Per slot-1 note, used a Vaibhav pattern (2) story (strange AI use on a physical object + hard number + twist) as format A stakes question: what else is hiding in old archives?",
-      "personal_stakes": "NASA's photo archive is free and public: the next big find may come from anyone re-reading old files with AI, not from a new mission.",
-      "hooks": [
-        "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
-        "A NASA photo hid an H-bomb for 58 years.",
-        "Apollo 8 may have photographed a nuclear blast, and nobody noticed.",
-        "Everyone thinks AI only writes emails. It just reread the Space Age.",
-        "The biggest find in this photo wasn't the Moon.",
-        "The scariest thing in Apollo 8's photos was on Earth.",
-        "You've seen these Earth photos and never spotted it.",
-        "If you love old space photos, this one will bug you.",
-        "That feeling when a photo you've seen forever hides a bomb.",
-        "Three frames, thirty seconds, one flash. Here's what it was.",
-        "There's a catch in NASA's own records, and it changes the story.",
-        "Watch the second frame closely. Something is fading."
-      ],
-      "hook": "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
-      "cover_text": {
-        "tag": "AI FIND",
-        "setup": "AI FOUND AN",
-        "hero": "H-BOMB",
-        "sticker": "IN A 1968 NASA PHOTO?"
-      },
-      "cover_accents": {
-        "hero": "H-BOMB",
-        "accent": "1968"
-      },
-      "cover_variants": [
-        "AI FOUND AN / H-BOMB / IN A 1968 NASA PHOTO? (chosen: hero reads instantly at 200 px)",
-        "HIDDEN FOR / 58 YEARS / AN H-BOMB IN THIS PHOTO? (weaker: number without stakes)"
-      ],
-      "title": "Claude Found an H-Bomb in a 1968 NASA Photo? 🤯",
-      "beats": [
-        "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
-        "Nobody had noticed it for fifty-eight years.",
-        "December twenty-seventh, 1968. Apollo 8 is flying home from the Moon.",
-        "The crew snaps three quick photos of Earth.",
-        "This month, an Anthropic researcher asked Claude to hunt public space photos for nuclear tests.",
-        "It flagged those three frames. A flash over western China. Fading. Then gone.",
-        "That same day, China set off a three-megaton hydrogen bomb at Lop Nur.",
-        "Then humans checked. A spaceflight historian found the flash in NASA's unedited files, matching the test site within one degree.",
-        "The catch? NASA's own flight records clash, and the exact shutter time was never logged.",
-        "One expert says almost certainly. Not proven. And the glow is the blast's light, not the fireball.",
-        "My take: the next big discovery won't need a new mission. It's already sitting in files we stopped looking at.",
-        "Would you trust a find like this? Yes or no.",
-        "Tomorrow: a free AI tool, and exactly how to use it.",
-        "Follow for one AI story a day, explained."
-      ],
-      "beat_starts": [
-        0,
-        5.902,
-        8.085,
-        13.376,
-        15.435,
-        20.822,
-        25.285,
-        29.486,
-        36.94,
-        41.622,
-        47.289,
-        53.145,
-        55.448,
-        58.62
-      ],
-      "word_count": 182,
-      "retention_notes": [
-        "Beat 2 date line was setup only: kept short and paired with the Moon-return graphic.",
-        "'Asked Claude to hunt' needed a payoff fast: next beat is the three-frame flash/fade/gone.",
-        "Verification beat risked a swipe (dry): led with 'Then humans checked' and the hard 'within one degree' number.",
-        "Catch + 'almost certainly, not proven' keep it honest and give a twist instead of a flat ending."
-      ],
-      "pov_drafts": [
-        "Precise: public space archives now hold findable evidence that AI-assisted searches can surface and experts can verify.",
-        "Simple: AI is great at rereading old photos, but humans still have to check.",
-        "Strong (used): the next big discovery won't need a new mission; it's already in files we stopped looking at."
-      ],
-      "question": "Would you trust a find like this? Yes or no.",
-      "next_promise": "Tomorrow: a free AI tool, and exactly how to use it. (31 Dec slot 1 = format C)",
-      "visual_plan": "Cover: AI FIND pill, AI FOUND AN / H-BOMB (amber 290px) / red tilted sticker IN A 1968 NASA PHOTO?, big drawn Earth with circled flash + arrow. Beats: 58 YEARS card; Moon-to-Earth path DEC 27, 1968; 3 film frames; magnifier over photo stack; frames FLASH/FADING/GONE; 3 MEGATONS LOP NUR; green check <1°; TABLE A ≠ TABLE B warning; certainty gauge; archive folders + magnifier; YES/NO; TOMORROW FREE AI TOOL; + FOLLOW.",
-      "caption": "Claude flagged a 1968 Apollo 8 photo that may show China's H-bomb test from space.\nAn Anthropic researcher asked Claude to hunt public space photos for nuclear tests. Experts then checked NASA's files: here's what holds up, what doesn't, and why old archives are the next AI gold mine.\nWould you trust a find like this? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/\nhttps://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/\nhttps://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546\n#Apollo8 #AINews #Claude #Shorts",
-      "tags": [
-        "Apollo 8",
-        "Apollo 8 photo",
-        "nuclear test",
-        "H-bomb",
-        "hydrogen bomb",
-        "Claude",
-        "Claude Opus",
-        "Anthropic",
-        "AI discovery",
-        "NASA photo",
-        "Lop Nur",
-        "China nuclear test 1968",
-        "AI news",
-        "space history",
-        "Apolo 8"
-      ],
-      "original_angle": "Stakes/twist angle with opinion: the find is 'almost certainly, not proven' (NASA record conflicts, no shutter time, glow is the blast's light), and the bigger point is that old public archives are now AI hunting grounds.",
-      "competitor_insight": "Competitors win with 'AI found X hidden in Y' object stories (Claude dwarf planet 1.1M); this is the same pattern with a new, physical object and a twist.",
-      "fact_check": "Rajkumar (Anthropic researcher) asked Claude Opus 5.6 to search public space images for nuclear tests (ZME, PetaPixel, IFLScience). Frames AS08-16-2650/2651/2652, 27 Dec 1968, Apollo 8 returning from the Moon; flash, fades, nearly gone (PetaPixel, ZME). Same day China tested ~3-megaton H-bomb at Lop Nur (PetaPixel, ZME, IFLScience). McDowell found flash in NASA unedited files, location within one degree (ZME). NASA flight tables conflict; no record of exact shutter time (ZME, PetaPixel). Panda: 'almost certainly' (ZME). Glow is radiating light, not fireball (PetaPixel/Alberque, IFLScience). 58 years = 1968->2026. Passed.",
-      "sources": [
-        "https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/",
-        "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
-        "https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546"
-      ],
-      "video_path": "videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
-      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
-      "status": "ready_not_posted",
-      "upload_error": "2026-12-30T23:5xZ slot 3: not tried. YouTube uploads via Zapier throttled all day (slot 1 17:31Z, Lantern 18:49Z, slot 2 backlog retry ~21:05Z, all 'throttled without retry'). Per CLAUDE.md (no rapid retries; one next-morning retry; backlog oldest first) this video joins the queue of the 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a): s1, then s2, then s3, 15 min apart. Cleanup of videos/ older than 7 days and the 30 Dec daily summary move to that retry run."
-    }
-  ],
-  "backup": {
-    "format": "A",
-    "topic_slug": "mit-tess-11-hidden-worlds",
-    "status": "backup_unverified",
-    "idea": "MIT's Te Han team found 11 new bodies beyond Neptune in TESS data meant for exoplanets; AI helped analyse, humans drove the search. Needs the arXiv paper or MIT News opened before use."
+ "date": "2026-12-30",
+ "formats": [
+  "E",
+  "A",
+  "B"
+ ],
+ "format_note": "explore phase, d=18 from rotation_start 2026-12-12: slot1 E, slot2 A, slot3 B. No override today. Elad Gil series finished (all 8 posted).",
+ "backlog_note": "No ready_not_posted videos; last upload 10:35 UTC (05:35 ET) today, so >15 min gap holds.",
+ "hit_check": "Baseline (median of last 20 Shorts 48h+ old) ~18 views; hit = 54+. Shorts posted 24-28 Dec: 12, 9, 4, 14, 2 views: no new hit. Watch: 3GzREYdlGOQ (Claude 3D Builds, C) at 192 views after ~7 h, check on 1 Jan.",
+ "competitor_top5": [
+  {
+   "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
+   "channel": "Tanishq Pruthi",
+   "views": 2948695,
+   "age_days": 1.2,
+   "length_s": 72
   },
-  "doc_url": "https://claude.ai/artifact/DS4tEPeQpGMtis9S3fdyEg"
+  {
+   "title": "I Made This Truck Game With AI 🤯",
+   "channel": "Alvish Thakur",
+   "views": 2390033,
+   "age_days": 1.5,
+   "length_s": 45
+  },
+  {
+   "title": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!",
+   "channel": "Swastik",
+   "views": 1110479,
+   "age_days": 20,
+   "length_s": 116
+  },
+  {
+   "title": "Claude Was Asked to Find Planet 9. It Found Something Else.",
+   "channel": "atareh | Make No Mistakes",
+   "views": 775133,
+   "age_days": 21,
+   "length_s": 94
+  },
+  {
+   "title": "Czy Ai naciśnie ten przycisk?👀",
+   "channel": "Anegdotek",
+   "views": 715623,
+   "age_days": 5,
+   "length_s": 52
+  }
+ ],
+ "competitor_patterns": "Winning this week: shock chatbot quotes (Grok 2.9M), 'I made X with AI' (2.4M), AI-vs-AI choice simulations (Anegdotek 716K, Facundo Barreda 659K). The Claude dwarf-planet story already did 1.1M and 775K for others, which validates the topic; we took the myth-vs-fact angle instead of their 'found something else' wording. Lengths 45-116 s.",
+ "story_finds": [
+  "Nolan Koblischke + Claude: dwarf planet candidate 2010 WD81 in under 5 hours (https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)",
+  "Derik Kauffman's Blacklight Science: AI flagged ~500 papers incl. a Nobel laureate's (https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html)",
+  "Wolk, Farritor and DePue used Claude on Rubin data: 2 more dwarf planet candidates (https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/)",
+  "Nitarshan Rajkumar + Claude: possible 1968 Chinese H-bomb flash in Apollo 8 photos (https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/)"
+ ],
+ "budget": "Zapier MCP calls use no tasks until 5 Jan 2027 12:00 ET (CLAUDE.md), so the cap does not block.",
+ "packages": [
+  {
+   "slot": 1,
+   "format": "E",
+   "topic_slug": "claude-dwarf-planet-2-myths",
+   "topic_choice": "Vaibhav pattern (1)+(2): a named person (U of Toronto PhD student Nolan Koblischke) used AI on a physical thing (a dwarf planet candidate) with a hard number (under 5 hours). Fresh hook: CNN 24 Dec follow-up (3 more people, 2 more candidates, 'gold rush'). Competitors already ran 'asked to find Planet 9, found something else' titles (Swastik, atareh, Past the Blue, Charlie O'Brien), so our angle is MYTH vs FACT: not Planet Nine, not alone (human verification + MIT found it independently).",
+   "personal_stakes": "The data is free and public: the next planet may be found by anyone with a good prompt, not a new telescope.",
+   "hooks": [
+    "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+    "He typed one line and went about his day. Five hours later there was a new world on his screen.",
+    "An AI went looking for Planet Nine. What it found instead is the real story.",
+    "Everyone says AI found a new planet by itself. That's not what happened.",
+    "AI didn't discover a dwarf planet alone, and that's the good news.",
+    "The next planet won't come from a telescope. It's already in free data.",
+    "If you've ever felt space discoveries are only for NASA, this one's for you.",
+    "That feeling when the headline sounds too good? You're right, partly.",
+    "You've seen 'AI found a planet' everywhere. You haven't seen the catch.",
+    "Two myths are hiding in this AI planet story. Stay for the second one.",
+    "There's a twist at the end of this planet hunt nobody's talking about.",
+    "One prompt, five hours, one new world. Then three more people tried it."
+   ],
+   "hook": "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+   "cover_text": {
+    "tag": "MYTH vs FACT",
+    "setup": "AI FOUND A NEW WORLD IN",
+    "hero": "5 HOURS",
+    "sticker": "…NOT ALONE?"
+   },
+   "cover_accents": {
+    "hero": "5 HOURS",
+    "accent": "NOT ALONE"
+   },
+   "cover_variants": [
+    "…NOT ALONE? (chosen: bigger, reads at 200 px)",
+    "…BUT WAS IT ALONE? (smaller text)"
+   ],
+   "title": "Claude Found a Dwarf Planet in 5 Hours? 2 Myths 👀",
+   "beats": [
+    "In under five hours, an AI found a hidden world past Neptune. But the viral version gets two things wrong.",
+    "A Toronto grad student, Nolan Koblischke, typed one line into Claude: Please find Planet Nine. Then he went about his day.",
+    "Claude wrote its own search code and dug through old NASA telescope data.",
+    "It tested up to twenty-five thousand possible paths in each patch of sky.",
+    "Myth one: AI found Planet Nine. Fact: it didn't.",
+    "It found a dwarf planet candidate, about a third the size of Pluto, now called twenty-ten W D eighty-one.",
+    "Myth two: the AI did it alone. Fact: Koblischke checked it in an older telescope image before he believed it.",
+    "And an MIT team found the same object on their own.",
+    "Here's the twist: three more people used Claude to find two more candidates.",
+    "One astronomer calls it a gold rush.",
+    "My take: the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt.",
+    "Would you go planet hunting with AI? Yes or no.",
+    "Next: the twenty-seven-year-old whose AI flagged five hundred science papers.",
+    "Follow for one AI story a day, explained."
+   ],
+   "beat_starts": [
+    0,
+    6.575,
+    14.095,
+    18.237,
+    22.443,
+    25.371,
+    31.958,
+    38.417,
+    41.534,
+    45.474,
+    47.434,
+    54.152,
+    56.772,
+    61.297
+   ],
+   "word_count": 196,
+   "pov_drafts": [
+    "Precise: archival surveys like TESS still hold undetected trans-Neptunian objects that AI-driven shift-and-stack searches can surface in hours.",
+    "Simple: AI is great at digging through old data, but humans still have to check it.",
+    "Strong (used): the next planet won't need a new telescope. It's already sitting in free public data, waiting for a good prompt."
+   ],
+   "retention_notes": [
+    "B0 hook: kept the '2 things wrong' open loop so the myth beats pay off.",
+    "B2/B3 risk of tech setup without payoff: cut to one line each, the 25,000 number gives stakes.",
+    "B5 size line: added 'a third the size of Pluto' so the name 2010 WD81 has meaning.",
+    "B7 MIT line: short, it is the payoff of myth two.",
+    "B9 'gold rush' is 1 line so the take lands fast; question then next-part promise."
+   ],
+   "next_promise": "Next: the 27-year-old whose AI flagged 500 science papers (slot 2, Blacklight Science).",
+   "visual_plan": [
+    "Cover (0-6.4 s): MYTH vs FACT pill, 'AI FOUND A NEW WORLD IN', hero '5 HOURS' amber, red tilted sticker '…NOT ALONE?', orbit with planet and circled small world + red arrow.",
+    "B1 ONE PROMPT: \"PLEASE FIND PLANET NINE\" / chat mock with cyan bubble, typing dots.",
+    "B2 CLAUDE WROTE ITS OWN SEARCH CODE / code panel typing.",
+    "B3 25,000 PATHS PER SKY PATCH / sky grid with many path lines, one amber hit.",
+    "B4 MYTH #1: IT FOUND PLANET NINE / red X card 'PLANET NINE FOUND?'.",
+    "B5 FACT: A DWARF PLANET ~1/3 PLUTO / Pluto vs 2010 WD81 size circles, green ring.",
+    "B6 MYTH #2: AI DID IT ALONE / FACT: A HUMAN CHECKED IT / red X 'AI, ALONE' then green check 'HUMAN CHECK'.",
+    "B7 MIT FOUND THE SAME OBJECT TOO / two arrows CLAUDE + MIT converging.",
+    "B8 TWIST: 2 MORE CANDIDATES / orbit with 3 dots, '3 CANDIDATES'.",
+    "B9 \"A GOLD RUSH\" / rising amber bars + arrow.",
+    "B10 MY TAKE: THE NEXT PLANET IS IN FREE PUBLIC DATA / database stack with circled world.",
+    "B11 PLANET HUNT WITH AI? YES OR NO / YES/NO buttons.",
+    "B12 NEXT: AI FLAGGED 500 PAPERS / paper stack with red flag (next-part card).",
+    "B13 FOLLOW FOR ONE AI STORY A DAY / red FOLLOW button."
+   ],
+   "caption": "Claude found a dwarf planet candidate in under 5 hours, but the viral version gets 2 things wrong.\nMyth vs fact: did AI find Planet Nine, and did it work alone? How one Toronto grad student's prompt turned up 2010 WD81 in old NASA telescope data.\nMy take on AI planet hunting in free public data. Next: the 27-year-old whose AI flagged 500 science papers.\nWould you go planet hunting with AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nhttps://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/\nhttps://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/\n#DwarfPlanet #Claude #AINews #Shorts\nWould you go planet hunting with AI? Yes or no.",
+   "tags": [
+    "dwarf planet",
+    "Claude",
+    "Claude AI",
+    "Anthropic",
+    "Planet Nine",
+    "Planet 9",
+    "2010 WD81",
+    "AI discovery",
+    "AI astronomy",
+    "TESS",
+    "NASA",
+    "new planet",
+    "Claude Fable",
+    "AI news",
+    "space news"
+   ],
+   "original_angle": "Myth-vs-fact check of a viral AI story with a clear opinion: AI did not find Planet Nine and did not work alone (human verification, MIT found it independently); the real shift is that free archives are now hunting grounds.",
+   "competitor_insight": "4+ Shorts already ran 'asked to find Planet 9, found something else' (up to Dec 27); we avoid that title and lead with the two myths plus the 24 Dec 'three more people, two more candidates' update.",
+   "fact_check": "PASS. Anthropic research page (8 Dec): Koblischke U of Toronto PhD student, prompt to find Planet 9 or a dwarf candidate, just under 5 hours, own shift-and-stack code, up to 25,000 paths per patch, TESS data from Dec 2019, ~1/3 Pluto's diameter, verified in a 2019 Subaru image, MIT (Te Han) found same object in parallel, candidate not Planet 9. CNN via CP24 (24 Dec): 'Please find Planet Nine', went about his day, Wolk/Farritor/DePue found 2 more candidates with Claude, Juric 'gold rush'. Smithsonian (15 Dec): 25,000 paths, Subaru check, candidate status. 'Past Neptune': perihelion ~34 AU (Wikipedia/MPC), MIT paper lists it among objects beyond Neptune.",
+   "sources": [
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/",
+    "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
+    "https://en.wikipedia.org/wiki/2010_WD81"
+   ],
+   "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
+   "status": "posted",
+   "upload_error": "2026-12-30T17:31Z Zapier upload_video: 'This action has been throttled without retry.' (0 tasks). Uploads playlist checked: not on channel. One retry scheduled for 31 Dec 04:30 ET (trig_01DnJ4tJ22jxBSU4khgscD2a). Slot 2 retry 2026-12-30 ~21:05Z also throttled (0 tasks).",
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
+   "video_id": "XpYOjQwpDK0",
+   "posted_at_utc": "2026-12-31T09:31:18Z"
+  },
+  {
+   "slot": 2,
+   "format": "A",
+   "topic_slug": "blacklight-ai-flags-500-papers",
+   "topic_choice": "Named person built an AI tool for a real problem: Derik Kauffman, 27, one-person startup Blacklight Science, built a screener with Claude and other AI tools; 1M+ papers screened in 7 weeks, ~500 flagged with data that looks like random-number output (168 Nature Communications, 20 Nature, 12 Scientific Reports), incl. a Nobel laureate's (David Baker) lab paper; Baker apologised 12 Dec. Fresh follow-up 29-30 Dec (Vision Times; PublicPaper).",
+   "personal_stakes": "The studies behind your medicines, diets and news headlines may rest on numbers nobody checked; AI can now check them all.",
+   "hook": "A twenty-seven-year-old with no lab just used AI to flag five hundred published science papers.",
+   "cover_text": {
+    "tag": "AI SLEUTH",
+    "setup": "HIS AI FLAGGED",
+    "hero": "500",
+    "sub": "SCIENCE PAPERS",
+    "sticker": "EVEN A NOBEL WINNER'S?"
+   },
+   "title": "This 27-Year-Old's AI Flagged 500 Science Papers 🚨",
+   "beats_outline": [
+    "Hook: 27-year-old, 1M+ papers, 7 weeks, ~500 flagged, one from a Nobel winner's lab",
+    "Problem: fake-looking data hides in peer-reviewed papers; checking by hand is too slow",
+    "How: built with Claude and other tools; looks for numbers that behave like a random-number generator, not real measurements",
+    "168 in Nature Communications, 20 in Nature",
+    "Baker (2024 Chemistry Nobel) apologised to readers and the journal, 12 Dec; no evidence he personally fabricated data",
+    "Catch: a flag is not proof of fraud; random numbers have legit uses, some authors blame admin errors or illustrative data; critics warn of a witch hunt",
+    "He expects thousands more",
+    "My take (strong opinion)",
+    "Question: Would you trust a study an AI flagged? Yes or no.",
+    "Next promise (slot 3 topic)",
+    "Follow line"
+   ],
+   "original_angle": "Stakes question: what happens when AI can audit all of science at once, with the catch that a flag is not proof.",
+   "competitor_insight": "Competitors are winning with person-built-it-with-AI stories ('I made this truck game with AI' 595K); this is that pattern with a hard number.",
+   "fact_check": "Re-opened 30 Dec: Vision Times (27, Blacklight, Claude, 1M+, 7 weeks, 500, 168 Nat Comms, 20 Nature, Baker apology 12 Dec, no evidence Baker fabricated, legit uses/admin errors), STAT (27, Claude + other AI tools, 7 weeks, 500, 168 Nat Comms, 'expect thousands more'), wccftech (1M+, 500, 168, 20 Nature, placeholder data caveat), IPD statement (Baker apology to readers and journal, NumPy-generated values). Ars Technica blocked. Every script/cover/title claim backed by 2+ opened sources except 'thousands more' (Kauffman quote in STAT). PASS.",
+   "sources": [
+    "https://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html",
+    "https://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+    "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+    "https://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/"
+   ],
+   "status": "ready_not_posted",
+   "note": "Slot 1 promised this topic as 'Next'. Slot 2 writes the full script, 12 hooks, retention notes and caption to the craft rules.",
+   "hooks": [
+    "A 27-year-old with no lab just used AI to flag 500 published science papers.",
+    "One AI scan just put a Nobel winner's paper on the list.",
+    "Somewhere in your medicine cabinet is a study nobody double-checked.",
+    "Peer review missed it. A one-person startup's AI didn't.",
+    "The scariest numbers in science might be the random ones.",
+    "Nature, the most famous journal on Earth, has 20 papers on this list.",
+    "You assume someone checks the numbers in science papers. Mostly, nobody does.",
+    "That uneasy feeling that 'studies show' means nothing? Here's a reason, and a fix.",
+    "If you've ever trusted a headline that says 'scientists found', watch this.",
+    "500 papers, one Nobel lab, and a catch nobody's talking about.",
+    "One guy, seven weeks, a million papers. The last number is the twist.",
+    "He expects thousands more. Here's what he found first."
+   ],
+   "cover_accents": {
+    "hero": "500",
+    "accent": "NOBEL"
+   },
+   "cover_variants": [
+    "ONE 27-YEAR-OLD / 500 / PAPERS FLAGGED",
+    "HIS AI FLAGGED / 500 / SCIENCE PAPERS (chosen: reads as one sentence, hero 300 px reads at 200 px tall)"
+   ],
+   "beats": [
+    "A twenty-seven-year-old with no lab just used AI to flag five hundred published science papers.",
+    "One came from a Nobel Prize winner's lab.",
+    "The problem: papers report numbers as real measurements, and almost nobody re-checks them.",
+    "So Derik Kauffman built a checker with Claude and other AI tools, in seven weeks.",
+    "It scanned over a million papers for data that matches a computer's random-number generator.",
+    "Real measurements don't look like that.",
+    "The hits: one hundred sixty-eight in Nature Communications. Twenty in Nature itself.",
+    "Nobel winner David Baker apologized to readers. There's no evidence he faked anything himself.",
+    "The catch: a flag is not proof of fraud. Some authors blame mix-ups, or placeholder numbers left in by mistake.",
+    "And Kauffman expects thousands more.",
+    "My take: the studies behind your medicines just got an auditor that never sleeps. Any journal that skips these checks has explaining to do.",
+    "Would you trust a study an AI flagged? Yes or no.",
+    "Tonight: AI versus AI, head to head, with a clear winner.",
+    "Follow for one AI story a day, explained."
+   ],
+   "beat_starts": [
+    0,
+    5.931,
+    8.182,
+    13.258,
+    17.855,
+    22.913,
+    24.665,
+    29.574,
+    35.475,
+    42.098,
+    43.945,
+    51.815,
+    54.593,
+    57.824
+   ],
+   "word_count": 176,
+   "retention_notes": [
+    "Hook: lead with age + no lab + 500 (tension, number with stakes) instead of 'a startup released a tool'.",
+    "Beat 2 Nobel line kept short to pay off the cover sticker at 6 s.",
+    "Problem line cut from 2 sentences to 1 (setup without payoff).",
+    "Scan line: dropped 'hunting for data that...spits out' filler, kept 1M+ number.",
+    "'Real measurements don't look like that.' = 2 s punch before the numbers.",
+    "Journal counts paired with bars so 168/20 have a visual stake.",
+    "Catch moved before 'thousands more' so the twist builds, not deflates.",
+    "Take trimmed to one personal-stakes line + one opinion line."
+   ],
+   "pov_drafts": [
+    "Precise: automated RNG-fingerprint screening should be a standard journal check before publication.",
+    "Simple: AI can now check every paper's numbers, and that's good for everyone.",
+    "Strong (used): the studies behind your medicines just got an auditor that never sleeps; any journal that skips these checks has explaining to do."
+   ],
+   "next_promise": "Tonight: AI versus AI, head to head, with a clear winner (slot 3, format B).",
+   "question": "Would you trust a study an AI flagged? Yes or no.",
+   "caption": "A 27-year-old's AI flagged 500 science papers, one from a Nobel winner's lab.\nHow Derik Kauffman used Claude and other AI tools to scan 1M+ papers for random-number data, and why a flag is not proof of fraud.\nMy take on AI auditing science: the studies behind your medicines just got a 24/7 checker.\nWould you trust a study an AI flagged? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.visiontimes.com/2026/12/30/citizen-scientists-are-using-ai-to-uncover-suspicious-data-in-peer-reviewed-research.html\nhttps://statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/\nhttps://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/\nhttps://wccftech.com/ai-powered-investigation-uncovers-500-scientific-papers-presenting-randomly-generated-numbers-as-real-data-even-flagging-a-nobel-prize-winners-study/\n#ScienceFraud #Claude #AINews #Shorts\nWould you trust a study an AI flagged? Yes or no.",
+   "tags": [
+    "Derik Kauffman",
+    "Blacklight Science",
+    "Blacklight",
+    "Claude",
+    "Claude AI",
+    "Anthropic",
+    "AI fraud detection",
+    "science fraud",
+    "research integrity",
+    "David Baker",
+    "Nobel Prize",
+    "Nature Communications",
+    "random numbers",
+    "fake data",
+    "AI news"
+   ],
+   "video_path": "videos/2026-12-30-s2-blacklight-ai-flags-500-papers.mp4",
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s2-blacklight-ai-flags-500-papers.mp4",
+   "upload_error": "2026-12-30T21:0xZ slot 2 tried the slot-1 backlog upload first (3.5 h after the slot-1 throttle): 'This action has been throttled without retry.' (0 tasks). Per CLAUDE.md the throttle covers all uploads, so this video was not tried. The 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a) drains slot 1 then this one, 15 min apart."
+  },
+  {
+   "slot": 3,
+   "format": "A",
+   "topic_slug": "claude-apollo8-hbomb-photo",
+   "topic_choice": "Format B (AI vs AI) dropped: no reputable published head-to-head from the last 7 days found (only SEO comparison blogs; Tom's Guide tests are months old). Per slot-1 note, used a Vaibhav pattern (2) story (strange AI use on a physical object + hard number + twist) as format A stakes question: what else is hiding in old archives?",
+   "personal_stakes": "NASA's photo archive is free and public: the next big find may come from anyone re-reading old files with AI, not from a new mission.",
+   "hooks": [
+    "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+    "A NASA photo hid an H-bomb for 58 years.",
+    "Apollo 8 may have photographed a nuclear blast, and nobody noticed.",
+    "Everyone thinks AI only writes emails. It just reread the Space Age.",
+    "The biggest find in this photo wasn't the Moon.",
+    "The scariest thing in Apollo 8's photos was on Earth.",
+    "You've seen these Earth photos and never spotted it.",
+    "If you love old space photos, this one will bug you.",
+    "That feeling when a photo you've seen forever hides a bomb.",
+    "Three frames, thirty seconds, one flash. Here's what it was.",
+    "There's a catch in NASA's own records, and it changes the story.",
+    "Watch the second frame closely. Something is fading."
+   ],
+   "hook": "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+   "cover_text": {
+    "tag": "AI FIND",
+    "setup": "AI FOUND AN",
+    "hero": "H-BOMB",
+    "sticker": "IN A 1968 NASA PHOTO?"
+   },
+   "cover_accents": {
+    "hero": "H-BOMB",
+    "accent": "1968"
+   },
+   "cover_variants": [
+    "AI FOUND AN / H-BOMB / IN A 1968 NASA PHOTO? (chosen: hero reads instantly at 200 px)",
+    "HIDDEN FOR / 58 YEARS / AN H-BOMB IN THIS PHOTO? (weaker: number without stakes)"
+   ],
+   "title": "Claude Found an H-Bomb in a 1968 NASA Photo? 🤯",
+   "beats": [
+    "An AI just spotted a hydrogen bomb exploding in a NASA photo from 1968.",
+    "Nobody had noticed it for fifty-eight years.",
+    "December twenty-seventh, 1968. Apollo 8 is flying home from the Moon.",
+    "The crew snaps three quick photos of Earth.",
+    "This month, an Anthropic researcher asked Claude to hunt public space photos for nuclear tests.",
+    "It flagged those three frames. A flash over western China. Fading. Then gone.",
+    "That same day, China set off a three-megaton hydrogen bomb at Lop Nur.",
+    "Then humans checked. A spaceflight historian found the flash in NASA's unedited files, matching the test site within one degree.",
+    "The catch? NASA's own flight records clash, and the exact shutter time was never logged.",
+    "One expert says almost certainly. Not proven. And the glow is the blast's light, not the fireball.",
+    "My take: the next big discovery won't need a new mission. It's already sitting in files we stopped looking at.",
+    "Would you trust a find like this? Yes or no.",
+    "Tomorrow: a free AI tool, and exactly how to use it.",
+    "Follow for one AI story a day, explained."
+   ],
+   "beat_starts": [
+    0,
+    5.902,
+    8.085,
+    13.376,
+    15.435,
+    20.822,
+    25.285,
+    29.486,
+    36.94,
+    41.622,
+    47.289,
+    53.145,
+    55.448,
+    58.62
+   ],
+   "word_count": 182,
+   "retention_notes": [
+    "Beat 2 date line was setup only: kept short and paired with the Moon-return graphic.",
+    "'Asked Claude to hunt' needed a payoff fast: next beat is the three-frame flash/fade/gone.",
+    "Verification beat risked a swipe (dry): led with 'Then humans checked' and the hard 'within one degree' number.",
+    "Catch + 'almost certainly, not proven' keep it honest and give a twist instead of a flat ending."
+   ],
+   "pov_drafts": [
+    "Precise: public space archives now hold findable evidence that AI-assisted searches can surface and experts can verify.",
+    "Simple: AI is great at rereading old photos, but humans still have to check.",
+    "Strong (used): the next big discovery won't need a new mission; it's already in files we stopped looking at."
+   ],
+   "question": "Would you trust a find like this? Yes or no.",
+   "next_promise": "Tomorrow: a free AI tool, and exactly how to use it. (31 Dec slot 1 = format C)",
+   "visual_plan": "Cover: AI FIND pill, AI FOUND AN / H-BOMB (amber 290px) / red tilted sticker IN A 1968 NASA PHOTO?, big drawn Earth with circled flash + arrow. Beats: 58 YEARS card; Moon-to-Earth path DEC 27, 1968; 3 film frames; magnifier over photo stack; frames FLASH/FADING/GONE; 3 MEGATONS LOP NUR; green check <1°; TABLE A ≠ TABLE B warning; certainty gauge; archive folders + magnifier; YES/NO; TOMORROW FREE AI TOOL; + FOLLOW.",
+   "caption": "Claude flagged a 1968 Apollo 8 photo that may show China's H-bomb test from space.\nAn Anthropic researcher asked Claude to hunt public space photos for nuclear tests. Experts then checked NASA's files: here's what holds up, what doesn't, and why old archives are the next AI gold mine.\nWould you trust a find like this? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/\nhttps://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/\nhttps://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546\n#Apollo8 #AINews #Claude #Shorts",
+   "tags": [
+    "Apollo 8",
+    "Apollo 8 photo",
+    "nuclear test",
+    "H-bomb",
+    "hydrogen bomb",
+    "Claude",
+    "Claude Opus",
+    "Anthropic",
+    "AI discovery",
+    "NASA photo",
+    "Lop Nur",
+    "China nuclear test 1968",
+    "AI news",
+    "space history",
+    "Apolo 8"
+   ],
+   "original_angle": "Stakes/twist angle with opinion: the find is 'almost certainly, not proven' (NASA record conflicts, no shutter time, glow is the blast's light), and the bigger point is that old public archives are now AI hunting grounds.",
+   "competitor_insight": "Competitors win with 'AI found X hidden in Y' object stories (Claude dwarf planet 1.1M); this is the same pattern with a new, physical object and a twist.",
+   "fact_check": "Rajkumar (Anthropic researcher) asked Claude Opus 5.6 to search public space images for nuclear tests (ZME, PetaPixel, IFLScience). Frames AS08-16-2650/2651/2652, 27 Dec 1968, Apollo 8 returning from the Moon; flash, fades, nearly gone (PetaPixel, ZME). Same day China tested ~3-megaton H-bomb at Lop Nur (PetaPixel, ZME, IFLScience). McDowell found flash in NASA unedited files, location within one degree (ZME). NASA flight tables conflict; no record of exact shutter time (ZME, PetaPixel). Panda: 'almost certainly' (ZME). Glow is radiating light, not fireball (PetaPixel/Alberque, IFLScience). 58 years = 1968->2026. Passed.",
+   "sources": [
+    "https://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/",
+    "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+    "https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546"
+   ],
+   "video_path": "videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
+   "status": "ready_not_posted",
+   "upload_error": "2026-12-30T23:5xZ slot 3: not tried. YouTube uploads via Zapier throttled all day (slot 1 17:31Z, Lantern 18:49Z, slot 2 backlog retry ~21:05Z, all 'throttled without retry'). Per CLAUDE.md (no rapid retries; one next-morning retry; backlog oldest first) this video joins the queue of the 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a): s1, then s2, then s3, 15 min apart. Cleanup of videos/ older than 7 days and the 30 Dec daily summary move to that retry run."
+  }
+ ],
+ "backup": {
+  "format": "A",
+  "topic_slug": "mit-tess-11-hidden-worlds",
+  "status": "backup_unverified",
+  "idea": "MIT's Te Han team found 11 new bodies beyond Neptune in TESS data meant for exoplanets; AI helped analyse, humans drove the search. Needs the arXiv paper or MIT News opened before use."
+ },
+ "doc_url": "https://claude.ai/artifact/DS4tEPeQpGMtis9S3fdyEg"
 }
