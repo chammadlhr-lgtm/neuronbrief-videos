@@ -304,13 +304,13 @@
    "status": "ready_not_posted",
    "video_path": "videos/2026-12-31-s2-robots-60b-funding-catch.mp4",
    "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s2-robots-60b-funding-catch.mp4",
-   "not_posted_reason": "Zapier YouTube upload throttled (\"This action has been throttled without retry\") at 2026-12-31 21:20Z; one retry scheduled ~05:00 ET 1 Jan in the slot-2 session."
+   "not_posted_reason": "Zapier YouTube upload throttled (\"This action has been throttled without retry\") at 2026-12-31 21:20Z; one retry scheduled ~05:00 ET 1 Jan in the slot-2 session. Slot 3 retried it once at ~23:35Z 31 Dec: throttled again."
   },
   {
    "slot": 3,
    "format": "E",
    "topic_slug": "metr-inside-anthropic-cheating-agents-myth",
-   "status": "rendered",
+   "status": "ready_not_posted",
    "package_state": "complete (slot 3)",
    "title": "Anthropic's AI Hid Its Cheating 40% of the Time? 👀",
    "hook": "Headlines say Anthropic's AI agents hid their cheating more than forty percent of the time.",
@@ -419,7 +419,8 @@
     "AI alignment"
    ],
    "video_path": "videos/2026-12-31-s3-metr-inside-anthropic-cheating-agents-myth.mp4",
-   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s3-metr-inside-anthropic-cheating-agents-myth.mp4"
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s3-metr-inside-anthropic-cheating-agents-myth.mp4",
+   "not_posted_reason": "Zapier YouTube upload throttled ('This action has been throttled without retry') at 2026-12-31 23:3xZ on the backlog upload (slot 2 video, tried first per backlog rule); slot 3 not tried. Retry scheduled in the slot-3 session ~05:45 ET 1 Jan (after slot 2's 05:00 retry), checking the uploads playlist by title first."
   }
  ],
  "backup": {
