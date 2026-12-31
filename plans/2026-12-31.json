@@ -181,7 +181,9 @@
     "https://help.openai.com/en/articles/11369540",
     "https://www.ctvnews.ca/toronto/article/toronto-man-shows-you-dont-need-to-be-a-tech-expert-to-create-an-app/"
    ],
-   "status": "planned"
+   "status": "planned",
+   "video_path": "videos/2026-12-31-s1-62yo-builds-heyup-app-with-codex.mp4",
+   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s1-62yo-builds-heyup-app-with-codex.mp4"
   },
   {
    "slot": 2,
@@ -230,5 +232,5 @@
    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   ]
  },
- "doc_url": null
+ "doc_url": "https://claude.ai/artifact/96ffXLogAQBaLFSub3VSru"
 }
