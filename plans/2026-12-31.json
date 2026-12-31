@@ -301,9 +301,10 @@
         "https://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/",
         "https://techcrunch.com/2026/07/22/travis-kalanicks-robotics-company-raises-1-7b-led-by-a16z/"
       ],
-      "status": "ready",
+      "status": "ready_not_posted",
       "video_path": "videos/2026-12-31-s2-robots-60b-funding-catch.mp4",
-      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s2-robots-60b-funding-catch.mp4"
+      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-31-s2-robots-60b-funding-catch.mp4",
+      "not_posted_reason": "Zapier YouTube upload throttled (\"This action has been throttled without retry\") at 2026-12-31 21:20Z; one retry scheduled ~05:00 ET 1 Jan in the slot-2 session."
     },
     {
       "slot": 3,
