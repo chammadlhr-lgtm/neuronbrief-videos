@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-30",
+ "slot": 3,
+ "youtube_url": "https://www.youtube.com/watch?v=xQSYKdvpqkY",
+ "video_path": "videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
+ "caption": "Claude flagged a 1968 Apollo 8 photo that may show China's H-bomb test from space.\nAn Anthropic researcher asked Claude to hunt public space photos for nuclear tests. Experts then checked NASA's files: here's what holds up, what doesn't, and why old archives are the next AI gold mine.\nWould you trust a find like this? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.zmescience.com/space/astrophysics-space/an-ai-model-spotted-a-hidden-nuclear-test-inside-a-60-year-old-apollo-8-photo/\nhttps://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/\nhttps://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546\n#Apollo8 #AINews #Claude #Shorts",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "results": {
+  "instagram": {
+   "status": "posted",
+   "via": "zapier",
+   "url": "https://www.instagram.com/reel/Dhm-Cj-SUsv/",
+   "post_id": "18030898313944338"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "url": "https://www.facebook.com/1559337967258649/videos/1740148724143869/",
+   "post_id": "1740148724143869"
+  }
+ }
+}

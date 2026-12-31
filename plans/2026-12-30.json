@@ -432,8 +432,10 @@
    ],
    "video_path": "videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
    "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2026-12-30-s3-claude-apollo8-hbomb-photo.mp4",
-   "status": "ready_not_posted",
-   "upload_error": "2026-12-30T23:5xZ slot 3: not tried. YouTube uploads via Zapier throttled all day (slot 1 17:31Z, Lantern 18:49Z, slot 2 backlog retry ~21:05Z, all 'throttled without retry'). Per CLAUDE.md (no rapid retries; one next-morning retry; backlog oldest first) this video joins the queue of the 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a): s1, then s2, then s3, 15 min apart. Cleanup of videos/ older than 7 days and the 30 Dec daily summary move to that retry run."
+   "status": "posted",
+   "upload_error": "2026-12-30T23:5xZ slot 3: not tried. YouTube uploads via Zapier throttled all day (slot 1 17:31Z, Lantern 18:49Z, slot 2 backlog retry ~21:05Z, all 'throttled without retry'). Per CLAUDE.md (no rapid retries; one next-morning retry; backlog oldest first) this video joins the queue of the 31 Dec 04:30 ET retry (trig_01DnJ4tJ22jxBSU4khgscD2a): s1, then s2, then s3, 15 min apart. Cleanup of videos/ older than 7 days and the 30 Dec daily summary move to that retry run.",
+   "video_id": "xQSYKdvpqkY",
+   "posted_at_utc": "2026-12-31T10:03:10Z"
   }
  ],
  "backup": {
