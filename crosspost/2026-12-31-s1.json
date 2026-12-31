@@ -1,25 +1,25 @@
 {
- "date": "2026-12-31",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=gYdvuM5HqB8",
- "video_path": "videos/2026-12-31-s1-62yo-builds-heyup-app-with-codex.mp4",
- "caption": "A 62-year-old with zero coding skills just built an iPhone app with AI.\nHow Mick Brown took his fitness app HeyUp from an idea to the App Store with OpenAI's Codex, in 3 simple vibe coding steps.\nPlus the security catch most \"build an app with AI\" videos skip, and my take. Next: who just got $13B to build robots.\nWhat app would you build? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.bnnbloomberg.ca/business/technology/2026/12/31/toronto-man-shows-you-dont-need-to-be-a-tech-expert-to-create-an-app/\nhttps://canadiansme.ca/from-youtube-university-to-the-app-store-how-mick-brown-built-heyup-with-ai/\nhttps://help.openai.com/en/articles/11369540\n#VibeCoding #Codex #AI #Shorts\nWhat app would you build? One word 👇",
- "platforms": [
-  "instagram",
-  "facebook"
- ],
- "results": {
-  "instagram": {
-   "status": "posted",
-   "id": "18118712351232171",
-   "url": "https://www.instagram.com/reel/Dhnw4AkCPko/",
-   "via": "zapier"
-  },
-  "facebook": {
-   "status": "posted",
-   "id": "1230860922948070",
-   "url": "https://www.facebook.com/1559337967258649/videos/1230860922948070/",
-   "via": "zapier"
+  "date": "2026-12-31",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=gYdvuM5HqB8",
+  "video_path": "videos/2026-12-31-s1-62yo-builds-heyup-app-with-codex.mp4",
+  "caption": "A 62-year-old with zero coding skills just built an iPhone app with AI.\nHow Mick Brown took his fitness app HeyUp from an idea to the App Store with OpenAI's Codex, in 3 simple vibe coding steps.\nPlus the security catch most \"build an app with AI\" videos skip, and my take. Next: who just got $13B to build robots.\nWhat app would you build? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.bnnbloomberg.ca/business/technology/2026/12/31/toronto-man-shows-you-dont-need-to-be-a-tech-expert-to-create-an-app/\nhttps://canadiansme.ca/from-youtube-university-to-the-app-store-how-mick-brown-built-heyup-with-ai/\nhttps://help.openai.com/en/articles/11369540\n#VibeCoding #Codex #AI #Shorts\nWhat app would you build? One word 👇",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "id": "18118712351232171",
+      "url": "https://www.instagram.com/reel/Dhnw4AkCPko/",
+      "via": "zapier"
+    },
+    "facebook": {
+      "status": "posted",
+      "id": "1230860922948070",
+      "url": "https://www.facebook.com/1559337967258649/videos/1230860922948070/",
+      "via": "zapier"
+    }
   }
- }
 }
