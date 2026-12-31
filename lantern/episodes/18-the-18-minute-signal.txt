@@ -1,0 +1,320 @@
+TITLE: The 18-Minute Signal: The Space Pulse That Breaks the Rules
+SUBTITLE: In 2022 a student in Australia found something in our galaxy flashing a giant radio pulse every 18 minutes. Nothing known in the sky does that. Then another turned up that had been blinking since 1988. Here is the hunt for the long-period transients, and what the newest evidence of 2026 says they are.
+THUMB: Still / Blinking? | LONG-PERIOD TRANSIENT
+THUMBCLUE: One pulse every 1,091 seconds
+THUMBGLOW: 0.61,0.62
+HOOK: Three times an hour, something about 4,000 light years away became one of the brightest radio sources in the sky, for about a minute. Then it went dark. Then it did it again. The student who found it was searching old data. Nothing known in the sky behaves like that, and the physics said it should not even be possible. Then a second one turned up, and it had been blinking, unnoticed, since 1988. This is the story of the 18-minute signal, the strange family it belongs to, and the 2026 discoveries that may finally explain them.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: 18 minute signal, long period radio transient, gleam-x j162759, gpm j1839-10, mysterious radio signal, magnetar, white dwarf, murchison widefield array, space mystery, radio astronomy
+SOURCES:
+N. Hurley-Walker, X. Zhang, A. Bahramian et al. (2022). A radio transient with unusually slow periodic emission. Nature 601, 526-530 (GLEAM-X J162759.5-523504.3; period 1,091.169 s; MWA).
+Curtin University media release (Jan 2022). Mysterious object unlike anything astronomers have seen before (T. O'Doherty; N. Hurley-Walker; G. Anderson). CSIRO ATNF (28 Jan 2022).
+N. Hurley-Walker, N. Rea, S. J. McSweeney et al. (2023). A long-period radio transient active for three decades. Nature 619, 487-490 (GPM J1839-10).
+Curtin University media release (20 July 2023). Hiding in plain sight, astronomers find new type of stellar object. CSIRO ATNF (20 Mar 2025).
+N. Hurley-Walker (20 July 2023). Republished from The Conversation in Singularity Hub: a mysterious radio signal blinking every 22 minutes for over 30 years.
+University of Cambridge, Journeys of Discovery: Pulsars (J. Bell Burnell, 1967). Smithsonian Magazine (2017). Fifty years ago, a grad student's discovery changed the course of astrophysics.
+M. Caleb et al. (5 June 2024). An emission-state-switching radio transient with a 54-minute period. Nature Astronomy. University of Oxford, Department of Physics news.
+N. Hurley-Walker et al. (2024). A 2.9-hour periodic radio transient with an optical counterpart (GLEAM-X J0704-37), arXiv:2408.15757.
+I. de Ruiter et al. (12 Mar 2025). Sporadic radio pulses from a white dwarf binary at the orbital period. Nature Astronomy (ILT J1101+5521). University of Oxford, Department of Physics news.
+Z. Wang, N. Rea et al. (2025). Detection of X-ray emission from a bright long-period radio transient (ASKAP J1832-0911), Nature; arXiv:2411.16606. NASA Chandra X-ray Center press release (28 May 2025).
+C. Horvath, N. Rea, N. Hurley-Walker et al. (2025). A binary model of long period radio transients and white dwarf pulsars, arXiv:2507.15352. I. Pelisoli et al. (2025). Constraints on an optical counterpart for GPM J1839-10, arXiv:2509.20438.
+D. Pritchard et al. (2026). Discovery of a 36-minute long-period transient ASKAP J142431.2-612611, arXiv:2603.07857. CSIRO ATNF daily picture (13 Mar 2026).
+K. Rose, T. Murphy et al. (2026). ASKAP J1745-5051, Nature Astronomy. ScienceDaily (2 June 2026). A stellar Rosetta stone reveals the source of mysterious cosmic signals.
+S. McSweeney, N. Hurley-Walker et al. (2026). A long-period transient with a Sun-like companion. Nature Astronomy (GPM J071507-114153). ScienceDaily (15 Nov 2026).
+I. Pelisoli and N. Hurley-Walker (Dec 2026). Could all long-period radio transients be white dwarf binaries? arXiv:2612.04510.
+Images: NASA/JPL-Caltech (PIA26274, PIA21085, PIA21473); Carol M. Highsmith, Library of Congress (Green Bank, West Virginia).
+---
+[title]
+
+Picture a lighthouse on a dark coast. Its beam sweeps round, flashes across you, and is gone. Most lighthouses do this every few seconds. Now imagine one that flashes, then waits. And waits. Eighteen minutes later, it flashes again.
+
+That would be strange enough on a coastline. In 2022, astronomers announced they had found something like it in space.
+
+Somewhere in our own galaxy, about 4,000 light years away, an object was releasing a giant burst of radio energy three times an hour. For about a minute in every twenty, it was one of the brightest radio sources in the sky. Then it went dark. Then, like clockwork, it did it again.
+
+[fact: 18.18 minutes | The time between pulses from GLEAM-X J1627, the object announced in 2022.]
+
+The astronomer who led the team said it was kind of spooky, because nothing known in the sky does that. The physics that explains other flashing objects said something this slow should not be able to make radio waves at all.
+
+[quote: there's nothing known in the sky that does that | Natasha Hurley-Walker, Curtin University, 2022]
+
+Then a second object turned up. It flashed every 22 minutes. And when astronomers dug through old records, they found it had been blinking, unnoticed, since at least 1988.
+
+This is the story of the long-period transients. The student who found the first one in old data. The question of whether anyone out there is signalling. The growing family of slow cosmic lighthouses. And the discoveries of 2025 and 2026 that may finally explain what they are. Along the way, we will be clear about what has been proven, and what is still only an idea.
+
+[atmos: A slow radio pulse rippling across the stars]
+
+[chapter: A Lighthouse in Cambridge]
+
+To understand why an 18-minute signal is so strange, we have to go back to 1967, to a field outside Cambridge, in England.
+
+[map: 52.17, 0.04, 30 | Radio observatory near Cambridge, England | 52.21, 0.12, Cambridge]
+
+A young graduate student named Jocelyn Bell had helped build a new radio telescope there. It was not a dish. It was a huge field of wires and posts, a site the University of Cambridge describes as the size of 57 tennis courts, with 120 miles of antennae. It recorded the sky on paper charts, enough to fill about 700 feet of paper every week, and Bell read them by hand.
+
+In August 1967 she noticed a small, odd mark on the charts that did not look like anything else. She called it scruff. It kept coming back. When the team recorded it in detail, at the end of November 1967, they saw something nobody expected. A string of sharp pulses, one and a third seconds apart, as regular as a clock.
+
+[fact: 1.33 seconds | The gap between pulses from the first pulsar, recorded by Jocelyn Bell in November 1967.]
+
+Nothing natural was known to tick like that. Half as a joke, the team labelled it LGM, for little green men.
+
+[timeline: August 1967 - Bell first notices the odd signal ; 28 November 1967 - The pulses are recorded in detail ; February 1968 - The discovery is published in Nature ; 1974 - The Nobel Prize goes to her supervisor and a colleague]
+
+But more of these sources turned up in other parts of the sky, and the answer was not aliens. It was a new kind of star. A pulsar.
+
+[image: art/18-the-18-minute-signal/2.jpg | An artist's idea of a pulsar, a spinning dead star that sweeps beams across space like a lighthouse | Image: NASA/JPL-Caltech, PIA21085]
+
+A pulsar is a neutron star, the crushed core left behind when a giant star explodes. It is only about the size of a city, yet heavier than the Sun. It spins, and it has a powerful magnetic field that shoots out beams of radio waves from its poles. Each time a beam sweeps across the Earth, we see a pulse. The beam is the lighthouse. The spin is the clock.
+
+Thousands of pulsars are now known. Most spin in a second or less. Some spin hundreds of times a second. Over the decades, a rule emerged. As a pulsar ages and slows down, it loses the energy to make radio waves. Below a certain line, astronomers call it the death line, the radio lighthouse should switch off.
+
+So when something turned up flashing once every 18 minutes, the rule book said it should not exist.
+
+[chapter: The Student and the Archive]
+
+The first long-period transient was not found by a giant dish. It was found in old data, by a student.
+
+[map: -26.70, 116.67, 300 | Murchison Widefield Array, Western Australia | -31.95, 115.86, Perth]
+
+In the outback of Western Australia stands the Murchison Widefield Array, the MWA. It looks nothing like a classic radio telescope. It is made of thousands of small, spider-like antennas, laid out across the red earth in tiles. It has no moving parts. Instead, computers combine the signals to look at huge areas of sky at once, at low radio frequencies.
+
+[atmos: Rows of small antennas on red desert earth]
+
+Telescopes like this collect enormous amounts of data. Most searches look for objects that are always there, like galaxies, or for flashes lasting thousandths of a second, like pulsars. A source that is bright for one minute and then silent for seventeen falls between the two. It is easy to miss.
+
+Tyrone O'Doherty was an Honours student at Curtin University in Perth. Working with the astrophysicist Natasha Hurley-Walker, he developed a new technique to search the MWA's data for things that change. He ran it on archived observations.
+
+And something appeared that should not have been there.
+
+[atmos: A bright point flaring on an old sky map]
+
+In observations from early 2018, a source kept appearing and disappearing. It blazed out for between 30 and 60 seconds, then faded to nothing. Then it came back. The team measured the gap between pulses with great precision. It was 1,091 seconds. Just over 18 minutes.
+
+[doc: GLEAM-X J162759.5-523504.3 | Found: in archived MWA data ; Seen active: early 2018 ; Period: 18.18 minutes ; Each pulse: 30 to 60 seconds ; Radio light: highly polarised ; Location: inside our galaxy | Nature, 2022]
+
+The paper was published in Nature in January 2022. The name is a mouthful. GLEAM-X is the survey, and the numbers are its position in the sky. Most people just called it the 18-minute signal.
+
+[chapter: Three Times an Hour]
+
+The details made it stranger still.
+
+The pulses were bright. Bright enough that, for that minute, it was one of the brightest radio sources in the sky as seen by the telescope. The radio waves were highly polarised, meaning they were organised, all vibrating in a similar direction. In nature, that usually points to a strong, ordered magnetic field.
+
+Its position put it about 4,000 light years from Earth. In galactic terms, that is our backyard. Team member Gemma Anderson said the object was incredibly bright and smaller than the Sun.
+
+[fact: About 4,000 light years | The distance to the 18-minute signal, inside our own galaxy.]
+
+Then there was the timing. A source this bright, flashing this regularly, had been caught in observations between January and March 2018. During the observations it appeared and disappeared over a few hours. Hurley-Walker began monitoring it with the MWA, to see if it would switch back on.
+
+So what was it? A planet does not make radio pulses like this. A normal star does not. A normal pulsar spins far too fast. Something had to be turning, or repeating, once every 18 minutes, with enough magnetic power to light up the radio sky.
+
+[atmos: A dark sphere turning slowly in space]
+
+[chapter: What Spins That Slowly?]
+
+The team had two main suspects. Both are kinds of dead stars.
+
+The first was a magnetar. A magnetar is a neutron star with a magnetic field so strong it is hard to picture. It is the most magnetic kind of object known. Some magnetars are known to spin slowly, compared with ordinary pulsars, every few seconds. Theorists had predicted that an even slower kind might exist, an ultra-long period magnetar. Hurley-Walker said the observations matched that prediction.
+
+[image: art/18-the-18-minute-signal/3.jpg | An artist's idea of a magnetar, a neutron star with an extreme magnetic field | Image: NASA/JPL-Caltech, PIA26274]
+
+The second suspect was a white dwarf. A white dwarf is what is left when a star like our Sun runs out of fuel. It is about the size of the Earth, much bigger than a neutron star. White dwarfs can spin slowly, and some have strong magnetic fields. But at the time, nobody had seen an isolated white dwarf send out regular radio pulses like these.
+
+Each idea had a problem. A magnetar spinning every 18 minutes was far below the death line. In theory it should not have enough energy to make radio waves at all. A white dwarf could spin that slowly, but no one knew how one could produce such bright, organised flashes on its own.
+
+[list: The two suspects in 2022 | A magnetar: a neutron star with an extreme magnetic field ; A white dwarf: the Earth-sized remains of a Sun-like star ; Problem for both: nothing like this had been seen before |]
+
+The paper suggested an ultra-long period magnetar. But it was careful. One object, active for a few months, is not much to build a theory on. What astronomers needed was another one.
+
+[chapter: Is It Aliens?]
+
+Whenever a regular signal is found in space, someone asks the obvious question. Could someone be sending it?
+
+It is a fair question to ask. And it is worth understanding why the astronomers behind this discovery did not think so.
+
+[quote: I call it the "aliens of the gaps" approach. | Natasha Hurley-Walker, The Conversation, 2023]
+
+Hurley-Walker wrote about this herself in 2023. She said it is very tempting to reach for extraterrestrial intelligence when you find a new phenomenon. But she also called it a bit of a cop out. Her point was simple. When we cannot yet explain something, inventing aliens to fill the gap does not explain anything.
+
+She also pointed back to Jocelyn Bell's pulsar, nicknamed LGM 1 for little green men. Those pulses, she noted, contained no information. Just noise across all frequencies. The same is true of the slow pulses. A message would need structure, something that changes in a deliberate way. These signals spread across a wide range of radio frequencies, the way natural sources do, and they carry no pattern beyond their clock.
+
+[atmos: Static noise across a wide band of frequencies]
+
+So the answer to the alien question is this. No one has proven it is not aliens, in the strict sense that you cannot prove a negative. But nothing about these signals looks like a message, and every clue points to a natural object with a strong magnetic field. The real mystery is what kind of natural object.
+
+[chapter: Hunting for More]
+
+If one existed, there should be others. So Hurley-Walker's team went looking.
+
+Between July and September 2022, they used the Murchison Widefield Array to scan the plane of the Milky Way every three nights. They were looking specifically for objects that switch on and off over minutes. It did not take long.
+
+[map: -26.70, 116.67, 300 | Murchison Widefield Array, Western Australia | -31.95, 115.86, Perth]
+
+A new source appeared in the direction of the constellation Scutum, the Shield. Roughly 15,000 light years away, according to the team. And it was pulsing too. Not every 18 minutes, but every 22.
+
+[fact: Every 22 minutes | How often GPM J1839-10, found in 2022, sends out a pulse.]
+
+It was named GPM J1839-10, for the Galactic Plane Monitoring survey and its position. Its pulses were longer than the first object's. They lasted up to five minutes. They varied a great deal in brightness, by a factor of about a hundred, and some had an inner flicker of smaller bursts.
+
+The team brought in more telescopes to confirm it. CSIRO's radio telescopes in Australia. MeerKAT in South Africa. In X-rays, the European space telescope XMM-Newton looked for a glow. In visible light, they used a ten-metre telescope in the Canary Islands. Something was clearly there, sending out its slow radio heartbeat.
+
+[doc: GPM J1839-10 | Found: MWA survey, July to September 2022 ; Period: about 22 minutes ; Each pulse: 30 seconds to 5 minutes ; Distance: about 15,000 light years ; Direction: constellation Scutum | Nature, 20 July 2023]
+
+But the biggest surprise came when they looked into the past.
+
+[chapter: Thirty-Three Years in the Archives]
+
+Radio telescopes keep records. Some of the oldest and longest are from the Very Large Array, the giant dishes on the plains of New Mexico, and from the Giant Metrewave Radio Telescope in India.
+
+[map: 34.08, -107.62, 120 | Very Large Array, New Mexico | 34.06, -106.89, Socorro]
+
+The team searched them for the new source. In Hurley-Walker's own words, they found pulses from it in data from every year they looked. The oldest was in an observation made in 1988.
+
+[image: art/18-the-18-minute-signal/1.jpg | A large radio dish at Green Bank, West Virginia; telescopes like this keep records of the sky that go back decades | Photo: Carol M. Highsmith, Library of Congress]
+
+Think about what that means. Since at least 1988, this object had been flashing every 22 minutes, and the pulses had been sitting in the archive, unseen. Hurley-Walker said it had stayed hidden in the data for 33 years.
+
+[fact: Since 1988 | The oldest pulse from GPM J1839-10 found in radio archives, in data from the Very Large Array.]
+
+This was a serious problem for the magnetar idea. Magnetars are violent and changeable. Their activity was expected to last months or years, not decades. And the source was spinning far too slowly. It sat below the death line, where, according to the standard theory, a neutron star should not be able to make radio waves at all.
+
+[quote: Whatever mechanism is behind this is extraordinary. | Natasha Hurley-Walker, Curtin University, 2023]
+
+The timing was also incredibly steady. Over the years, the period barely changed at all, to a precision the Nature paper called at the very limit of any classical model for a lonely neutron star. Whatever was ticking, it was a very good clock. The paper, published in July 2023, carried a plain title. A long-period radio transient active for three decades.
+
+The team said it might be an ultra-long period magnetar, or something even more phenomenal. The mystery was no longer one strange object. It was a class.
+
+[chapter: A Growing Family]
+
+Once astronomers knew what to look for, more turned up, each one a little different.
+
+In June 2024, a team led by Manisha Caleb at the University of Sydney reported an object about 16,000 light years away with a period of 54 minutes. They found it by chance, while watching a source of gamma rays and looking for a fast radio burst. It was slowly flashing in the data.
+
+[fact: 54 minutes | The period of a slow radio transient reported in June 2024 by a team led by Manisha Caleb.]
+
+This one had a twist. It had three distinct ways of shining, three emission states. Sometimes bright pulses. Sometimes weaker, different pulses. Sometimes nothing. Caleb said what was intriguing was how the object displayed these three states, each entirely unlike the others. The team believed it was a neutron star, but they could not rule out a white dwarf with an extremely strong magnetic field.
+
+[atmos: A distant beacon switching between moods]
+
+That same year, Hurley-Walker's team reported an even slower one, GLEAM-X J0704-37, with a period of 2.9 hours. At the time it was the longest radio pulse period ever found. And it came with a clue.
+
+At its position, there was a faint star visible in ordinary light. A cool red dwarf, a small, dim star of the commonest kind in the galaxy. The team argued that its location, far from the crowded plane of the galaxy, and its red dwarf companion made a magnetar unlikely. They favoured a different picture. A white dwarf and a red dwarf, orbiting together.
+
+[image: art/18-the-18-minute-signal/4.jpg | An artist's idea of a red dwarf, a small, dim and magnetically active star | Image: NASA/JPL-Caltech, PIA21473]
+
+For the first time, the slow signals were being tied to a pair of stars, not one.
+
+[chapter: Two Stars in a Dance]
+
+The next step came from Europe. LOFAR, the Low Frequency Array, is a network of radio antennas centred in the Netherlands, with stations across the continent.
+
+[map: 52.91, 6.87, 200 | LOFAR core, Exloo, Netherlands | 52.37, 4.90, Amsterdam]
+
+Iris de Ruiter, then at the University of Amsterdam, searched LOFAR data and found another slow source, about 1,600 light years away, in the direction of Ursa Major. Its pulses came roughly every 125 minutes.
+
+Follow-up with optical telescopes in Arizona and Texas revealed what was there. Two stars. A white dwarf and a red dwarf, orbiting their shared centre of gravity. And the orbit took 125 minutes. The radio pulses matched the orbit.
+
+[doc: ILT J1101+5521 | Found: LOFAR radio data ; Pulses: about every 125 minutes ; System: a white dwarf and a red dwarf ; Orbit: about 125 minutes ; Distance: about 1,600 light years | Nature Astronomy, 12 March 2025]
+
+The paper, published in Nature Astronomy in March 2025, was a turning point. Kaustubh Rajwade of Oxford, who led the work with de Ruiter, said it showed that compact objects other than neutron stars can produce bright radio emission.
+
+[quote: we got a little closer to the solution step by step. | Iris de Ruiter, University of Oxford news, 2025]
+
+The idea is something like this. The white dwarf has a strong magnetic field. The red dwarf is close by, giving off a wind of charged particles, and the two interact as they circle each other. Once per orbit, from where we sit, we see a burst of radio waves. The clock is not a single spinning star. It is two stars in a dance.
+
+But would that explain all of them? The 18-minute signal and the 22-minute signal had no confirmed companion stars. And a fresh discovery seemed to point the other way.
+
+[chapter: The Signal That Shines in X-Rays]
+
+In December 2023, Australia's ASKAP telescope, a field of dishes in Western Australia, caught a new transient in its VAST survey. It was named ASKAP J1832-0911, and its period was about 44 minutes. In early 2024 its radio pulses became extraordinarily bright.
+
+[fact: 44 minutes | The period of ASKAP J1832-0911, the first long-period transient seen pulsing in X-rays as well as radio.]
+
+Ziteng Wang of Curtin University and the astrophysicist Nanda Rea led a team that pointed NASA's Chandra X-ray Observatory at it. In February 2024, Chandra saw X-rays coming from it, rising and falling on the same 44-minute rhythm. For the first time, a long-period transient was seen pulsing in X-rays as well as radio.
+
+[atmos: A faint X-ray glow pulsing in deep space]
+
+By August 2024 the radio signal had faded to roughly a thousandth of its peak brightness, and the X-rays had vanished below Chandra's limit. The object, about 15,000 light years away, also lies in the same direction as the remains of an old exploded star, though the team argued the two are probably not linked. A separate team in China, using a new radio telescope, independently found the same object.
+
+[quote: we've never seen one that acts this way. | Ziteng Wang, Curtin University, NASA Chandra release, 2025]
+
+What could it be? The team found it unlikely to be an ordinary pulsar. An old magnetar might fit some of the facts, but would struggle to explain the bright, changing radio light. A lone white dwarf did not fit. A white dwarf with a companion might, but it would need the strongest magnetic field ever known for a white dwarf in our galaxy.
+
+Rea summed it up honestly. So far nothing exactly matches up, she said, but some ideas work better than others. The paper was published in Nature in May 2025.
+
+[chapter: The Rosetta Stone]
+
+Then came 2026, and the pieces began to fit.
+
+In March 2026, astronomers reported another source found with ASKAP, ASKAP J1424-6126, with a period of about 36 minutes. It pulsed for about eight days, then seemed to switch off. The team suggested these objects may be active only in bursts, which would explain why they are so hard to catch.
+
+[fact: About 8 days | How long ASKAP J1424-6126, reported in March 2026, kept pulsing before it appeared to switch off.]
+
+In June 2026 came the clearest case yet. A team led by Kovi Rose, a PhD student at the University of Sydney, described ASKAP J1745-5051 in Nature Astronomy. Its radio and X-ray bursts arrived about every 1.4 hours. Using telescopes in Australia, South Africa and Chile, and two X-ray observatories in space, they could see what was making them.
+
+A white dwarf was pulling material off a red dwarf companion. Astronomers call this kind of system a cataclysmic variable. The stars were locked in a very tight orbit, and gas from one was falling onto the other.
+
+[quote: For the first time we have pinpointed the origin of these signals. | Kovi Rose, University of Sydney, 2026]
+
+Rose said the system was acting like a stellar Rosetta stone, a key to reading the others. Her colleague Tara Murphy said it was the first one where they could clearly see both stars and the process of one feeding on the other in action. Rose also put the whole field in perspective. Only about a dozen had been found, she said, and their origins had been unclear.
+
+[atmos: Gas streaming from a red star onto a white one]
+
+[chapter: A Dead Star and a Sun]
+
+In November 2026 came another surprise, from the same team that found the first two signals.
+
+Samuel McSweeney, formerly of Curtin University and now at the SKA Observatory, led a study of a source called GPM J0715-1141, found in the MWA's survey of the Milky Way. More than 5,000 light years away, it contains a white dwarf that spins every eight minutes. Its companion is not a red dwarf. It is a G-type star, a star much like our Sun.
+
+[doc: GPM J0715-1141 | White dwarf: spins every 8 minutes ; Companion: a Sun-like G-type star ; Distance: more than 5,000 light years ; Radio data: over 100 hours ; Optical check: Keck Observatory, Hawaii | Nature Astronomy, 2026]
+
+It was the first long-period transient found with a Sun-like companion. The team analysed more than a hundred hours of radio data, and for the first time, McSweeney said, the pulses were clear enough to see the white dwarf moving in its orbit around its partner. The Keck Observatory in Hawaii confirmed the companion star.
+
+[quote: we can detect the storms on a star over 5000 light-years away. | Natasha Hurley-Walker, Curtin University, ScienceDaily, 2026]
+
+Hurley-Walker said it was amazing that radio waves could reveal the storms on a star so far away. The radio pulses were not only a clock. They were a probe of the companion's own magnetic weather.
+
+[chapter: Could They All Be White Dwarfs?]
+
+Which brings us back to the two that started it all. The 18-minute signal and the 22-minute signal. Neither had a confirmed companion. So were they lonely magnetars after all, or white dwarf pairs we had not yet seen?
+
+[atmos: Old radio charts spread across a desk]
+
+For the 22-minute source, a 2025 study led by Csanad Horvath at Curtin, with Rea and Hurley-Walker, went back over 36 years of radio timing. They proposed that it, too, is a white dwarf in a binary. In their model, radio pulses fire when the white dwarf's magnetic axis sweeps through its companion's wind. And from the timing alone, they inferred an orbit of about eight and three quarter hours.
+
+Then optical astronomers led by Ingrid Pelisoli of the University of Warwick searched for that companion. They found only a very faint possible source, consistent with a small, cool star. There is about a seven percent chance it is a chance alignment. They found no white dwarf, but could not rule one out at that distance. They called the binary picture encouraging, but not confirmed.
+
+[list: White dwarf pairs, Dec 2026 count | GLEAM-X J0704-37: white dwarf and red dwarf ; ILT J1101+5521: white dwarf and red dwarf ; ASKAP J1745-5051: a white dwarf feeding on a red dwarf ; One more feeding pair, ASKAP J1448-6856 |]
+
+In December 2026, Pelisoli and Hurley-Walker posted a paper with a bold title. Could all long-period radio transients be white dwarf binaries? They counted 19 published long-period transients. Four have confirmed white dwarf binary counterparts. For the rest, they argued, neither X-ray nor optical limits can rule out a white dwarf pair. Their framework fits every known case except one, an object whose possible fourteen-and-a-half-day cycle does not fit. And they stress that its period is still uncertain.
+
+[fact: 19 | The number of published long-period radio transients counted in a December 2026 study.]
+
+That is not the same as proof. It is a hypothesis, and a testable one. If it is right, deeper images should reveal the hidden companions, and the timing of the pulses should show orbits. If it is wrong, one lonely magnetar will be enough to break it.
+
+[chapter: What We Know]
+
+So, after four years, what can we really say about the 18-minute signal and its family?
+
+[list: What is well established | The slow pulses are real, and come from our galaxy ; One source has pulsed since at least 1988 ; Several are white dwarfs paired with another star ; One also pulses in X-rays ; No signal carries any message |]
+
+What is proven. The signals are real, natural and inside the Milky Way. They repeat on periods from minutes to hours, far slower than ordinary pulsars. At least one has been active for more than three decades. Four are confirmed white dwarf pairs in the December 2026 count, and the Sun-like pair reported in November makes a fifth. One, ASKAP J1832, also flashes in X-rays. None carries anything like a message.
+
+[list: What is still open | What the 18-minute source really is ; Whether the 22-minute source has a hidden partner ; Whether lone magnetars make any of them ; How a white dwarf makes such bright radio flashes |]
+
+What is not proven. The first two signals, the 18-minute and the 22-minute sources, still have no confirmed companion star. Whether every long-period transient is a white dwarf pair, or whether some are slow magnetars after all, is still open. And exactly how a white dwarf and its partner produce such bright, organised radio flashes is still being worked out.
+
+[title]
+
+A field of wires in Cambridge, and a mark called scruff. A student searching old data in Western Australia. A pulse every 18 minutes, in a place the rule book said was silent. A second one, hiding in archives since 1988. And, one by one, the quiet partners stepping out of the dark.
+
+[title]
+
+My own verdict is this. The 18-minute signal is not a message, and it was never likely to be. It is something natural that our theories did not predict, which is exactly what makes it exciting. I think the evidence of 2025 and 2026 has tipped the balance. Most, and probably all, of these slow lighthouses are white dwarfs locked in tight orbits with a companion star, their magnetic fields and their partners' winds working together to make the flashes. But the first two are still unconfirmed, and I would not be surprised if one of them turns out to be something stranger still, a true ultra-slow magnetar. Like the pulsar in 1967, a mystery that started with a strange mark on a chart may end up teaching us something new about how stars die.
+
+What do you think? Are the slow signals all white dwarf pairs, or is there a lonely magnetar still hiding among them? And would you have guessed aliens when you first heard about a pulse every 18 minutes? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.

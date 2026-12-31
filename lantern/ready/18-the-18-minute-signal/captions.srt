@@ -1,0 +1,1927 @@
+1
+00:00:00,000 --> 00:00:03,063
+Picture a lighthouse on a dark coast.
+
+2
+00:00:03,913 --> 00:00:07,940
+Its beam sweeps round, flashes across you, and is gone.
+
+3
+00:00:08,390 --> 00:00:12,026
+Most lighthouses do this every few seconds.
+
+4
+00:00:12,876 --> 00:00:16,395
+Now imagine one that flashes, then waits.
+
+5
+00:00:17,245 --> 00:00:18,354
+And waits.
+
+6
+00:00:19,204 --> 00:00:22,408
+Eighteen minutes later, it flashes again.
+
+7
+00:00:23,558 --> 00:00:26,543
+That would be strange enough on a coastline.
+
+8
+00:00:26,993 --> 00:00:30,499
+In 2022, astronomers announced they had
+
+9
+00:00:30,499 --> 00:00:33,466
+found something like it in space.
+
+10
+00:00:34,466 --> 00:00:38,249
+Somewhere in our own galaxy, about 4,000 light
+
+11
+00:00:38,249 --> 00:00:41,785
+years away, an object was releasing a giant
+
+12
+00:00:41,785 --> 00:00:45,239
+burst of radio energy three times an hour.
+
+13
+00:00:45,689 --> 00:00:48,738
+For about a minute in every twenty, it was
+
+14
+00:00:48,738 --> 00:00:52,078
+one of the brightest radio sources in the sky.
+
+15
+00:00:52,528 --> 00:00:54,250
+Then it went dark.
+
+16
+00:00:55,100 --> 00:00:58,243
+Then, like clockwork, it did it again.
+
+17
+00:00:59,393 --> 00:01:02,571
+The astronomer who led the team said it was kind
+
+18
+00:01:02,571 --> 00:01:06,146
+of spooky, because nothing known in the sky does that.
+
+19
+00:01:06,596 --> 00:01:11,496
+The physics that explains other flashing objects said something this slow
+
+20
+00:01:11,496 --> 00:01:14,583
+should not be able to make radio waves at all.
+
+21
+00:01:15,583 --> 00:01:18,421
+Then a second object turned up.
+
+22
+00:01:19,271 --> 00:01:21,933
+It flashed every 22 minutes.
+
+23
+00:01:22,783 --> 00:01:27,458
+And when astronomers dug through old records, they found
+
+24
+00:01:27,458 --> 00:01:31,883
+it had been blinking, unnoticed, since at least 1988.
+
+25
+00:01:32,883 --> 00:01:36,541
+This is the story of the long-period transients.
+
+26
+00:01:36,991 --> 00:01:40,625
+The student who found the first one in old data.
+
+27
+00:01:41,075 --> 00:01:44,733
+The question of whether anyone out there is signalling.
+
+28
+00:01:45,183 --> 00:01:49,164
+The growing family of slow cosmic lighthouses.
+
+29
+00:01:50,014 --> 00:01:54,059
+And the discoveries of 2025 and 2026
+
+30
+00:01:54,059 --> 00:01:58,441
+that may finally explain what they are.
+
+31
+00:01:58,891 --> 00:02:01,994
+Along the way, we will be clear about what has
+
+32
+00:02:01,994 --> 00:02:04,963
+been proven, and what is still only an idea.
+
+33
+00:02:10,763 --> 00:02:14,950
+To understand why an 18-minute signal is so
+
+34
+00:02:14,950 --> 00:02:18,456
+strange, we have to go back to 1967,
+
+35
+00:02:18,456 --> 00:02:22,449
+to a field outside Cambridge, in England.
+
+36
+00:02:23,449 --> 00:02:27,090
+A young graduate student named Jocelyn Bell had
+
+37
+00:02:27,090 --> 00:02:30,267
+helped build a new radio telescope there.
+
+38
+00:02:30,717 --> 00:02:32,310
+It was not a dish.
+
+39
+00:02:33,160 --> 00:02:36,949
+It was a huge field of wires and posts, a
+
+40
+00:02:36,949 --> 00:02:42,218
+site the University of Cambridge describes as the size of
+
+41
+00:02:42,218 --> 00:02:46,377
+57 tennis courts, with 120 miles of antennae.
+
+42
+00:02:46,827 --> 00:02:50,314
+It recorded the sky on paper charts, enough
+
+43
+00:02:50,314 --> 00:02:53,315
+to fill about 700 feet of paper every
+
+44
+00:02:53,315 --> 00:02:55,991
+week, and Bell read them by hand.
+
+45
+00:02:56,991 --> 00:03:01,360
+In August 1967 she noticed a small, odd mark on
+
+46
+00:03:01,360 --> 00:03:05,821
+the charts that did not look like anything else.
+
+47
+00:03:06,271 --> 00:03:07,887
+She called it scruff.
+
+48
+00:03:08,737 --> 00:03:10,341
+It kept coming back.
+
+49
+00:03:11,191 --> 00:03:15,007
+When the team recorded it in detail, at the
+
+50
+00:03:15,007 --> 00:03:20,065
+end of November 1967, they saw something nobody expected.
+
+51
+00:03:20,515 --> 00:03:23,087
+A string of sharp pulses, one and a
+
+52
+00:03:23,087 --> 00:03:26,246
+third seconds apart, as regular as a clock.
+
+53
+00:03:27,246 --> 00:03:30,565
+Nothing natural was known to tick like that.
+
+54
+00:03:31,015 --> 00:03:33,736
+Half as a joke, the team labelled
+
+55
+00:03:33,736 --> 00:03:36,128
+it LGM, for little green men.
+
+56
+00:03:37,128 --> 00:03:40,555
+But more of these sources turned up in other parts
+
+57
+00:03:40,555 --> 00:03:43,434
+of the sky, and the answer was not aliens.
+
+58
+00:03:43,884 --> 00:03:45,987
+It was a new kind of star.
+
+59
+00:03:46,837 --> 00:03:48,083
+A pulsar.
+
+60
+00:03:49,233 --> 00:03:52,359
+A pulsar is a neutron star, the crushed
+
+61
+00:03:52,359 --> 00:03:55,886
+core left behind when a giant star explodes.
+
+62
+00:03:56,336 --> 00:03:58,490
+It is only about the size of
+
+63
+00:03:58,490 --> 00:04:01,029
+a city, yet heavier than the Sun.
+
+64
+00:04:01,479 --> 00:04:05,167
+It spins, and it has a powerful magnetic field that
+
+65
+00:04:05,167 --> 00:04:08,566
+shoots out beams of radio waves from its poles.
+
+66
+00:04:09,016 --> 00:04:11,171
+Each time a beam sweeps across
+
+67
+00:04:11,171 --> 00:04:13,040
+the Earth, we see a pulse.
+
+68
+00:04:13,490 --> 00:04:15,832
+The beam is the lighthouse.
+
+69
+00:04:16,682 --> 00:04:18,729
+The spin is the clock.
+
+70
+00:04:19,879 --> 00:04:23,021
+Thousands of pulsars are now known.
+
+71
+00:04:23,871 --> 00:04:26,642
+Most spin in a second or less.
+
+72
+00:04:27,492 --> 00:04:30,575
+Some spin hundreds of times a second.
+
+73
+00:04:31,425 --> 00:04:34,464
+Over the decades, a rule emerged.
+
+74
+00:04:35,314 --> 00:04:38,491
+As a pulsar ages and slows down, it
+
+75
+00:04:38,491 --> 00:04:41,849
+loses the energy to make radio waves.
+
+76
+00:04:42,299 --> 00:04:45,274
+Below a certain line, astronomers call it the
+
+77
+00:04:45,274 --> 00:04:48,645
+death line, the radio lighthouse should switch off.
+
+78
+00:04:49,645 --> 00:04:53,115
+So when something turned up flashing once every 18
+
+79
+00:04:53,115 --> 00:04:56,446
+minutes, the rule book said it should not exist.
+
+80
+00:04:59,246 --> 00:05:04,006
+The first long-period transient was not found by a giant dish.
+
+81
+00:05:04,456 --> 00:05:07,588
+It was found in old data, by a student.
+
+82
+00:05:08,588 --> 00:05:12,046
+In the outback of Western Australia stands
+
+83
+00:05:12,046 --> 00:05:15,257
+the Murchison Widefield Array, the MWA.
+
+84
+00:05:15,707 --> 00:05:19,560
+It looks nothing like a classic radio telescope.
+
+85
+00:05:20,010 --> 00:05:23,907
+It is made of thousands of small, spider-like antennas,
+
+86
+00:05:23,907 --> 00:05:26,670
+laid out across the red earth in tiles.
+
+87
+00:05:27,120 --> 00:05:29,192
+It has no moving parts.
+
+88
+00:05:30,042 --> 00:05:34,250
+Instead, computers combine the signals to look at huge
+
+89
+00:05:34,250 --> 00:05:37,912
+areas of sky at once, at low radio frequencies.
+
+90
+00:05:38,912 --> 00:05:43,074
+Telescopes like this collect enormous amounts of data.
+
+91
+00:05:43,524 --> 00:05:48,395
+Most searches look for objects that are always there, like galaxies,
+
+92
+00:05:48,395 --> 00:05:52,764
+or for flashes lasting thousandths of a second, like pulsars.
+
+93
+00:05:53,214 --> 00:05:56,038
+A source that is bright for one minute and
+
+94
+00:05:56,038 --> 00:05:59,264
+then silent for seventeen falls between the two.
+
+95
+00:05:59,714 --> 00:06:01,657
+It is easy to miss.
+
+96
+00:06:02,807 --> 00:06:08,588
+Tyrone O'Doherty was an Honours student at Curtin University in Perth.
+
+97
+00:06:09,038 --> 00:06:14,560
+Working with the astrophysicist Natasha Hurley-Walker, he developed a new
+
+98
+00:06:14,560 --> 00:06:18,948
+technique to search the MWA's data for things that change.
+
+99
+00:06:19,398 --> 00:06:22,802
+He ran it on archived observations.
+
+100
+00:06:23,952 --> 00:06:27,243
+And something appeared that should not have been there.
+
+101
+00:06:28,243 --> 00:06:35,035
+In observations from early 2018, a source kept appearing and disappearing.
+
+102
+00:06:35,485 --> 00:06:37,986
+It blazed out for between 30 and
+
+103
+00:06:37,986 --> 00:06:40,643
+60 seconds, then faded to nothing.
+
+104
+00:06:41,093 --> 00:06:42,651
+Then it came back.
+
+105
+00:06:43,501 --> 00:06:47,906
+The team measured the gap between pulses with great precision.
+
+106
+00:06:48,356 --> 00:06:51,863
+It was 1,091 seconds.
+
+107
+00:06:52,713 --> 00:06:54,770
+Just over 18 minutes.
+
+108
+00:06:55,920 --> 00:07:01,369
+The paper was published in Nature in January 2022.
+
+109
+00:07:01,819 --> 00:07:04,075
+The name is a mouthful.
+
+110
+00:07:04,925 --> 00:07:07,709
+GLEAM-X is the survey, and the numbers
+
+111
+00:07:07,709 --> 00:07:09,760
+are its position in the sky.
+
+112
+00:07:10,210 --> 00:07:13,573
+Most people just called it the 18-minute signal.
+
+113
+00:07:16,373 --> 00:07:19,611
+The details made it stranger still.
+
+114
+00:07:20,761 --> 00:07:22,962
+The pulses were bright.
+
+115
+00:07:23,812 --> 00:07:27,609
+Bright enough that, for that minute, it was one of the
+
+116
+00:07:27,609 --> 00:07:31,829
+brightest radio sources in the sky as seen by the telescope.
+
+117
+00:07:32,279 --> 00:07:36,149
+The radio waves were highly polarised, meaning they
+
+118
+00:07:36,149 --> 00:07:40,170
+were organised, all vibrating in a similar direction.
+
+119
+00:07:40,620 --> 00:07:45,513
+In nature, that usually points to a strong, ordered magnetic field.
+
+120
+00:07:46,513 --> 00:07:51,094
+Its position put it about 4,000 light years from Earth.
+
+121
+00:07:51,544 --> 00:07:54,775
+In galactic terms, that is our backyard.
+
+122
+00:07:55,625 --> 00:07:58,959
+Team member Gemma Anderson said the object was
+
+123
+00:07:58,959 --> 00:08:02,075
+incredibly bright and smaller than the Sun.
+
+124
+00:08:03,075 --> 00:08:05,316
+Then there was the timing.
+
+125
+00:08:06,166 --> 00:08:10,706
+A source this bright, flashing this regularly, had been
+
+126
+00:08:10,706 --> 00:08:15,163
+caught in observations between January and March 2018.
+
+127
+00:08:15,613 --> 00:08:20,717
+During the observations it appeared and disappeared over a few hours.
+
+128
+00:08:21,167 --> 00:08:24,997
+Hurley-Walker began monitoring it with the MWA, to
+
+129
+00:08:24,997 --> 00:08:27,372
+see if it would switch back on.
+
+130
+00:08:28,372 --> 00:08:29,966
+So what was it?
+
+131
+00:08:30,716 --> 00:08:34,296
+A planet does not make radio pulses like this.
+
+132
+00:08:34,746 --> 00:08:37,037
+A normal star does not.
+
+133
+00:08:37,887 --> 00:08:41,089
+A normal pulsar spins far too fast.
+
+134
+00:08:41,939 --> 00:08:46,894
+Something had to be turning, or repeating, once every 18 minutes,
+
+135
+00:08:46,894 --> 00:08:50,934
+with enough magnetic power to light up the radio sky.
+
+136
+00:08:56,734 --> 00:08:59,395
+The team had two main suspects.
+
+137
+00:09:00,245 --> 00:09:03,061
+Both are kinds of dead stars.
+
+138
+00:09:04,211 --> 00:09:06,726
+The first was a magnetar.
+
+139
+00:09:07,576 --> 00:09:11,087
+A magnetar is a neutron star with a magnetic
+
+140
+00:09:11,087 --> 00:09:14,120
+field so strong it is hard to picture.
+
+141
+00:09:14,570 --> 00:09:17,752
+It is the most magnetic kind of object known.
+
+142
+00:09:18,202 --> 00:09:21,167
+Some magnetars are known to spin slowly,
+
+143
+00:09:21,167 --> 00:09:24,872
+compared with ordinary pulsars, every few seconds.
+
+144
+00:09:25,322 --> 00:09:28,765
+Theorists had predicted that an even slower
+
+145
+00:09:28,765 --> 00:09:32,608
+kind might exist, an ultra-long period magnetar.
+
+146
+00:09:33,058 --> 00:09:37,323
+Hurley-Walker said the observations matched that prediction.
+
+147
+00:09:38,473 --> 00:09:41,633
+The second suspect was a white dwarf.
+
+148
+00:09:42,483 --> 00:09:45,206
+A white dwarf is what is left when a
+
+149
+00:09:45,206 --> 00:09:47,852
+star like our Sun runs out of fuel.
+
+150
+00:09:48,302 --> 00:09:50,202
+It is about the size of the
+
+151
+00:09:50,202 --> 00:09:52,946
+Earth, much bigger than a neutron star.
+
+152
+00:09:53,396 --> 00:09:58,260
+White dwarfs can spin slowly, and some have strong magnetic fields.
+
+153
+00:09:58,710 --> 00:10:02,196
+But at the time, nobody had seen an isolated
+
+154
+00:10:02,196 --> 00:10:06,394
+white dwarf send out regular radio pulses like these.
+
+155
+00:10:07,394 --> 00:10:09,920
+Each idea had a problem.
+
+156
+00:10:10,770 --> 00:10:13,585
+A magnetar spinning every 18 minutes
+
+157
+00:10:13,585 --> 00:10:15,853
+was far below the death line.
+
+158
+00:10:16,303 --> 00:10:18,929
+In theory it should not have enough
+
+159
+00:10:18,929 --> 00:10:21,481
+energy to make radio waves at all.
+
+160
+00:10:21,931 --> 00:10:25,607
+A white dwarf could spin that slowly, but no one knew
+
+161
+00:10:25,607 --> 00:10:30,047
+how one could produce such bright, organised flashes on its own.
+
+162
+00:10:31,047 --> 00:10:35,824
+The paper suggested an ultra-long period magnetar.
+
+163
+00:10:36,674 --> 00:10:38,309
+But it was careful.
+
+164
+00:10:39,159 --> 00:10:42,075
+One object, active for a few months, is
+
+165
+00:10:42,075 --> 00:10:44,318
+not much to build a theory on.
+
+166
+00:10:44,768 --> 00:10:47,929
+What astronomers needed was another one.
+
+167
+00:10:50,879 --> 00:10:53,568
+Whenever a regular signal is found in
+
+168
+00:10:53,568 --> 00:10:56,549
+space, someone asks the obvious question.
+
+169
+00:10:56,999 --> 00:10:59,077
+Could someone be sending it?
+
+170
+00:11:00,077 --> 00:11:02,603
+It is a fair question to ask.
+
+171
+00:11:03,453 --> 00:11:06,982
+And it is worth understanding why the astronomers
+
+172
+00:11:06,982 --> 00:11:09,790
+behind this discovery did not think so.
+
+173
+00:11:10,790 --> 00:11:16,362
+Hurley-Walker wrote about this herself in 2023.
+
+174
+00:11:17,212 --> 00:11:20,067
+She said it is very tempting to reach for
+
+175
+00:11:20,067 --> 00:11:24,316
+extraterrestrial intelligence when you find a new phenomenon.
+
+176
+00:11:24,766 --> 00:11:27,708
+But she also called it a bit of a cop out.
+
+177
+00:11:28,158 --> 00:11:30,185
+Her point was simple.
+
+178
+00:11:31,035 --> 00:11:34,766
+When we cannot yet explain something, inventing aliens
+
+179
+00:11:34,766 --> 00:11:37,668
+to fill the gap does not explain anything.
+
+180
+00:11:38,668 --> 00:11:42,701
+She also pointed back to Jocelyn Bell's pulsar,
+
+181
+00:11:42,701 --> 00:11:45,875
+nicknamed LGM 1 for little green men.
+
+182
+00:11:46,325 --> 00:11:50,653
+Those pulses, she noted, contained no information.
+
+183
+00:11:51,503 --> 00:11:54,692
+Just noise across all frequencies.
+
+184
+00:11:55,542 --> 00:11:58,607
+The same is true of the slow pulses.
+
+185
+00:11:59,057 --> 00:12:01,895
+A message would need structure, something
+
+186
+00:12:01,895 --> 00:12:04,180
+that changes in a deliberate way.
+
+187
+00:12:04,630 --> 00:12:07,715
+These signals spread across a wide range of
+
+188
+00:12:07,715 --> 00:12:11,301
+radio frequencies, the way natural sources do, and
+
+189
+00:12:11,301 --> 00:12:14,243
+they carry no pattern beyond their clock.
+
+190
+00:12:15,243 --> 00:12:18,523
+So the answer to the alien question is this.
+
+191
+00:12:18,973 --> 00:12:21,682
+No one has proven it is not aliens, in
+
+192
+00:12:21,682 --> 00:12:25,247
+the strict sense that you cannot prove a negative.
+
+193
+00:12:25,697 --> 00:12:30,098
+But nothing about these signals looks like a message, and every
+
+194
+00:12:30,098 --> 00:12:34,359
+clue points to a natural object with a strong magnetic field.
+
+195
+00:12:34,809 --> 00:12:38,291
+The real mystery is what kind of natural object.
+
+196
+00:12:41,091 --> 00:12:44,051
+If one existed, there should be others.
+
+197
+00:12:44,901 --> 00:12:47,821
+So Hurley-Walker's team went looking.
+
+198
+00:12:48,971 --> 00:12:55,175
+Between July and September 2022, they used the Murchison Widefield Array
+
+199
+00:12:55,175 --> 00:12:59,829
+to scan the plane of the Milky Way every three nights.
+
+200
+00:13:00,279 --> 00:13:03,219
+They were looking specifically for objects that
+
+201
+00:13:03,219 --> 00:13:05,158
+switch on and off over minutes.
+
+202
+00:13:05,608 --> 00:13:07,400
+It did not take long.
+
+203
+00:13:08,550 --> 00:13:11,225
+A new source appeared in the direction
+
+204
+00:13:11,225 --> 00:13:14,042
+of the constellation Scutum, the Shield.
+
+205
+00:13:14,492 --> 00:13:19,046
+Roughly 15,000 light years away, according to the team.
+
+206
+00:13:19,496 --> 00:13:21,437
+And it was pulsing too.
+
+207
+00:13:22,287 --> 00:13:25,872
+Not every 18 minutes, but every 22.
+
+208
+00:13:27,022 --> 00:13:31,122
+It was named GPM J1839-10, for the
+
+209
+00:13:31,122 --> 00:13:37,151
+Galactic Plane Monitoring survey and its position.
+
+210
+00:13:37,601 --> 00:13:40,912
+Its pulses were longer than the first object's.
+
+211
+00:13:41,362 --> 00:13:44,080
+They lasted up to five minutes.
+
+212
+00:13:44,930 --> 00:13:47,844
+They varied a great deal in brightness, by
+
+213
+00:13:47,844 --> 00:13:50,411
+a factor of about a hundred, and some
+
+214
+00:13:50,411 --> 00:13:53,117
+had an inner flicker of smaller bursts.
+
+215
+00:13:54,117 --> 00:13:57,526
+The team brought in more telescopes to confirm it.
+
+216
+00:13:57,976 --> 00:14:01,869
+CSIRO's radio telescopes in Australia.
+
+217
+00:14:02,719 --> 00:14:05,855
+MeerKAT in South Africa.
+
+218
+00:14:06,705 --> 00:14:12,398
+In X-rays, the European space telescope XMM-Newton looked for a glow.
+
+219
+00:14:12,848 --> 00:14:14,908
+In visible light, they used a
+
+220
+00:14:14,908 --> 00:14:17,891
+ten-metre telescope in the Canary Islands.
+
+221
+00:14:18,341 --> 00:14:22,732
+Something was clearly there, sending out its slow radio heartbeat.
+
+222
+00:14:23,732 --> 00:14:27,448
+But the biggest surprise came when they looked into the past.
+
+223
+00:14:30,248 --> 00:14:33,261
+Radio telescopes keep records.
+
+224
+00:14:34,111 --> 00:14:37,723
+Some of the oldest and longest are from the Very
+
+225
+00:14:37,723 --> 00:14:41,486
+Large Array, the giant dishes on the plains of New
+
+226
+00:14:41,486 --> 00:14:46,152
+Mexico, and from the Giant Metrewave Radio Telescope in India.
+
+227
+00:14:47,152 --> 00:14:49,872
+The team searched them for the new source.
+
+228
+00:14:50,322 --> 00:14:53,976
+In Hurley-Walker's own words, they found pulses from
+
+229
+00:14:53,976 --> 00:14:56,716
+it in data from every year they looked.
+
+230
+00:14:57,166 --> 00:15:02,507
+The oldest was in an observation made in 1988.
+
+231
+00:15:03,507 --> 00:15:05,682
+Think about what that means.
+
+232
+00:15:06,532 --> 00:15:11,686
+Since at least 1988, this object had been flashing every 22
+
+233
+00:15:11,686 --> 00:15:17,278
+minutes, and the pulses had been sitting in the archive, unseen.
+
+234
+00:15:17,728 --> 00:15:20,961
+Hurley-Walker said it had stayed hidden
+
+235
+00:15:20,961 --> 00:15:23,034
+in the data for 33 years.
+
+236
+00:15:24,034 --> 00:15:27,789
+This was a serious problem for the magnetar idea.
+
+237
+00:15:28,239 --> 00:15:31,651
+Magnetars are violent and changeable.
+
+238
+00:15:32,501 --> 00:15:37,616
+Their activity was expected to last months or years, not decades.
+
+239
+00:15:38,066 --> 00:15:41,204
+And the source was spinning far too slowly.
+
+240
+00:15:41,654 --> 00:15:44,998
+It sat below the death line, where, according to
+
+241
+00:15:44,998 --> 00:15:48,412
+the standard theory, a neutron star should not be
+
+242
+00:15:48,412 --> 00:15:50,641
+able to make radio waves at all.
+
+243
+00:15:51,641 --> 00:15:55,273
+The timing was also incredibly steady.
+
+244
+00:15:56,123 --> 00:16:00,039
+Over the years, the period barely changed at all, to
+
+245
+00:16:00,039 --> 00:16:04,031
+a precision the Nature paper called at the very limit
+
+246
+00:16:04,031 --> 00:16:07,721
+of any classical model for a lonely neutron star.
+
+247
+00:16:08,171 --> 00:16:11,446
+Whatever was ticking, it was a very good clock.
+
+248
+00:16:11,896 --> 00:16:17,669
+The paper, published in July 2023, carried a plain title.
+
+249
+00:16:18,119 --> 00:16:22,426
+A long-period radio transient active for three decades.
+
+250
+00:16:23,426 --> 00:16:26,076
+The team said it might be an ultra-long
+
+251
+00:16:26,076 --> 00:16:29,541
+period magnetar, or something even more phenomenal.
+
+252
+00:16:29,991 --> 00:16:33,550
+The mystery was no longer one strange object.
+
+253
+00:16:34,000 --> 00:16:35,441
+It was a class.
+
+254
+00:16:38,391 --> 00:16:41,297
+Once astronomers knew what to look for, more
+
+255
+00:16:41,297 --> 00:16:43,873
+turned up, each one a little different.
+
+256
+00:16:44,873 --> 00:16:49,278
+In June 2024, a team led by Manisha Caleb at
+
+257
+00:16:49,278 --> 00:16:55,485
+the University of Sydney reported an object about 16,000 light
+
+258
+00:16:55,485 --> 00:16:59,390
+years away with a period of 54 minutes.
+
+259
+00:16:59,840 --> 00:17:03,404
+They found it by chance, while watching a source of
+
+260
+00:17:03,404 --> 00:17:06,618
+gamma rays and looking for a fast radio burst.
+
+261
+00:17:07,068 --> 00:17:10,140
+It was slowly flashing in the data.
+
+262
+00:17:11,290 --> 00:17:13,137
+This one had a twist.
+
+263
+00:17:13,987 --> 00:17:18,014
+It had three distinct ways of shining, three emission states.
+
+264
+00:17:18,464 --> 00:17:20,721
+Sometimes bright pulses.
+
+265
+00:17:21,571 --> 00:17:24,417
+Sometimes weaker, different pulses.
+
+266
+00:17:25,267 --> 00:17:27,066
+Sometimes nothing.
+
+267
+00:17:27,916 --> 00:17:31,509
+Caleb said what was intriguing was how the object
+
+268
+00:17:31,509 --> 00:17:36,056
+displayed these three states, each entirely unlike the others.
+
+269
+00:17:36,506 --> 00:17:39,293
+The team believed it was a neutron star,
+
+270
+00:17:39,293 --> 00:17:41,732
+but they could not rule out a white
+
+271
+00:17:41,732 --> 00:17:44,937
+dwarf with an extremely strong magnetic field.
+
+272
+00:17:45,937 --> 00:17:52,219
+That same year, Hurley-Walker's team reported an even slower
+
+273
+00:17:52,219 --> 00:17:57,455
+one, GLEAM-X J0704-37, with a period of 2.9 hours.
+
+274
+00:17:57,905 --> 00:17:59,633
+At the time it was the
+
+275
+00:17:59,633 --> 00:18:02,617
+longest radio pulse period ever found.
+
+276
+00:18:03,067 --> 00:18:05,088
+And it came with a clue.
+
+277
+00:18:06,238 --> 00:18:08,210
+At its position, there was a
+
+278
+00:18:08,210 --> 00:18:10,816
+faint star visible in ordinary light.
+
+279
+00:18:11,266 --> 00:18:14,094
+A cool red dwarf, a small, dim star
+
+280
+00:18:14,094 --> 00:18:17,004
+of the commonest kind in the galaxy.
+
+281
+00:18:17,454 --> 00:18:20,725
+The team argued that its location, far from
+
+282
+00:18:20,725 --> 00:18:23,767
+the crowded plane of the galaxy, and its
+
+283
+00:18:23,767 --> 00:18:27,190
+red dwarf companion made a magnetar unlikely.
+
+284
+00:18:27,640 --> 00:18:30,204
+They favoured a different picture.
+
+285
+00:18:31,054 --> 00:18:34,707
+A white dwarf and a red dwarf, orbiting together.
+
+286
+00:18:35,707 --> 00:18:39,112
+For the first time, the slow signals were being
+
+287
+00:18:39,112 --> 00:18:41,502
+tied to a pair of stars, not one.
+
+288
+00:18:44,302 --> 00:18:46,760
+The next step came from Europe.
+
+289
+00:18:47,610 --> 00:18:51,607
+LOFAR, the Low Frequency Array, is a network of radio
+
+290
+00:18:51,607 --> 00:18:57,039
+antennas centred in the Netherlands, with stations across the continent.
+
+291
+00:18:58,039 --> 00:19:03,265
+Iris de Ruiter, then at the University of Amsterdam, searched
+
+292
+00:19:03,265 --> 00:19:08,319
+LOFAR data and found another slow source, about 1,600 light
+
+293
+00:19:08,319 --> 00:19:12,003
+years away, in the direction of Ursa Major.
+
+294
+00:19:12,453 --> 00:19:17,286
+Its pulses came roughly every 125 minutes.
+
+295
+00:19:18,436 --> 00:19:21,680
+Follow-up with optical telescopes in Arizona
+
+296
+00:19:21,680 --> 00:19:24,187
+and Texas revealed what was there.
+
+297
+00:19:24,637 --> 00:19:25,933
+Two stars.
+
+298
+00:19:26,783 --> 00:19:29,014
+A white dwarf and a red dwarf,
+
+299
+00:19:29,014 --> 00:19:31,990
+orbiting their shared centre of gravity.
+
+300
+00:19:32,440 --> 00:19:36,232
+And the orbit took 125 minutes.
+
+301
+00:19:37,082 --> 00:19:40,026
+The radio pulses matched the orbit.
+
+302
+00:19:41,176 --> 00:19:45,110
+The paper, published in Nature Astronomy in
+
+303
+00:19:45,110 --> 00:19:48,037
+March 2025, was a turning point.
+
+304
+00:19:48,487 --> 00:19:52,014
+Kaustubh Rajwade of Oxford, who led the work with
+
+305
+00:19:52,014 --> 00:19:55,756
+de Ruiter, said it showed that compact objects other
+
+306
+00:19:55,756 --> 00:19:59,570
+than neutron stars can produce bright radio emission.
+
+307
+00:20:00,570 --> 00:20:03,334
+The idea is something like this.
+
+308
+00:20:04,184 --> 00:20:07,550
+The white dwarf has a strong magnetic field.
+
+309
+00:20:08,000 --> 00:20:11,261
+The red dwarf is close by, giving off a wind of
+
+310
+00:20:11,261 --> 00:20:15,840
+charged particles, and the two interact as they circle each other.
+
+311
+00:20:16,290 --> 00:20:18,943
+Once per orbit, from where we sit,
+
+312
+00:20:18,943 --> 00:20:21,283
+we see a burst of radio waves.
+
+313
+00:20:21,733 --> 00:20:24,771
+The clock is not a single spinning star.
+
+314
+00:20:25,221 --> 00:20:27,856
+It is two stars in a dance.
+
+315
+00:20:29,006 --> 00:20:31,592
+But would that explain all of them?
+
+316
+00:20:32,342 --> 00:20:35,526
+The 18-minute signal and the 22-minute
+
+317
+00:20:35,526 --> 00:20:38,878
+signal had no confirmed companion stars.
+
+318
+00:20:39,328 --> 00:20:42,768
+And a fresh discovery seemed to point the other way.
+
+319
+00:20:45,568 --> 00:20:51,536
+In December 2023, Australia's ASKAP telescope, a field of dishes in
+
+320
+00:20:51,536 --> 00:20:56,970
+Western Australia, caught a new transient in its VAST survey.
+
+321
+00:20:57,420 --> 00:21:02,479
+It was named ASKAP J1832-0911, and
+
+322
+00:21:02,479 --> 00:21:07,241
+its period was about 44 minutes.
+
+323
+00:21:07,691 --> 00:21:14,317
+In early 2024 its radio pulses became extraordinarily bright.
+
+324
+00:21:15,317 --> 00:21:21,270
+Ziteng Wang of Curtin University and the astrophysicist Nanda Rea led
+
+325
+00:21:21,270 --> 00:21:26,360
+a team that pointed NASA's Chandra X-ray Observatory at it.
+
+326
+00:21:26,810 --> 00:21:31,803
+In February 2024, Chandra saw X-rays coming from it,
+
+327
+00:21:31,803 --> 00:21:36,412
+rising and falling on the same 44-minute rhythm.
+
+328
+00:21:36,862 --> 00:21:40,530
+For the first time, a long-period transient was
+
+329
+00:21:40,530 --> 00:21:43,651
+seen pulsing in X-rays as well as radio.
+
+330
+00:21:44,651 --> 00:21:48,081
+By August 2024 the radio signal had faded
+
+331
+00:21:48,081 --> 00:21:52,014
+to roughly a thousandth of its peak brightness,
+
+332
+00:21:52,014 --> 00:21:56,198
+and the X-rays had vanished below Chandra's limit.
+
+333
+00:21:56,648 --> 00:22:01,221
+The object, about 15,000 light years away, also lies in the
+
+334
+00:22:01,221 --> 00:22:05,950
+same direction as the remains of an old exploded star, though
+
+335
+00:22:05,950 --> 00:22:09,671
+the team argued the two are probably not linked.
+
+336
+00:22:10,121 --> 00:22:12,901
+A separate team in China, using a new
+
+337
+00:22:12,901 --> 00:22:16,884
+radio telescope, independently found the same object.
+
+338
+00:22:17,884 --> 00:22:19,200
+What could it be?
+
+339
+00:22:19,950 --> 00:22:24,056
+The team found it unlikely to be an ordinary pulsar.
+
+340
+00:22:24,506 --> 00:22:27,707
+An old magnetar might fit some of the facts, but
+
+341
+00:22:27,707 --> 00:22:31,643
+would struggle to explain the bright, changing radio light.
+
+342
+00:22:32,093 --> 00:22:34,830
+A lone white dwarf did not fit.
+
+343
+00:22:35,680 --> 00:22:38,577
+A white dwarf with a companion might, but
+
+344
+00:22:38,577 --> 00:22:41,897
+it would need the strongest magnetic field ever
+
+345
+00:22:41,897 --> 00:22:44,582
+known for a white dwarf in our galaxy.
+
+346
+00:22:45,582 --> 00:22:47,877
+Rea summed it up honestly.
+
+347
+00:22:48,727 --> 00:22:51,824
+So far nothing exactly matches up, she said,
+
+348
+00:22:51,824 --> 00:22:54,570
+but some ideas work better than others.
+
+349
+00:22:55,020 --> 00:23:00,138
+The paper was published in Nature in May 2025.
+
+350
+00:23:02,938 --> 00:23:07,791
+Then came 2026, and the pieces began to fit.
+
+351
+00:23:08,791 --> 00:23:18,363
+In March 2026, astronomers reported another source found with ASKAP,
+
+352
+00:23:18,363 --> 00:23:25,684
+ASKAP J1424-6126, with a period of about 36 minutes.
+
+353
+00:23:26,134 --> 00:23:29,894
+It pulsed for about eight days, then seemed to switch off.
+
+354
+00:23:30,344 --> 00:23:34,956
+The team suggested these objects may be active only in bursts,
+
+355
+00:23:34,956 --> 00:23:38,675
+which would explain why they are so hard to catch.
+
+356
+00:23:39,675 --> 00:23:44,404
+In June 2026 came the clearest case yet.
+
+357
+00:23:44,854 --> 00:23:50,274
+A team led by Kovi Rose, a PhD student at
+
+358
+00:23:50,274 --> 00:23:59,925
+the University of Sydney, described ASKAP J1745-5051 in Nature Astronomy.
+
+359
+00:24:00,375 --> 00:24:05,825
+Its radio and X-ray bursts arrived about every 1.4 hours.
+
+360
+00:24:06,275 --> 00:24:11,229
+Using telescopes in Australia, South Africa and Chile, and two X-ray
+
+361
+00:24:11,229 --> 00:24:15,600
+observatories in space, they could see what was making them.
+
+362
+00:24:16,600 --> 00:24:21,277
+A white dwarf was pulling material off a red dwarf companion.
+
+363
+00:24:21,727 --> 00:24:26,155
+Astronomers call this kind of system a cataclysmic variable.
+
+364
+00:24:26,605 --> 00:24:29,725
+The stars were locked in a very tight orbit,
+
+365
+00:24:29,725 --> 00:24:32,846
+and gas from one was falling onto the other.
+
+366
+00:24:33,846 --> 00:24:37,250
+Rose said the system was acting like a stellar
+
+367
+00:24:37,250 --> 00:24:40,433
+Rosetta stone, a key to reading the others.
+
+368
+00:24:40,883 --> 00:24:44,428
+Her colleague Tara Murphy said it was the first one
+
+369
+00:24:44,428 --> 00:24:48,252
+where they could clearly see both stars and the process
+
+370
+00:24:48,252 --> 00:24:50,894
+of one feeding on the other in action.
+
+371
+00:24:51,344 --> 00:24:54,912
+Rose also put the whole field in perspective.
+
+372
+00:24:55,362 --> 00:24:58,012
+Only about a dozen had been found, she
+
+373
+00:24:58,012 --> 00:25:00,871
+said, and their origins had been unclear.
+
+374
+00:25:06,671 --> 00:25:10,960
+In November 2026 came another surprise, from the
+
+375
+00:25:10,960 --> 00:25:14,802
+same team that found the first two signals.
+
+376
+00:25:15,802 --> 00:25:22,814
+Samuel McSweeney, formerly of Curtin University and now at the
+
+377
+00:25:22,814 --> 00:25:28,583
+SKA Observatory, led a study of a source called GPM
+
+378
+00:25:28,583 --> 00:25:34,804
+J0715-1141, found in the MWA's survey of the Milky Way.
+
+379
+00:25:35,254 --> 00:25:38,720
+More than 5,000 light years away, it contains
+
+380
+00:25:38,720 --> 00:25:42,186
+a white dwarf that spins every eight minutes.
+
+381
+00:25:42,636 --> 00:25:45,968
+Its companion is not a red dwarf.
+
+382
+00:25:46,818 --> 00:25:50,472
+It is a G-type star, a star much like our Sun.
+
+383
+00:25:51,472 --> 00:25:56,747
+It was the first long-period transient found with a Sun-like companion.
+
+384
+00:25:57,197 --> 00:26:00,459
+The team analysed more than a hundred hours of
+
+385
+00:26:00,459 --> 00:26:04,076
+radio data, and for the first time, McSweeney said,
+
+386
+00:26:04,076 --> 00:26:07,267
+the pulses were clear enough to see the white
+
+387
+00:26:07,267 --> 00:26:10,458
+dwarf moving in its orbit around its partner.
+
+388
+00:26:10,908 --> 00:26:15,539
+The Keck Observatory in Hawaii confirmed the companion star.
+
+389
+00:26:16,539 --> 00:26:21,114
+Hurley-Walker said it was amazing that radio waves could
+
+390
+00:26:21,114 --> 00:26:24,383
+reveal the storms on a star so far away.
+
+391
+00:26:24,833 --> 00:26:27,840
+The radio pulses were not only a clock.
+
+392
+00:26:28,290 --> 00:26:32,389
+They were a probe of the companion's own magnetic weather.
+
+393
+00:26:35,189 --> 00:26:38,385
+Which brings us back to the two that started it all.
+
+394
+00:26:38,835 --> 00:26:43,013
+The 18-minute signal and the 22-minute signal.
+
+395
+00:26:43,863 --> 00:26:46,801
+Neither had a confirmed companion.
+
+396
+00:26:47,651 --> 00:26:50,779
+So were they lonely magnetars after all, or
+
+397
+00:26:50,779 --> 00:26:53,544
+white dwarf pairs we had not yet seen?
+
+398
+00:26:54,544 --> 00:26:58,923
+For the 22-minute source, a 2025 study led by
+
+399
+00:26:58,923 --> 00:27:04,567
+Csanad Horvath at Curtin, with Rea and Hurley-Walker, went
+
+400
+00:27:04,567 --> 00:27:07,972
+back over 36 years of radio timing.
+
+401
+00:27:08,422 --> 00:27:10,676
+They proposed that it, too, is
+
+402
+00:27:10,676 --> 00:27:12,629
+a white dwarf in a binary.
+
+403
+00:27:13,079 --> 00:27:16,750
+In their model, radio pulses fire when the white
+
+404
+00:27:16,750 --> 00:27:21,185
+dwarf's magnetic axis sweeps through its companion's wind.
+
+405
+00:27:21,635 --> 00:27:24,529
+And from the timing alone, they inferred an
+
+406
+00:27:24,529 --> 00:27:27,557
+orbit of about eight and three quarter hours.
+
+407
+00:27:28,557 --> 00:27:32,455
+Then optical astronomers led by Ingrid Pelisoli of
+
+408
+00:27:32,455 --> 00:27:36,665
+the University of Warwick searched for that companion.
+
+409
+00:27:37,115 --> 00:27:39,962
+They found only a very faint possible
+
+410
+00:27:39,962 --> 00:27:43,270
+source, consistent with a small, cool star.
+
+411
+00:27:43,720 --> 00:27:45,802
+There is about a seven percent
+
+412
+00:27:45,802 --> 00:27:48,023
+chance it is a chance alignment.
+
+413
+00:27:48,473 --> 00:27:50,797
+They found no white dwarf, but could
+
+414
+00:27:50,797 --> 00:27:52,991
+not rule one out at that distance.
+
+415
+00:27:53,441 --> 00:27:57,740
+They called the binary picture encouraging, but not confirmed.
+
+416
+00:27:58,740 --> 00:28:03,632
+In December 2026, Pelisoli and Hurley-Walker posted
+
+417
+00:28:03,632 --> 00:28:06,127
+a paper with a bold title.
+
+418
+00:28:06,577 --> 00:28:11,290
+Could all long-period radio transients be white dwarf binaries?
+
+419
+00:28:12,040 --> 00:28:16,454
+They counted 19 published long-period transients.
+
+420
+00:28:17,304 --> 00:28:21,561
+Four have confirmed white dwarf binary counterparts.
+
+421
+00:28:22,411 --> 00:28:26,097
+For the rest, they argued, neither X-ray nor optical
+
+422
+00:28:26,097 --> 00:28:28,861
+limits can rule out a white dwarf pair.
+
+423
+00:28:29,311 --> 00:28:33,132
+Their framework fits every known case except one, an
+
+424
+00:28:33,132 --> 00:28:37,907
+object whose possible fourteen-and-a-half-day cycle does not fit.
+
+425
+00:28:38,357 --> 00:28:42,002
+And they stress that its period is still uncertain.
+
+426
+00:28:43,002 --> 00:28:45,398
+That is not the same as proof.
+
+427
+00:28:46,248 --> 00:28:49,454
+It is a hypothesis, and a testable one.
+
+428
+00:28:49,904 --> 00:28:53,698
+If it is right, deeper images should reveal the hidden
+
+429
+00:28:53,698 --> 00:28:57,914
+companions, and the timing of the pulses should show orbits.
+
+430
+00:28:58,364 --> 00:29:00,806
+If it is wrong, one lonely magnetar
+
+431
+00:29:00,806 --> 00:29:02,690
+will be enough to break it.
+
+432
+00:29:05,490 --> 00:29:08,372
+So, after four years, what can we really
+
+433
+00:29:08,372 --> 00:29:11,686
+say about the 18-minute signal and its family?
+
+434
+00:29:12,686 --> 00:29:14,157
+What is proven.
+
+435
+00:29:15,007 --> 00:29:19,456
+The signals are real, natural and inside the Milky Way.
+
+436
+00:29:19,906 --> 00:29:22,655
+They repeat on periods from minutes to
+
+437
+00:29:22,655 --> 00:29:25,550
+hours, far slower than ordinary pulsars.
+
+438
+00:29:26,000 --> 00:29:29,784
+At least one has been active for more than three decades.
+
+439
+00:29:30,234 --> 00:29:35,720
+Four are confirmed white dwarf pairs in the December 2026 count,
+
+440
+00:29:35,720 --> 00:29:40,606
+and the Sun-like pair reported in November makes a fifth.
+
+441
+00:29:41,056 --> 00:29:47,907
+One, ASKAP J1832, also flashes in X-rays.
+
+442
+00:29:48,757 --> 00:29:51,957
+None carries anything like a message.
+
+443
+00:29:53,107 --> 00:29:54,811
+What is not proven.
+
+444
+00:29:55,661 --> 00:29:59,133
+The first two signals, the 18-minute and the
+
+445
+00:29:59,133 --> 00:30:03,709
+22-minute sources, still have no confirmed companion star.
+
+446
+00:30:04,159 --> 00:30:08,496
+Whether every long-period transient is a white dwarf pair, or
+
+447
+00:30:08,496 --> 00:30:12,548
+whether some are slow magnetars after all, is still open.
+
+448
+00:30:12,998 --> 00:30:16,921
+And exactly how a white dwarf and its partner produce
+
+449
+00:30:16,921 --> 00:30:21,585
+such bright, organised radio flashes is still being worked out.
+
+450
+00:30:24,385 --> 00:30:28,286
+A field of wires in Cambridge, and a mark called scruff.
+
+451
+00:30:28,736 --> 00:30:32,665
+A student searching old data in Western Australia.
+
+452
+00:30:33,115 --> 00:30:35,439
+A pulse every 18 minutes, in a
+
+453
+00:30:35,439 --> 00:30:38,228
+place the rule book said was silent.
+
+454
+00:30:38,678 --> 00:30:43,728
+A second one, hiding in archives since 1988.
+
+455
+00:30:44,178 --> 00:30:46,015
+And, one by one, the quiet
+
+456
+00:30:46,015 --> 00:30:48,417
+partners stepping out of the dark.
+
+457
+00:30:51,217 --> 00:30:53,513
+My own verdict is this.
+
+458
+00:30:54,363 --> 00:30:57,252
+The 18-minute signal is not a message,
+
+459
+00:30:57,252 --> 00:30:59,534
+and it was never likely to be.
+
+460
+00:30:59,984 --> 00:31:03,395
+It is something natural that our theories did not
+
+461
+00:31:03,395 --> 00:31:06,806
+predict, which is exactly what makes it exciting.
+
+462
+00:31:07,256 --> 00:31:10,639
+I think the evidence of 2025
+
+463
+00:31:10,639 --> 00:31:14,505
+and 2026 has tipped the balance.
+
+464
+00:31:14,955 --> 00:31:19,757
+Most, and probably all, of these slow lighthouses are white dwarfs
+
+465
+00:31:19,757 --> 00:31:24,631
+locked in tight orbits with a companion star, their magnetic fields
+
+466
+00:31:24,631 --> 00:31:29,215
+and their partners' winds working together to make the flashes.
+
+467
+00:31:29,665 --> 00:31:33,360
+But the first two are still unconfirmed, and I would
+
+468
+00:31:33,360 --> 00:31:36,487
+not be surprised if one of them turns out to
+
+469
+00:31:36,487 --> 00:31:40,466
+be something stranger still, a true ultra-slow magnetar.
+
+470
+00:31:40,916 --> 00:31:44,981
+Like the pulsar in 1967, a mystery that started
+
+471
+00:31:44,981 --> 00:31:48,267
+with a strange mark on a chart may end
+
+472
+00:31:48,267 --> 00:31:52,505
+up teaching us something new about how stars die.
+
+473
+00:31:53,505 --> 00:31:54,759
+What do you think?
+
+474
+00:31:55,509 --> 00:31:58,813
+Are the slow signals all white dwarf pairs, or
+
+475
+00:31:58,813 --> 00:32:02,476
+is there a lonely magnetar still hiding among them?
+
+476
+00:32:03,226 --> 00:32:05,972
+And would you have guessed aliens when you
+
+477
+00:32:05,972 --> 00:32:08,783
+first heard about a pulse every 18 minutes?
+
+478
+00:32:09,533 --> 00:32:11,382
+Tell me in the comments.
+
+479
+00:32:14,332 --> 00:32:18,748
+If you want the next case, subscribe and turn on notifications.
+
+480
+00:32:19,198 --> 00:32:22,659
+A new file opens on this channel every day.
+
+481
+00:32:23,109 --> 00:32:26,016
+Until then, keep a lantern burning.
+
+482
+00:32:26,866 --> 00:32:29,924
+This has been The Lantern Files.

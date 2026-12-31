@@ -1,0 +1,47 @@
+Three times an hour, something about 4,000 light years away became one of the brightest radio sources in the sky, for about a minute. Then it went dark. Then it did it again. The student who found it was searching old data. Nothing known in the sky behaves like that, and the physics said it should not even be possible. Then a second one turned up, and it had been blinking, unnoticed, since 1988. This is the story of the 18-minute signal, the strange family it belongs to, and the 2026 discoveries that may finally explain them.
+
+Chapters:
+0:00 Intro
+2:08 A Lighthouse in Cambridge
+4:57 The Student and the Archive
+7:14 Three Times an Hour
+8:54 What Spins That Slowly?
+10:49 Is It Aliens?
+12:39 Hunting for More
+14:28 Thirty-Three Years in the Archives
+16:36 A Growing Family
+18:42 Two Stars in a Dance
+20:43 The Signal That Shines in X-Rays
+23:01 The Rosetta Stone
+25:04 A Dead Star and a Sun
+26:33 Could They All Be White Dwarfs?
+29:03 What We Know
+
+Sources and further reading:
+- N. Hurley-Walker, X. Zhang, A. Bahramian et al. (2022). A radio transient with unusually slow periodic emission. Nature 601, 526-530 (GLEAM-X J162759.5-523504.3; period 1,091.169 s; MWA).
+- Curtin University media release (Jan 2022). Mysterious object unlike anything astronomers have seen before (T. O'Doherty; N. Hurley-Walker; G. Anderson). CSIRO ATNF (28 Jan 2022).
+- N. Hurley-Walker, N. Rea, S. J. McSweeney et al. (2023). A long-period radio transient active for three decades. Nature 619, 487-490 (GPM J1839-10).
+- Curtin University media release (20 July 2023). Hiding in plain sight, astronomers find new type of stellar object. CSIRO ATNF (20 Mar 2025).
+- N. Hurley-Walker (20 July 2023). Republished from The Conversation in Singularity Hub: a mysterious radio signal blinking every 22 minutes for over 30 years.
+- University of Cambridge, Journeys of Discovery: Pulsars (J. Bell Burnell, 1967). Smithsonian Magazine (2017). Fifty years ago, a grad student's discovery changed the course of astrophysics.
+- M. Caleb et al. (5 June 2024). An emission-state-switching radio transient with a 54-minute period. Nature Astronomy. University of Oxford, Department of Physics news.
+- N. Hurley-Walker et al. (2024). A 2.9-hour periodic radio transient with an optical counterpart (GLEAM-X J0704-37), arXiv:2408.15757.
+- I. de Ruiter et al. (12 Mar 2025). Sporadic radio pulses from a white dwarf binary at the orbital period. Nature Astronomy (ILT J1101+5521). University of Oxford, Department of Physics news.
+- Z. Wang, N. Rea et al. (2025). Detection of X-ray emission from a bright long-period radio transient (ASKAP J1832-0911), Nature; arXiv:2411.16606. NASA Chandra X-ray Center press release (28 May 2025).
+- C. Horvath, N. Rea, N. Hurley-Walker et al. (2025). A binary model of long period radio transients and white dwarf pulsars, arXiv:2507.15352. I. Pelisoli et al. (2025). Constraints on an optical counterpart for GPM J1839-10, arXiv:2509.20438.
+- D. Pritchard et al. (2026). Discovery of a 36-minute long-period transient ASKAP J142431.2-612611, arXiv:2603.07857. CSIRO ATNF daily picture (13 Mar 2026).
+- K. Rose, T. Murphy et al. (2026). ASKAP J1745-5051, Nature Astronomy. ScienceDaily (2 June 2026). A stellar Rosetta stone reveals the source of mysterious cosmic signals.
+- S. McSweeney, N. Hurley-Walker et al. (2026). A long-period transient with a Sun-like companion. Nature Astronomy (GPM J071507-114153). ScienceDaily (15 Nov 2026).
+- I. Pelisoli and N. Hurley-Walker (Dec 2026). Could all long-period radio transients be white dwarf binaries? arXiv:2612.04510.
+- Images: NASA/JPL-Caltech (PIA26274, PIA21085, PIA21473); Carol M. Highsmith, Library of Congress (Green Bank, West Virginia).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Image: NASA/JPL-Caltech, PIA21085
+- Image: NASA/JPL-Caltech, PIA26274
+- Photo: Carol M. Highsmith, Library of Congress
+- Image: NASA/JPL-Caltech, PIA21473
+- Thumbnail: artist's concept of a magnetar, a neutron star with an extreme magnetic field, losing material into space (made for NASA's NICER and NuSTAR study of SGR 1935+2154). Image: NASA/JPL-Caltech (public domain), NASA image PIA26274.
+
+#18MinuteSignal #LongPeriodRadioTransient #GleamXJ162759 #GpmJ183910
