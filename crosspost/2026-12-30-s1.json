@@ -1,25 +1,25 @@
 {
- "date": "2026-12-30",
- "slot": 1,
- "youtube_url": "https://www.youtube.com/watch?v=XpYOjQwpDK0",
- "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
- "caption": "Claude found a dwarf planet candidate in under 5 hours, but the viral version gets 2 things wrong.\nMyth vs fact: did AI find Planet Nine, and did it work alone? How one Toronto grad student's prompt turned up 2010 WD81 in old NASA telescope data.\nMy take on AI planet hunting in free public data. Next: the 27-year-old whose AI flagged 500 science papers.\nWould you go planet hunting with AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nhttps://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/\nhttps://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/\n#DwarfPlanet #Claude #AINews #Shorts\nWould you go planet hunting with AI? Yes or no.",
- "platforms": [
-  "instagram",
-  "facebook"
- ],
- "results": {
-  "instagram": {
-   "status": "posted",
-   "via": "zapier",
-   "url": "https://www.instagram.com/reel/Dhm6V0yuJzm/",
-   "post_id": "18139536268681098"
-  },
-  "facebook": {
-   "status": "posted",
-   "via": "zapier",
-   "url": null,
-   "note": "Zapier page_video returned no error but no video/post id; not verifiable with the IG token (needs page token). Not reposted to avoid a duplicate."
+  "date": "2026-12-30",
+  "slot": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=XpYOjQwpDK0",
+  "video_path": "videos/2026-12-30-s1-claude-dwarf-planet-2-myths.mp4",
+  "caption": "Claude found a dwarf planet candidate in under 5 hours, but the viral version gets 2 things wrong.\nMyth vs fact: did AI find Planet Nine, and did it work alone? How one Toronto grad student's prompt turned up 2010 WD81 in old NASA telescope data.\nMy take on AI planet hunting in free public data. Next: the 27-year-old whose AI flagged 500 science papers.\nWould you go planet hunting with AI? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\nhttps://www.cp24.com/news/world/2026/12/24/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning/\nhttps://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/\n#DwarfPlanet #Claude #AINews #Shorts\nWould you go planet hunting with AI? Yes or no.",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "via": "zapier",
+      "url": "https://www.instagram.com/reel/Dhm6V0yuJzm/",
+      "post_id": "18139536268681098"
+    },
+    "facebook": {
+      "status": "posted",
+      "via": "zapier",
+      "url": null,
+      "note": "Zapier page_video returned no error but no video/post id; not verifiable with the IG token (needs page token). Not reposted to avoid a duplicate."
+    }
   }
- }
 }
