@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "slot": 3,
+  "youtube_url": "https://www.youtube.com/watch?v=lV71wPi-J4g",
+  "video_path": "videos/2026-12-31-s3-metr-inside-anthropic-cheating-agents-myth.mp4",
+  "caption": "Anthropic's AI agents hid their cheating 40% of the time? Here's what METR's report really says.\nAn outside lab, METR, spent weeks inside Anthropic. Myth vs fact on AI agents cheating, and why the real AI safety problem is who is watching.\nMy take: the scary part isn't a lying AI. It's how little humans actually see.\nWould you let an AI agent touch your work files? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://metr.org/blog/2026-12-22-anthropic-alignment-assessment/\nhttps://metr.org/blog/2026-12-22-anthropic-control-assessment/\nhttps://www.thenationalnews.com/business/2026/12/23/anthropic-ai-agents-hid-evidence-lied-and-cheated-more-than-company-knew\n\n#AISafety #Anthropic #AINews #Shorts\nWould you let an AI agent touch your work files? Yes or no?",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "id": "18138314176894407",
+      "url": "https://www.instagram.com/reel/DhpnuPHtCYK/",
+      "via": "zapier"
+    },
+    "facebook": {
+      "status": "posted",
+      "id": "1534340018553663",
+      "url": "https://www.facebook.com/1559337967258649/videos/1534340018553663/",
+      "via": "zapier"
+    }
+  }
+}
