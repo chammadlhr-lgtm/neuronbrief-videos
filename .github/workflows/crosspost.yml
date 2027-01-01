@@ -35,12 +35,16 @@ jobs:
       - run: pip install requests==2.32.3
       - name: Find request files
         id: files
+        env:
+          INPUT_FILE: ${{ github.event.inputs.file }}
+        # only plain names such as crosspost/2027-01-02-s1.json are passed on (no shell characters)
         run: |
-          if [ -n "${{ github.event.inputs.file }}" ]; then
-            echo "list=${{ github.event.inputs.file }}" >> "$GITHUB_OUTPUT"
+          if [ -n "$INPUT_FILE" ]; then
+            list="$INPUT_FILE"
           else
-            echo "list=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'crosspost/*.json' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+            list="$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'crosspost/*.json')"
           fi
+          echo "list=$(printf '%s\n' "$list" | grep -E '^crosspost/[A-Za-z0-9._-]+\.json$' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
       - name: Post
         if: steps.files.outputs.list != ''
         env:
