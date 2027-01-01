@@ -1,0 +1,2007 @@
+1
+00:00:00,000 --> 00:00:03,866
+Imagine you are a student, finishing a summer research project.
+
+2
+00:00:04,316 --> 00:00:06,515
+You have spent months sifting through
+
+3
+00:00:06,515 --> 00:00:08,773
+old recordings from a radio telescope.
+
+4
+00:00:09,223 --> 00:00:12,170
+Millions of blips, almost all of them made by us.
+
+5
+00:00:12,620 --> 00:00:16,110
+Phones, satellites, aircraft, the hum of our own machines.
+
+6
+00:00:17,110 --> 00:00:19,381
+Then one blip refuses to go away.
+
+7
+00:00:20,531 --> 00:00:22,912
+It is a single, pure radio tone.
+
+8
+00:00:23,762 --> 00:00:25,638
+It shows up when the telescope points
+
+9
+00:00:25,638 --> 00:00:27,210
+at the nearest star to the Sun.
+
+10
+00:00:27,660 --> 00:00:30,405
+It disappears when the telescope looks somewhere else.
+
+11
+00:00:30,855 --> 00:00:33,336
+It comes back when the telescope returns.
+
+12
+00:00:34,186 --> 00:00:37,231
+And its pitch is slowly sliding, the way a signal
+
+13
+00:00:37,231 --> 00:00:40,277
+from a transmitter on a moving world might slide.
+
+14
+00:00:41,277 --> 00:00:44,681
+The computer program built to throw out human interference
+
+15
+00:00:44,681 --> 00:00:47,205
+had looked at this tone and let it through.
+
+16
+00:00:47,655 --> 00:00:49,877
+Out of more than four million signals,
+
+17
+00:00:49,877 --> 00:00:51,689
+this was the one that survived.
+
+18
+00:00:52,689 --> 00:00:55,812
+That is how, in 2020, a young intern found
+
+19
+00:00:55,812 --> 00:00:59,234
+what would become the closest call yet for one
+
+20
+00:00:59,234 --> 00:01:03,250
+of the biggest searches for alien technology ever run.
+
+21
+00:01:03,700 --> 00:01:04,974
+It was given a name.
+
+22
+00:01:05,824 --> 00:01:07,936
+Breakthrough Listen Candidate 1.
+
+23
+00:01:08,785 --> 00:01:09,963
+BLC1.
+
+24
+00:01:11,113 --> 00:01:13,124
+This is the story of that signal.
+
+25
+00:01:13,974 --> 00:01:15,671
+The star it seemed to come from.
+
+26
+00:01:16,521 --> 00:01:19,454
+The week of listening in 2019.
+
+27
+00:01:20,304 --> 00:01:22,514
+The leak that put it in newspapers around
+
+28
+00:01:22,514 --> 00:01:24,833
+the world before the scientists were ready.
+
+29
+00:01:25,283 --> 00:01:27,893
+And the year-long detective hunt that
+
+30
+00:01:27,893 --> 00:01:30,575
+finally revealed what BLC1 really was.
+
+31
+00:01:31,025 --> 00:01:33,064
+Along the way, we will be clear about
+
+32
+00:01:33,064 --> 00:01:35,268
+what was proven, and what was only hope.
+
+33
+00:01:38,068 --> 00:01:40,049
+Look at the southern sky on a dark
+
+34
+00:01:40,049 --> 00:01:42,497
+night and you can find Alpha Centauri, one
+
+35
+00:01:42,497 --> 00:01:44,945
+of the brightest points of light up there.
+
+36
+00:01:45,395 --> 00:01:47,593
+It is really two stars close together.
+
+37
+00:01:48,443 --> 00:01:51,176
+But the nearest star of all is a third, much
+
+38
+00:01:51,176 --> 00:01:54,779
+fainter companion that you cannot see without a telescope.
+
+39
+00:01:55,229 --> 00:01:56,613
+Proxima Centauri.
+
+40
+00:01:57,463 --> 00:01:59,455
+Proxima simply means nearest.
+
+41
+00:02:00,605 --> 00:02:03,390
+Proxima is a red dwarf, a small, cool,
+
+42
+00:02:03,390 --> 00:02:05,955
+dim star, far smaller than the Sun.
+
+43
+00:02:06,405 --> 00:02:09,010
+It sits about 4.2 light years away.
+
+44
+00:02:09,860 --> 00:02:11,373
+Light from it takes a little
+
+45
+00:02:11,373 --> 00:02:12,887
+over four years to reach us.
+
+46
+00:02:13,337 --> 00:02:14,992
+So does any radio wave.
+
+47
+00:02:16,142 --> 00:02:19,281
+Red dwarfs like Proxima are also restless.
+
+48
+00:02:20,131 --> 00:02:23,417
+They flare, erupting with sudden bursts of energy,
+
+49
+00:02:23,417 --> 00:02:26,835
+and Proxima flares often enough that astronomers run
+
+50
+00:02:26,835 --> 00:02:29,399
+whole campaigns to catch it in the act.
+
+51
+00:02:29,849 --> 00:02:33,048
+Keep that in mind, because it is the reason a radio
+
+52
+00:02:33,048 --> 00:02:36,436
+telescope was pointed at this star in the first place.
+
+53
+00:02:37,436 --> 00:02:42,326
+In 2016, astronomers announced something that turned this small red star
+
+54
+00:02:42,326 --> 00:02:45,518
+into one of the most watched places in the sky.
+
+55
+00:02:45,968 --> 00:02:46,824
+A planet.
+
+56
+00:02:47,674 --> 00:02:48,793
+Proxima b.
+
+57
+00:02:49,943 --> 00:02:51,697
+It circles its star in just
+
+58
+00:02:51,697 --> 00:02:53,841
+about eleven days, very close in.
+
+59
+00:02:54,291 --> 00:02:57,465
+But because Proxima is so dim, that close orbit
+
+60
+00:02:57,465 --> 00:03:01,113
+puts the planet in what astronomers call the habitable
+
+61
+00:03:01,113 --> 00:03:04,355
+zone, the range of distances where a rocky world
+
+62
+00:03:04,355 --> 00:03:07,867
+could in principle hold liquid water on its surface.
+
+63
+00:03:08,867 --> 00:03:11,362
+Nobody knows whether Proxima b has an
+
+64
+00:03:11,362 --> 00:03:13,789
+atmosphere, let alone water or life.
+
+65
+00:03:14,239 --> 00:03:17,112
+The Planetary Society called it an unlikely
+
+66
+00:03:17,112 --> 00:03:19,049
+place for life as we know it.
+
+67
+00:03:19,499 --> 00:03:21,203
+But think about what it meant.
+
+68
+00:03:22,053 --> 00:03:24,709
+The nearest star in the universe had a planet
+
+69
+00:03:24,709 --> 00:03:27,069
+about the size of Earth, in the one zone
+
+70
+00:03:27,069 --> 00:03:29,135
+where we would go looking for life.
+
+71
+00:03:30,135 --> 00:03:32,891
+If anyone was broadcasting from next door,
+
+72
+00:03:32,891 --> 00:03:35,122
+Proxima b was the obvious address.
+
+73
+00:03:37,922 --> 00:03:41,795
+To understand who was listening, we have to go back
+
+74
+00:03:41,795 --> 00:03:45,212
+to July 2015, to the Royal Society in London.
+
+75
+00:03:46,212 --> 00:03:50,841
+On the twentieth of July, the Russian-born billionaire investor Yuri Milner
+
+76
+00:03:50,841 --> 00:03:55,223
+stood beside the physicist Stephen Hawking and announced a new project.
+
+77
+00:03:55,673 --> 00:03:58,961
+One hundred million dollars, over at least ten years,
+
+78
+00:03:58,961 --> 00:04:02,248
+to search for signs of intelligent life beyond Earth.
+
+79
+00:04:02,698 --> 00:04:04,441
+It was called Breakthrough Listen.
+
+80
+00:04:05,591 --> 00:04:08,714
+Among those on the stage was Frank Drake,
+
+81
+00:04:08,714 --> 00:04:11,990
+the astronomer who had run the first modern
+
+82
+00:04:11,990 --> 00:04:14,961
+radio search for alien signals in 1960.
+
+83
+00:04:15,411 --> 00:04:16,719
+The plan was bold.
+
+84
+00:04:17,569 --> 00:04:19,891
+Survey the nearest one million stars.
+
+85
+00:04:20,741 --> 00:04:23,266
+Survey the nearest one hundred galaxies.
+
+86
+00:04:24,116 --> 00:04:26,082
+Scan the whole plane of the Milky Way.
+
+87
+00:04:26,532 --> 00:04:29,856
+And listen across billions of radio channels at once.
+
+88
+00:04:30,856 --> 00:04:33,227
+For ears, the project bought time on two
+
+89
+00:04:33,227 --> 00:04:36,013
+of the largest steerable radio dishes on Earth.
+
+90
+00:04:36,463 --> 00:04:39,839
+The Green Bank Telescope, in the hills of West Virginia.
+
+91
+00:04:40,289 --> 00:04:43,593
+And the Parkes telescope, in New South Wales, Australia.
+
+92
+00:04:44,593 --> 00:04:47,689
+The search is run from the Berkeley SETI Research
+
+93
+00:04:47,689 --> 00:04:51,417
+Center in California, led by the astronomer Andrew Siemion.
+
+94
+00:04:51,867 --> 00:04:53,312
+What it looks for has a name.
+
+95
+00:04:54,162 --> 00:04:55,431
+A technosignature.
+
+96
+00:04:56,281 --> 00:04:58,255
+Not a message, necessarily.
+
+97
+00:04:59,105 --> 00:05:02,981
+Just any sign of technology that nature alone could not make.
+
+98
+00:05:09,781 --> 00:05:12,670
+The Parkes telescope stands in New South
+
+99
+00:05:12,670 --> 00:05:15,775
+Wales, about 380 kilometres west of Sydney.
+
+100
+00:05:16,225 --> 00:05:18,316
+It is a 64 metre dish, and it
+
+101
+00:05:18,316 --> 00:05:21,200
+is now also known by the name Murriyang.
+
+102
+00:05:22,200 --> 00:05:24,958
+Radio telescopes like Parkes have a problem
+
+103
+00:05:24,958 --> 00:05:27,202
+that every alien hunter knows well.
+
+104
+00:05:27,652 --> 00:05:28,681
+Earth is loud.
+
+105
+00:05:29,531 --> 00:05:35,241
+Mobile phones, radar, satellites, aircraft, television, even microwave ovens.
+
+106
+00:05:35,691 --> 00:05:38,284
+All of it leaks radio waves, and all of it
+
+107
+00:05:38,284 --> 00:05:41,370
+can look, to a computer, like a signal from space.
+
+108
+00:05:42,370 --> 00:05:45,204
+So Breakthrough Listen uses a simple trick.
+
+109
+00:05:46,054 --> 00:05:48,290
+It looks at a target star for a few minutes.
+
+110
+00:05:48,740 --> 00:05:51,566
+Then it looks away, at a different part of the sky.
+
+111
+00:05:52,016 --> 00:05:53,358
+Then back at the star.
+
+112
+00:05:54,208 --> 00:05:55,329
+Then away again.
+
+113
+00:05:56,179 --> 00:05:57,512
+On, off, on, off.
+
+114
+00:05:58,662 --> 00:06:00,970
+If a signal comes from the star, it should
+
+115
+00:06:00,970 --> 00:06:03,444
+only appear when the dish points at the star.
+
+116
+00:06:03,894 --> 00:06:06,369
+If it comes from a phone tower down the road,
+
+117
+00:06:06,369 --> 00:06:09,064
+it should be there whichever way the dish points.
+
+118
+00:06:09,514 --> 00:06:10,880
+It is a good test.
+
+119
+00:06:11,730 --> 00:06:14,164
+As we will see, it is not a perfect one.
+
+120
+00:06:16,964 --> 00:06:21,617
+In late April 2019, Parkes turned toward Proxima Centauri.
+
+121
+00:06:22,067 --> 00:06:24,373
+But the main reason was not aliens.
+
+122
+00:06:25,223 --> 00:06:26,273
+It was flares.
+
+123
+00:06:27,423 --> 00:06:30,954
+Astronomers led by Andrew Zic were running a campaign
+
+124
+00:06:30,954 --> 00:06:34,818
+to catch Proxima's flares with several telescopes at once.
+
+125
+00:06:35,268 --> 00:06:40,170
+Another Australian radio telescope, ASKAP, caught three of them that week,
+
+126
+00:06:40,170 --> 00:06:43,615
+one just a few hours before Parkes began to observe.
+
+127
+00:06:44,065 --> 00:06:47,126
+Breakthrough Listen rode along, recording the same
+
+128
+00:06:47,126 --> 00:06:49,208
+stretch of sky for its own search.
+
+129
+00:06:50,208 --> 00:06:53,255
+Over six days, the dish spent a little over
+
+130
+00:06:53,255 --> 00:06:56,657
+26 hours on Proxima, with looks away in between.
+
+131
+00:06:57,107 --> 00:07:00,433
+The receiver covered a wide stretch of the radio
+
+132
+00:07:00,433 --> 00:07:04,313
+spectrum, from about 700 megahertz to about 4 gigahertz.
+
+133
+00:07:04,763 --> 00:07:06,173
+Every moment was saved.
+
+134
+00:07:07,323 --> 00:07:09,885
+Then the recordings went into the archive.
+
+135
+00:07:10,735 --> 00:07:14,958
+For more than a year, nobody searched them carefully for technosignatures.
+
+136
+00:07:17,758 --> 00:07:20,966
+In the summer of 2020, a young man named Shane
+
+137
+00:07:20,966 --> 00:07:25,222
+Smith joined the Berkeley SETI summer programme as an intern.
+
+138
+00:07:25,672 --> 00:07:28,968
+He was an undergraduate at Hillsdale College, in Michigan.
+
+139
+00:07:29,418 --> 00:07:32,423
+His project was to search the Proxima recordings.
+
+140
+00:07:33,423 --> 00:07:37,724
+The search software, called turboSETI, hunts for one particular thing.
+
+141
+00:07:38,174 --> 00:07:39,488
+A narrowband signal.
+
+142
+00:07:40,338 --> 00:07:43,037
+A radio tone squeezed into a tiny slice
+
+143
+00:07:43,037 --> 00:07:45,529
+of frequency, just a few hertz wide.
+
+144
+00:07:46,529 --> 00:07:47,335
+Why that?
+
+145
+00:07:48,085 --> 00:07:50,403
+Because nature does not seem to make them.
+
+146
+00:07:50,853 --> 00:07:54,410
+Stars, gas clouds and galaxies shine across wide
+
+147
+00:07:54,410 --> 00:07:57,595
+swathes of the radio spectrum, like a hiss.
+
+148
+00:07:58,045 --> 00:08:00,918
+A narrow, pure tone is what a transmitter makes.
+
+149
+00:08:01,368 --> 00:08:04,246
+It is what our own radios and spacecraft make.
+
+150
+00:08:04,696 --> 00:08:06,362
+So a pure tone from a star
+
+151
+00:08:06,362 --> 00:08:08,732
+would be a strong hint of technology.
+
+152
+00:08:09,732 --> 00:08:12,177
+The program found more than four million hits.
+
+153
+00:08:12,627 --> 00:08:14,252
+Almost all of them were Earth.
+
+154
+00:08:15,102 --> 00:08:17,062
+Then it applied the on-off test.
+
+155
+00:08:17,912 --> 00:08:21,029
+Only hits that appeared in several looks at Proxima,
+
+156
+00:08:21,029 --> 00:08:23,366
+and never in the looks away, were kept.
+
+157
+00:08:23,816 --> 00:08:26,640
+That left 5,160 events.
+
+158
+00:08:27,790 --> 00:08:30,706
+Smith went through them, with more checks and by eye.
+
+159
+00:08:31,156 --> 00:08:33,121
+One by one they fell away, as
+
+160
+00:08:33,121 --> 00:08:35,694
+the usual kinds of human interference.
+
+161
+00:08:36,144 --> 00:08:38,660
+Near the end of his project, in the
+
+162
+00:08:38,660 --> 00:08:41,391
+autumn of 2020, one was left standing.
+
+163
+00:08:42,391 --> 00:08:45,372
+His mentor, the astronomer Danny Price, shared a
+
+164
+00:08:45,372 --> 00:08:47,608
+plot of it in the team's group chat.
+
+165
+00:08:48,058 --> 00:08:50,871
+Sofia Sheikh, of Penn State, later wrote that
+
+166
+00:08:50,871 --> 00:08:53,373
+she was intrigued the moment she saw it.
+
+167
+00:08:56,173 --> 00:08:58,544
+So what exactly was BLC1?
+
+168
+00:08:59,544 --> 00:09:01,582
+It was a radio tone at
+
+169
+00:09:01,582 --> 00:09:04,826
+a frequency of about 982 megahertz.
+
+170
+00:09:05,276 --> 00:09:06,537
+Extremely narrow.
+
+171
+00:09:07,387 --> 00:09:09,997
+No pulses, no pattern, no message.
+
+172
+00:09:10,847 --> 00:09:13,270
+Andrew Siemion described it simply.
+
+173
+00:09:14,420 --> 00:09:18,451
+It showed up in five separate half-hour looks at Proxima, spread
+
+174
+00:09:18,451 --> 00:09:21,601
+over several hours, and in none of the looks away.
+
+175
+00:09:22,051 --> 00:09:24,654
+It lasted far longer than a satellite or an
+
+176
+00:09:24,654 --> 00:09:27,863
+aircraft would normally stay in the telescope's view.
+
+177
+00:09:28,863 --> 00:09:31,071
+The frequency itself was a puzzle.
+
+178
+00:09:31,921 --> 00:09:36,449
+Around 982 megahertz sits in a band set aside for aircraft
+
+179
+00:09:36,449 --> 00:09:41,290
+navigation, and it is not a frequency spacecraft normally use.
+
+180
+00:09:41,740 --> 00:09:45,495
+Yet when the team checked, they found no registered transmitter
+
+181
+00:09:45,495 --> 00:09:49,012
+in that band within a thousand kilometres of the telescope.
+
+182
+00:09:50,012 --> 00:09:51,128
+And it drifted.
+
+183
+00:09:51,978 --> 00:09:55,368
+Over time, the tone's frequency slowly crept upward.
+
+184
+00:09:55,818 --> 00:09:59,425
+That mattered, because a transmitter on another planet should drift.
+
+185
+00:09:59,875 --> 00:10:02,550
+As a planet spins and orbits its star, it
+
+186
+00:10:02,550 --> 00:10:05,226
+moves toward us and away from us, and the
+
+187
+00:10:05,226 --> 00:10:08,423
+Doppler effect stretches and squeezes the signal.
+
+188
+00:10:08,873 --> 00:10:11,072
+It is the same effect that makes an
+
+189
+00:10:11,072 --> 00:10:13,711
+ambulance siren change pitch as it passes.
+
+190
+00:10:14,711 --> 00:10:17,102
+The search had been set up to keep exactly
+
+191
+00:10:17,102 --> 00:10:20,063
+this kind of steadily drifting tone, because that is
+
+192
+00:10:20,063 --> 00:10:22,568
+what a distant transmitter should look like.
+
+193
+00:10:23,018 --> 00:10:24,636
+BLC1 passed.
+
+194
+00:10:25,486 --> 00:10:27,751
+Danny Price later summed up the moment.
+
+195
+00:10:33,701 --> 00:10:35,519
+But the drift was also the first
+
+196
+00:10:35,519 --> 00:10:37,167
+thing that did not quite fit.
+
+197
+00:10:38,167 --> 00:10:41,625
+If a transmitter were sitting on a planet around Proxima,
+
+198
+00:10:41,625 --> 00:10:45,265
+and the planet's motion were causing the drift, the simplest
+
+199
+00:10:45,265 --> 00:10:48,298
+expectation was that the tone would slide one way.
+
+200
+00:10:48,748 --> 00:10:50,658
+BLC1 slid the other.
+
+201
+00:10:51,508 --> 00:10:53,838
+Its frequency went up, the opposite of
+
+202
+00:10:53,838 --> 00:10:56,596
+what a planet's motion would naively produce.
+
+203
+00:10:57,596 --> 00:11:00,318
+Sofia Sheikh compared it to a slide whistle,
+
+204
+00:11:00,318 --> 00:11:02,546
+with the pitch rising as you listen.
+
+205
+00:11:02,996 --> 00:11:05,535
+The Planetary Society put it plainly.
+
+206
+00:11:06,385 --> 00:11:08,922
+The shift was apparently in the wrong direction.
+
+207
+00:11:09,922 --> 00:11:11,373
+There was another problem.
+
+208
+00:11:12,223 --> 00:11:13,701
+It was seen only once.
+
+209
+00:11:14,551 --> 00:11:17,013
+In that one week, in that one set of data.
+
+210
+00:11:17,463 --> 00:11:19,768
+Scientists need a signal to come back
+
+211
+00:11:19,768 --> 00:11:21,575
+before they can call it real.
+
+212
+00:11:22,025 --> 00:11:24,581
+If BLC1 had been a beacon from Proxima,
+
+213
+00:11:24,581 --> 00:11:27,857
+pointing the telescope back should catch it again.
+
+214
+00:11:28,307 --> 00:11:30,471
+The team planned to do exactly that.
+
+215
+00:11:31,621 --> 00:11:33,870
+Before they could, the world found out.
+
+216
+00:11:36,820 --> 00:11:40,851
+On the eighteenth of December 2020, the British newspaper
+
+217
+00:11:40,851 --> 00:11:44,741
+The Guardian reported that alien hunters had detected a
+
+218
+00:11:44,741 --> 00:11:49,197
+mysterious radio signal from the direction of Proxima Centauri.
+
+219
+00:11:50,197 --> 00:11:53,021
+The scientists had not yet published anything.
+
+220
+00:11:53,871 --> 00:11:55,732
+Their papers were months away.
+
+221
+00:11:56,582 --> 00:11:59,864
+But the story was out, and within hours it was everywhere.
+
+222
+00:12:00,314 --> 00:12:04,170
+Scientific American, National Geographic, and outlets around
+
+223
+00:12:04,170 --> 00:12:06,613
+the world raced to interview the team.
+
+224
+00:12:07,613 --> 00:12:10,216
+The scientists did their best to cool things down.
+
+225
+00:12:10,666 --> 00:12:12,641
+Sofia Sheikh warned that the search
+
+226
+00:12:12,641 --> 00:12:14,503
+software is built to be generous.
+
+227
+00:12:15,503 --> 00:12:19,239
+Pete Worden, of the Breakthrough Initiatives, said the
+
+228
+00:12:19,239 --> 00:12:23,391
+most likely explanation was human-made interference, and put
+
+229
+00:12:23,391 --> 00:12:25,813
+the chance of that at 99.9 percent.
+
+230
+00:12:26,263 --> 00:12:30,407
+Andrew Siemion told National Geographic that he expected the team
+
+231
+00:12:30,407 --> 00:12:34,169
+would, in the end, convince themselves it was interference.
+
+232
+00:12:35,169 --> 00:12:38,294
+But he also admitted something that kept the story alive.
+
+233
+00:12:38,744 --> 00:12:42,266
+The signal had some particular properties that let it pass many
+
+234
+00:12:42,266 --> 00:12:45,117
+of their checks, and they could not yet explain it.
+
+235
+00:12:46,117 --> 00:12:48,256
+The leak taught the team a lesson of its own.
+
+236
+00:12:48,706 --> 00:12:51,894
+Sheikh later wrote that they had to think hard about a
+
+237
+00:12:51,894 --> 00:12:55,377
+new problem: how to share a signal with the public quickly,
+
+238
+00:12:55,377 --> 00:12:58,624
+while still doing the slow, careful checks it deserves.
+
+239
+00:12:59,074 --> 00:13:03,277
+Scientists usually get months of quiet to find their own mistakes.
+
+240
+00:13:03,727 --> 00:13:08,113
+BLC1 was examined in the open, with the whole world watching.
+
+241
+00:13:09,113 --> 00:13:11,280
+For a few weeks, the nearest star in
+
+242
+00:13:11,280 --> 00:13:13,629
+the sky was also the most talked about.
+
+243
+00:13:14,079 --> 00:13:18,576
+People compared it to the famous Wow signal of 1977, caught
+
+244
+00:13:18,576 --> 00:13:23,073
+by a telescope in Ohio, so striking that the astronomer who
+
+245
+00:13:23,073 --> 00:13:26,655
+saw it wrote Wow in the margin of the printout.
+
+246
+00:13:27,105 --> 00:13:30,603
+The Wow signal was never found again, and never explained.
+
+247
+00:13:31,603 --> 00:13:33,734
+Would BLC1 go the same way?
+
+248
+00:13:34,484 --> 00:13:36,487
+Or could it finally be explained?
+
+249
+00:13:39,287 --> 00:13:41,903
+The job of explaining it fell to Sofia Sheikh.
+
+250
+00:13:42,353 --> 00:13:45,450
+She volunteered to lead the analysis, right after
+
+251
+00:13:45,450 --> 00:13:48,231
+sending off an application for her next job.
+
+252
+00:13:49,231 --> 00:13:52,414
+Her task was not to prove BLC1 was alien.
+
+253
+00:13:52,864 --> 00:13:54,268
+It was the opposite.
+
+254
+00:13:55,118 --> 00:13:56,994
+Her job was to try, as hard as
+
+255
+00:13:56,994 --> 00:13:59,059
+she could, to prove it was human.
+
+256
+00:13:59,509 --> 00:14:02,425
+Only if every human explanation failed would
+
+257
+00:14:02,425 --> 00:14:05,010
+the alien one even be worth discussing.
+
+258
+00:14:06,010 --> 00:14:07,918
+She and the team compared BLC1
+
+259
+00:14:07,918 --> 00:14:10,399
+against everything they could think of.
+
+260
+00:14:10,849 --> 00:14:12,426
+Licensed transmitters.
+
+261
+00:14:13,276 --> 00:14:14,535
+Cars and planes.
+
+262
+00:14:15,385 --> 00:14:19,522
+Satellites, and even radio reflections bouncing off asteroids.
+
+263
+00:14:19,972 --> 00:14:22,162
+The motion of the telescope itself.
+
+264
+00:14:23,012 --> 00:14:27,038
+Nearby buildings, temperature records, events logged at the site.
+
+265
+00:14:28,038 --> 00:14:29,177
+Nothing matched.
+
+266
+00:14:30,327 --> 00:14:32,455
+They also asked the reverse question.
+
+267
+00:14:33,305 --> 00:14:35,633
+If a transmitter really were near Proxima,
+
+268
+00:14:35,633 --> 00:14:37,462
+what else should the signal show?
+
+269
+00:14:38,212 --> 00:14:39,787
+It did not show those either.
+
+270
+00:14:40,937 --> 00:14:43,304
+So after the first round of checks,
+
+271
+00:14:43,304 --> 00:14:45,671
+BLC1 sat in an uncomfortable place.
+
+272
+00:14:46,121 --> 00:14:49,119
+It looked broadly like human interference, but it
+
+273
+00:14:49,119 --> 00:14:51,566
+did not match any specific human source.
+
+274
+00:14:52,016 --> 00:14:55,023
+And, as Sheikh later stressed, failing to find the
+
+275
+00:14:55,023 --> 00:14:57,669
+culprit does not prove the culprit is alien.
+
+276
+00:15:00,469 --> 00:15:02,783
+The breakthrough came from a different way of looking.
+
+277
+00:15:03,783 --> 00:15:06,062
+Instead of staring harder at BLC1,
+
+278
+00:15:06,062 --> 00:15:08,609
+Sheikh went looking for its relatives.
+
+279
+00:15:09,059 --> 00:15:11,083
+Signals with the same shape and the
+
+280
+00:15:11,083 --> 00:15:13,282
+same drift, anywhere else in the data.
+
+281
+00:15:13,732 --> 00:15:14,803
+On other days.
+
+282
+00:15:15,653 --> 00:15:17,099
+At other frequencies.
+
+283
+00:15:17,949 --> 00:15:19,571
+Across the whole receiver.
+
+284
+00:15:20,721 --> 00:15:24,557
+First she found four signals very like BLC1, at the
+
+285
+00:15:24,557 --> 00:15:28,694
+same frequency and with the same drift, on nearby days.
+
+286
+00:15:29,144 --> 00:15:31,653
+And some of those appeared when the telescope
+
+287
+00:15:31,653 --> 00:15:33,550
+was not pointed at Proxima at all.
+
+288
+00:15:34,550 --> 00:15:37,405
+Then she widened the search to the entire
+
+289
+00:15:37,405 --> 00:15:40,190
+band, from 700 megahertz to 4 gigahertz.
+
+290
+00:15:40,640 --> 00:15:42,099
+She found dozens more.
+
+291
+00:15:42,949 --> 00:15:47,305
+The Nature Astronomy paper reports 36 lookalikes, plus 27
+
+292
+00:15:47,305 --> 00:15:51,127
+more that were mirror images, around sixty in all.
+
+293
+00:15:51,577 --> 00:15:54,318
+They shared many of BLC1's features.
+
+294
+00:15:55,168 --> 00:15:56,753
+And every single one of them
+
+295
+00:15:56,753 --> 00:15:58,791
+appeared in looks away from Proxima.
+
+296
+00:15:59,791 --> 00:16:01,619
+Then came the clue that cracked it.
+
+297
+00:16:02,469 --> 00:16:04,785
+The lookalikes were not scattered at random.
+
+298
+00:16:05,635 --> 00:16:09,893
+They sat at regular spacings in frequency, spacings that matched
+
+299
+00:16:09,893 --> 00:16:14,218
+multiples of the clock oscillators found in ordinary electronics.
+
+300
+00:16:14,668 --> 00:16:18,339
+The tiny, inexpensive crystal oscillators that keep
+
+301
+00:16:18,339 --> 00:16:21,003
+time in computers, phones and radios.
+
+302
+00:16:22,003 --> 00:16:23,509
+That pattern has a name.
+
+303
+00:16:24,359 --> 00:16:25,686
+Intermodulation.
+
+304
+00:16:26,536 --> 00:16:29,179
+When two or more radio signals pass through
+
+305
+00:16:29,179 --> 00:16:32,315
+electronics that are not working cleanly, they mix.
+
+306
+00:16:32,765 --> 00:16:35,875
+They create new, fake signals at frequencies that
+
+307
+00:16:35,875 --> 00:16:38,541
+are sums and differences of the originals.
+
+308
+00:16:38,991 --> 00:16:42,024
+Danny Price compared it to an overdriven guitar
+
+309
+00:16:42,024 --> 00:16:45,186
+amplifier, which adds distortion to a clean note.
+
+310
+00:16:46,186 --> 00:16:49,322
+BLC1 was one of those distortions.
+
+311
+00:16:50,172 --> 00:16:53,670
+A ghost made by the mixing of Earth's own transmitters,
+
+312
+00:16:53,670 --> 00:16:56,849
+with a drift that came from the wandering of cheap
+
+313
+00:16:56,849 --> 00:17:00,601
+electronic clocks, not from the motion of a distant planet.
+
+314
+00:17:03,401 --> 00:17:04,815
+One question remained.
+
+315
+00:17:05,665 --> 00:17:08,575
+If BLC1 was interference, why did it appear
+
+316
+00:17:08,575 --> 00:17:11,146
+only when the dish pointed at Proxima?
+
+317
+00:17:12,146 --> 00:17:13,829
+The honest answer is that it
+
+318
+00:17:13,829 --> 00:17:15,931
+may simply have been a coincidence.
+
+319
+00:17:16,381 --> 00:17:20,116
+Scientific American reported that sorting out this question
+
+320
+00:17:20,116 --> 00:17:22,585
+was one of the team's hardest jobs, and
+
+321
+00:17:22,585 --> 00:17:25,813
+that the Proxima-only pattern may have been chance.
+
+322
+00:17:26,263 --> 00:17:29,867
+An interfering signal that comes and goes can, by bad
+
+323
+00:17:29,867 --> 00:17:33,742
+luck, line up with the on-off rhythm of the observations.
+
+324
+00:17:34,192 --> 00:17:38,191
+Meanwhile its siblings, signals of the same kind, had already
+
+325
+00:17:38,191 --> 00:17:41,207
+been thrown out by the software one by one, as
+
+326
+00:17:41,207 --> 00:17:45,403
+ordinary interference, because they showed up in the looks away.
+
+327
+00:17:45,853 --> 00:17:48,680
+Seen alone, BLC1 looked alien.
+
+328
+00:17:49,530 --> 00:17:51,929
+Seen with its family, it looked like home.
+
+329
+00:17:52,929 --> 00:17:57,067
+Scientific American reported that the team suspected malfunctioning
+
+330
+00:17:57,067 --> 00:18:00,587
+electronics, somewhere within a few hundred kilometres of
+
+331
+00:18:00,587 --> 00:18:03,613
+Parkes, that were later switched off or repaired.
+
+332
+00:18:04,063 --> 00:18:06,723
+That would explain why the signal never came back.
+
+333
+00:18:07,723 --> 00:18:08,932
+And it never did.
+
+334
+00:18:09,782 --> 00:18:11,597
+The team went back to Proxima.
+
+335
+00:18:12,447 --> 00:18:16,258
+Berkeley reports 39 hours of new observations with
+
+336
+00:18:16,258 --> 00:18:19,079
+Parkes, and BLC1 did not appear once.
+
+337
+00:18:20,079 --> 00:18:22,961
+The exact device that made it has never been found.
+
+338
+00:18:23,411 --> 00:18:25,366
+That is worth being honest about.
+
+339
+00:18:26,216 --> 00:18:28,352
+The case was solved by pattern, not
+
+340
+00:18:28,352 --> 00:18:30,487
+by catching the culprit in the act.
+
+341
+00:18:33,287 --> 00:18:36,587
+On the twenty-fifth of October 2021, nearly ten
+
+342
+00:18:36,587 --> 00:18:39,746
+months after the leak, the team published two
+
+343
+00:18:39,746 --> 00:18:43,116
+papers together in the journal Nature Astronomy.
+
+344
+00:18:43,566 --> 00:18:46,750
+The first, led by Shane Smith, described the search.
+
+345
+00:18:47,200 --> 00:18:49,190
+The second, led by Sofia Sheikh,
+
+346
+00:18:49,190 --> 00:18:51,242
+described the hunt for the truth.
+
+347
+00:18:52,242 --> 00:18:53,798
+The conclusion was clear.
+
+348
+00:18:54,648 --> 00:18:57,535
+BLC1 was not a technosignature.
+
+349
+00:18:58,385 --> 00:19:02,654
+It was an intermodulation product of local, human interference.
+
+350
+00:19:03,654 --> 00:19:05,976
+Andrew Siemion called it most likely
+
+351
+00:19:05,976 --> 00:19:08,621
+an extreme example of local interference.
+
+352
+00:19:09,071 --> 00:19:11,818
+Sheikh admitted it fooled their algorithms, the
+
+353
+00:19:11,818 --> 00:19:13,922
+very filters built to screen it out.
+
+354
+00:19:14,922 --> 00:19:16,799
+You might think this was a failure.
+
+355
+00:19:17,649 --> 00:19:19,400
+The team did not see it that way.
+
+356
+00:19:19,850 --> 00:19:22,425
+BLC1 was the first signal to fool
+
+357
+00:19:22,425 --> 00:19:25,936
+the pipeline and demand a full investigation.
+
+358
+00:19:26,386 --> 00:19:29,773
+So Sheikh's paper set out something new, a step-by-step
+
+359
+00:19:29,773 --> 00:19:33,037
+framework for checking any future signal of interest.
+
+360
+00:19:33,487 --> 00:19:36,061
+A checklist for the day a real one arrives.
+
+361
+00:19:37,061 --> 00:19:39,532
+That is how she described BLC1.
+
+362
+00:19:40,382 --> 00:19:44,083
+Scientific American called the whole episode a dry run.
+
+363
+00:19:44,533 --> 00:19:46,664
+A fire drill for first contact.
+
+364
+00:19:47,514 --> 00:19:48,912
+And the drill had worked.
+
+365
+00:19:49,762 --> 00:19:52,269
+The false alarm had been caught, not announced.
+
+366
+00:19:53,269 --> 00:19:56,626
+The Proxima week also left behind a useful number.
+
+367
+00:19:57,076 --> 00:20:00,783
+Even without BLC1, the search told astronomers how loud
+
+368
+00:20:00,783 --> 00:20:03,816
+a transmitter at Proxima would have to be for
+
+369
+00:20:03,816 --> 00:20:05,906
+Parkes to hear it in that data.
+
+370
+00:20:06,906 --> 00:20:09,995
+The answer was about 1.9 gigawatts of effective
+
+371
+00:20:09,995 --> 00:20:13,280
+power, beamed our way in the frequencies searched.
+
+372
+00:20:13,730 --> 00:20:18,578
+That is a very powerful transmitter, far beyond any ordinary radio
+
+373
+00:20:18,578 --> 00:20:23,572
+station, but not an impossible one for a technological civilisation.
+
+374
+00:20:24,022 --> 00:20:25,968
+It was about three and a half times
+
+375
+00:20:25,968 --> 00:20:28,692
+more sensitive than an earlier search of Proxima.
+
+376
+00:20:29,142 --> 00:20:30,782
+And the papers are careful to
+
+377
+00:20:30,782 --> 00:20:32,310
+say what it does not prove.
+
+378
+00:20:32,760 --> 00:20:34,770
+The search covered one star, one
+
+379
+00:20:34,770 --> 00:20:36,906
+week and one range of frequencies.
+
+380
+00:20:37,356 --> 00:20:39,947
+A quieter transmitter, or one broadcasting at
+
+381
+00:20:39,947 --> 00:20:42,019
+other times, could have been missed.
+
+382
+00:20:43,019 --> 00:20:45,458
+The team also made the data public.
+
+383
+00:20:46,308 --> 00:20:50,550
+The Proxima recordings sit in Breakthrough Listen's open archive, with
+
+384
+00:20:50,550 --> 00:20:53,702
+the software used to search them, so that anyone can
+
+385
+00:20:53,702 --> 00:20:56,974
+check the work, or look for something the team missed.
+
+386
+00:20:59,774 --> 00:21:01,346
+The search did not stop.
+
+387
+00:21:02,196 --> 00:21:07,009
+In January 2023, a University of Toronto undergraduate named Peter
+
+388
+00:21:07,009 --> 00:21:11,677
+Ma, who had started working with Breakthrough Listen while still
+
+389
+00:21:11,677 --> 00:21:15,980
+in high school, published a new method in Nature Astronomy.
+
+390
+00:21:16,430 --> 00:21:20,508
+He trained an artificial intelligence to sort real
+
+391
+00:21:20,508 --> 00:21:24,342
+candidates from interference, and ran it on 480
+
+392
+00:21:24,342 --> 00:21:27,932
+hours of Green Bank data covering 820 stars.
+
+393
+00:21:28,932 --> 00:21:31,988
+Out of about three million signals, it flagged eight
+
+394
+00:21:31,988 --> 00:21:35,161
+new signals of interest that older methods had missed.
+
+395
+00:21:35,611 --> 00:21:37,980
+When the team pointed the telescope back at
+
+396
+00:21:37,980 --> 00:21:40,239
+those stars, none of the eight came back.
+
+397
+00:21:40,689 --> 00:21:44,156
+Siemion's message was the one BLC1 had taught.
+
+398
+00:21:44,606 --> 00:21:46,924
+Any candidate needs to be confirmed.
+
+399
+00:21:48,074 --> 00:21:51,730
+Meanwhile, astronomers kept studying Proxima itself.
+
+400
+00:21:52,580 --> 00:21:56,553
+In July 2025, a team using NIRPS, a new instrument
+
+401
+00:21:56,553 --> 00:22:02,354
+announced by the European Southern Observatory, confirmed Proxima b, with
+
+402
+00:22:02,354 --> 00:22:05,612
+a minimum mass about the same as Earth's.
+
+403
+00:22:06,062 --> 00:22:09,631
+They also found strong evidence for a second, smaller
+
+404
+00:22:09,631 --> 00:22:13,066
+planet, Proxima d, about a quarter of Earth's mass.
+
+405
+00:22:13,516 --> 00:22:17,099
+A third claimed planet, Proxima c, remains uncertain.
+
+406
+00:22:18,099 --> 00:22:21,147
+The fate of Proxima c is a lesson of its own.
+
+407
+00:22:21,597 --> 00:22:26,778
+When BLC1 was leaked in 2020, reports described a second planet
+
+408
+00:22:26,778 --> 00:22:32,042
+around the star, announced in 2019, roughly seven times the mass
+
+409
+00:22:32,042 --> 00:22:35,496
+of Earth, on an orbit of about five years.
+
+410
+00:22:35,946 --> 00:22:40,966
+In the 2025 study, the evidence for it was called inconclusive.
+
+411
+00:22:41,416 --> 00:22:44,729
+Planets around restless stars are hard to pin down.
+
+412
+00:22:45,179 --> 00:22:48,899
+The star's own spots and flares can mimic the tiny wobble
+
+413
+00:22:48,899 --> 00:22:53,207
+a planet causes, and astronomers must separate one from the other.
+
+414
+00:22:54,207 --> 00:22:56,468
+So the star next door really does have
+
+415
+00:22:56,468 --> 00:22:58,789
+at least two small planets, one of them
+
+416
+00:22:58,789 --> 00:23:00,932
+in the zone where water might exist.
+
+417
+00:23:01,382 --> 00:23:05,668
+Whether anything lives there, or ever built a transmitter,
+
+418
+00:23:05,668 --> 00:23:08,033
+is as unknown as it was in 2019.
+
+419
+00:23:09,033 --> 00:23:12,572
+And the story of BLC1 is still being re-examined.
+
+420
+00:23:13,022 --> 00:23:17,638
+In December 2026, an independent researcher, Ricardo Pinho,
+
+421
+00:23:17,638 --> 00:23:21,862
+published a review of 59 published Breakthrough Listen
+
+422
+00:23:21,862 --> 00:23:26,008
+signals of interest, using the project's public data.
+
+423
+00:23:26,458 --> 00:23:30,945
+He scored 37 of them and flagged 31 for likely interference.
+
+424
+00:23:31,395 --> 00:23:35,402
+He placed BLC1 in his strongest interference category.
+
+425
+00:23:35,852 --> 00:23:38,918
+He also reported that for 18 of the signals he
+
+426
+00:23:38,918 --> 00:23:42,516
+could find no public observations at all, and that his
+
+427
+00:23:42,516 --> 00:23:46,048
+software had limits, missing many faint test signals.
+
+428
+00:23:46,498 --> 00:23:49,890
+His review has not been peer reviewed, and Breakthrough
+
+429
+00:23:49,890 --> 00:23:52,912
+Listen has not been reported as responding, so it
+
+430
+00:23:52,912 --> 00:23:55,503
+is best treated as a claim, not a verdict.
+
+431
+00:23:55,953 --> 00:23:58,735
+But it points the same way as the original team.
+
+432
+00:24:01,535 --> 00:24:03,889
+What would a real signal have to survive now?
+
+433
+00:24:04,639 --> 00:24:08,348
+BLC1 left behind an answer, written down in Sheikh's
+
+434
+00:24:08,348 --> 00:24:11,201
+paper and in the way the team now works.
+
+435
+00:24:12,201 --> 00:24:14,069
+First, look for relatives.
+
+436
+00:24:14,919 --> 00:24:17,838
+A signal that has siblings in the looks away
+
+437
+00:24:17,838 --> 00:24:20,957
+from the star, or at frequencies related by the
+
+438
+00:24:20,957 --> 00:24:24,805
+numbers of ordinary electronics, is almost certainly ours.
+
+439
+00:24:25,255 --> 00:24:26,471
+Second, look again.
+
+440
+00:24:27,321 --> 00:24:30,138
+A real beacon should come back, so hours of
+
+441
+00:24:30,138 --> 00:24:33,807
+fresh observation matter more than any single recording.
+
+442
+00:24:34,257 --> 00:24:37,241
+Third, do not mistake ignorance for discovery.
+
+443
+00:24:38,091 --> 00:24:40,989
+Sheikh stressed that failing to match a signal to
+
+444
+00:24:40,989 --> 00:24:43,238
+a known source does not make it alien.
+
+445
+00:24:43,688 --> 00:24:46,725
+It only means the search for the source is not finished.
+
+446
+00:24:47,725 --> 00:24:49,477
+And finally, plan ahead.
+
+447
+00:24:50,327 --> 00:24:54,029
+Before BLC1, the team had no ready-made procedure
+
+448
+00:24:54,029 --> 00:24:57,051
+for a signal that survived every filter.
+
+449
+00:24:57,501 --> 00:24:58,510
+Now they do.
+
+450
+00:24:59,360 --> 00:25:02,735
+The next candidate will not have to be handled from scratch,
+
+451
+00:25:02,735 --> 00:25:05,323
+and it will not have to be handled in a panic.
+
+452
+00:25:08,123 --> 00:25:12,223
+So, after everything, what can we really say about BLC1?
+
+453
+00:25:13,223 --> 00:25:14,350
+What is proven.
+
+454
+00:25:15,200 --> 00:25:19,166
+BLC1 was a real radio tone, caught by Parkes in
+
+455
+00:25:19,166 --> 00:25:23,638
+the spring of 2019 while it watched Proxima Centauri.
+
+456
+00:25:24,088 --> 00:25:26,910
+It passed the automatic tests because it was
+
+457
+00:25:26,910 --> 00:25:29,348
+narrow, it drifted, and by bad luck it
+
+458
+00:25:29,348 --> 00:25:31,592
+lined up with the looks at Proxima.
+
+459
+00:25:32,042 --> 00:25:36,236
+Then dozens of lookalikes, spaced at the frequencies of ordinary
+
+460
+00:25:36,236 --> 00:25:39,840
+electronic clocks and seen in looks away from the star,
+
+461
+00:25:39,840 --> 00:25:42,854
+showed that it was interference made on Earth.
+
+462
+00:25:43,304 --> 00:25:44,568
+It never came back.
+
+463
+00:25:45,718 --> 00:25:47,069
+What is not proven.
+
+464
+00:25:47,919 --> 00:25:50,550
+Nobody ever found the actual device.
+
+465
+00:25:51,400 --> 00:25:54,563
+The exact chain of coincidences that let it line
+
+466
+00:25:54,563 --> 00:25:57,265
+up so neatly with Proxima is still a best
+
+467
+00:25:57,265 --> 00:26:00,165
+explanation, not a recording of the culprit.
+
+468
+00:26:00,615 --> 00:26:04,074
+And the bigger question behind it, whether there is anyone
+
+469
+00:26:04,074 --> 00:26:06,758
+out there to hear, is just as open as before.
+
+470
+00:26:09,558 --> 00:26:11,852
+A red dwarf that flares in the dark,
+
+471
+00:26:11,852 --> 00:26:14,211
+with a small planet in its warm zone.
+
+472
+00:26:14,661 --> 00:26:16,486
+A hundred million dollar ear.
+
+473
+00:26:17,336 --> 00:26:19,856
+A summer intern with four million blips.
+
+474
+00:26:20,706 --> 00:26:23,053
+One pure tone that drifted the wrong way.
+
+475
+00:26:23,503 --> 00:26:24,276
+A leak.
+
+476
+00:26:25,126 --> 00:26:28,896
+A detective who went looking not for aliens, but for relatives.
+
+477
+00:26:31,696 --> 00:26:33,305
+My own verdict is this.
+
+478
+00:26:34,155 --> 00:26:36,228
+BLC1 was not alien.
+
+479
+00:26:37,078 --> 00:26:37,965
+It was us.
+
+480
+00:26:38,815 --> 00:26:42,393
+The evidence, above all the family of lookalikes, is about
+
+481
+00:26:42,393 --> 00:26:45,169
+as strong as this kind of evidence ever gets.
+
+482
+00:26:45,619 --> 00:26:47,617
+But I do not think it was a failure,
+
+483
+00:26:47,617 --> 00:26:49,504
+and I do not think it was a waste.
+
+484
+00:26:49,954 --> 00:26:52,686
+For a few months, a team of scientists held
+
+485
+00:26:52,686 --> 00:26:55,672
+in their hands the most exciting kind of signal
+
+486
+00:26:55,672 --> 00:26:59,102
+they could imagine, and instead of announcing it, they
+
+487
+00:26:59,102 --> 00:27:01,580
+tried as hard as they could to kill it.
+
+488
+00:27:02,030 --> 00:27:04,464
+They succeeded, and they wrote down how.
+
+489
+00:27:05,314 --> 00:27:07,717
+If a real signal ever comes from a
+
+490
+00:27:07,717 --> 00:27:10,332
+nearby star, it will be judged by the
+
+491
+00:27:10,332 --> 00:27:13,229
+checklist that BLC1 forced them to write.
+
+492
+00:27:13,679 --> 00:27:16,301
+The mystery of BLC1 is solved.
+
+493
+00:27:17,151 --> 00:27:19,031
+The mystery it stood for is not.
+
+494
+00:27:20,181 --> 00:27:21,184
+What do you think?
+
+495
+00:27:21,934 --> 00:27:25,360
+If a signal like BLC1 turned up again tomorrow, would
+
+496
+00:27:25,360 --> 00:27:28,785
+you believe it, or would you wait for the lookalikes?
+
+497
+00:27:29,535 --> 00:27:31,907
+And do you think we will ever hear from Proxima?
+
+498
+00:27:32,657 --> 00:27:33,927
+Tell me in the comments.
+
+499
+00:27:36,877 --> 00:27:40,776
+If you want the next case, subscribe and turn on notifications.
+
+500
+00:27:41,226 --> 00:27:43,874
+A new file opens on this channel every day.
+
+501
+00:27:44,324 --> 00:27:46,656
+Until then, keep a lantern burning.
+
+502
+00:27:47,506 --> 00:27:49,413
+This has been The Lantern Files.

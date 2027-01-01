@@ -1,0 +1,46 @@
+In 2019 a radio telescope in Australia spent a week listening to Proxima Centauri, the nearest star to the Sun, a star with a planet that may be rocky and temperate. Hidden in the data was a single pure radio tone. It appeared when the dish pointed at Proxima and vanished when it looked away. It drifted in frequency, the way a transmitter on a moving world might. It slipped past the filters built to catch human interference. A student found it. A newspaper leaked it. And then one scientist spent a year trying to prove where it really came from. This is the story of BLC1.
+
+Chapters:
+0:00 Intro
+1:36 The Star Next Door
+3:36 A Hundred Million Dollar Ear
+5:03 The Dish West of Sydney
+6:15 A Week Watching Flares
+7:15 A Needle in Four Million Hits
+8:54 Just One Note
+10:31 The Slide Whistle
+11:35 The Leak
+13:37 The Detective
+14:58 The Lookalikes
+17:01 Why Only Proxima?
+18:31 The Verdict
+20:57 After BLC1
+23:59 The Checklist for Next Time
+25:06 What We Know
+
+Sources and further reading:
+- S. Smith, D. C. Price, S. Z. Sheikh et al. (2021). A radio technosignature search towards Proxima Centauri resulting in a signal-of-interest. Nature Astronomy (Parkes UWL, 29 April to 4 May 2019, 26 h 9 min; 4,172,702 hits; 5,160 events; blc1 at 982.002571 MHz).
+- S. Z. Sheikh, S. Smith, D. C. Price et al. (2021). Analysis of the Breakthrough Listen signal of interest blc1 with a technosignature verification framework. Nature Astronomy 5, 1153-1162.
+- Berkeley SETI Research Center. BLC1, Breakthrough Listen's first signal of interest (seti.berkeley.edu/blc1; 39 hours of reobservation, no recurrence).
+- S. Z. Sheikh (25 Oct 2021). The blc1 signal is not alien, but it is a huge leap forward for SETI. Springer Nature Research Communities, Behind the Paper.
+- D. C. Price (25 Oct 2021). A mysterious signal looked like a sign of alien technology, but it turned out to be radio interference. The Conversation.
+- L. Billings (18 Dec 2020). Alien hunters discover mysterious signal from Proxima Centauri. Scientific American. L. Billings (25 Oct 2021). A mysterious alien beacon was actually a false alarm. Scientific American.
+- N. Drake (18 Dec 2020). Alien hunters detect mysterious radio signal from nearby star. National Geographic.
+- J. Davis (22 Dec 2020). Aliens at Proxima Centauri? A new radio signal raises the question. The Planetary Society.
+- Space.com (Oct 2021). Proxima Centauri radio signal is not aliens, Breakthrough Listen says.
+- PBS NewsHour (20 July 2015). Russian billionaire, Stephen Hawking announce $100 million search for aliens.
+- Breakthrough Initiatives (30 Jan 2023). Artificial intelligence joins search for extraterrestrial intelligence (P. Ma et al., Nature Astronomy 7, 492).
+- A. Suarez Mascareno et al. (2025). Diving into the planetary system of Proxima with NIRPS. Astronomy and Astrophysics 700, A11. ESO announcement (29 July 2025).
+- Space Economy news (16 Dec 2026). Independent review flags interference in 31 of 37 Breakthrough Listen signals tested (R. Pinho, not peer reviewed).
+- Images: ESO/M. Kornmesser (eso1629a, eso1629e), Y. Beletsky (LCO)/ESO/ESA/NASA/M. Zamani (eso1629b), Digitized Sky Survey 2, D. De Martin, M. Zamani (eso1629f), ESA/Hubble and NASA (potw1343a), all CC BY 4.0; Carol M. Highsmith, Library of Congress (Green Bank).
+
+Narration and visuals produced by The Lantern Files. Facts are checked against the sources above; where the evidence is disputed, we say so.
+
+Pictures:
+- Image: Digitized Sky Survey 2, D. De Martin, M. Zamani, ESO (CC BY 4.0)
+- Image: ESA/Hubble and NASA (CC BY 4.0)
+- Image: ESO/M. Kornmesser (CC BY 4.0)
+- Photo: Carol M. Highsmith, Library of Congress
+- Thumbnail: artist's impression of the planet Proxima b orbiting the red dwarf Proxima Centauri. Image: ESO/M. Kornmesser (CC BY 4.0), ESO image eso1629e.
+
+#Blc1 #ProximaCentauriSignal #BreakthroughListen #AlienSignal

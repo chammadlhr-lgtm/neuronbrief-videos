@@ -287,9 +287,21 @@ Meanwhile, astronomers kept studying Proxima itself. In July 2025, a team using 
 
 [image: art/19-blc1/4.jpg | An artist's idea of Proxima b orbiting its red dwarf star | Image: ESO/M. Kornmesser (CC BY 4.0)]
 
+The fate of Proxima c is a lesson of its own. When BLC1 was leaked in 2020, reports described a second planet around the star, announced in 2019, roughly seven times the mass of Earth, on an orbit of about five years. In the 2025 study, the evidence for it was called inconclusive. Planets around restless stars are hard to pin down. The star's own spots and flares can mimic the tiny wobble a planet causes, and astronomers must separate one from the other.
+
 So the star next door really does have at least two small planets, one of them in the zone where water might exist. Whether anything lives there, or ever built a transmitter, is as unknown as it was in 2019.
 
-And the story of BLC1 is still being re-examined. In December 2026, an independent researcher, Ricardo Pinho, published a review of 59 published Breakthrough Listen signals of interest, using the project's public data. He scored 37 of them and flagged 31 for likely interference. He placed BLC1 in his strongest interference category. His review has not been peer reviewed, and Breakthrough Listen has not been reported as responding, so it is best treated as a claim, not a verdict. But it points the same way as the original team.
+And the story of BLC1 is still being re-examined. In December 2026, an independent researcher, Ricardo Pinho, published a review of 59 published Breakthrough Listen signals of interest, using the project's public data. He scored 37 of them and flagged 31 for likely interference. He placed BLC1 in his strongest interference category. He also reported that for 18 of the signals he could find no public observations at all, and that his software had limits, missing many faint test signals. His review has not been peer reviewed, and Breakthrough Listen has not been reported as responding, so it is best treated as a claim, not a verdict. But it points the same way as the original team.
+
+[chapter: The Checklist for Next Time]
+
+What would a real signal have to survive now? BLC1 left behind an answer, written down in Sheikh's paper and in the way the team now works.
+
+[list: Lessons from BLC1 | Search for lookalikes across time ; Search for lookalikes across every frequency ; Look again, for many hours, at the same star ; Never treat 'no known source' as proof of aliens ; Plan how to share a candidate before one arrives |]
+
+First, look for relatives. A signal that has siblings in the looks away from the star, or at frequencies related by the numbers of ordinary electronics, is almost certainly ours. Second, look again. A real beacon should come back, so hours of fresh observation matter more than any single recording. Third, do not mistake ignorance for discovery. Sheikh stressed that failing to match a signal to a known source does not make it alien. It only means the search for the source is not finished.
+
+And finally, plan ahead. Before BLC1, the team had no ready-made procedure for a signal that survived every filter. Now they do. The next candidate will not have to be handled from scratch, and it will not have to be handled in a panic.
 
 [chapter: What We Know]
 
