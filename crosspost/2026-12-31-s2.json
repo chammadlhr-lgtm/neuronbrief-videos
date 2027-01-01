@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-31",
+  "slot": 2,
+  "youtube_url": "https://www.youtube.com/watch?v=3gVRycIN6AA",
+  "video_path": "videos/2026-12-31-s2-robots-60b-funding-catch.mp4",
+  "caption": "Robot startups are on track for over $60 billion in 2026, almost triple last year.\nWhere the robot money went: Waymo robotaxis ($16B), Zipline drones ($1.5B) and Uber founder Travis Kalanick's Atoms ($1.7B).\nThe catch: 84% went to giant rounds and listed robot stocks fell 21%. Is this a robotics bubble or a real boom? My take inside.\nBubble or boom? One word 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/\nhttps://roboticsandautomationnews.com/2026/11/22/robotics-investment-set-to-reach-60-7-billion-in-2026-but-funding-boom-raises-concerns/107478/\nhttps://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round\nhttps://techcrunch.com/2026/11/05/zipline-hits-21-5b-valuation-as-walmart-expands-bet-on-drone-delivery/\nhttps://techcrunch.com/2026/07/22/travis-kalanicks-robotics-company-raises-1-7b-led-by-a16z/\n#Robotics #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "instagram": {
+      "status": "posted",
+      "via": "zapier",
+      "pending": true
+    },
+    "facebook": {
+      "status": "posted",
+      "via": "zapier",
+      "pending": true
+    }
+  }
+}
