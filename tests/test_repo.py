@@ -13,7 +13,7 @@ def rows(path):
 class Repo(unittest.TestCase):
     def test_python_compiles(self):
         with tempfile.TemporaryDirectory() as d:
-            for i, p in enumerate(glob.glob(".github/scripts/*.py") + glob.glob("lantern/*.py") + glob.glob("tools/*.py")):
+            for i, p in enumerate(glob.glob(".github/scripts/*.py") + glob.glob("lantern/*.py") + glob.glob("tools/*.py") + glob.glob("shorts/*.py")):
                 py_compile.compile(p, cfile=os.path.join(d, f"{i}.pyc"), doraise=True)
 
     def test_json_files(self):

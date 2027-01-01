@@ -142,3 +142,7 @@ The Lantern Files is the main channel (long videos are the realistic way to earn
 
 ## Tests (2 Jan 2027)
 - Before pushing any change to scripts, workflows, JSON or CSV files, run `python3 -m unittest discover -s tests` and fix what fails.
+
+## Shared Shorts engine (2 Jan 2027, saves tokens)
+- Do not write voice, background, stars, progress bar, fades, encoding or muxing code again: use `shorts/kit.py` (read its docstring; `shorts/example.py` shows the shape). `pip install --break-system-packages kokoro-onnx soundfile`, then write only the topic's `cover()` and `scene()` drawings in a file outside the repo, check them with one `kit.preview(...)` image, and call `kit.make(...)`.
+- All quality rules in the task prompt and above still apply (cover, layout, fact-check). If the kit cannot draw what a story needs or fails, write your own code as before; never miss a post because of it.
