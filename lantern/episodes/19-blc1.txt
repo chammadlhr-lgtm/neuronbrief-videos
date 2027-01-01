@@ -1,0 +1,318 @@
+TITLE: BLC1: The Proxima Centauri Signal That Fooled the Alien Filters
+SUBTITLE: In 2019 a telescope in Australia pointed at Proxima Centauri, the closest star to the Sun, and caught a single pure radio tone that seemed to come from there and nowhere else. It slipped through the filters built to catch human interference. Here is how a student found it, how the world heard about it, and how one scientist finally tracked it down.
+THUMB: Alien / Or Us? | SIGNAL OF INTEREST
+THUMBCLUE: 982.002 MHz, seen only toward Proxima
+THUMBGLOW: 0.25,0.32
+HOOK: In 2019 a radio telescope in Australia spent a week listening to Proxima Centauri, the nearest star to the Sun, a star with a planet that may be rocky and temperate. Hidden in the data was a single pure radio tone. It appeared when the dish pointed at Proxima and vanished when it looked away. It drifted in frequency, the way a transmitter on a moving world might. It slipped past the filters built to catch human interference. A student found it. A newspaper leaked it. And then one scientist spent a year trying to prove where it really came from. This is the story of BLC1.
+SPEED: 0.88
+CATEGORY: space signal
+TAGS: blc1, proxima centauri signal, breakthrough listen, alien signal, technosignature, seti, parkes telescope, proxima b, radio signal from space, space mystery
+SOURCES:
+S. Smith, D. C. Price, S. Z. Sheikh et al. (2021). A radio technosignature search towards Proxima Centauri resulting in a signal-of-interest. Nature Astronomy (Parkes UWL, 29 April to 4 May 2019, 26 h 9 min; 4,172,702 hits; 5,160 events; blc1 at 982.002571 MHz).
+S. Z. Sheikh, S. Smith, D. C. Price et al. (2021). Analysis of the Breakthrough Listen signal of interest blc1 with a technosignature verification framework. Nature Astronomy 5, 1153-1162.
+Berkeley SETI Research Center. BLC1, Breakthrough Listen's first signal of interest (seti.berkeley.edu/blc1; 39 hours of reobservation, no recurrence).
+S. Z. Sheikh (25 Oct 2021). The blc1 signal is not alien, but it is a huge leap forward for SETI. Springer Nature Research Communities, Behind the Paper.
+D. C. Price (25 Oct 2021). A mysterious signal looked like a sign of alien technology, but it turned out to be radio interference. The Conversation.
+L. Billings (18 Dec 2020). Alien hunters discover mysterious signal from Proxima Centauri. Scientific American. L. Billings (25 Oct 2021). A mysterious alien beacon was actually a false alarm. Scientific American.
+N. Drake (18 Dec 2020). Alien hunters detect mysterious radio signal from nearby star. National Geographic.
+J. Davis (22 Dec 2020). Aliens at Proxima Centauri? A new radio signal raises the question. The Planetary Society.
+Space.com (Oct 2021). Proxima Centauri radio signal is not aliens, Breakthrough Listen says.
+PBS NewsHour (20 July 2015). Russian billionaire, Stephen Hawking announce $100 million search for aliens.
+Breakthrough Initiatives (30 Jan 2023). Artificial intelligence joins search for extraterrestrial intelligence (P. Ma et al., Nature Astronomy 7, 492).
+A. Suarez Mascareno et al. (2025). Diving into the planetary system of Proxima with NIRPS. Astronomy and Astrophysics 700, A11. ESO announcement (29 July 2025).
+Space Economy news (16 Dec 2026). Independent review flags interference in 31 of 37 Breakthrough Listen signals tested (R. Pinho, not peer reviewed).
+Images: ESO/M. Kornmesser (eso1629a, eso1629e), Y. Beletsky (LCO)/ESO/ESA/NASA/M. Zamani (eso1629b), Digitized Sky Survey 2, D. De Martin, M. Zamani (eso1629f), ESA/Hubble and NASA (potw1343a), all CC BY 4.0; Carol M. Highsmith, Library of Congress (Green Bank).
+---
+[title]
+
+Imagine you are a student, finishing a summer research project. You have spent months sifting through old recordings from a radio telescope. Millions of blips, almost all of them made by us. Phones, satellites, aircraft, the hum of our own machines.
+
+Then one blip refuses to go away.
+
+It is a single, pure radio tone. It shows up when the telescope points at the nearest star to the Sun. It disappears when the telescope looks somewhere else. It comes back when the telescope returns. And its pitch is slowly sliding, the way a signal from a transmitter on a moving world might slide.
+
+[fact: 4.2 light years | The distance to Proxima Centauri, the nearest star to the Sun.]
+
+The computer program built to throw out human interference had looked at this tone and let it through. Out of more than four million signals, this was the one that survived.
+
+That is how, in 2020, a young intern found what would become the closest call yet for one of the biggest searches for alien technology ever run. It was given a name. Breakthrough Listen Candidate 1. BLC1.
+
+[atmos: A lone radio tone rising out of the static]
+
+This is the story of that signal. The star it seemed to come from. The week of listening in 2019. The leak that put it in newspapers around the world before the scientists were ready. And the year-long detective hunt that finally revealed what BLC1 really was. Along the way, we will be clear about what was proven, and what was only hope.
+
+[chapter: The Star Next Door]
+
+Look at the southern sky on a dark night and you can find Alpha Centauri, one of the brightest points of light up there. It is really two stars close together. But the nearest star of all is a third, much fainter companion that you cannot see without a telescope. Proxima Centauri. Proxima simply means nearest.
+
+[image: art/19-blc1/2.jpg | The bright double star Alpha Centauri; faint Proxima lies in the same patch of sky | Image: Digitized Sky Survey 2, D. De Martin, M. Zamani, ESO (CC BY 4.0)]
+
+Proxima is a red dwarf, a small, cool, dim star, far smaller than the Sun. It sits about 4.2 light years away. Light from it takes a little over four years to reach us. So does any radio wave.
+
+Red dwarfs like Proxima are also restless. They flare, erupting with sudden bursts of energy, and Proxima flares often enough that astronomers run whole campaigns to catch it in the act. Keep that in mind, because it is the reason a radio telescope was pointed at this star in the first place.
+
+[image: art/19-blc1/3.jpg | Proxima Centauri seen by the Hubble Space Telescope | Image: ESA/Hubble and NASA (CC BY 4.0)]
+
+In 2016, astronomers announced something that turned this small red star into one of the most watched places in the sky. A planet. Proxima b.
+
+[doc: Proxima b | Announced: 2016 ; Orbit: about 11 days ; Size: a little larger than Earth ; Zone: where liquid water might exist ; Likely: tidally locked, one side always facing the star | Scientific American; The Planetary Society]
+
+It circles its star in just about eleven days, very close in. But because Proxima is so dim, that close orbit puts the planet in what astronomers call the habitable zone, the range of distances where a rocky world could in principle hold liquid water on its surface.
+
+[image: art/19-blc1/1.jpg | An artist's idea of the surface of Proxima b, with its red star low in the sky | Image: ESO/M. Kornmesser (CC BY 4.0)]
+
+Nobody knows whether Proxima b has an atmosphere, let alone water or life. The Planetary Society called it an unlikely place for life as we know it. But think about what it meant. The nearest star in the universe had a planet about the size of Earth, in the one zone where we would go looking for life.
+
+If anyone was broadcasting from next door, Proxima b was the obvious address.
+
+[chapter: A Hundred Million Dollar Ear]
+
+To understand who was listening, we have to go back to July 2015, to the Royal Society in London.
+
+[map: 51.506, -0.132, 30 | The Royal Society, London | 51.507, -0.128, Trafalgar Square]
+
+On the twentieth of July, the Russian-born billionaire investor Yuri Milner stood beside the physicist Stephen Hawking and announced a new project. One hundred million dollars, over at least ten years, to search for signs of intelligent life beyond Earth. It was called Breakthrough Listen.
+
+[fact: $100 million | The funding announced for Breakthrough Listen in London in July 2015, over at least ten years.]
+
+Among those on the stage was Frank Drake, the astronomer who had run the first modern radio search for alien signals in 1960. The plan was bold. Survey the nearest one million stars. Survey the nearest one hundred galaxies. Scan the whole plane of the Milky Way. And listen across billions of radio channels at once.
+
+[list: The plan of Breakthrough Listen, 2015 | The nearest one million stars ; The nearest one hundred galaxies ; The entire plane of the Milky Way ; Billions of radio channels at once |]
+
+For ears, the project bought time on two of the largest steerable radio dishes on Earth. The Green Bank Telescope, in the hills of West Virginia. And the Parkes telescope, in New South Wales, Australia.
+
+[image: art/19-blc1/5.jpg | A large radio dish at Green Bank, West Virginia, one of the two great ears of Breakthrough Listen | Photo: Carol M. Highsmith, Library of Congress]
+
+The search is run from the Berkeley SETI Research Center in California, led by the astronomer Andrew Siemion. What it looks for has a name. A technosignature. Not a message, necessarily. Just any sign of technology that nature alone could not make.
+
+[chapter: The Dish West of Sydney]
+
+[map: -32.998, 148.263, 300 | Parkes radio telescope, New South Wales | -33.87, 151.21, Sydney]
+
+The Parkes telescope stands in New South Wales, about 380 kilometres west of Sydney. It is a 64 metre dish, and it is now also known by the name Murriyang.
+
+[atmos: A giant white dish turning under a southern sky]
+
+Radio telescopes like Parkes have a problem that every alien hunter knows well. Earth is loud. Mobile phones, radar, satellites, aircraft, television, even microwave ovens. All of it leaks radio waves, and all of it can look, to a computer, like a signal from space.
+
+So Breakthrough Listen uses a simple trick. It looks at a target star for a few minutes. Then it looks away, at a different part of the sky. Then back at the star. Then away again. On, off, on, off.
+
+[list: The on-off test | Point at the star: record ; Point somewhere else: record ; Repeat, again and again ; A real signal from the star appears only in the 'on' looks ; Interference on Earth tends to appear in both |]
+
+If a signal comes from the star, it should only appear when the dish points at the star. If it comes from a phone tower down the road, it should be there whichever way the dish points. It is a good test. As we will see, it is not a perfect one.
+
+[chapter: A Week Watching Flares]
+
+In late April 2019, Parkes turned toward Proxima Centauri. But the main reason was not aliens. It was flares.
+
+[timeline: July 2015 - Breakthrough Listen is announced in London ; 2016 - Proxima b is announced ; 29 April to 4 May 2019 - Parkes watches Proxima for 26 hours ; 2020 - A summer intern searches the data ; 18 December 2020 - The signal is leaked to the press ; 25 October 2021 - The verdict is published]
+
+Astronomers led by Andrew Zic were running a campaign to catch Proxima's flares with several telescopes at once. Another Australian radio telescope, ASKAP, caught three of them that week, one just a few hours before Parkes began to observe. Breakthrough Listen rode along, recording the same stretch of sky for its own search.
+
+[doc: The Proxima observations | Telescope: Parkes, 64 metres ; Dates: 29 April to 4 May 2019 ; Time on Proxima: 26 hours 9 minutes ; Radio range: about 0.7 to 4 gigahertz ; Main purpose: a study of stellar flares | Smith et al., Nature Astronomy, 2021]
+
+Over six days, the dish spent a little over 26 hours on Proxima, with looks away in between. The receiver covered a wide stretch of the radio spectrum, from about 700 megahertz to about 4 gigahertz. Every moment was saved.
+
+Then the recordings went into the archive. For more than a year, nobody searched them carefully for technosignatures.
+
+[chapter: A Needle in Four Million Hits]
+
+In the summer of 2020, a young man named Shane Smith joined the Berkeley SETI summer programme as an intern. He was an undergraduate at Hillsdale College, in Michigan. His project was to search the Proxima recordings.
+
+[map: 41.92, -84.63, 300 | Hillsdale College, Michigan | 42.28, -83.74, Ann Arbor]
+
+The search software, called turboSETI, hunts for one particular thing. A narrowband signal. A radio tone squeezed into a tiny slice of frequency, just a few hertz wide.
+
+Why that? Because nature does not seem to make them. Stars, gas clouds and galaxies shine across wide swathes of the radio spectrum, like a hiss. A narrow, pure tone is what a transmitter makes. It is what our own radios and spacecraft make. So a pure tone from a star would be a strong hint of technology.
+
+[fact: 4,172,702 | Narrowband 'hits' the software found in the Proxima recordings, on and off the star.]
+
+The program found more than four million hits. Almost all of them were Earth. Then it applied the on-off test. Only hits that appeared in several looks at Proxima, and never in the looks away, were kept. That left 5,160 events.
+
+Smith went through them, with more checks and by eye. One by one they fell away, as the usual kinds of human interference. Near the end of his project, in the autumn of 2020, one was left standing.
+
+[list: Four million down to one | 4,172,702 hits ; 5,160 events seen only toward Proxima ; 1 signal left after every check ; Its name: blc1 |]
+
+His mentor, the astronomer Danny Price, shared a plot of it in the team's group chat. Sofia Sheikh, of Penn State, later wrote that she was intrigued the moment she saw it.
+
+[chapter: Just One Note]
+
+So what exactly was BLC1?
+
+[doc: blc1 | Frequency: 982.002 megahertz ; Width: a few hertz ; Seen: only in looks at Proxima ; Appeared in: five separate half-hour looks ; Drift: frequency slowly rising | Smith et al. 2021; Scientific American]
+
+It was a radio tone at a frequency of about 982 megahertz. Extremely narrow. No pulses, no pattern, no message. Andrew Siemion described it simply.
+
+[quote: BLC1 is, for all intents and purposes, just a tone, just one note. | Andrew Siemion, Scientific American, 2020]
+
+It showed up in five separate half-hour looks at Proxima, spread over several hours, and in none of the looks away. It lasted far longer than a satellite or an aircraft would normally stay in the telescope's view.
+
+The frequency itself was a puzzle. Around 982 megahertz sits in a band set aside for aircraft navigation, and it is not a frequency spacecraft normally use. Yet when the team checked, they found no registered transmitter in that band within a thousand kilometres of the telescope.
+
+[atmos: A single thin line of light on a dark screen]
+
+And it drifted. Over time, the tone's frequency slowly crept upward. That mattered, because a transmitter on another planet should drift. As a planet spins and orbits its star, it moves toward us and away from us, and the Doppler effect stretches and squeezes the signal. It is the same effect that makes an ambulance siren change pitch as it passes.
+
+The search had been set up to keep exactly this kind of steadily drifting tone, because that is what a distant transmitter should look like. BLC1 passed. Danny Price later summed up the moment.
+
+[quote: this is exactly the kind of signal we're looking for. | Danny Price, Scientific American, 2021]
+
+[chapter: The Slide Whistle]
+
+But the drift was also the first thing that did not quite fit.
+
+If a transmitter were sitting on a planet around Proxima, and the planet's motion were causing the drift, the simplest expectation was that the tone would slide one way. BLC1 slid the other. Its frequency went up, the opposite of what a planet's motion would naively produce.
+
+Sofia Sheikh compared it to a slide whistle, with the pitch rising as you listen. The Planetary Society put it plainly. The shift was apparently in the wrong direction.
+
+[list: For and against, at first | For: narrow like a transmitter ; For: seen only toward Proxima ; For: lasted for hours ; Against: it drifted the wrong way ; Against: it sat in a band used on Earth |]
+
+There was another problem. It was seen only once. In that one week, in that one set of data. Scientists need a signal to come back before they can call it real. If BLC1 had been a beacon from Proxima, pointing the telescope back should catch it again. The team planned to do exactly that.
+
+Before they could, the world found out.
+
+[chapter: The Leak]
+
+On the eighteenth of December 2020, the British newspaper The Guardian reported that alien hunters had detected a mysterious radio signal from the direction of Proxima Centauri.
+
+[atmos: Newspaper headlines spreading across a dark screen]
+
+The scientists had not yet published anything. Their papers were months away. But the story was out, and within hours it was everywhere. Scientific American, National Geographic, and outlets around the world raced to interview the team.
+
+The scientists did their best to cool things down. Sofia Sheikh warned that the search software is built to be generous.
+
+[quote: Our algorithm is very optimistic about what might be alien technology. | Sofia Sheikh, National Geographic, 2020]
+
+Pete Worden, of the Breakthrough Initiatives, said the most likely explanation was human-made interference, and put the chance of that at 99.9 percent. Andrew Siemion told National Geographic that he expected the team would, in the end, convince themselves it was interference.
+
+But he also admitted something that kept the story alive. The signal had some particular properties that let it pass many of their checks, and they could not yet explain it.
+
+[fact: 99.9% | Pete Worden's estimate, in December 2020, of the chance that BLC1 was human interference.]
+
+The leak taught the team a lesson of its own. Sheikh later wrote that they had to think hard about a new problem: how to share a signal with the public quickly, while still doing the slow, careful checks it deserves. Scientists usually get months of quiet to find their own mistakes. BLC1 was examined in the open, with the whole world watching.
+
+For a few weeks, the nearest star in the sky was also the most talked about. People compared it to the famous Wow signal of 1977, caught by a telescope in Ohio, so striking that the astronomer who saw it wrote Wow in the margin of the printout. The Wow signal was never found again, and never explained.
+
+Would BLC1 go the same way? Or could it finally be explained?
+
+[chapter: The Detective]
+
+The job of explaining it fell to Sofia Sheikh. She volunteered to lead the analysis, right after sending off an application for her next job.
+
+Her task was not to prove BLC1 was alien. It was the opposite. Her job was to try, as hard as she could, to prove it was human. Only if every human explanation failed would the alien one even be worth discussing.
+
+[list: Suspects checked and cleared | Licensed radio transmitters ; Aircraft and cars ; Satellites, and reflections off asteroids ; The telescope's own motion ; Nearby buildings and site events ; Temperature logs at the dish |]
+
+She and the team compared BLC1 against everything they could think of. Licensed transmitters. Cars and planes. Satellites, and even radio reflections bouncing off asteroids. The motion of the telescope itself. Nearby buildings, temperature records, events logged at the site.
+
+Nothing matched.
+
+They also asked the reverse question. If a transmitter really were near Proxima, what else should the signal show? It did not show those either.
+
+So after the first round of checks, BLC1 sat in an uncomfortable place. It looked broadly like human interference, but it did not match any specific human source. And, as Sheikh later stressed, failing to find the culprit does not prove the culprit is alien.
+
+[chapter: The Lookalikes]
+
+The breakthrough came from a different way of looking.
+
+Instead of staring harder at BLC1, Sheikh went looking for its relatives. Signals with the same shape and the same drift, anywhere else in the data. On other days. At other frequencies. Across the whole receiver.
+
+[atmos: Dozens of faint lines appearing across a wide radio band]
+
+First she found four signals very like BLC1, at the same frequency and with the same drift, on nearby days. And some of those appeared when the telescope was not pointed at Proxima at all.
+
+Then she widened the search to the entire band, from 700 megahertz to 4 gigahertz. She found dozens more. The Nature Astronomy paper reports 36 lookalikes, plus 27 more that were mirror images, around sixty in all. They shared many of BLC1's features. And every single one of them appeared in looks away from Proxima.
+
+[fact: 60+ | Lookalike signals found across the Parkes band. All of them also appeared when the dish pointed away from Proxima.]
+
+Then came the clue that cracked it. The lookalikes were not scattered at random. They sat at regular spacings in frequency, spacings that matched multiples of the clock oscillators found in ordinary electronics. The tiny, inexpensive crystal oscillators that keep time in computers, phones and radios.
+
+[doc: The solution | blc1 belongs to a family of lookalikes ; Spacing: multiples of common clock frequencies ; Cause: intermodulation of Earth transmitters ; The lookalikes also appear off-target ; Source device: never identified | Sheikh et al., Nature Astronomy, 2021]
+
+That pattern has a name. Intermodulation. When two or more radio signals pass through electronics that are not working cleanly, they mix. They create new, fake signals at frequencies that are sums and differences of the originals. Danny Price compared it to an overdriven guitar amplifier, which adds distortion to a clean note.
+
+BLC1 was one of those distortions. A ghost made by the mixing of Earth's own transmitters, with a drift that came from the wandering of cheap electronic clocks, not from the motion of a distant planet.
+
+[chapter: Why Only Proxima?]
+
+One question remained. If BLC1 was interference, why did it appear only when the dish pointed at Proxima?
+
+The honest answer is that it may simply have been a coincidence. Scientific American reported that sorting out this question was one of the team's hardest jobs, and that the Proxima-only pattern may have been chance. An interfering signal that comes and goes can, by bad luck, line up with the on-off rhythm of the observations. Meanwhile its siblings, signals of the same kind, had already been thrown out by the software one by one, as ordinary interference, because they showed up in the looks away. Seen alone, BLC1 looked alien. Seen with its family, it looked like home.
+
+[list: Why BLC1 fooled the software | Narrow, like a real transmitter ; It drifted, like a moving planet ; By chance, it lined up with the 'on' looks ; Its siblings were rejected one at a time |]
+
+Scientific American reported that the team suspected malfunctioning electronics, somewhere within a few hundred kilometres of Parkes, that were later switched off or repaired. That would explain why the signal never came back.
+
+And it never did. The team went back to Proxima. Berkeley reports 39 hours of new observations with Parkes, and BLC1 did not appear once.
+
+[fact: 39 hours | Follow-up observations of Proxima with Parkes. BLC1 never returned.]
+
+The exact device that made it has never been found. That is worth being honest about. The case was solved by pattern, not by catching the culprit in the act.
+
+[chapter: The Verdict]
+
+On the twenty-fifth of October 2021, nearly ten months after the leak, the team published two papers together in the journal Nature Astronomy. The first, led by Shane Smith, described the search. The second, led by Sofia Sheikh, described the hunt for the truth.
+
+The conclusion was clear. BLC1 was not a technosignature. It was an intermodulation product of local, human interference.
+
+[quote: It is human-made radio interference from some technology, probably on the surface of Earth. | Sofia Sheikh, Scientific American, 2021]
+
+Andrew Siemion called it most likely an extreme example of local interference. Sheikh admitted it fooled their algorithms, the very filters built to screen it out.
+
+[quote: It fooled our algorithms to screen out radio frequency interference. | Sofia Sheikh, Space.com, 2021]
+
+You might think this was a failure. The team did not see it that way. BLC1 was the first signal to fool the pipeline and demand a full investigation. So Sheikh's paper set out something new, a step-by-step framework for checking any future signal of interest. A checklist for the day a real one arrives.
+
+[quote: the most deeply interrogated signal-of-interest in human history | Sofia Sheikh, Springer Nature Research Communities, 2021]
+
+That is how she described BLC1. Scientific American called the whole episode a dry run. A fire drill for first contact. And the drill had worked. The false alarm had been caught, not announced.
+
+The Proxima week also left behind a useful number. Even without BLC1, the search told astronomers how loud a transmitter at Proxima would have to be for Parkes to hear it in that data.
+
+[fact: 1.9 gigawatts | The weakest transmitter at Proxima that this 2019 Parkes search could have detected, about 3.6 times fainter than an earlier limit.]
+
+The answer was about 1.9 gigawatts of effective power, beamed our way in the frequencies searched. That is a very powerful transmitter, far beyond any ordinary radio station, but not an impossible one for a technological civilisation. It was about three and a half times more sensitive than an earlier search of Proxima. And the papers are careful to say what it does not prove. The search covered one star, one week and one range of frequencies. A quieter transmitter, or one broadcasting at other times, could have been missed.
+
+The team also made the data public. The Proxima recordings sit in Breakthrough Listen's open archive, with the software used to search them, so that anyone can check the work, or look for something the team missed.
+
+[chapter: After BLC1]
+
+The search did not stop. In January 2023, a University of Toronto undergraduate named Peter Ma, who had started working with Breakthrough Listen while still in high school, published a new method in Nature Astronomy. He trained an artificial intelligence to sort real candidates from interference, and ran it on 480 hours of Green Bank data covering 820 stars.
+
+[doc: A new search, 2023 | Researcher: Peter Ma, University of Toronto ; Data: 480 hours, Green Bank Telescope ; Stars: 820 ; Signals found: about 3 million ; New signals of interest: 8 ; Seen again on follow-up: none | Breakthrough Initiatives; Nature Astronomy, 2023]
+
+Out of about three million signals, it flagged eight new signals of interest that older methods had missed. When the team pointed the telescope back at those stars, none of the eight came back. Siemion's message was the one BLC1 had taught. Any candidate needs to be confirmed.
+
+Meanwhile, astronomers kept studying Proxima itself. In July 2025, a team using NIRPS, a new instrument announced by the European Southern Observatory, confirmed Proxima b, with a minimum mass about the same as Earth's. They also found strong evidence for a second, smaller planet, Proxima d, about a quarter of Earth's mass. A third claimed planet, Proxima c, remains uncertain.
+
+[image: art/19-blc1/4.jpg | An artist's idea of Proxima b orbiting its red dwarf star | Image: ESO/M. Kornmesser (CC BY 4.0)]
+
+So the star next door really does have at least two small planets, one of them in the zone where water might exist. Whether anything lives there, or ever built a transmitter, is as unknown as it was in 2019.
+
+And the story of BLC1 is still being re-examined. In December 2026, an independent researcher, Ricardo Pinho, published a review of 59 published Breakthrough Listen signals of interest, using the project's public data. He scored 37 of them and flagged 31 for likely interference. He placed BLC1 in his strongest interference category. His review has not been peer reviewed, and Breakthrough Listen has not been reported as responding, so it is best treated as a claim, not a verdict. But it points the same way as the original team.
+
+[chapter: What We Know]
+
+So, after everything, what can we really say about BLC1?
+
+[list: What is well established | BLC1 was a real recording, not a glitch ; It came from human technology on Earth ; Dozens of related lookalikes prove it ; It never returned in 39 hours of follow-up ; No alien signal has been confirmed |]
+
+What is proven. BLC1 was a real radio tone, caught by Parkes in the spring of 2019 while it watched Proxima Centauri. It passed the automatic tests because it was narrow, it drifted, and by bad luck it lined up with the looks at Proxima. Then dozens of lookalikes, spaced at the frequencies of ordinary electronic clocks and seen in looks away from the star, showed that it was interference made on Earth. It never came back.
+
+[list: What is still open | Which device on Earth made it ; Exactly why it lined up with the Proxima looks ; Whether Proxima b has an atmosphere, or water ; Whether anyone, anywhere, is transmitting |]
+
+What is not proven. Nobody ever found the actual device. The exact chain of coincidences that let it line up so neatly with Proxima is still a best explanation, not a recording of the culprit. And the bigger question behind it, whether there is anyone out there to hear, is just as open as before.
+
+[title]
+
+A red dwarf that flares in the dark, with a small planet in its warm zone. A hundred million dollar ear. A summer intern with four million blips. One pure tone that drifted the wrong way. A leak. A detective who went looking not for aliens, but for relatives.
+
+[title]
+
+My own verdict is this. BLC1 was not alien. It was us. The evidence, above all the family of lookalikes, is about as strong as this kind of evidence ever gets. But I do not think it was a failure, and I do not think it was a waste. For a few months, a team of scientists held in their hands the most exciting kind of signal they could imagine, and instead of announcing it, they tried as hard as they could to kill it. They succeeded, and they wrote down how. If a real signal ever comes from a nearby star, it will be judged by the checklist that BLC1 forced them to write. The mystery of BLC1 is solved. The mystery it stood for is not.
+
+What do you think? If a signal like BLC1 turned up again tomorrow, would you believe it, or would you wait for the lookalikes? And do you think we will ever hear from Proxima? Tell me in the comments.
+
+[title]
+
+If you want the next case, subscribe and turn on notifications. A new file opens on this channel every day. Until then, keep a lantern burning. This has been The Lantern Files.
