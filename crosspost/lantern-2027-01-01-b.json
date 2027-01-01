@@ -7,5 +7,15 @@
   "platforms": [
     "instagram",
     "facebook"
-  ]
+  ],
+  "results": {
+    "instagram": {
+      "status": "skipped_no_credentials",
+      "at": "2027-01-01T17:52:04Z"
+    },
+    "facebook": {
+      "status": "skipped_no_credentials",
+      "at": "2027-01-01T17:52:04Z"
+    }
+  }
 }
