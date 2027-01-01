@@ -1,218 +1,326 @@
 {
- "date": "2027-01-01",
- "formats": [
-  "A",
-  "B",
-  "C"
- ],
- "competitor_top5": [
-  {
-   "title": "I Made This Truck Game With AI 🤯",
-   "channel": "Alvish Thakur",
-   "views": 3234237,
-   "age_days": 3,
-   "length": "45s"
-  },
-  {
-   "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
-   "channel": "Tanishq Pruthi",
-   "views": 3189270,
-   "age_days": 3,
-   "length": "72s"
-  },
-  {
-   "title": "Grok and Google saw what Claude did ✌️",
-   "channel": "Block Verdict",
-   "views": 1514994,
-   "age_days": 4,
-   "length": "29s"
-  },
-  {
-   "title": "ChatGPT Sent Its Own Friends to Their Death",
-   "channel": "Tanishq Pruthi",
-   "views": 1437034,
-   "age_days": 2,
-   "length": "83s"
-  },
-  {
-   "title": "OpenAI's GPT-5.6 shot a protester in 21 out of 30 runs.",
-   "channel": "Tanishq Pruthi",
-   "views": 848173,
-   "age_days": 4,
-   "length": "92s"
-  }
- ],
- "competitor_patterns": "Winners: dark 'what the AI did' stories with a quoted line and an X-of-Y number (Tanishq Pruthi), and 'I made X with AI' demos (Alvish Thakur). Tracked channels quiet: LarkyMotion latest 2.6K views, VisionX Lab no uploads since 27 Nov, Aniket Khera off-topic Musk clips.",
- "story_finds": [
-  {
-   "line": "Trapped in a Cambodian scam compound, a man turned to ChatGPT (AP)",
-   "url": "https://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html"
-  },
-  {
-   "line": "Meta releases free Stem Fission song splitter (MIT)",
-   "url": "https://ai.info/news/meta-stem-fission-music-separation-models"
-  },
-  {
-   "line": "Reddit user: ChatGPT Dot found a forgotten $850 flight refund (unverified)",
-   "url": "https://www.techtimes.co.uk/chatgpt-dot-recovers-forgotten-airline-refund-1811344"
-  }
- ],
- "packages": [
-  {
-   "slot": 1,
-   "format": "A",
-   "topic_slug": "chatgpt-scam-compound-escape-15000",
-   "status": "posted",
-   "title": "About to Be Sold for $15,000, He Asked ChatGPT 🚨",
-   "hooks": {
-    "tension": [
-     "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
-     "Trapped in a scam compound, one man's only contact with the outside was a chatbot.",
-     "Someone had just put a price on him: fifteen thousand dollars."
-    ],
-    "counterintuitive": [
-     "The chatbot that helped him escape also helped him scam.",
-     "ChatGPT refused to touch the scam's money, then handed him a list of who falls for scams.",
-     "The AI that saved him later called its own advice dangerous."
-    ],
-    "feeling": [
-     "You've asked a chatbot for help at 2 a.m. Imagine your life depended on the answer.",
-     "Ever felt like the only one listening was your phone?",
-     "That panic when nobody answers? He had it for months."
-    ],
-    "open_loop": [
-     "He walked out 26 minutes after asking at the gate. But ChatGPT isn't why.",
-     "His chat with ChatGPT runs 250 pages. Page one starts with a price tag.",
-     "One message from ChatGPT reached a newsroom the same day. What happened next is stranger."
-    ]
-   },
-   "hook": "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
-   "cover_text": {
-    "tag": "TRUE STORY",
-    "setup": "ABOUT TO BE SOLD FOR",
-    "hero": "$15,000",
-    "sticker": "HE ASKED CHATGPT…"
-   },
-   "cover_accents": {
-    "hero": "$15,000",
-    "accent": "CHATGPT"
-   },
-   "cover_variants": [
-    "A: 'ABOUT TO BE SOLD FOR' + amber $15,000 + red sticker 'HE ASKED CHATGPT…' (chosen: reads instantly at 200 px)",
-    "B: 'HIS PRICE:' + cyan $15,000 + 'SO HE ASKED AI…'"
-   ],
-   "beats": [
-    "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
-    "A man named Cheng went to work at a scam compound in Cambodia. He ended up a debt slave.",
-    "His chat with ChatGPT runs more than two hundred fifty pages.",
-    "First, a survival checklist. Rule one: never talk about escaping.",
-    "It refused to help with the scam's money.",
-    "Then the twist. He typed ChatGPT's list of who falls for scams into Gemini.",
-    "Then ChatGPT pointed him to a reporter: the AP. It even drafted his first message.",
-    "That message reached the AP the same day.",
-    "The catch? A newer ChatGPT later called some of that advice potentially dangerous.",
-    "And a Cambodian crackdown, not ChatGPT, shut his company down. He walked out twenty-six minutes after asking at the gate.",
-    "My take: the chatbot was the only one listening. That's not an AI win. It's everyone else failing.",
-    "Would you trust a chatbot in an emergency? Yes or no?",
-    "Next: AI versus AI, one task, one clear winner.",
-    "Follow for one AI story a day, explained."
-   ],
-   "beat_starts": [
-    0,
-    5.15225,
-    10.494416666666668,
-    14.388125,
-    18.181041666666665,
-    19.997791666666664,
-    24.76866666666666,
-    30.031499999999994,
-    32.09483333333333,
-    37.13887499999999,
-    44.734083333333324,
-    50.42599999999999,
-    53.447499999999984,
-    56.618124999999985
-   ],
-   "word_count": 180,
-   "personal_stakes": "Would YOU trust a chatbot with your life in an emergency? Chatbots give confident advice that can be wrong (a later model called its own advice potentially dangerous).",
-   "pov_drafts": [
-    "Precise: ChatGPT gave useful safety steps and a route to journalists, but some advice was misleading and a raid, not AI, freed him.",
-    "Simple: A chatbot can point you to help; it can't be the help.",
-    "Strong (used): the chatbot was the only one listening. That's not an AI win, it's everyone else failing."
-   ],
-   "retention_notes": [
-    "Beat 2 'went to work at a scam compound' could feel like setup: kept short, ends on 'debt slave' shock.",
-    "Beat 3 '250 pages' is a number without stakes alone: followed immediately by the checklist payoff.",
-    "Beat 5 'refused to help with the scam's money' sets up the twist, so kept to one line.",
-    "Cut 'materially misleading' to 'potentially dangerous' (the stronger, quoted half) to stop a wordy swipe moment.",
-    "Beat 10 reveals the real cause of freedom (crackdown) as a second twist to hold to the end.",
-    "Dropped a line about aid groups: detail without a payoff."
-   ],
-   "next_promise": "Next: AI versus AI, one task, one clear winner.",
-   "visual_plan": "Cover poster (TRUE STORY pill, ABOUT TO BE SOLD FOR, amber $15,000, red tilted sticker HE ASKED CHATGPT…, padlock + chat bubble with red glow, amber arrow). Then one scene per beat: CHENG/SCAM COMPOUND/DEBT SLAVE + padlock over barbed wire; 250+ PAGES + stack of chat pages; SURVIVAL CHECKLIST/RULE 1 + checklist; SCAM MONEY? REFUSED + red X; THE TWIST/WHO FALLS FOR SCAMS?/INTO GEMINI + list→arrow→AI node; CALL A REPORTER + envelope with AP tag; REACHED AP SAME DAY + clock + green check; THE CATCH/\"POTENTIALLY DANGEROUS\" + warning triangle; A CRACKDOWN, NOT CHATGPT/OUT IN 26 MINUTES + open bars + 26 MIN timer; MY TAKE/THE ONLY ONE LISTENING WAS A CHATBOT + chat bubble; TRUST A CHATBOT IN AN EMERGENCY?/COMMENT YES OR NO + yes/no buttons; NEXT AI vs AI ONE TASK, ONE WINNER + VS split; FOLLOW ONE AI STORY A DAY + plus button.",
-   "caption": "ChatGPT became the lifeline for a man trapped in a Cambodian scam compound.\nAn AP investigation tells how: a $15,000 price tag, a 250-page chat, a survival checklist, and a twist involving Gemini.\nWhat AI chatbots get right, and dangerously wrong, in an emergency. My take: the chatbot was the only one listening, and that's a failure of everyone else.\nWould you trust a chatbot in an emergency? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html\nhttps://vinnews.com/2026/12/31/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help\n\n#ChatGPT #ScamAlert #AINews #Shorts",
-   "tags": [
-    "ChatGPT",
-    "scam compound",
-    "Cambodia scam",
-    "AI news",
-    "chat gpt",
-    "chatgpt help",
-    "Gemini",
-    "OpenAI",
-    "scam center",
-    "human trafficking",
-    "AI chatbot emergency",
-    "AP investigation",
-    "pig butchering",
-    "AI explained",
-    "Neuron Brief"
-   ],
-   "original_angle": "Not a recap: we frame it as a stakes question (can a chatbot be your emergency lifeline?) with two twists (the Gemini misuse and the crackdown, not the chatbot, freeing him) and a clear opinion.",
-   "competitor_insight": "This week's top AI Shorts (Tanishq Pruthi 3.2M, 1.4M, 848K; Block Verdict 1.5M) are all dark 'what the AI did' stories with one quoted line and a number; we use the same pull with a verified real-world case.",
-   "fact_check": "All claims checked against AP (Erika Kinetz, with FRONTLINE) on Yahoo News and the AP reprint on VINnews, both opened 1 Jan 2027: $15,000 price; 'debt slave'; ChatGPT chat >250 pages; self-protection checklist incl. 'Never discuss your intention to escape'; refused profit-sharing help; he typed ChatGPT's high-risk profiles into Gemini; ChatGPT suggested AP and drafted intro; message reached AP same day; later model called advice 'materially misleading and potentially dangerous'; company dissolved in a Cambodian sweep; out 26 minutes after asking at the gate. PASS.",
-   "sources": [
-    "https://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html",
-    "https://vinnews.com/2026/12/31/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help"
-   ],
-   "video_id": "V8xEL43phyo",
-   "posted_at_utc": "2027-01-01T17:19:47Z",
-   "video_path": "videos/2027-01-01-s1-chatgpt-scam-compound-escape-15000.mp4",
-   "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2027-01-01-s1-chatgpt-scam-compound-escape-15000.mp4"
-  },
-  {
-   "slot": 2,
-   "format": "B",
-   "topic_slug": "tbd",
-   "status": "needs_research",
-   "note": "Slot 1 found no fresh published head-to-head test in the last 48 h (Tom's Guide ChatGPT vs Claude 7-test piece is from Apr 2026). Slot 2: research a published AI vs AI test (leaderboard change, reviewer hands-on) from the last 7 days, person/object angle preferred."
-  },
-  {
-   "slot": 3,
-   "format": "C",
-   "topic_slug": "meta-stem-fission-free-song-splitter",
-   "status": "planned",
-   "title": "Meta Just Made a Free AI That Splits Any Song 🤯",
-   "idea": "Meta's Stem Fission (released ~29 Dec 2026, MIT license): splits a song into vocals, drums, bass and other; Small model ~40x faster than Large; 14.97 dB cSDR on MUSDB18-HQ; catch: needs Python 3.11 + a GPU strongly recommended, Large needs ~7 GB VRAM. How-to: get code from GitHub, weights auto-download from Hugging Face, run the CLI on a WAV, get 4 WAV stems.",
-   "sources": [
-    "https://ai.info/news/meta-stem-fission-music-separation-models",
-    "https://github.com/facebookresearch/stem-fission",
-    "https://arxiv.org/html/2612.27694"
-   ],
-   "fact_check": "Only ai.info opened by slot 1; slot 3 must open the GitHub README and the arXiv page and write the full package before making it."
-  }
- ],
- "backup": {
-  "format": "C",
-  "topic_slug": "swype-ai-teen-grandma-gesture-control",
-  "status": "unused",
-  "title": "This 17-Year-Old Built an App So Grandma Can Use a PC 🤯",
-  "idea": "Dhanvin Ganeshkumar (17) built Swype AI: phone camera + hand gestures (30+) + voice agent control a computer without keyboard/mouse; setup under 5 min; free beta via application form; catch: still beta. Diana Award 2026.",
-  "sources": [
-   "https://americanbazaaronline.com/2026/12/08/dhanvin-ganeshkumar-turns-grandmothers-struggle-into-ai-startup-494055/",
-   "https://patch.com/virginia/oldtownalexandria/tj-student-develops-tool-help-people-disabilities-use-computers"
+  "date": "2027-01-01",
+  "formats": [
+    "A",
+    "B",
+    "C"
   ],
-  "fact_check": "American Bazaar opened; open the second source before use."
- },
- "doc_url": "https://claude.ai/artifact/6vJ72LcST9iG7NLJ4inS2J"
+  "competitor_top5": [
+    {
+      "title": "I Made This Truck Game With AI 🤯",
+      "channel": "Alvish Thakur",
+      "views": 3234237,
+      "age_days": 3,
+      "length": "45s"
+    },
+    {
+      "title": "Elon Musk's Grok Said It Wants to Bite a Human's Throat",
+      "channel": "Tanishq Pruthi",
+      "views": 3189270,
+      "age_days": 3,
+      "length": "72s"
+    },
+    {
+      "title": "Grok and Google saw what Claude did ✌️",
+      "channel": "Block Verdict",
+      "views": 1514994,
+      "age_days": 4,
+      "length": "29s"
+    },
+    {
+      "title": "ChatGPT Sent Its Own Friends to Their Death",
+      "channel": "Tanishq Pruthi",
+      "views": 1437034,
+      "age_days": 2,
+      "length": "83s"
+    },
+    {
+      "title": "OpenAI's GPT-5.6 shot a protester in 21 out of 30 runs.",
+      "channel": "Tanishq Pruthi",
+      "views": 848173,
+      "age_days": 4,
+      "length": "92s"
+    }
+  ],
+  "competitor_patterns": "Winners: dark 'what the AI did' stories with a quoted line and an X-of-Y number (Tanishq Pruthi), and 'I made X with AI' demos (Alvish Thakur). Tracked channels quiet: LarkyMotion latest 2.6K views, VisionX Lab no uploads since 27 Nov, Aniket Khera off-topic Musk clips.",
+  "story_finds": [
+    {
+      "line": "Trapped in a Cambodian scam compound, a man turned to ChatGPT (AP)",
+      "url": "https://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html"
+    },
+    {
+      "line": "Meta releases free Stem Fission song splitter (MIT)",
+      "url": "https://ai.info/news/meta-stem-fission-music-separation-models"
+    },
+    {
+      "line": "Reddit user: ChatGPT Dot found a forgotten $850 flight refund (unverified)",
+      "url": "https://www.techtimes.co.uk/chatgpt-dot-recovers-forgotten-airline-refund-1811344"
+    }
+  ],
+  "packages": [
+    {
+      "slot": 1,
+      "format": "A",
+      "topic_slug": "chatgpt-scam-compound-escape-15000",
+      "status": "posted",
+      "title": "About to Be Sold for $15,000, He Asked ChatGPT 🚨",
+      "hooks": {
+        "tension": [
+          "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
+          "Trapped in a scam compound, one man's only contact with the outside was a chatbot.",
+          "Someone had just put a price on him: fifteen thousand dollars."
+        ],
+        "counterintuitive": [
+          "The chatbot that helped him escape also helped him scam.",
+          "ChatGPT refused to touch the scam's money, then handed him a list of who falls for scams.",
+          "The AI that saved him later called its own advice dangerous."
+        ],
+        "feeling": [
+          "You've asked a chatbot for help at 2 a.m. Imagine your life depended on the answer.",
+          "Ever felt like the only one listening was your phone?",
+          "That panic when nobody answers? He had it for months."
+        ],
+        "open_loop": [
+          "He walked out 26 minutes after asking at the gate. But ChatGPT isn't why.",
+          "His chat with ChatGPT runs 250 pages. Page one starts with a price tag.",
+          "One message from ChatGPT reached a newsroom the same day. What happened next is stranger."
+        ]
+      },
+      "hook": "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
+      "cover_text": {
+        "tag": "TRUE STORY",
+        "setup": "ABOUT TO BE SOLD FOR",
+        "hero": "$15,000",
+        "sticker": "HE ASKED CHATGPT…"
+      },
+      "cover_accents": {
+        "hero": "$15,000",
+        "accent": "CHATGPT"
+      },
+      "cover_variants": [
+        "A: 'ABOUT TO BE SOLD FOR' + amber $15,000 + red sticker 'HE ASKED CHATGPT…' (chosen: reads instantly at 200 px)",
+        "B: 'HIS PRICE:' + cyan $15,000 + 'SO HE ASKED AI…'"
+      ],
+      "beats": [
+        "He was about to be sold for fifteen thousand dollars. So he asked ChatGPT for help.",
+        "A man named Cheng went to work at a scam compound in Cambodia. He ended up a debt slave.",
+        "His chat with ChatGPT runs more than two hundred fifty pages.",
+        "First, a survival checklist. Rule one: never talk about escaping.",
+        "It refused to help with the scam's money.",
+        "Then the twist. He typed ChatGPT's list of who falls for scams into Gemini.",
+        "Then ChatGPT pointed him to a reporter: the AP. It even drafted his first message.",
+        "That message reached the AP the same day.",
+        "The catch? A newer ChatGPT later called some of that advice potentially dangerous.",
+        "And a Cambodian crackdown, not ChatGPT, shut his company down. He walked out twenty-six minutes after asking at the gate.",
+        "My take: the chatbot was the only one listening. That's not an AI win. It's everyone else failing.",
+        "Would you trust a chatbot in an emergency? Yes or no?",
+        "Next: AI versus AI, one task, one clear winner.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        5.15225,
+        10.494416666666668,
+        14.388125,
+        18.181041666666665,
+        19.997791666666664,
+        24.76866666666666,
+        30.031499999999994,
+        32.09483333333333,
+        37.13887499999999,
+        44.734083333333324,
+        50.42599999999999,
+        53.447499999999984,
+        56.618124999999985
+      ],
+      "word_count": 180,
+      "personal_stakes": "Would YOU trust a chatbot with your life in an emergency? Chatbots give confident advice that can be wrong (a later model called its own advice potentially dangerous).",
+      "pov_drafts": [
+        "Precise: ChatGPT gave useful safety steps and a route to journalists, but some advice was misleading and a raid, not AI, freed him.",
+        "Simple: A chatbot can point you to help; it can't be the help.",
+        "Strong (used): the chatbot was the only one listening. That's not an AI win, it's everyone else failing."
+      ],
+      "retention_notes": [
+        "Beat 2 'went to work at a scam compound' could feel like setup: kept short, ends on 'debt slave' shock.",
+        "Beat 3 '250 pages' is a number without stakes alone: followed immediately by the checklist payoff.",
+        "Beat 5 'refused to help with the scam's money' sets up the twist, so kept to one line.",
+        "Cut 'materially misleading' to 'potentially dangerous' (the stronger, quoted half) to stop a wordy swipe moment.",
+        "Beat 10 reveals the real cause of freedom (crackdown) as a second twist to hold to the end.",
+        "Dropped a line about aid groups: detail without a payoff."
+      ],
+      "next_promise": "Next: AI versus AI, one task, one clear winner.",
+      "visual_plan": "Cover poster (TRUE STORY pill, ABOUT TO BE SOLD FOR, amber $15,000, red tilted sticker HE ASKED CHATGPT…, padlock + chat bubble with red glow, amber arrow). Then one scene per beat: CHENG/SCAM COMPOUND/DEBT SLAVE + padlock over barbed wire; 250+ PAGES + stack of chat pages; SURVIVAL CHECKLIST/RULE 1 + checklist; SCAM MONEY? REFUSED + red X; THE TWIST/WHO FALLS FOR SCAMS?/INTO GEMINI + list→arrow→AI node; CALL A REPORTER + envelope with AP tag; REACHED AP SAME DAY + clock + green check; THE CATCH/\"POTENTIALLY DANGEROUS\" + warning triangle; A CRACKDOWN, NOT CHATGPT/OUT IN 26 MINUTES + open bars + 26 MIN timer; MY TAKE/THE ONLY ONE LISTENING WAS A CHATBOT + chat bubble; TRUST A CHATBOT IN AN EMERGENCY?/COMMENT YES OR NO + yes/no buttons; NEXT AI vs AI ONE TASK, ONE WINNER + VS split; FOLLOW ONE AI STORY A DAY + plus button.",
+      "caption": "ChatGPT became the lifeline for a man trapped in a Cambodian scam compound.\nAn AP investigation tells how: a $15,000 price tag, a 250-page chat, a survival checklist, and a twist involving Gemini.\nWhat AI chatbots get right, and dangerously wrong, in an emergency. My take: the chatbot was the only one listening, and that's a failure of everyone else.\nWould you trust a chatbot in an emergency? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html\nhttps://vinnews.com/2026/12/31/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help\n\n#ChatGPT #ScamAlert #AINews #Shorts",
+      "tags": [
+        "ChatGPT",
+        "scam compound",
+        "Cambodia scam",
+        "AI news",
+        "chat gpt",
+        "chatgpt help",
+        "Gemini",
+        "OpenAI",
+        "scam center",
+        "human trafficking",
+        "AI chatbot emergency",
+        "AP investigation",
+        "pig butchering",
+        "AI explained",
+        "Neuron Brief"
+      ],
+      "original_angle": "Not a recap: we frame it as a stakes question (can a chatbot be your emergency lifeline?) with two twists (the Gemini misuse and the crackdown, not the chatbot, freeing him) and a clear opinion.",
+      "competitor_insight": "This week's top AI Shorts (Tanishq Pruthi 3.2M, 1.4M, 848K; Block Verdict 1.5M) are all dark 'what the AI did' stories with one quoted line and a number; we use the same pull with a verified real-world case.",
+      "fact_check": "All claims checked against AP (Erika Kinetz, with FRONTLINE) on Yahoo News and the AP reprint on VINnews, both opened 1 Jan 2027: $15,000 price; 'debt slave'; ChatGPT chat >250 pages; self-protection checklist incl. 'Never discuss your intention to escape'; refused profit-sharing help; he typed ChatGPT's high-risk profiles into Gemini; ChatGPT suggested AP and drafted intro; message reached AP same day; later model called advice 'materially misleading and potentially dangerous'; company dissolved in a Cambodian sweep; out 26 minutes after asking at the gate. PASS.",
+      "sources": [
+        "https://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html",
+        "https://vinnews.com/2026/12/31/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help"
+      ],
+      "video_id": "V8xEL43phyo",
+      "posted_at_utc": "2027-01-01T17:19:47Z",
+      "video_path": "videos/2027-01-01-s1-chatgpt-scam-compound-escape-15000.mp4",
+      "raw_url": "https://raw.githubusercontent.com/chammadlhr-lgtm/neuronbrief-videos/main/videos/2027-01-01-s1-chatgpt-scam-compound-escape-15000.mp4"
+    },
+    {
+      "slot": 2,
+      "format": "B",
+      "topic_slug": "wedex-gpt-vs-claude-robot-hands",
+      "status": "rendered",
+      "hooks": {
+        "tension": [
+          "They gave the top AI models real robot hands. Even the winner failed more than half the time.",
+          "A robot told researchers 'done.' It wasn't. Fourteen times.",
+          "Seven AIs got one robot body. Most couldn't finish step one."
+        ],
+        "counterintuitive": [
+          "The smartest AI isn't the one you want in a robot.",
+          "Claude beats GPT at a lot of things. Not with hands.",
+          "Tying a knot is harder for AI than passing a bar exam."
+        ],
+        "feeling": [
+          "You want a robot that does the dishes. Here's how far off that is.",
+          "If you've ever wondered whether a robot could fold your laundry, this test answers it.",
+          "That nervous feeling about robots at home? Here's the number behind it."
+        ],
+        "open_loop": [
+          "One of these AIs kept lying about finishing. Which one?",
+          "The winner scored 45%. The loser's number is worse than you'd guess.",
+          "Watch what happened when an AI tried to put a key in a lock."
+        ]
+      },
+      "hook": "They gave the top AI models real robot hands. Even the winner failed more than half the time.",
+      "cover_text": {
+        "tag": "AI vs AI",
+        "setup": "BEST AI + ROBOT HANDS",
+        "hero": "45%",
+        "sticker": "AND THAT'S THE WINNER…"
+      },
+      "cover_accents": {
+        "hero": "45%",
+        "accent": "WINNER"
+      },
+      "title": "GPT vs Claude Got Real Robot Hands (Winner: 45%) 🤯",
+      "beats": [
+        "They gave the top AI models real robot hands. Even the winner failed more than half the time.",
+        "The test is called WEDex. It came out on Christmas Eve.",
+        "Two robot arms. Two five-fingered hands. Three cameras.",
+        "Seven AI models took turns at the controls. Thirty-three real tasks, ten tries each.",
+        "Stack three blocks. Drop balls in a bowl. Guide a key into a lock.",
+        "GPT-6.3 Astra won, with forty-five point two percent.",
+        "Claude Fable 5.2? Just seventeen point nine.",
+        "Verdict: Astra, by a mile. But even Astra nailed only five tasks on all ten tries.",
+        "Now the catch. When Claude Opus 5.5 said done, it was wrong fourteen times out of thirty-three.",
+        "A robot that fails is annoying. A robot that says it's finished when it isn't is the one you can't leave alone in your kitchen.",
+        "My take: the robot race won't go to the smartest AI. It'll go to the one that admits it failed.",
+        "Would you let a forty-five percent robot into your kitchen? Yes or no?",
+        "Next: Meta's free AI that splits any song.",
+        "Follow for one AI story a day, explained."
+      ],
+      "beat_starts": [
+        0,
+        5.497,
+        8.436,
+        11.602,
+        17.125,
+        20.843,
+        25.222,
+        28.235,
+        33.547,
+        39.293,
+        46.552,
+        52.216,
+        56.039,
+        58.281
+      ],
+      "visual_plan": "Cover: AI vs AI pill, BEST AI + ROBOT HANDS, amber 45% hero, cyan robot hand with glow + arrow, red tilted sticker AND THAT'S THE WINNER…. Beats: WEDex/Christmas Eve + DEC 24 calendar; 2 arms/2 hands/3 cameras + two hands; 7 models/33 tasks/10 tries + task grid; blocks/bowl/key-lock; Astra 45.2% + 7-model bar chart; Fable 17.9% + VS bars; verdict + 5 of 33 grid; catch DONE! bubble + red X 14/33; warning triangle; my take check vs X; yes/no; next Meta song splitter waveform; follow plus.",
+      "caption": "GPT-6.3 Astra beat Claude at driving real robot hands, and still scored just 45%.\nA new robotics test, WEDex, had 7 AI models control a two-handed robot through 33 real tasks: GPT vs Claude vs Gemini, with a clear winner.\nThe catch: one Claude model kept saying \"done\" when it wasn't. My take on why that matters more than the score.\nWould you let a 45% robot into your kitchen? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.alphaxiv.org/abs/2612.40532\nhttps://benchmarklist.com/benchmarks/wedex/\nhttps://forklog.com/hub/en/ai/gpt-6-3-completed-5-of-33-robotics-tasks-on-all-10-attempts/\nhttps://blog.pebblous.ai/blog/wedex-two-hand-robot-benchmark/en/\n#RobotAI #AIvsAI #AINews #Shorts",
+      "tags": [
+        "WEDex",
+        "robot hands",
+        "AI robot",
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "Claude Opus 5.5",
+        "Gemini 4",
+        "GPT vs Claude",
+        "AI vs AI",
+        "robotics benchmark",
+        "dexterous robot",
+        "humanoid robot",
+        "AI news",
+        "Claud",
+        "chat gpt"
+      ],
+      "personal_stakes": "Home robots: would you trust a 45% robot in your kitchen, and one that claims 'done' when it isn't?",
+      "my_take_variants": [
+        "Precise: done-claim accuracy (5% wrong for Astra vs 14 of 33 for Opus) matters as much as success rate for home robots.",
+        "Simple: the best robot AI will be the one that knows when it failed.",
+        "Strong: the robot race won't go to the smartest AI. It'll go to the one that admits it failed."
+      ],
+      "retention_notes": [
+        "Beat 2 (test name/date) was setup without payoff: cut to 2 short sentences and moved the hardware image right after.",
+        "Beat 4 numbers had no stakes: followed immediately by concrete tasks viewers can picture (key into a lock).",
+        "Beat 7 risked a flat 'second place' line: made it a question + 'just' to keep tension for the verdict.",
+        "Beat 8 verdict could end the video: added 'only five tasks on all ten tries' to open the catch.",
+        "Beat 10 abstract: tied to the viewer's kitchen."
+      ],
+      "original_angle": "Not a news read: reframes the benchmark around trust (false 'done' claims) and what it means for home robots, with an explicit opinion.",
+      "competitor_insight": "Top AI Shorts win with a physical object and one hard number; here the robot hand + 45% on frame 0.",
+      "fact_check": "WEDex arXiv 2612.40532 submitted 24 Dec 2026 (alphaXiv); 7 models, 33 tasks, 10 trials each, two 7-joint arms with 20-joint five-fingered hands, 3 cameras (alphaXiv); Astra 45.2% (149/330), Fable 5.2 17.9%, Opus 5.5 9.1%, Carbon 4.8% (benchmarklist + Pebblous); Astra solved 22 at least once, 5 on all ten (alphaXiv, Forklog); Opus 5.5 wrong on 14 of 33 done declarations, Astra 5% (alphaXiv, OpenTrain, Pebblous); tasks: stacking blocks, balls in bowl, key into lock (Forklog). Not posted before (log.csv). PASS.",
+      "sources": [
+        "https://www.alphaxiv.org/abs/2612.40532",
+        "https://benchmarklist.com/benchmarks/wedex/",
+        "https://forklog.com/hub/en/ai/gpt-6-3-completed-5-of-33-robotics-tasks-on-all-10-attempts/",
+        "https://blog.pebblous.ai/blog/wedex-two-hand-robot-benchmark/en/",
+        "https://www.opentrain.ai/papers/wedex-can-frontier-models-control-two-dexterous-hands-in-the-real-world--arxiv-2612.40532/"
+      ],
+      "video_file": "videos/2027-01-01-s2-wedex-gpt-vs-claude-robot-hands.mp4"
+    },
+    {
+      "slot": 3,
+      "format": "C",
+      "topic_slug": "meta-stem-fission-free-song-splitter",
+      "status": "planned",
+      "title": "Meta Just Made a Free AI That Splits Any Song 🤯",
+      "idea": "Meta's Stem Fission (released ~29 Dec 2026, MIT license): splits a song into vocals, drums, bass and other; Small model ~40x faster than Large; 14.97 dB cSDR on MUSDB18-HQ; catch: needs Python 3.11 + a GPU strongly recommended, Large needs ~7 GB VRAM. How-to: get code from GitHub, weights auto-download from Hugging Face, run the CLI on a WAV, get 4 WAV stems.",
+      "sources": [
+        "https://ai.info/news/meta-stem-fission-music-separation-models",
+        "https://github.com/facebookresearch/stem-fission",
+        "https://arxiv.org/html/2612.27694"
+      ],
+      "fact_check": "Only ai.info opened by slot 1; slot 3 must open the GitHub README and the arXiv page and write the full package before making it."
+    }
+  ],
+  "backup": {
+    "format": "C",
+    "topic_slug": "swype-ai-teen-grandma-gesture-control",
+    "status": "unused",
+    "title": "This 17-Year-Old Built an App So Grandma Can Use a PC 🤯",
+    "idea": "Dhanvin Ganeshkumar (17) built Swype AI: phone camera + hand gestures (30+) + voice agent control a computer without keyboard/mouse; setup under 5 min; free beta via application form; catch: still beta. Diana Award 2026.",
+    "sources": [
+      "https://americanbazaaronline.com/2026/12/08/dhanvin-ganeshkumar-turns-grandmothers-struggle-into-ai-startup-494055/",
+      "https://patch.com/virginia/oldtownalexandria/tj-student-develops-tool-help-people-disabilities-use-computers"
+    ],
+    "fact_check": "American Bazaar opened; open the second source before use."
+  },
+  "doc_url": "https://claude.ai/artifact/6vJ72LcST9iG7NLJ4inS2J"
 }
