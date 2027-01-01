@@ -184,7 +184,7 @@
       "slot": 2,
       "format": "B",
       "topic_slug": "wedex-gpt-vs-claude-robot-hands",
-      "status": "rendered",
+      "status": "ready_not_posted",
       "hooks": {
         "tension": [
           "They gave the top AI models real robot hands. Even the winner failed more than half the time.",
@@ -293,7 +293,8 @@
         "https://blog.pebblous.ai/blog/wedex-two-hand-robot-benchmark/en/",
         "https://www.opentrain.ai/papers/wedex-can-frontier-models-control-two-dexterous-hands-in-the-real-world--arxiv-2612.40532/"
       ],
-      "video_file": "videos/2027-01-01-s2-wedex-gpt-vs-claude-robot-hands.mp4"
+      "video_file": "videos/2027-01-01-s2-wedex-gpt-vs-claude-robot-hands.mp4",
+      "upload_note": "Zapier upload_video throttled 2027-01-01 ~21:20 UTC ('throttled without retry'); not on channel; retry scheduled ~04:30 ET 2 Jan."
     },
     {
       "slot": 3,
