@@ -1,0 +1,24 @@
+{
+ "date": "2027-01-01",
+ "slot": 1,
+ "youtube_url": "https://www.youtube.com/watch?v=V8xEL43phyo",
+ "video_path": "videos/2027-01-01-s1-chatgpt-scam-compound-escape-15000.mp4",
+ "caption": "ChatGPT became the lifeline for a man trapped in a Cambodian scam compound.\nAn AP investigation tells how: a $15,000 price tag, a 250-page chat, a survival checklist, and a twist involving Gemini.\nWhat AI chatbots get right, and dangerously wrong, in an emergency. My take: the chatbot was the only one listening, and that's a failure of everyone else.\nWould you trust a chatbot in an emergency? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.yahoo.com/news/world/articles/trapped-cambodian-scam-compound-could-130036501.html\nhttps://vinnews.com/2026/12/31/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help\n\n#ChatGPT #ScamAlert #AINews #Shorts",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "results": {
+  "facebook": {
+   "status": "posted",
+   "post_id": "1535004121872775",
+   "url": "https://www.facebook.com/1559337967258649/videos/1535004121872775/",
+   "via": "zapier"
+  },
+  "instagram": {
+   "status": "posted",
+   "via": "zapier",
+   "note": "posted through Zapier by slot 1 (see data/social.csv)"
+  }
+ }
+}
