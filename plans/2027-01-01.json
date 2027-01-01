@@ -294,7 +294,7 @@
     "https://www.opentrain.ai/papers/wedex-can-frontier-models-control-two-dexterous-hands-in-the-real-world--arxiv-2612.40532/"
    ],
    "video_file": "videos/2027-01-01-s2-wedex-gpt-vs-claude-robot-hands.mp4",
-   "upload_note": "Zapier upload_video throttled 2027-01-01 ~21:20 UTC ('throttled without retry'); not on channel; retry scheduled ~04:30 ET 2 Jan."
+   "upload_note": "Zapier upload_video throttled 2027-01-01 ~21:20 UTC ('throttled without retry'); not on channel; retry scheduled ~04:30 ET 2 Jan. Backlog retry by slot 3 at 2027-01-01 ~23:48 UTC also throttled."
   },
   {
    "slot": 3,
@@ -385,7 +385,8 @@
    "original_angle": "Hands-on how-to plus a trust check (blind test vs real vocals) and the hardware/speed catch, with an explicit opinion on paid apps.",
    "competitor_insight": "Top Shorts win with one concrete thing and a hard number on frame 0; here FREE + 4 tracks + the 3.89 vs 3.86 blind test.",
    "next_promise": "Tomorrow: another free AI tool, and exactly how to use it.",
-   "video_file": "videos/2027-01-01-s3-meta-stem-fission-free-song-splitter.mp4"
+   "video_file": "videos/2027-01-01-s3-meta-stem-fission-free-song-splitter.mp4",
+   "upload_note": "Not attempted: slot-2 backlog upload throttled at ~23:48 UTC (throttle covers all uploads). Retry scheduled ~05:30 ET 2 Jan (after slot 2's 04:30 retry), oldest first, 15 min apart."
   }
  ],
  "backup": {
