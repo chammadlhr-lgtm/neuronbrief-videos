@@ -301,7 +301,7 @@
       "slot": 3,
       "format": "C",
       "topic_slug": "meta-stem-fission-free-song-splitter",
-      "status": "ready_not_posted",
+      "status": "posted",
       "title": "Meta Just Made a Free AI That Splits Any Song 🤯",
       "idea": "Meta's Stem Fission (released ~29 Dec 2026, MIT license): splits a song into vocals, drums, bass and other; Small model ~40x faster than Large; 14.97 dB cSDR on MUSDB18-HQ; catch: needs Python 3.11 + a GPU strongly recommended, Large needs ~7 GB VRAM. How-to: get code from GitHub, weights auto-download from Hugging Face, run the CLI on a WAV, get 4 WAV stems.",
       "sources": [
@@ -387,7 +387,8 @@
       "competitor_insight": "Top Shorts win with one concrete thing and a hard number on frame 0; here FREE + 4 tracks + the 3.89 vs 3.86 blind test.",
       "next_promise": "Tomorrow: another free AI tool, and exactly how to use it.",
       "video_file": "videos/2027-01-01-s3-meta-stem-fission-free-song-splitter.mp4",
-      "upload_note": "Not attempted: slot-2 backlog upload throttled at ~23:48 UTC (throttle covers all uploads). Retry scheduled ~05:30 ET 2 Jan (after slot 2's 04:30 retry), oldest first, 15 min apart."
+      "upload_note": "Not attempted: slot-2 backlog upload throttled at ~23:48 UTC (throttle covers all uploads). Retry scheduled ~05:30 ET 2 Jan (after slot 2's 04:30 retry), oldest first, 15 min apart.",
+      "video_id": "paThiGp6LYc"
     }
   ],
   "backup": {
