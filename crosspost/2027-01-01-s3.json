@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-01",
+  "slot": 3,
+  "youtube_url": "https://www.youtube.com/watch?v=paThiGp6LYc",
+  "video_path": "videos/2027-01-01-s3-meta-stem-fission-free-song-splitter.mp4",
+  "caption": "Meta just released Stem Fission, a free AI that splits any song into 4 tracks.\nHow to split a song into vocals, drums, bass and other stems in 3 steps, free and open source.\nPlus the catch, and my take on paid stem splitter apps.\nWould you use it? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.alphaxiv.org/abs/2612.27694\nhttps://korben.info/en/tested-stem-fission-ai-removes-vocals-songs.html\nhttps://aiweekly.co/alerts/meta-open-sources-stem-fission-four-stem-music-separator\n\n#StemFission #AITools #AI #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "facebook": {
+      "status": "posted",
+      "post_id": "2073322933363519",
+      "url": "https://www.facebook.com/1559337967258649/videos/2073322933363519/",
+      "via": "zapier"
+    },
+    "instagram": {
+      "status": "posted",
+      "post_id": "18151921681608672",
+      "url": "https://www.instagram.com/reel/DhsFdG_qNk8/",
+      "via": "zapier"
+    }
+  }
+}
