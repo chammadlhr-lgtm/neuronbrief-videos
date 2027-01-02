@@ -1,0 +1,25 @@
+{
+  "date": "2027-01-01",
+  "slot": 2,
+  "youtube_url": "https://www.youtube.com/watch?v=Uf-ihXOT1I0",
+  "video_path": "videos/2027-01-01-s2-wedex-gpt-vs-claude-robot-hands.mp4",
+  "caption": "GPT-6.3 Astra beat Claude at driving real robot hands, and still scored just 45%.\nA new robotics test, WEDex, had 7 AI models control a two-handed robot through 33 real tasks: GPT vs Claude vs Gemini, with a clear winner.\nThe catch: one Claude model kept saying \"done\" when it wasn't. My take on why that matters more than the score.\nWould you let a 45% robot into your kitchen? Yes or no 👇\nFollow @neuronbrief for one AI story a day, explained.\n\nSources:\nhttps://www.alphaxiv.org/abs/2612.40532\nhttps://benchmarklist.com/benchmarks/wedex/\nhttps://forklog.com/hub/en/ai/gpt-6-3-completed-5-of-33-robotics-tasks-on-all-10-attempts/\nhttps://blog.pebblous.ai/blog/wedex-two-hand-robot-benchmark/en/\n#RobotAI #AIvsAI #AINews #Shorts",
+  "platforms": [
+    "instagram",
+    "facebook"
+  ],
+  "results": {
+    "facebook": {
+      "status": "posted",
+      "post_id": "2227432134827039",
+      "url": "https://www.facebook.com/1559337967258649/videos/2227432134827039/",
+      "via": "zapier"
+    },
+    "instagram": {
+      "status": "posted",
+      "post_id": "18126107893984970",
+      "url": "https://www.instagram.com/reel/DhsD8kBTa-v/",
+      "via": "zapier"
+    }
+  }
+}
